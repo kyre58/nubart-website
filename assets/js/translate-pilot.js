@@ -22,11 +22,11 @@
   toggle.hidden = false;
   toggle.addEventListener('click', () => setMenu(!header.hasAttribute('data-menu-open')));
   mobile.addEventListener('change', () => setMenu(false));
-  for (const item of disclosures) {
-    item.addEventListener('toggle', () => {
-      if (item.open) disclosures.forEach((other) => { if (other !== item) other.open = false; });
+  menu.addEventListener('focusin', (event) => {
+    disclosures.forEach((item) => {
+      if (item.open && !item.contains(event.target)) item.open = false;
     });
-  }
+  });
   document.addEventListener('click', (event) => {
     if (!header.contains(event.target) || event.target.closest('.nb-site-nav a')) setMenu(false);
   });
@@ -37,9 +37,11 @@
     if (event.key !== 'Escape' || !header.contains(document.activeElement)) return;
     const open = disclosures.find(item => item.open);
     if (open) {
+      event.preventDefault();
       open.open = false;
       open.querySelector('summary').focus();
     } else if (header.hasAttribute('data-menu-open')) {
+      event.preventDefault();
       setMenu(false);
       toggle.focus();
     }

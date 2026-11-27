@@ -13,10 +13,12 @@
     --nb-line: var(--nb-light-line);
     --nb-action: #08777a;
     --nb-action-hover: #065f63;
+    --nb-action-pressed: #054d50;
     --nb-action-ink: #fff;
     --nb-accent: var(--nb-light-accent);
     --nb-accent-soft: #e1f4f2;
     --nb-focus: var(--nb-light-accent);
+    --nb-link-hover: var(--nb-action-hover);
     --nb-dark: #121f27;
     --nb-dark-raised: #1d303a;
     --nb-on-dark: #f6fbfb;
@@ -49,9 +51,15 @@
     --nb-radius: .875rem;
     --nb-radius-large: 1.125rem;
     --nb-shadow: 0 .65rem 2rem rgb(18 47 53 / 8%);
-    --nb-fast: 150ms;
-    --nb-normal: 250ms;
+    --nb-motion-instant: 0ms;
+    --nb-motion-feedback: 150ms;
+    --nb-motion-fade: 220ms;
+    --nb-motion-disclosure: 260ms;
+    --nb-motion-loop: 800ms;
     --nb-ease: cubic-bezier(.2, .65, .3, 1);
+    --nb-feedback: var(--nb-motion-feedback) var(--nb-ease);
+    --nb-fade: var(--nb-motion-fade) var(--nb-ease);
+    --nb-disclosure: var(--nb-motion-disclosure) var(--nb-ease);
     --nb-hit: 2.75rem;
 
     margin: 0;
@@ -62,12 +70,24 @@
 
 .nb-theme, .nb-theme :where(*, *::before, *::after) { box-sizing: border-box; }
 
-.nb-theme :is(a, button, input, summary, [tabindex]):focus-visible {
+.nb-theme :is(a, button, input, textarea, select, summary, [tabindex]):focus-visible {
     outline: 2px solid var(--nb-focus);
     outline-offset: 3px;
 }
 
 .nb-theme [hidden] { display: none; }
+
+.nb-link {
+    color: var(--nb-accent);
+    text-decoration: underline;
+    text-decoration-color: color-mix(in srgb, currentColor 55%, transparent);
+    text-underline-offset: .18em;
+    transition: color var(--nb-feedback), text-decoration-color var(--nb-feedback);
+}
+.nb-theme a.nb-link:is(:focus-visible, :active) { color: var(--nb-link-hover); text-decoration-color: currentColor; }
+@media (hover: hover) {
+    .nb-theme a.nb-link:hover { color: var(--nb-link-hover); text-decoration-color: currentColor; }
+}
 
 .nb-wrap {
     box-sizing: border-box;
@@ -85,6 +105,7 @@
     --nb-line: var(--nb-on-dark-line);
     --nb-surface: var(--nb-dark-raised);
     --nb-focus: var(--nb-on-dark-accent);
+    --nb-link-hover: var(--nb-on-dark);
     color: var(--nb-ink);
     background-color: var(--nb-dark);
 }
@@ -137,6 +158,7 @@
     --nb-surface: var(--nb-light-surface);
     --nb-accent: var(--nb-light-accent);
     --nb-focus: var(--nb-light-accent);
+    --nb-link-hover: var(--nb-action-hover);
 }
 
 .nb-card__title {
@@ -169,10 +191,9 @@
     text-align: center;
     text-decoration: none;
     cursor: pointer;
-    transition: background-color var(--nb-fast) var(--nb-ease), border-color var(--nb-fast) var(--nb-ease), color var(--nb-fast) var(--nb-ease), box-shadow var(--nb-normal) var(--nb-ease);
+    transition: background-color var(--nb-feedback), border-color var(--nb-feedback), color var(--nb-feedback), box-shadow var(--nb-feedback);
 }
 
-.nb-theme .nb-button:active { background: var(--nb-action-hover); }
 .nb-button--stack { flex-direction: column; }
 .nb-button--stack small { font-weight: 400; }
 
@@ -182,12 +203,14 @@
     color: var(--nb-ink);
 }
 
-.nb-theme .nb-button--outline:active { background: color-mix(in srgb, var(--nb-ink) 12%, transparent); }
-
+.nb-theme .nb-button:not(.nb-button--outline):focus-visible { background: var(--nb-action-hover); }
+.nb-theme .nb-button--outline:focus-visible { background: color-mix(in srgb, var(--nb-ink) 13%, transparent); }
 @media (hover: hover) {
     .nb-theme .nb-button:not(.nb-button--outline):hover { background: var(--nb-action-hover); box-shadow: 0 .25rem .75rem rgb(5 41 45 / 25%); }
-    .nb-theme .nb-button--outline:hover { background: color-mix(in srgb, var(--nb-ink) 12%, transparent); }
+    .nb-theme .nb-button--outline:hover { background: color-mix(in srgb, var(--nb-ink) 13%, transparent); }
 }
+.nb-theme .nb-button:not(.nb-button--outline):active { background: var(--nb-action-pressed); box-shadow: none; }
+.nb-theme .nb-button--outline:active { background: color-mix(in srgb, var(--nb-ink) 22%, transparent); }
 
 .nb-icon {
     display: inline-block;
@@ -220,5 +243,10 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .nb-theme { --nb-fast: 0ms; --nb-normal: 0ms; }
+    .nb-theme {
+        --nb-motion-feedback: var(--nb-motion-instant);
+        --nb-motion-fade: var(--nb-motion-instant);
+        --nb-motion-disclosure: var(--nb-motion-instant);
+        --nb-motion-loop: var(--nb-motion-instant);
+    }
 }

@@ -368,8 +368,9 @@ function calcRequestQuote() {
     };
 
     // Show the panel
-    document.getElementById('calc-quote-panel').classList.remove('d-none');
-    document.getElementById('calc-quote-panel').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    const panel = document.getElementById('calc-quote-panel');
+    panel.classList.remove('d-none');
+    panel.scrollIntoView({ behavior: panel.hasAttribute('data-calc-instant-scroll') ? 'instant' : 'smooth', block: 'nearest' });
 }
 
 function calcCloseQuotePanel() {
