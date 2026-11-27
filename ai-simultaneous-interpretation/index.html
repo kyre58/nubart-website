@@ -33,7 +33,7 @@
             },
             "areaServed": "Worldwide",
             "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.nubart.eu/ai-simultaneous-interpretation/",
-            "dateModified": "2026-11-15" },
+            "dateModified": "2026-11-27" },
 
 
 
@@ -369,470 +369,242 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="theme-color" content="#ffffff">
     <!-- ./Icons -->
 
-    <!-- Vendor CSS Files -->
-    <link href="../assets/vendor/aos/aos.css" rel="stylesheet">
+    <!-- Transitional styles for the calculator, FAQ, carousel and footer. -->
     <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
-
     <link href="../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-
-    <link href="../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-    <!-- Lazy-load JS -->
-    <script src="../assets/vendor/lazysizes/lazysizes.min.js" async=""></script>
-
-    <!-- Template Main CSS File -->
     <link href="../assets/css/style.css" rel="stylesheet">
     <link href="../assets/css/custom.css" rel="stylesheet">
     <link href="../assets/css/zoho-lightbox.css" rel="stylesheet">
     <link href="../assets/css/translate-calculator.css" rel="stylesheet">
+    <link href="../assets/css/nubart.css" rel="stylesheet">
+    <link href="../assets/css/nubart-translate-pilot.css" rel="stylesheet">
 
 </head>
 
-<body>
+<body class="nb-theme nb-translate">
+<a class="nb-button nb-skip" href="#main">Skip to main content</a>
 
-<!-- ======= Header ======= -->
-<!-- First Navbar -->
-<header id="header" class="fixed-top header">
-    <div class="container d-flex align-items-center justify-content-between">
-        <a href="../" class="logo">
-            <img src="../assets/img/logo.png" alt="Nubart's logo" class="img-fluid">
-        </a>
-        <nav id="navbar" class="navbar">
-            <ul>
-                <li class="dropdown">
-                    <a href="#"><span>Products</span> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li>
-                            <a href="../audio-guides/">
-                                <i class="bi bi-headphones product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART GUIDE</span>
-                                    <span class="product-description">Self-guided QR-based audio tours (PWA)</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li>
-                            <hr class="dropdown-divider">
-                        </li>
-
-                        <li>
-                            <a href="../digital-tour-guide-app/">
-                                <i class="bi bi-headset product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART LIVE</span>
-                                    <span class="product-description">Tour guide system with live AI translation</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li>
-                            <hr class="dropdown-divider">
-                        </li>
-                         <li>
-                            <a href="../audio-commentary-system/">
-                                <i class="bi bi-bus-front-fill product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART MOTION</span>
-                                    <span class="product-description">Triggered commentary system for boats, buses & other vehicles</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li>
-                            <a href="../ai-simultaneous-interpretation/">
-                                <i class="bi bi-translate product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART TRANSLATE</span>
-                                    <span class="product-description">Simultaneous AI-translation in real-time for your events</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li>
-                            <a href="../audio-guides/ar-game-quiz.html">
-                                <i class="bi bi-controller product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART GAME</span>
-                                    <span class="product-description">Interactive AR game and quiz to integrate in your audio guide.</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li>
-                            <hr class="dropdown-divider">
-                        </li>
-
-                        <li>
-                            <a href="https://www.nubart.eu/sync/">
-                                <i class="bi bi-person-video3 product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART SYNC</span>
-                                    <span class="product-description">A QR-code to stream the multilingual audio of your on-site videos in perfect sync.</span>
-                                </div>
-                            </a>
-                        </li>
-                    </ul>
+<span id="top"></span>
+<span class="nb-scroll-marker" aria-hidden="true"></span>
+<header class="nb-site-header">
+    <div class="nb-wrap nb-site-header__bar">
+        <a href="../" class="nb-site-header__brand"><img src="../assets/img/logo.png" width="270" height="48" alt="Nubart home"></a>
+        <button type="button" class="nb-menu-toggle" aria-controls="nb-site-nav" aria-expanded="false" aria-label="Main menu" hidden>
+            <svg class="nb-icon" data-menu-icon aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#list"/></svg><svg class="nb-icon" data-close-icon hidden aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#x-lg"/></svg>
+        </button>
+        <nav id="nb-site-nav" class="nb-site-nav" aria-label="Main navigation">
+            <ul class="nb-site-nav__links" role="list">
+                <li>
+                    <details>
+                        <summary>Products <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../audio-guides/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#headphones"/></svg><span><strong>NUBART GUIDE</strong><small>Self-guided QR-based audio tours (PWA)</small></span></a></li>
+                            <li><a href="../digital-tour-guide-app/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#headset"/></svg><span><strong>NUBART LIVE</strong><small>Tour guide system with live AI translation</small></span></a></li>
+                            <li><a href="../audio-commentary-system/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#bus-front-fill"/></svg><span><strong>NUBART MOTION</strong><small>Triggered commentary system for boats, buses &amp; other vehicles</small></span></a></li>
+                            <li><a href="../ai-simultaneous-interpretation/" aria-current="page"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#translate"/></svg><span><strong>NUBART TRANSLATE</strong><small>Simultaneous AI-translation in real-time for your events</small></span></a></li>
+                            <li><a href="../audio-guides/ar-game-quiz.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#controller"/></svg><span><strong>NUBART GAME</strong><small>Interactive AR game and quiz to integrate in your audio guide.</small></span></a></li>
+                            <li><a href="../sync/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#person-video3"/></svg><span><strong>NUBART SYNC</strong><small>A QR-code to stream the multilingual audio of your on-site videos in perfect sync.</small></span></a></li>
+                        </ul>
+                    </details>
                 </li>
-
-                <li><a class="nav-link scrollto" href="../x-blog/">Blog</a></li>
-                <li class="dropdown">
-                    <a href="#"><span>Contact</span> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li><a href="../about.html">About us</a></li>
-                        <li><a href="../contact.html">Contact</a></li>
-                    </ul>
+                <li><a href="../x-blog/">Blog</a></li>
+                <li>
+                    <details>
+                        <summary>Contact <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../about.html">About us</a></li>
+                            <li><a href="../contact.html">Contact</a></li>
+                        </ul>
+                    </details>
                 </li>
-                <li class="d-flex d-none d-md-block">
-                    <a class="nav-link scrollto" rel="nofollow" target="_blank"
-                       href="https://www.nub.art/customer/login">
-                        <i class="bi bi-person-circle"></i>&nbsp; Login </a>
+                <li><a rel="nofollow noopener" target="_blank" href="https://www.nub.art/customer/login"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#person-circle"/></svg> Login</a></li>
+                <li>
+                    <details>
+                        <summary><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#globe"/></svg><span class="nb-visually-hidden">Languages</span><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../es/">Español</a></li>
+                            <li><a href="../de/">Deutsch</a></li>
+                            <li><a href="../fr/">Français</a></li>
+                            <li><a href="../pt-br/">Português</a></li>
+                            <li><a href="../nl/">Nederlands</a></li>
+                            <li><a href="../it/">Italiano</a></li>
+                            <li><a href="../pl/">Polski</a></li>
+                            <li><a href="../bg/">български</a></li>
+                            <li><a href="../he/">עִברִית</a></li>
+                            <li><a href="../ja/">日本語</a></li>
+                        </ul>
+                    </details>
                 </li>
-
-                <li class="dropdown d-none d-md-block">
-                    <a href="#"><i style="font-size: 18px;" class="bi bi-globe"></i> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li><a href="../es/">Español</a></li>
-                        <li><a href="../de/">Deutsch</a></li>
-                        <li><a href="../fr/">Français</a></li>
-                        <li><a href="../pt-br/">Português</a></li>
-                        <li><a href="../nl/">Nederlands</a></li>
-                        <li><a href="../it/">Italiano</a></li>
-                        <li><a href="../pl/">Polski</a></li>
-                        <li><a href="../bg/">български</a></li>
-                        <li><a href="../he/">עִברִית</a></li>
-                        <li><a href="../ja/">日本語</a></li>
-                    </ul>
-                </li>
-
-                <!-- Mobile-only secondary menu items -->
-                <li class="mobile-secondary-menu-divider d-md-none">
-                    <hr>
-                </li>
-                <li class="mobile-secondary-header d-md-none"><span>Nubart TRANSLATE</span></li>
-
-                   <li class="d-md-none"><a href="nubart-translate-instructions.html" target="_blank">
-                          Instructions</a>
-                      </li>
-
-                <li class="d-md-none">
-                    <a href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4" onclick="ZohoLightbox.open(); return false;">Request a free
-                        trial</a>
-                </li>
-                <li class="d-flex d-md-none">
-                    <a class="nav-link scrollto" rel="nofollow" target="_blank"
-                       href="https://www.nub.art/customer/login">
-                        <i class="bi bi-person-circle"></i>&nbsp; Login </a>
-                </li>
+                <li class="nb-site-nav__mobile"><a href="nubart-translate-instructions.html">Instructions</a></li>
+                <li class="nb-site-nav__mobile"><a href="#pricing">Pricing</a></li>
+                <li class="nb-site-nav__mobile"><a href="#faq">FAQ</a></li>
+                <li class="nb-site-nav__mobile"><a href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4" data-nb-trial onclick="ZohoLightbox.open(); return false;">Request a free trial</a></li>
             </ul>
-            <i class="bi bi-list mobile-nav-toggle"></i>
         </nav>
     </div>
-</header><!-- End Header -->
+</header>
 
-
-<main id="main">
-<!-- ======= Hero Section ======= -->
-<section id="hero" style='background-image: url("../assets/img/translate/bg-translate-2.webp");'>
-    <div class="hero-container" data-aos="fade-up" data-aos-delay="150">
-        <!-- Responsive logo: shown on all breakpoints, max width 320px on mobile -->
-        <img
-                data-src="../assets/img/logos/logo-nubart-translate-teal.svg"
-                class="img-fluid mx-auto d-block lazyload mb-4"
-                style="max-width: 320px; width: 70vw; height: auto;"
-                alt="logo Nubart Translate">
-        <h1>Instant Live Translation for Your Events</h1>
-        <h3 style="color: white;">No Apps. No Interpreters. No Cutoffs.</h3><br>
-
-        <div class="w-75 mx-auto">
-            <h2 style="color: white;">
-                Your audience scans a QR code.
-                Your speaker talks. Your audience understands instantly.
-            </h2>
-        </div>
-
-        <div class="d-flex flex-wrap gap-4 justify-content-center">
-            <a href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4"
-               class="btn btn-primary btn-lg" onclick="ZohoLightbox.open(); return false;">Start your free trial</a>
-            <a href="https://vimeo.com/1100323501" class="btn btn-outline-white btn-lg glightbox"
-               style="color: white;">
-                <i class="bi bi-play-circle me-2" style="color: white;"></i>
-                <span style="color: white;">Watch Video</span>
-            </a>
-        </div>
-
-    </div>
-</section><!-- End Hero -->
-
-
-<!-- Second Navbar - Desktop Only -->
-<header class="sticky-top d-none d-md-block" style="top: 60px; background: #c9301e">
-    <div class="container d-flex align-items-center justify-content-between"
-         style="padding-top: 5px; padding-bottom: 5px;">
-        <nav id="secondary-navbar" class="navbar" style="width: 100%;">
-            <div class="d-flex justify-content-between align-items-center" style="width: 100%;">
-                <div style="color: white;">
-                    <a href="." style="font-size: 20px;">
-                        <i class="bi bi-translate product-icon" style="font-size: inherit;"></i>&nbsp;&nbsp;
-                        <b>Nubart TRANSLATE:</b>
-                    </a>
-                </div>
-
-                <ul id="secondary-menu-items" class="secondary-menu-list"
-                    style="margin-left: 10px; display: flex; align-items: center;">
-
-                  <li style="margin-right: 22px;"><a target="_blank"
-                                                          href="nubart-translate-instructions.html">
-                           <i class="bi bi-box-arrow-down" style="font-size: 1.2em; color: white;"></i>&nbsp;&nbsp;Instructions</a>
-                       </li>
-                    <li style="margin-right: 22px;"><a href="#faq">FAQ</a></li>
-                       <li style="margin-right: 22px;"><a href="#pricing">Pricing</a></li>
-                       <li style="margin-right: 22px;"><a href="terms-and-conditions.html">Terms</a></li>
-                       <li>
-                           <a class="getstarted scrollto"
-                              href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4" onclick="ZohoLightbox.open(); return false;">Start your free trial</a>
-                       </li>
-                   </ul>
-               </div>
-           </nav>
-       </div>
-   </header>
-   <div class="d-md-none" style="height: 60px;"></div>
-   <section class="breadcrumbs d-none d-md-block">
-       <div class="container">
-
-           <div class="d-flex justify-content-between align-items-center">
-               <h2>Nubart TRANSLATE - AI-Live Translation for events</h2>
-               <ol>
-                   <li><a href="../">Home</a></li>
-
-
-                   <li>Nubart TRANSLATE</li>
-               </ol>
-
-           </div>
-
-       </div>
-   </section><!-- End Breadcrumbs -->
-<!-- ======= About Section ======= -->
-    <section id="about" class="about">
-        <div class="container" data-aos="fade-up">
-
-            <div class="row">
-
-                <div class="col-lg-5 video-box align-self-baseline" data-aos="zoom-in" data-aos-delay="100">
-                    <br> <img data-src="../assets/img/translate/about-translate.webp" width="637" height="498" class="img-fluid lazyload"
-                              alt=""> <a href="https://vimeo.com/1100323501" class="glightbox play-btn mb-4"></a>
-                </div>
-
-                <div class="col-lg-7 pt-3 pt-lg-0 content">
-                    <br>
-                    <h3 class="fs-2 text-uppercase">Challenges of Live Interpretation for Multilingual Events</h3><br>
-
-                    <p class="lead">Organizing an event with multilingual attendees?</p>
-                    <p class="lead">Here’s what you are likely facing:
-                    </p>
-
-                    <ol style="list-style-type: none; padding-left: 0;">
-                        <li>
-                            <i class="bi bi-x-circle" style="color: red; margin-right: 8px;"></i>
-                            Hiring interpreters can be costly, especially when multiple languages are involved.
-                        </li>
-                        <li>
-                            <i class="bi bi-x-circle" style="color: red; margin-right: 8px;"></i>
-                            Equipment setup is complex: booths, headsets, and technical support required.
-                        </li>
-                        <li>
-                            <i class="bi bi-x-circle" style="color: red; margin-right: 8px;"></i>
-                            Interpreters may face challenges—fatigue, noise, pace, or limited subject expertise.
-                        </li>
-                        <li>
-                            <i class="bi bi-x-circle" style="color: red; margin-right: 8px;"></i>
-                            Not all languages can be supported - niche languages are often left out.
-                        </li>
-                        <li>
-                            <i class="bi bi-x-circle" style="color: red; margin-right: 8px;"></i>
-                            Even apps have limitations—they stop after set hours or require software installation.
-                        </li>
-                    </ol>
-
-                    <p class="lead">True inclusivity is often missed by many events despite heavy investments.</p>
-                </div>
-
-
+<main id="main" tabindex="-1">
+    <section class="nb-hero nb-photo nb-section--dark" id="translate-hero" aria-labelledby="nb-hero-title">
+        <picture>
+            <source media="(max-width: 42rem)" srcset="../assets/img/translate/pilot/hero-480.webp 480w, ../assets/img/translate/pilot/hero-768.webp 768w" sizes="100vw">
+            <img class="nb-photo__media nb-hero__image" src="../assets/img/translate/pilot/hero-1280.webp"
+                 srcset="../assets/img/translate/pilot/hero-1280.webp 1280w, ../assets/img/translate/bg-translate-2.webp 1920w" sizes="100vw"
+                 width="1920" height="1088" alt="" fetchpriority="high">
+        </picture>
+        <div class="nb-wrap nb-hero__content">
+            <img class="nb-hero__logo" src="../assets/img/logos/logo-nubart-translate-teal.svg" width="549" height="48" alt="Nubart TRANSLATE">
+            <h1 class="nb-title nb-title--display" id="nb-hero-title">Instant Live Translation for Your Events</h1>
+            <p class="nb-hero__tagline">No Apps. No Interpreters. No Cutoffs.</p>
+            <p class="nb-lede">Your audience scans a QR code. Your speaker talks. Your audience understands instantly.</p>
+            <div class="nb-actions">
+                <a class="nb-button" href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4" data-nb-trial onclick="ZohoLightbox.open(); return false;">Start your free trial</a>
+                <a class="nb-button nb-button--outline glightbox" href="https://vimeo.com/1100323501">
+                    <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#play-circle"/></svg> Watch Video
+                </a>
             </div>
-
         </div>
-
     </section>
 
+    <nav class="nb-product-nav" aria-label="Nubart TRANSLATE">
+        <div class="nb-wrap nb-product-nav__inner">
+            <a class="nb-product-nav__brand" href="#top"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#translate"/></svg> Nubart TRANSLATE</a>
+            <div class="nb-product-nav__links">
+                <a class="nb-product-nav__extra" href="nubart-translate-instructions.html">Instructions</a>
+                <a href="#faq">FAQ</a>
+                <a href="#pricing">Pricing</a>
+                <a class="nb-product-nav__extra" href="terms-and-conditions.html">Terms</a>
+                <a class="nb-button nb-button--outline" href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4" data-nb-trial onclick="ZohoLightbox.open(); return false;">Start your free trial</a>
+            </div>
+        </div>
+    </nav>
 
+    <nav class="nb-wrap nb-breadcrumb" aria-label="Breadcrumb">
+        <a href="../">Home</a>
+        <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+        <span aria-current="page">Nubart TRANSLATE</span>
+    </nav>
 
+    <section class="nb-section nb-about" id="about" aria-labelledby="nb-about-title">
+        <div class="nb-wrap nb-grid nb-about__layout">
+            <div class="nb-about__media">
+                <img src="../assets/img/translate/about-translate.webp" width="640" height="480" loading="lazy" decoding="async" alt="">
+                <a class="nb-button nb-about__play glightbox" href="https://vimeo.com/1100323501" aria-label="Watch the Nubart TRANSLATE video"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#play-fill"/></svg></a>
+            </div>
+            <div>
+                <h2 class="nb-title" id="nb-about-title">Challenges of Live Interpretation for Multilingual Events</h2>
+                <p class="nb-lede">Organizing an event with multilingual attendees? Here’s what you are likely facing:</p>
+                <ul class="nb-icon-list">
+                    <li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#x-circle"/></svg> Hiring interpreters can be costly, especially when multiple languages are involved.</li>
+                    <li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#x-circle"/></svg> Equipment setup is complex: booths, headsets, and technical support required.</li>
+                    <li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#x-circle"/></svg> Interpreters may face challenges—fatigue, noise, pace, or limited subject expertise.</li>
+                    <li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#x-circle"/></svg> Not all languages can be supported - niche languages are often left out.</li>
+                    <li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#x-circle"/></svg> Even apps have limitations—they stop after set hours or require software installation.</li>
+                </ul>
+                <p class="nb-about__summary">True inclusivity is often missed by many events despite heavy investments.</p>
+            </div>
+        </div>
+    </section>
 
-    <!-- ======= How it works Section ======= -->
-    <section id="why-nubart" style='background-image: url("../assets/img/translate/event-clapping.webp");' class="testimonials">
-        <div class="container my-5">
-            <div data-aos="fade-up" data-aos-delay="100">
-                <div class="row g-4">
-
-                    <div class="row justify-content-center">
-                        <div class="col-12 text-center">
-                            <h4 class="fs-1 text-white">Nubart TRANSLATE is the simpler way</h4><br>
-                            <h6 class="fs-1 text-white">See how it works:</h6><br><br>
-                        </div>
-                    </div>
-
-                    <!-- Bootstrap 5 and Bootstrap Icons required -->
-
-
-                    <!-- For you (the organizer) -->
-                    <div class="col-md-6">
-                        <div class="p-4 rounded" style="background-color: #f8fafd;">
-                            <div class="text-center mb-3">
-                                <i class="bi bi-mic-fill" style="font-size: 2.5rem; color: #17c1c1;"></i>
-                            </div>
-                            <h5 class="fw-bold mb-4 text-center">For you (the organizer):</h5>
-                            <ol class="list-unstyled m-0">
-                                <li class="d-flex align-items-center mb-3">
-        <span class="d-inline-flex justify-content-center align-items-center rounded-circle me-3"
-              style="background-color: #17c1c1; color: white; width: 32px; height: 32px; font-weight: bold;">1</span>
-                                    Share our QR code with your audience
-                                </li>
-                                <li class="d-flex align-items-center mb-3">
-        <span class="d-inline-flex justify-content-center align-items-center rounded-circle me-3"
-              style="background-color: #17c1c1; color: white; width: 32px; height: 32px; font-weight: bold;">2</span>
-                                    Log in to Nubart TRANSLATE
-                                </li>
-                                <li class="d-flex align-items-center">
-        <span class="d-inline-flex justify-content-center align-items-center rounded-circle me-3"
-              style="background-color: #17c1c1; color: white; width: 32px; height: 32px; font-weight: bold;">3</span>
-                                    Select the spoken language and talk
-                                </li>
-                            </ol>
-                        </div>
-                    </div>
-
-                    <!-- For your audience -->
-                    <div class="col-md-6">
-                        <div class="p-4 rounded" style="background-color: #c9f7f5;">
-                            <div class="text-center mb-3">
-                                <i class="bi bi-headphones" style="font-size: 2.5rem; color: #17c1c1;"></i>
-                            </div>
-                            <h5 class="fw-bold mb-4 text-center">For your audience:</h5>
-                            <ol class="list-unstyled m-0">
-                                <li class="d-flex align-items-center mb-3">
-        <span class="d-inline-flex justify-content-center align-items-center rounded-circle me-3"
-              style="background-color: #17c1c1; color: white; width: 32px; height: 32px; font-weight: bold;">1</span>
-                                    Scan the QR code
-                                </li>
-                                <li class="d-flex align-items-center mb-3">
-        <span class="d-inline-flex justify-content-center align-items-center rounded-circle me-3"
-              style="background-color: #17c1c1; color: white; width: 32px; height: 32px; font-weight: bold;">2</span>
-                                    Confirm or change the language of your translation
-                                </li>
-                                <li class="d-flex align-items-center">
-        <span class="d-inline-flex justify-content-center align-items-center rounded-circle me-3"
-              style="background-color: #17c1c1; color: white; width: 32px; height: 32px; font-weight: bold;">3</span>
-                                    Get real-time translation (available in both text and audio).
-                                </li>
-                            </ol>
-                        </div>
-                    </div>
+    <section class="nb-section nb-section--dark nb-photo nb-work" id="why-nubart" aria-labelledby="nb-work-title">
+        <img class="nb-photo__media" src="../assets/img/translate/event-clapping.webp" width="1300" height="1000" loading="lazy" decoding="async" alt="">
+        <div class="nb-wrap">
+            <div class="nb-section-intro">
+                <h2 class="nb-title" id="nb-work-title">Nubart TRANSLATE is the simpler way</h2>
+                <p class="nb-lede">See how it works:</p>
+            </div>
+            <div class="nb-grid">
+                <div class="nb-card nb-card--light">
+                    <span class="nb-card__badge"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#mic-fill"/></svg></span>
+                    <h3 class="nb-card__title">For you (the organizer):</h3>
+                    <ol class="nb-steps" role="list">
+                        <li>Share our QR code with your audience</li>
+                        <li>Log in to Nubart TRANSLATE</li>
+                        <li>Select the spoken language and talk</li>
+                    </ol>
                 </div>
-
-                <!-- Black banner with mic icon and text -->
-                <div class="mt-4">
-                    <div class="rounded p-3 text-center" style="background: #028a8c;">
-
-                        <span class="fw-bold fs-5" style="color: white; vertical-align: middle;">
-        You speak.&nbsp;&nbsp; We translate. &nbsp;&nbsp;They understand. &nbsp;&nbsp;In real time.
-      </span>
-                    </div>
+                <div class="nb-card nb-card--light">
+                    <span class="nb-card__badge"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#headphones"/></svg></span>
+                    <h3 class="nb-card__title">For your audience:</h3>
+                    <ol class="nb-steps" role="list">
+                        <li>Scan the QR code</li>
+                        <li>Confirm or change the language of your translation</li>
+                        <li>Get real-time translation (available in both text and audio).</li>
+                    </ol>
                 </div>
             </div>
-
+            <p class="nb-work__promise">You speak. We translate. They understand. In real time.</p>
         </div>
-    </section><!-- End Testimonials Section -->
+    </section>
 
-    <!-- Bootstrap 5 and Bootstrap Icons required -->
-    <section>
-        <div class="container my-5">
-            <h2 class="fw-bold text-center mb-4">Feature Comparison</h2>
-            <div class="table-responsive">
-                <table class="table align-middle text-center mb-0">
+    <section class="nb-section nb-comparison" aria-labelledby="comparison-title">
+        <div class="nb-wrap">
+            <div class="nb-section-intro"><h2 class="nb-title" id="comparison-title">Feature Comparison</h2></div>
+            <p class="nb-comparison__hint">Scroll the table sideways to see all options <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#arrow-right"/></svg></p>
+            <div class="nb-comparison__scroll" role="region" aria-label="Scrollable product comparison table" tabindex="0">
+                <table>
                     <thead>
                     <tr>
-                        <th class="text-start" style="width: 28%;">Feature</th>
-                        <th style="width: 24%;">Traditional Interpreters</th>
-                        <th style="width: 24%;">Other AI Translation Apps</th>
-                        <th style="width: 24%; background: #d1f5f5; color: #1c3a3a;">Nubart TRANSLATE</th>
+                        <th scope="col">Feature</th>
+                        <th scope="col">Nubart TRANSLATE</th>
+                        <th scope="col">Traditional Interpreters</th>
+                        <th scope="col">Other AI Translation Apps</th>
                     </tr>
                     </thead>
                     <tbody>
                     <tr>
-                        <td class="text-start">Scheduling or logistics needed</td>
-                        <td><i class="bi bi-x-circle-fill text-danger"></i> Yes</td>
-                        <td><i class="bi bi-check-circle-fill text-success"></i> No</td>
-                        <td style="background: #d1f5f5;"><i class="bi bi-check-circle-fill text-success"></i> No</td>
+                        <th scope="row">Scheduling or logistics needed</th>
+                        <td><svg class="nb-icon nb-positive" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check-circle-fill"/></svg> No</td>
+                        <td><svg class="nb-icon nb-negative" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#x-circle-fill"/></svg> Yes</td>
+                        <td><svg class="nb-icon nb-positive" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check-circle-fill"/></svg> No</td>
                     </tr>
                     <tr>
-                        <td class="text-start">Interpreter fatigue</td>
-                        <td><i class="bi bi-exclamation-triangle-fill text-warning"></i> Yes</td>
-                        <td><i class="bi bi-check-circle-fill text-success"></i> No <span class="text-muted"
-                                                                                          style="font-size:0.9em;">(but tech issues possible)</span>
-                        </td>
-                        <td style="background: #d1f5f5;"><i class="bi bi-check-circle-fill text-success"></i> No
-                            fatigue, real-time always
-                        </td>
+                        <th scope="row">Interpreter fatigue</th>
+                        <td><svg class="nb-icon nb-positive" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check-circle-fill"/></svg> No fatigue, real-time always</td>
+                        <td><svg class="nb-icon nb-caution" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#exclamation-triangle-fill"/></svg> Yes</td>
+                        <td><svg class="nb-icon nb-positive" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check-circle-fill"/></svg> No <small>(but tech issues possible)</small></td>
                     </tr>
                     <tr>
-                        <td class="text-start">Per-language cost increases</td>
-                        <td><i class="bi bi-x-circle-fill text-danger"></i> Yes</td>
-                        <td><i class="bi bi-check-circle-fill text-success"></i> No</td>
-                        <td style="background: #d1f5f5;"><i class="bi bi-check-circle-fill text-success"></i> Flat, no
-                            per-language charges
-                        </td>
+                        <th scope="row">Per-language cost increases</th>
+                        <td><svg class="nb-icon nb-positive" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check-circle-fill"/></svg> Flat, no per-language charges</td>
+                        <td><svg class="nb-icon nb-negative" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#x-circle-fill"/></svg> Yes</td>
+                        <td><svg class="nb-icon nb-positive" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check-circle-fill"/></svg> No</td>
                     </tr>
                     <tr>
-                        <td class="text-start">Price increases as listeners increase</td>
-                        <td><i class="bi bi-check-circle-fill text-success"></i> No</td>
-                        <td><i class="bi bi-x-circle-fill text-danger"></i> Yes</td>
-                        <td style="background: #d1f5f5;"><i class="bi bi-check-circle-fill text-success"></i> No</td>
+                        <th scope="row">Price increases as listeners increase</th>
+                        <td><svg class="nb-icon nb-positive" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check-circle-fill"/></svg> No</td>
+                        <td><svg class="nb-icon nb-positive" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check-circle-fill"/></svg> No</td>
+                        <td><svg class="nb-icon nb-negative" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#x-circle-fill"/></svg> Yes</td>
                     </tr>
                     <tr>
-                        <td class="text-start">App or code required</td>
-                        <td><i class="bi bi-x-circle-fill text-danger"></i> No</td>
-                        <td><i class="bi bi-check-circle-fill text-success"></i> Yes</td>
-                        <td style="background: #d1f5f5;"><i class="bi bi-check-circle-fill text-success"></i> No app,
-                            just a QR code
-                        </td>
+                        <th scope="row">App or code required</th>
+                        <td><svg class="nb-icon nb-positive" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check-circle-fill"/></svg> No app, just a QR code</td>
+                        <td><svg class="nb-icon nb-negative" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#x-circle-fill"/></svg> No</td>
+                        <td><svg class="nb-icon nb-positive" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check-circle-fill"/></svg> Yes</td>
                     </tr>
                     <tr>
-                        <td class="text-start">Session cutoffs or limits</td>
-                        <td><i class="bi bi-check-circle-fill text-success"></i> No</td>
-                        <td><i class="bi bi-x-circle-fill text-danger"></i> Yes</td>
-                        <td style="background: #d1f5f5;"><i class="bi bi-check-circle-fill text-success"></i> Never cut
-                            off mid-event
-                        </td>
-                    </tr>
-
-                    <tr>
-                        <td class="text-start">Available in multiple languages</td>
-                        <td><i class="bi bi-x-circle-fill text-danger"></i> Often limited</td>
-                        <td><i class="bi bi-exclamation-triangle-fill text-warning"></i> Varies</td>
-                        <td style="background: #d1f5f5;"><i class="bi bi-check-circle-fill text-success"></i> 35+
-                            languages supported
-                        </td>
+                        <th scope="row">Session cutoffs or limits</th>
+                        <td><svg class="nb-icon nb-positive" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check-circle-fill"/></svg> Never cut off mid-event</td>
+                        <td><svg class="nb-icon nb-positive" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check-circle-fill"/></svg> No</td>
+                        <td><svg class="nb-icon nb-negative" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#x-circle-fill"/></svg> Yes</td>
                     </tr>
                     <tr>
-                        <td class="text-start">Equipment required</td>
-                        <td><i class="bi bi-x-circle-fill text-danger"></i> Yes (booths, headsets)</td>
-                        <td><i class="bi bi-check-circle-fill text-success"></i> None</td>
-                        <td style="background: #d1f5f5;"><i class="bi bi-check-circle-fill text-success"></i> None</td>
+                        <th scope="row">Available in multiple languages</th>
+                        <td><svg class="nb-icon nb-positive" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check-circle-fill"/></svg> 35+ languages supported</td>
+                        <td><svg class="nb-icon nb-negative" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#x-circle-fill"/></svg> Often limited</td>
+                        <td><svg class="nb-icon nb-caution" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#exclamation-triangle-fill"/></svg> Varies</td>
                     </tr>
                     <tr>
-                        <td class="text-start">Real GDPR safety (no AI training)</td>
-                        <td><i class="bi bi-check-circle-fill text-success"></i> Mostly Yes</td>
-                        <td><i class="bi bi-x-circle-fill text-danger"></i> No <span class="text-muted" style="font-size:0.9em;">(often use data for training)</span></td>
-                        <td style="background: #d1f5f5;"><i class="bi bi-check-circle-fill text-success"></i> 100% GDPR-compliant. No AI training, strict deletion protocol.</td>
+                        <th scope="row">Equipment required</th>
+                        <td><svg class="nb-icon nb-positive" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check-circle-fill"/></svg> None</td>
+                        <td><svg class="nb-icon nb-negative" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#x-circle-fill"/></svg> Yes (booths, headsets)</td>
+                        <td><svg class="nb-icon nb-positive" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check-circle-fill"/></svg> None</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Real GDPR safety (no AI training)</th>
+                        <td><svg class="nb-icon nb-positive" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check-circle-fill"/></svg> 100% GDPR-compliant. No AI training, strict deletion protocol.</td>
+                        <td><svg class="nb-icon nb-positive" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check-circle-fill"/></svg> Mostly Yes</td>
+                        <td><svg class="nb-icon nb-negative" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#x-circle-fill"/></svg> No <small>(often use data for training)</small></td>
                     </tr>
                     </tbody>
                 </table>
@@ -840,13 +612,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </div>
     </section>
 
-
-    <section id="clients" class="clients section light-background">
-        <div class="container" data-aos="fade-up">
-            <h3 class="text-center mb-4 clients-heading">Trusted by</h3>
+    <section id="clients" class="nb-section" aria-labelledby="nb-clients-title">
+        <div class="nb-wrap">
+            <div class="nb-section-intro"><h2 class="nb-title" id="nb-clients-title">Trusted by</h2></div>
 
             <!-- Bootstrap 5 Carousel -->
-            <div id="clientsCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000" data-bs-pause="hover">
+            <div id="clientsCarousel" class="carousel slide" role="group" aria-label="Customer logos">
 
                 <!-- Carousel Indicators -->
                 <div class="carousel-indicators">
@@ -859,61 +630,33 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <div class="carousel-inner">
                     <!-- Slide 1 -->
                     <div class="carousel-item active">
-                        <div class="d-flex justify-content-center align-items-center gap-4 flex-wrap px-3">
-                            <div class="client-logo">
-                                <img src="../assets/img/translate/logos/cci.png" class="img-fluid" alt="">
-                            </div>
-                            <div class="client-logo">
-                                <img src="../assets/img/translate/logos/gpi.png" class="img-fluid" alt="">
-                            </div>
-                            <div class="client-logo">
-                                <img src="../assets/img/translate/logos/starf.png" class="img-fluid" alt="">
-                            </div>
-                            <div class="client-logo">
-                                <img src="../assets/img/translate/logos/cgw.png" class="img-fluid" alt="">
-                            </div>
-                            <div class="client-logo">
-                                <img src="../assets/img/translate/logos/av-services.png" class="img-fluid" alt="">
-                            </div>
+                        <div class="nb-client-logos">
+                            <img src="../assets/img/translate/pilot/logos/cci.webp" width="320" height="220" loading="lazy" decoding="async" alt="Centro de Ciberseguridad Industrial">
+                            <img src="../assets/img/translate/pilot/logos/gpi.webp" width="320" height="220" loading="lazy" decoding="async" alt="Global Peatlands Initiative">
+                            <img src="../assets/img/translate/pilot/logos/starf.webp" width="320" height="220" loading="lazy" decoding="async" alt="STARFACE">
+                            <img src="../assets/img/translate/pilot/logos/cgw.webp" width="320" height="220" loading="lazy" decoding="async" alt="CGW">
+                            <img class="nb-client-logo--inverse" src="../assets/img/translate/pilot/logos/av-services.webp" width="320" height="220" loading="lazy" decoding="async" alt="AV Services">
                         </div>
                     </div>
 
                     <!-- Slide 2 -->
                     <div class="carousel-item">
-                        <div class="d-flex justify-content-center align-items-center gap-4 flex-wrap px-3">
-                            <div class="client-logo">
-                                <img src="../assets/img/translate/logos/guama.png" class="img-fluid" alt="">
-                            </div>
-                            <div class="client-logo">
-                                <img src="../assets/img/translate/logos/imagina.png" class="img-fluid" alt="">
-                            </div>
-                            <div class="client-logo">
-                                <img src="../assets/img/translate/logos/me85.png" class="img-fluid" alt="">
-                            </div>
-                            <div class="client-logo">
-                                <img src="../assets/img/translate/logos/fux.png" class="img-fluid" alt="">
-                            </div>
+                        <div class="nb-client-logos">
+                            <img src="../assets/img/translate/pilot/logos/guama.webp" width="320" height="220" loading="lazy" decoding="async" alt="Fundação Guamá">
+                            <img src="../assets/img/translate/pilot/logos/imagina.webp" width="320" height="220" loading="lazy" decoding="async" alt="Imagina Educación y Ocio">
+                            <img src="../assets/img/translate/pilot/logos/me85.webp" width="320" height="220" loading="lazy" decoding="async" alt="Me85">
+                            <img src="../assets/img/translate/pilot/logos/fux.webp" width="320" height="220" loading="lazy" decoding="async" alt="FUX">
                         </div>
                     </div>
 
                     <!-- Slide 3 -->
                     <div class="carousel-item">
-                        <div class="d-flex justify-content-center align-items-center gap-4 flex-wrap px-3">
-                            <div class="client-logo">
-                                <img src="../assets/img/translate/logos/meet-forum.png" class="img-fluid" alt="">
-                            </div>
-                            <div class="client-logo">
-                                <img src="../assets/img/translate/logos/mertola.png" class="img-fluid" alt="">
-                            </div>
-                            <div class="client-logo">
-                                <img src="../assets/img/translate/logos/orbyce.png" class="img-fluid" alt="">
-                            </div>
-                            <div class="client-logo">
-                                <img src="../assets/img/translate/logos/trumpf.png" class="img-fluid" alt="">
-                            </div>
-                            <div class="client-logo">
-                                <img src="../assets/img/translate/logos/upf.png" class="img-fluid" alt="">
-                            </div>
+                        <div class="nb-client-logos">
+                            <img src="../assets/img/translate/pilot/logos/meet-forum.webp" width="320" height="220" loading="lazy" decoding="async" alt="meet &amp; forum">
+                            <img src="../assets/img/translate/pilot/logos/mertola.webp" width="320" height="220" loading="lazy" decoding="async" alt="Câmara Municipal de Mértola">
+                            <img src="../assets/img/translate/pilot/logos/orbyce.webp" width="320" height="220" loading="lazy" decoding="async" alt="Orbyce Communication">
+                            <img src="../assets/img/translate/pilot/logos/trumpf.webp" width="320" height="220" loading="lazy" decoding="async" alt="TRUMPF">
+                            <img src="../assets/img/translate/pilot/logos/upf.webp" width="320" height="220" loading="lazy" decoding="async" alt="UPF Barcelona School of Management">
                         </div>
                     </div>
                 </div>
@@ -922,14 +665,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     </section>
 
     <!-- ======= Start of pricing and calculator Section ======= -->
-    <section id="pricing" class="services section-bg">
-        <div class="container my-5">
+    <section id="pricing" class="nb-section nb-section--tint" aria-labelledby="nb-pricing-title">
+        <div class="nb-wrap">
 
             <!-- Header -->
             <div class="row justify-content-center">
                 <div class="col-12 text-center mb-4">
-                    <h2 class="display-4 fw-bold mb-2">Pricing & Cost Calculator</h2>
-                    <p class="text-muted mb-0">Calculate your exact event cost in seconds</p>
+                    <h2 class="nb-title" id="nb-pricing-title">Pricing &amp; Cost Calculator</h2>
+                    <p class="nb-lede">Calculate your exact event cost in seconds</p>
                 </div>
             </div>
 
@@ -940,7 +683,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div class="card h-100 border card-static">
                         <div class="card-body p-4 d-flex flex-column">
 
-                            <h4 class="fw-bold mb-1">Pay-as-you-go</h4>
+                            <h3 class="nb-card__title">Pay-as-you-go</h3>
 
 
                             <div class="mb-3">
@@ -953,33 +696,33 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                             <ul class="list-unstyled mb-4 small">
                                 <li class="d-flex align-items-center mb-2">
-                                    <i class="bi bi-check2 text-success me-2"></i>
+                                    <svg class="nb-icon text-success me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg>
                                     Unlimited listeners
                                 </li>
                                 <li class="d-flex align-items-center mb-2">
-                                    <i class="bi bi-check2 text-success me-2"></i>
+                                    <svg class="nb-icon text-success me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg>
                                     Unlimited speakers
                                 </li>
                                 <li class="d-flex align-items-center mb-2">
-                                    <i class="bi bi-check2 text-success me-2"></i>
+                                    <svg class="nb-icon text-success me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg>
                                     35+ languages
                                 </li>
                                 <li class="d-flex align-items-center">
-                                    <i class="bi bi-check2 text-success me-2"></i>
+                                    <svg class="nb-icon text-success me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg>
                                     Pay only active speaking time
                                 </li>
                             </ul>
 
                             <div class="mt-auto">
                                 <a href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4"
-                                   class="btn btn-primary w-100 py-3" onclick="ZohoLightbox.open(); return false;">
-                                    <div class="fw-bold">Start 30-min free trial</div>
-                                    <div class="small text-light">No credit card required</div>
+                                   class="nb-button nb-button--stack w-100" data-nb-trial onclick="ZohoLightbox.open(); return false;">
+                                    <span>Start 30-min free trial</span>
+                                    <small>No credit card required</small>
                                 </a>
 
-                                <p class="text-muted mt-2 mb-0" style="font-size: 0.8rem;">
+                                <p class="text-muted small mt-2 mb-0">
                                     By starting a trial, you agree to our
-                                    <a href="terms-and-conditions.html" class="text-decoration-none">Terms</a>
+                                    <a href="terms-and-conditions.html">Terms</a>
                                 </p>
                             </div>
 
@@ -999,20 +742,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <!-- Step 1 -->
                         <div class="card shadow-lg border mb-3" id="calc-step-1">
                             <div class="card-body p-4">
-                                <h4 class="fw-bold mb-1">Your event cost</h4>
+                                <h3 class="nb-card__title">Your event cost</h3>
                                 <p class="text-muted small mb-3">Calculate in seconds</p>
-                                <p class="fw-bold mb-1" style="color: #2ec4b6; font-size: 0.75rem; text-transform: uppercase;">Step 1 of 4</p>
-                                <h6 class="fw-bold mb-3">How long is your event?</h6>
+                                <p class="nb-calc-step mb-1">Step 1 of 4</p>
+                                <h4 class="nb-card__title mb-3">How long is your event?</h4>
 
                                 <div class="row g-3">
                                     <div class="col-sm-6">
-                                        <label class="form-label small fw-semibold">Event days</label>
+                                        <label class="form-label small fw-semibold" for="calc-days">Event days</label>
                                         <input type="number" id="calc-days" class="form-control" min="1" max="365" placeholder="e.g. 2">
                                     </div>
                                     <div class="col-sm-6">
-                                        <label class="form-label small fw-semibold">Hours per day</label>
-                                        <input type="number" id="calc-hours" class="form-control" min="0.5" step="0.5" max="24" placeholder="e.g. 3">
-                                        <div class="form-text">Only active speaking time is billed</div>
+                                        <label class="form-label small fw-semibold" for="calc-hours">Hours per day</label>
+                                        <input type="number" id="calc-hours" class="form-control" aria-describedby="calc-hours-hint" min="0.5" step="0.5" max="24" placeholder="e.g. 3">
+                                        <div class="form-text" id="calc-hours-hint">Only active speaking time is billed</div>
                                     </div>
                                 </div>
 
@@ -1025,17 +768,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <!-- Step 2: Multi-room -->
                         <div class="card shadow-sm border mb-3 d-none" id="calc-step-2">
                             <div class="card-body p-4">
-                                <p class="fw-bold mb-1" style="color: #2ec4b6; font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase;">Step 2 of 4</p>
-                                <h5 class="fw-bold mb-1">Is this a multi-room event?</h5>
+                                <p class="nb-calc-step mb-1">Step 2 of 4</p>
+                                <h3 class="nb-card__title">Is this a multi-room event?</h3>
                                 <p class="text-muted mb-3" style="font-size: 0.85rem;">For example: a conference with parallel sessions in different rooms, each with its own speaker.</p>
-                                <div class="d-flex gap-3 mb-3">
+                                <div class="d-flex flex-wrap gap-3 mb-3">
                                     <button class="btn btn-outline-secondary px-4" id="btn-multiroom-no" onclick="calcSetMultiroom(false)">No, just one room / one speaker at a time</button>
                                     <button class="btn btn-outline-secondary px-4" id="btn-multiroom-yes" onclick="calcSetMultiroom(true)">Yes, multiple rooms running simultaneously</button>
                                 </div>
 
                                 <!-- Multi-room sub-form -->
                                 <div class="d-none" id="calc-multiroom-form">
-                                    <label class="form-label fw-semibold" style="font-size: 0.85rem;">How many rooms will run simultaneously?</label>
+                                    <label class="form-label fw-semibold" style="font-size: 0.85rem;" for="calc-room-count">How many rooms will run simultaneously?</label>
                                     <input type="number" id="calc-room-count" class="form-control mb-3" min="2" max="50" placeholder="e.g. 3" style="max-width: 160px;" oninput="calcRenderRoomTable()">
                                     <div id="calc-room-table-wrap"></div>
                                     <div class="form-text mt-1">If rooms run for different amounts of time, you can enter different hours for each.</div>
@@ -1051,15 +794,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <!-- Step 4: Confidentiality / LWAC -->
                         <div class="card shadow-sm border mb-3 d-none" id="calc-step-4">
                             <div class="card-body p-4">
-                                <p class="fw-bold mb-1" style="color: #2ec4b6; font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase;">Step 3 of 4</p>
-                                <h5 class="fw-bold mb-1">Is what will be discussed at this event confidential?</h5>
+                                <p class="nb-calc-step mb-1">Step 3 of 4</p>
+                                <h3 class="nb-card__title">Is what will be discussed at this event confidential?</h3>
                                 <p class="text-muted mb-3" style="font-size: 0.85rem;">For example: a strategy meeting, board session, or any event where sensitive information should not reach unintended listeners.</p>
 
                                 <!-- Context shown up front, before the user chooses -->
                                 <div id="calc-lwac-explanation" class="alert mb-3 p-3" style="background: #e6f7f6; border: 1px solid #2ec4b6; color: #1a2332; font-size: 0.85rem;">
-                                    <i class="bi bi-shield-lock-fill me-1" style="color: #2ec4b6;"></i>
+                                    <svg class="nb-icon me-1" style="color: #2ec4b6;" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#shield-lock-fill"/></svg>
                                     Nubart TRANSLATE offers <strong>non-transferable, device-bound access cards</strong> designed to stop sharing or forwarding. This helps keep uninvited guests out when someone shares a QR code by accident or on purpose.
-                                    <a href="qr-code-security-gap-ai-interpretation.html" class="text-decoration-none ms-1" style="color: #2ec4b6;" target="_blank" rel="noopener">Learn more →</a>
+                                    <a href="qr-code-security-gap-ai-interpretation.html" class="ms-1" target="_blank" rel="noopener">Learn more →</a>
                                 </div>
 
                                 <div class="d-flex flex-wrap gap-3 mb-3">
@@ -1070,14 +813,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                 <!-- Print-Your-Own sub-form -->
                                 <div class="d-none" id="calc-lwac-pyo-form">
                                     <div class="d-flex align-items-center gap-3 mb-3 p-3 rounded" style="background:#f5f8fa; border:1px solid #d0dce6;">
-                                        <img src="../assets/img/live/live-print-your-own.png" alt="Print-Your-Own cards" style="width:65px; height:auto; border-radius:4px; flex-shrink:0;">
+                                        <img src="../assets/img/live/live-print-your-own.png" alt="Print-Your-Own cards" loading="lazy" width="80" height="80" style="width:65px; height:auto; border-radius:4px; flex-shrink:0;">
                                         <div>
                                             <strong>Print-Your-Own</strong><br>
                                             <small class="text-muted">PDF with your logo, delivered in under 24 hours · A4 or US Letter · cut &amp; use</small><br>
                                             <small class="text-muted">€79 setup + €1.50 per code · minimum 50 codes</small>
                                         </div>
                                     </div>
-                                    <label class="form-label fw-semibold" style="font-size: 0.85rem;">How many attendees will need a card? <small class="text-muted fw-normal">(one card per person)</small></label>
+                                    <label class="form-label fw-semibold" style="font-size: 0.85rem;" for="calc-lwac-qty">How many attendees will need a card? <small class="text-muted fw-normal">(one card per person)</small></label>
                                     <input type="number" id="calc-lwac-qty" class="form-control" min="50" max="3000" placeholder="e.g. 120" style="max-width: 180px;">
                                     <div class="invalid-feedback">Minimum 50 cards.</div>
                                     <div class="form-text">One card per person. We recommend at least 10% extra, as spare cards and for testing, because a card cannot be reset. Each order is for one event. Cards cannot be reused at later events.</div>
@@ -1085,7 +828,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                 </div>
 
                                 <div class="d-none text-danger mt-2" id="calc-lwac-warning" style="font-size:0.85rem;">
-                                    <i class="bi bi-exclamation-circle me-1"></i>Please select an option to continue.
+                                    <svg class="nb-icon me-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#exclamation-circle"/></svg>Please select an option to continue.
                                 </div>
 
                                 <div class="text-end mt-3">
@@ -1098,8 +841,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <!-- Step 5: Result -->
                         <div class="card shadow-sm border mb-3 d-none" id="calc-step-5">
                             <div class="card-body p-4">
-                                <p class="fw-bold mb-1" style="color: #2ec4b6; font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase;">Step 4 of 4</p>
-                                <h5 class="fw-bold mb-3">Your estimate</h5>
+                                <p class="nb-calc-step mb-1">Step 4 of 4</p>
+                                <h3 class="nb-card__title mb-3">Your estimate</h3>
 
                                 <!-- Summary chips -->
                                 <div class="d-flex flex-wrap gap-2 mb-4" id="calc-summary-chips"></div>
@@ -1120,21 +863,21 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                                 <!-- Notes -->
                                 <div class="alert mb-3 p-3" style="background: #fef3c7; border: 1px solid #f59e0b; color: #92400e; font-size: 0.82rem;">
-                                    <i class="bi bi-info-circle-fill me-1" style="color: #f59e0b;"></i>
+                                    <svg class="nb-icon me-1" style="color: #f59e0b;" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#info-circle-fill"/></svg>
                                     <strong>Please note:</strong> This is an approximation based on full hours. Nubart bills by the actual minute — only while the speaker's microphone is unmuted. Muted time, setup, and Q&A are not charged, and the number of listeners never affects the interpretation price (access cards, if chosen, are priced per card — see above). A final invoice with exact usage will be issued after the event.
                                 </div>
 
                                 <div class="d-flex flex-wrap gap-2 align-items-center">
                                     <button class="btn btn-outline-secondary" onclick="calcGoToStep(1)">← Start over</button>
                                     <a href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4"
-                                       class="btn btn-primary px-4" onclick="ZohoLightbox.open(); return false;">
+                                       class="btn btn-primary px-4" data-nb-trial onclick="ZohoLightbox.open(); return false;">
                                         Start your free trial →
                                     </a>
                                     <button class="btn btn-outline-secondary" onclick="window.print()" id="calc-print-btn">
-                                        <i class="bi bi-printer me-1"></i>Print estimate
+                                        <svg class="nb-icon me-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#printer"/></svg>Print estimate
                                     </button>
                                     <button class="btn btn-outline-secondary" onclick="calcRequestQuote()">
-                                        <i class="bi bi-envelope me-1"></i>Want an official Nubart quote?
+                                        <svg class="nb-icon me-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#envelope"/></svg>Want an official Nubart quote?
                                     </button>
                                 </div>
                             </div>
@@ -1145,7 +888,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             <div class="card border shadow-sm">
                                 <div class="card-body p-4">
                                     <div class="d-flex justify-content-between align-items-start mb-3">
-                                        <h6 class="fw-bold mb-0">Your quote request is ready</h6>
+                                        <h4 class="nb-card__title mb-0">Your quote request is ready</h4>
                                         <button type="button" class="btn-close" onclick="calcCloseQuotePanel()"></button>
                                     </div>
                                     <p class="text-muted mb-3" style="font-size:0.85rem;">
@@ -1163,10 +906,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                               readonly></textarea>
                                     <div class="d-flex flex-wrap gap-2">
                                         <button id="calc-quote-copy" class="btn btn-outline-secondary btn-sm" data-copied-text="✓ Copied!">
-                                            <i class="bi bi-clipboard me-1"></i>Copy to clipboard
+                                            <svg class="nb-icon me-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#clipboard"/></svg>Copy to clipboard
                                         </button>
                                         <a id="calc-quote-mailto" href="#" class="btn btn-primary btn-sm">
-                                            <i class="bi bi-envelope me-1"></i>Open in mail app →
+                                            <svg class="nb-icon me-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#envelope"/></svg>Open in mail app →
                                         </a>
                                     </div>
                                 </div>
@@ -1177,7 +920,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div class="text-center mt-3">
                         <small class="text-muted">
                             Running events regularly?
-                            <a href="mailto:info@nubart.eu" class="text-decoration-none fw-semibold">Ask about custom plans</a>
+                            <a href="mailto:info@nubart.eu" class="fw-semibold">Ask about custom plans</a>
                         </small>
                     </div>
 
@@ -1224,17 +967,18 @@ Thank you`,
     <!-- ======= End of pricing and calculator Section ======= -->
 
     <!-- ======= About Boxes Section ======= -->
-    <section id="basics" style="background-image: url('../assets/img/translate/seats-audience.webp');" class="testimonials">
-        <div class="container py-5" data-aos="zoom-in">
-            <div class="row justify-content-center" data-aos="fade-up" data-aos-delay="50">
+    <section id="basics" class="nb-section nb-section--dark nb-photo">
+        <img class="nb-photo__media" src="../assets/img/translate/seats-audience.webp" width="1300" height="1000" loading="lazy" decoding="async" alt="">
+        <div class="nb-wrap">
+            <div class="row justify-content-center">
 
 
                 <div class="col-lg-9 text-center">
-                    <h4 class="fs-1 text-white mb-4">Built for high-stakes events</h4>
-                    <p class="fs-3 text-white mb-4">
+                    <h2 class="nb-title">Built for high-stakes events</h2>
+                    <p class="nb-lede">
                         Event organizers spend thousands on flights, hotels, AV tech, and catering
                     </p>
-                    <p class="fs-3 text-white mb-4">
+                    <p class="nb-lede">
                         But the most important part is your message.<br>
                         Don’t risk it with faulty apps or misheard interpretation.
                     </p>
@@ -1242,31 +986,31 @@ Thank you`,
             </div>
             <div class="row justify-content-center mt-4">
                 <div class="col-lg-8">
-                    <div class="p-4 rounded-3 shadow-sm" style="background: #fff;">
+                    <div class="nb-card nb-card--light">
                         <div class="text-center mb-3">
                             <span class="fw-bold" style="font-size: 1.3rem;">Use Nubart TRANSLATE if you are:</span>
                         </div>
-                        <ul class="list-unstyled mb-0" style="font-size: 1.3rem;">
+                        <ul class="list-unstyled mb-0">
                             <li class="mb-2 d-flex align-items-center">
-                                <i class="bi bi-check2 text-success me-2" style="font-size: 1.3rem;"></i>
+                                <svg class="nb-icon text-success me-2" style="font-size: 1.3rem;" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg>
                                 Hosting a conference or keynote with multilingual attendees
                             </li>
                             <li class="mb-2 d-flex align-items-center">
-                                <i class="bi bi-check2 text-success me-2" style="font-size: 1.3rem;"></i>
+                                <svg class="nb-icon text-success me-2" style="font-size: 1.3rem;" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg>
                                 Organizing a university lecture with international guests
                             </li>
                             <li class="mb-2 d-flex align-items-center">
-                                <i class="bi bi-check2 text-success me-2" style="font-size: 1.3rem;"></i>
+                                <svg class="nb-icon text-success me-2" style="font-size: 1.3rem;" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg>
                                 Running a public-sector event that needs to be inclusive
 
                             </li>
                             <li class="mb-2 d-flex align-items-center">
-                                <i class="bi bi-check2 text-success me-2" style="font-size: 1.3rem;"></i>
+                                <svg class="nb-icon text-success me-2" style="font-size: 1.3rem;" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg>
                                 Speaking on stage and want to avoid tech or interpreter hiccups
 
                             </li>
                             <li class="mb-2 d-flex align-items-center">
-                                <i class="bi bi-check2 text-success me-2" style="font-size: 1.3rem;"></i>
+                                <svg class="nb-icon text-success me-2" style="font-size: 1.3rem;" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg>
                                 Want an app that doesn’t penalize you for having large audiences
 
                             </li>
@@ -1277,22 +1021,22 @@ Thank you`,
             </div>
             <div class="row justify-content-center mt-4">
                 <div class="col-lg-8">
-                    <div class="p-4 rounded-3 shadow-sm" style="background: #fff;">
+                    <div class="nb-card nb-card--light">
                         <div class="text-center mb-3">
                             <span class="fw-bold" style="font-size: 1.3rem;">Would you like to use AI translation for <b>Guided Tours</b> instead?</span>
                         </div>
                         <div class="row align-items-center">
                             <div class="col-md-3 col-lg-2 mb-3 mb-md-0">
                                 <img src="../assets/img/live/icon-translate-live.png"
-                                     alt="Icon of a guided tour with AI-live translation"
+                                     alt="" loading="lazy" width="155" height="150"
                                      class="img-fluid">
                             </div>
                             <div class="col-md-9 col-lg-10">
 
-                                <p class="mb-0" style="font-size: 1.3rem;">
+                                <p class="mb-0">
                                     Check out <a href="../digital-tour-guide-app/" target="_blank"
                                                  class="text-decoration-none">
-                                    <i class="bi bi-arrow-right"></i> Nubart LIVE, our Tour Guide System for
+                                    <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#arrow-right"/></svg> Nubart LIVE, our Tour Guide System for
                                     Groups with real-time translation.
                                 </a>
                                 </p>
@@ -1304,28 +1048,28 @@ Thank you`,
     </section>
 
     <!-- ======= About Boxes Section ======= -->
-    <section class="services section-bg">
-        <div class="container my-5">
+    <section class="nb-section nb-section--tint">
+        <div class="nb-wrap">
             <div class="row justify-content-center">
-                <div class="col-12 text-center mb-5">
-                    <h2 class="display-4 fw-bold">With Nubart TRANSLATE:</h2>
+                <div class="col-12 text-center">
+                    <h2 class="nb-title">With Nubart TRANSLATE:</h2>
                 </div>
             </div>
             <div class="row justify-content-center mt-4">
                 <div class="col-lg-6 text-center">
                     <div>
 
-                        <ul class="list-unstyled mb-0" style="font-size: 1.4rem;">
+                        <ul class="nb-icon-list text-start mb-0">
                             <li class="mb-2 d-flex align-items-center">
-                                <i class="bi bi-check2 text-success me-2" style="font-size: 1.3rem;"></i>
+                                <svg class="nb-icon text-success me-2" style="font-size: 1.3rem;" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg>
                                 There’s no fatigue, no background noise
                             </li>
                             <li class="mb-2 d-flex align-items-center">
-                                <i class="bi bi-check2 text-success me-2" style="font-size: 1.3rem;"></i>
+                                <svg class="nb-icon text-success me-2" style="font-size: 1.3rem;" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg>
                                 You won't be cut off in the middle of a talk
                             </li>
                             <li class="d-flex align-items-center">
-                                <i class="bi bi-check2 text-success me-2" style="font-size: 1.3rem;"></i>
+                                <svg class="nb-icon text-success me-2" style="font-size: 1.3rem;" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg>
                                 Your audience stays connected – no matter the language
                             </li>
                         </ul>
@@ -1337,19 +1081,21 @@ Thank you`,
 
     </section>
     <!-- ======= Custom Layout section ======= -->
-    <section id="customize" style='background-image: url("../assets/img/translate/seats-audience.webp");' class="testimonials">
-        <div class="container my-5">
-            <div data-aos="fade-up" data-aos-delay="75">
+    <section id="customize" class="nb-section nb-section--dark nb-photo">
+        <img class="nb-photo__media" src="../assets/img/translate/seats-audience.webp" width="1300" height="1000" loading="lazy" decoding="async" alt="">
+        <div class="nb-wrap">
+            <div>
                 <div class="row justify-content-center">
                     <div class="col-lg-10 text-center">
-                        <h4 class="fs-1 text-white">We customize your Nubart TRANSLATE layout</h4><br>
-                        <h6 class="fs-3 text-white">At no extra Cost. Because your branding matters</h6><br><br>
+                        <h2 class="nb-title">We customize your Nubart TRANSLATE layout</h2>
+                        <p class="nb-lede mb-4">At no extra Cost. Because your branding matters</p>
                     </div>
                 </div>
                 <div class="row justify-content-center">
                     <div class="col-12 col-md-4 text-center mb-4">
                         <figure class="figure">
                             <img src="../assets/img/translate/custom-layout-translate-main.webp"
+                                 loading="lazy" decoding="async" width="630" height="630"
                                  alt="Examples of Nubart TRANSLATE's custom layouts"
                                  class="img-fluid">
                             <figcaption class="figure-caption text-white fs-6">Default and customized layout</figcaption>
@@ -1358,6 +1104,7 @@ Thank you`,
                     <div class="col-12 col-md-4 text-center mb-4">
                         <figure class="figure">
                             <img src="../assets/img/translate/custom-layout-translate-two-rooms.webp"
+                                 loading="lazy" decoding="async" width="630" height="630"
                                  alt="Examples of Nubart TRANSLATE's custom layout for an event in two rooms"
                                  class="img-fluid">
                             <figcaption class="figure-caption text-white fs-6">Custom layout for a multiroom event</figcaption>
@@ -1368,16 +1115,16 @@ Thank you`,
         </div>
     </section>
     <!-- ======= Event Preparation Section ======= -->
-    <section id="preparation" class="py-5" style="background: #121d24;">
-        <div class="container">
-            <div data-aos="fade-up" data-aos-delay="75">
+    <section id="preparation" class="nb-section nb-section--dark nb-dark-panel" aria-labelledby="nb-preparation-title">
+        <div class="nb-wrap">
+            <div>
                 <div class="row justify-content-center mb-5">
                     <div class="col-lg-8 text-center">
-                        <h2 class="fw-bold" style="color: #fff;">We prepare the AI for your event</h2>
-                        <p class="mt-3" style="color: #ccc; font-size: 1.05rem;">
+                        <h2 class="nb-title" id="nb-preparation-title">We prepare the AI for your event</h2>
+                        <p class="nb-lede">
                             Before an assignment, a professional human interpreter reads the programme and learns the names. Nubart TRANSLATE gets the same briefing.
                         </p>
-                        <p style="color: #ccc; font-size: 1.05rem; text-align: justify;">
+                        <p class="nb-lede">
                             Out of the box, speech recognition and translation know languages, but nothing about your event. The name of a speaker or a venue is written down as something that sounds similar. A word with two meanings comes out with the wrong one. We prepare the system from your own material, so it knows who and what will be talked about.
                         </p>
                     </div>
@@ -1385,53 +1132,47 @@ Thank you`,
                 <div class="row justify-content-center g-4">
 
                     <div class="col-md-4">
-                        <div class="h-100 p-4 rounded" style="background: #243340; border: 1px solid #2ec4b6;">
-                            <div class="text-center mb-3">
-                                <i class="bi bi-cloud-upload" style="font-size: 2.4rem; color: #2ec4b6;"></i>
-                            </div>
-                            <h4 class="fw-bold" style="color: #2ec4b6;">1. You send your material</h4>
-                            <p style="color: #ccc;">
+                        <div class="nb-card h-100">
+                            <span class="nb-card__badge"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#cloud-upload"/></svg></span>
+                            <h3 class="nb-card__title">1. You send your material</h3>
+                            <p>
                                 Send us whatever material you would give a human interpreter to prepare for a session: a programme, slides, a press kit, speaker biographies, product sheets, term lists.
                             </p>
-                            <p style="color: #ccc;">
+                            <p>
                                 You upload everything in the Assets section of your password-protected customer area, so your documents stay private. Short lists of names or terms can also be sent by email.
                             </p>
-                            <p style="color: #aaa; font-size: 0.92rem;">
+                            <p class="small">
                                 Files need to contain text (PDF, Word, PowerPoint, plain text). Scanned images, audio and video cannot be read.
                             </p>
                         </div>
                     </div>
 
                     <div class="col-md-4">
-                        <div class="h-100 p-4 rounded" style="background: #243340; border: 1px solid #2ec4b6;">
-                            <div class="text-center mb-3">
-                                <i class="bi bi-journal-text" style="font-size: 2.4rem; color: #2ec4b6;"></i>
-                            </div>
-                            <h4 class="fw-bold" style="color: #2ec4b6;">2. We prepare each AI system</h4>
-                            <p style="color: #ccc;">
+                        <div class="nb-card h-100">
+                            <span class="nb-card__badge"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#journal-text"/></svg></span>
+                            <h3 class="nb-card__title">2. We prepare each AI system</h3>
+                            <p>
                                 Speech recognition, translation and voice are separate systems. We prepare each one professionally, for every language spoken on stage:
                             </p>
-                            <ul style="color: #ccc; padding-left: 1.1rem;">
+                            <ul class="ps-3">
                                 <li class="mb-2">A context text for the translation engine</li>
                                 <li class="mb-2">A custom vocabulary for the speech recognition</li>
                                 <li class="mb-2">Hand-set lists: terms not to translate, fixed translations, pronunciation</li>
                             </ul>
-                            <p style="color: #ccc;">
+                            <p>
                                 Knowing what to leave out matters as much as what to include.
                             </p>
                         </div>
                     </div>
 
                     <div class="col-md-4">
-                        <div class="h-100 p-4 rounded" style="background: #243340; border: 1px solid #2ec4b6;">
-                            <div class="text-center mb-3">
-                                <i class="bi bi-person-check" style="font-size: 2.4rem; color: #2ec4b6;"></i>
-                            </div>
-                            <h4 class="fw-bold" style="color: #2ec4b6;">3. Our team checks the result</h4>
-                            <p style="color: #ccc;">
+                        <div class="nb-card h-100">
+                            <span class="nb-card__badge"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#person-check"/></svg></span>
+                            <h3 class="nb-card__title">3. Our team checks the result</h3>
+                            <p>
                                 AI produces the first draft from your material. Our team then reviews it and refines it by hand where needed, before your event.
                             </p>
-                            <p style="color: #ccc;">
+                            <p>
                                 If your material changes, send us the update and we adjust the preparation.
                             </p>
                         </div>
@@ -1440,13 +1181,13 @@ Thank you`,
                 </div>
                 <div class="row justify-content-center mt-4">
                     <div class="col-lg-8">
-                        <div class="p-4 rounded" style="border: 1px solid #3b4d5b;">
-                            <h5 class="fw-bold" style="color: #fff;">What preparation does, and what it does not do</h5>
-                            <p class="mb-2" style="color: #ccc;">
+                        <div class="nb-card">
+                            <h3 class="nb-card__title">What preparation does, and what it does not do</h3>
+                            <p class="mb-2">
                                 It makes names, specialist terms and ambiguous words more likely to come out right. It cannot change the audio: background noise, fast speech and strong accents still affect the result, as they do for a human interpreter. And it can only name what your material names. A one-page programme without names gives us little to work with.
                             </p>
-                            <a href="#faq" style="color: #2ec4b6; font-size: 0.95rem;">Questions about what to send? See the FAQ below →</a><br>
-                            <a href="why-ai-interpretation-gets-names-wrong.html" style="color: #2ec4b6; font-size: 0.95rem;">Why names can still go wrong after preparation →</a>
+                            <a href="#faq">Questions about what to send? See the FAQ below →</a><br>
+                            <a href="why-ai-interpretation-gets-names-wrong.html">Why names can still go wrong after preparation →</a>
                         </div>
                     </div>
                 </div>
@@ -1454,12 +1195,12 @@ Thank you`,
         </div>
     </section>
     <!-- ======= Access Security Section ======= -->
-    <section id="qr-security" class="py-5" style="background: #1a2730;">
-        <div class="container">
+    <section id="qr-security" class="nb-section nb-section--dark nb-dark-panel" aria-labelledby="nb-qr-security-title">
+        <div class="nb-wrap">
             <div class="row justify-content-center mb-5">
                 <div class="col-lg-8 text-center">
-                    <h2 class="fw-bold" style="color: #fff;">One product, two access modes</h2>
-                    <p class="mt-3" style="color: #ccc; font-size: 1.05rem;">
+                    <h2 class="nb-title" id="nb-qr-security-title">One product, two access modes</h2>
+                    <p class="nb-lede">
                         Not every event has the same confidentiality requirements. Nubart TRANSLATE adapts to both.
                     </p>
                 </div>
@@ -1468,17 +1209,17 @@ Thank you`,
 
                 <!-- Left column: Standard QR -->
                 <div class="col-md-5">
-                    <div class="h-100 p-4 rounded" style="background: #243340; border: 1px solid #2ec4b6;">
+                    <div class="nb-card h-100">
                         <div class="text-center mb-3">
-                            <img src="../assets/img/translate/access-standard-qr.png"
+                            <img src="../assets/img/translate/pilot/access-standard-qr.webp" width="480" height="240" loading="lazy" decoding="async"
                                  alt="Standard QR code for open event access with Nubart TRANSLATE"
-                                 class="img-fluid" style="max-height: 120px;">
+                                 class="nb-dark-panel__illustration">
                         </div>
-                        <h4 class="fw-bold" style="color: #2ec4b6;">Standard QR code</h4>
-                        <p style="color: #ccc;">
+                        <h3 class="nb-card__title">Standard QR code</h3>
+                        <p>
                             Your Nubart TRANSLATE QR code is assigned once per account and never changes. Unlike session-based or room-based codes that need to be regenerated and reprinted for every event, yours works indefinitely. Print it on a banner, a table card, or a slide deck — and reuse it next time without touching the printer.
                         </p>
-                        <p style="color: #ccc;">
+                        <p>
                             No registration, no friction. Ideal for public conferences, trade fairs, educational events, and any setting where open access is perfectly appropriate.
                         </p>
                     </div>
@@ -1486,20 +1227,20 @@ Thank you`,
 
                 <!-- Right column: Non-transferable cards -->
                 <div class="col-md-5">
-                    <div class="h-100 p-4 rounded" style="background: #243340; border: 1px solid #2ec4b6;">
+                    <div class="nb-card h-100">
                         <div class="text-center mb-3">
-                            <img src="../assets/img/translate/access-secure-card.png"
+                            <img src="../assets/img/translate/pilot/access-secure-card.webp" width="480" height="240" loading="lazy" decoding="async"
                                  alt="Non-transferable access card with QR code for confidential events with Nubart TRANSLATE"
-                                 class="img-fluid" style="max-height: 120px;">
+                                 class="nb-dark-panel__illustration">
                         </div>
-                        <h4 class="fw-bold" style="color: #2ec4b6;">Non-transferable access cards</h4>
-                        <p style="color: #ccc;">
+                        <h3 class="nb-card__title">Non-transferable access cards</h3>
+                        <p>
                             For board meetings, investor presentations, or internal strategy sessions, Nubart TRANSLATE offers physical access cards whose QR code binds to the first device that activates it. If a participant forwards the link, access is denied on the recipient's device. No registration or personal data required from attendees.
                         </p>
-                        <p style="color: #ccc;">
+                        <p>
                             Nubart provides the cards as a print-your-own PDF with your logo, formatted for standard pre-cut business card sheets in A4 or US Letter, so no scissors are required. A new series of codes is generated for each event, so a card cannot be reused at a later event.
                         </p>
-                        <p style="color: #aaa; font-size: 0.88rem;">
+                        <p class="small">
                             Powered by LWAC, a technology internationally protected with granted patents.
                         </p>
                     </div>
@@ -1508,7 +1249,7 @@ Thank you`,
             </div>
             <div class="row justify-content-center mt-4">
                 <div class="col-lg-8 text-center">
-                    <a href="qr-code-security-gap-ai-interpretation.html" style="color: #2ec4b6; font-size: 0.95rem;">
+                    <a href="qr-code-security-gap-ai-interpretation.html">
                         Why a generic QR code can be a security risk for confidential events →
                     </a>
                 </div>
@@ -1516,18 +1257,18 @@ Thank you`,
         </div>
     </section>
     <!-- FAQ section -->
-    <section class="py-5" style="background: #121d24;" id="faq">
-        <div class="container">
+    <section id="faq" class="nb-section nb-section--dark nb-dark-panel" aria-labelledby="nb-faq-title">
+        <div class="nb-wrap nb-faq__wrap">
             <div class="row justify-content-center">
-                <div class="col-lg-8 text-center">
-                    <p class="fw-bold mb-4 fs-3" style="color: #fff;">FAQ</p>
+                <div class="col-12">
+                    <div class="nb-section-intro"><h2 class="nb-title" id="nb-faq-title">FAQ</h2></div>
                     <div class="accordion" id="faqAccordion">
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingOne">
+                            <h3 class="accordion-header" id="headingOne">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="false" aria-controls="faq1">
                                     <b>What exactly do I get with the free trial?</b>
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="faq1" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body" style="text-align: justify;">
                                     You receive a total of 30 minutes of real-time AI-powered translation to use in your browser—no credit card required. These minutes are cumulative, so you can test the system over several days: for example, try it a week before your event with colleagues, another day with your supervisors, and again on the event day for a final technical check. This way, you have the flexibility to evaluate our solution thoroughly in various real-world scenarios.<br><br>
@@ -1536,11 +1277,11 @@ Thank you`,
                             </div>
                         </div>
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingEleven">
+                            <h3 class="accordion-header" id="headingEleven">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq11" aria-expanded="false" aria-controls="faq11">
                                     <b>What happens when my 30 free minutes are used up?</b>
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="faq11" class="accordion-collapse collapse" aria-labelledby="headingEleven" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body" style="text-align: justify;">
                                     The system stops working, but nothing is charged. You can contact us to upgrade and continue using the tool under one of our paid plans.
@@ -1548,11 +1289,11 @@ Thank you`,
                             </div>
                         </div>
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingThree">
+                            <h3 class="accordion-header" id="headingThree">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
                                     <b>Do I need to download or install anything?</b>
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="faq3" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body" style="text-align: justify;">
                                     No. Nubart TRANSLATE runs entirely in the browser and works on all common smartphones, operating systems, and modern browsers (e.g. iOS, Android, Chrome, Safari).
@@ -1563,11 +1304,11 @@ Thank you`,
                         </div>
 
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingFour">
+                            <h3 class="accordion-header" id="headingFour">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
                                     <b>Does it work without an internet connection? </b>
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="faq4" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body" style="text-align: justify;">
                                     No. A stable internet connection is required for both the guide (speaker) and participants (listeners), since the system operates in real time and is cloud-based.
@@ -1576,11 +1317,11 @@ Thank you`,
                         </div>
 
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingBandwidthEN">
+                            <h3 class="accordion-header" id="headingBandwidthEN">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqBandwidthEN" aria-expanded="false" aria-controls="faqBandwidthEN">
                                     <b>What internet bandwidth is required for Nubart TRANSLATE?</b>
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="faqBandwidthEN" class="accordion-collapse collapse" aria-labelledby="headingBandwidthEN" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body" style="text-align: justify;">
                                     The required bandwidth depends on the number of simultaneous participants. As a guideline: up to 50 participants: approx. 25 Mbps, 50–200 participants: approx. 100 Mbps, more than 200 participants: approx. 500 Mbps download bandwidth. Each listener typically requires about 40 kbit/s to receive the audio translation (for some languages up to 128 kbit/s). The speaker's device requires approximately 256 kbit/s upload bandwidth. For stable operation, we recommend adding a safety margin of about 20%.
@@ -1589,11 +1330,11 @@ Thank you`,
                         </div>
 
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingWifiEN">
+                            <h3 class="accordion-header" id="headingWifiEN">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqWifiEN" aria-expanded="false" aria-controls="faqWifiEN">
                                     <b>Is a separate Wi-Fi network required for participants?</b>
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="faqWifiEN" class="accordion-collapse collapse" aria-labelledby="headingWifiEN" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body" style="text-align: justify;">
                                     No. Nubart TRANSLATE works over any internet connection (Wi-Fi or mobile data) and does not require a separate network or local infrastructure. Participants do not need access to internal company networks. For very large events, a dedicated Wi-Fi network can be beneficial to optimize available bandwidth, but it is not a requirement.
@@ -1602,11 +1343,11 @@ Thank you`,
                         </div>
 
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingFive">
+                            <h3 class="accordion-header" id="headingFive">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
                                     <b>How many participants can listen at once?</b>
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="faq5" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body" style="text-align: justify;">
                                     There is no technical limit. Hundreds, or even thousands, of listeners can join a session simultaneously using the same standard access QR-code.<br><br>
@@ -1615,11 +1356,11 @@ Thank you`,
                             </div>
                         </div>
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingTwo">
+                            <h3 class="accordion-header" id="headingTwo">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
                                     <b>Can the audience ask questions? </b>
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="faq2" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body" style="text-align: justify;">
                                     Yes, they can submit questions in writing. These are immediately sent to the speaker's smartphone or laptop and translated into their language. The speaker receives a visual notification each time a question arrives. Questions are stored until the speaker decides to answer them.
@@ -1627,11 +1368,11 @@ Thank you`,
                             </div>
                         </div>
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingSix">
+                            <h3 class="accordion-header" id="headingSix">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6" aria-expanded="false" aria-controls="faq6">
                                     <b>What languages are supported?</b>
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="faq6" class="accordion-collapse collapse" aria-labelledby="headingSix" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body" style="text-align: justify;">
                                     Nubart TRANSLATE currently supports Arabic, Bulgarian, Catalan, Chinese (Cantonese and Simplified Mandarin), Croatian, Czech, Danish, Dutch, English, Estonian, Filipino/Tagalog, Finnish, French, German (Germany and Switzerland), Greek, Hebrew, Hungarian, Indonesian, Italian, Japanese, Korean, Latvian, Lithuanian, Norwegian, Persian, Polish, Portuguese (European and Brazilian), Romanian, Russian, Serbian, Slovak, Slovenian, Spanish, Swedish, Thai, Turkish, Ukrainian, and Vietnamese.
@@ -1644,11 +1385,11 @@ Thank you`,
 
 
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingNine">
+                            <h3 class="accordion-header" id="headingNine">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq9" aria-expanded="false" aria-controls="faq9">
                                     <b>Can the audience choose their preferred language?</b>
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="faq9" class="accordion-collapse collapse" aria-labelledby="headingNine" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body" style="text-align: justify;">
                                     Yes. Each participant selects their preferred language at the beginning of the session and can change it at any time.
@@ -1656,11 +1397,11 @@ Thank you`,
                             </div>
                         </div>
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="heading-accuracy">
+                            <h3 class="accordion-header" id="heading-accuracy">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-accuracy" aria-expanded="false" aria-controls="collapse-accuracy">
                                     <b>How accurate is the AI translation?</b>
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="collapse-accuracy" class="accordion-collapse collapse" aria-labelledby="heading-accuracy" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body" style="text-align: justify;">
                                     Nubart TRANSLATE delivers fast, high-quality real-time translation. The best results come from clear audio, a speaker who talks naturally at a steady pace, and well-prepared content. For specialized topics, Nubart prepares the AI with your event materials, such as agendas, presentations, technical documents or speaker biographies. This helps it recognize the names and terminology of your event. You do not need to create a glossary: just send the documents and the Nubart team takes care of the rest. Like human interpreters, AI interpretation can make mistakes. Read <a href="ai-interpretation-guest-notice.html">where they come from and what to tell your guests and your client</a>. Want to hear the results yourself? Try Nubart TRANSLATE free for 30 minutes.
@@ -1669,11 +1410,11 @@ Thank you`,
                         </div>
 
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingPrepEN">
+                            <h3 class="accordion-header" id="headingPrepEN">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqPrepEN" aria-expanded="false" aria-controls="faqPrepEN">
                                     <b>How do you prepare the AI for my event?</b>
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="faqPrepEN" class="accordion-collapse collapse" aria-labelledby="headingPrepEN" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body" style="text-align: justify;">
                                     Speech recognition, translation and the synthetic voice are separate systems, and each one needs a different kind of preparation. Working from your own material, our team prepares them for every language your speakers will use on stage.<br><br>
@@ -1684,11 +1425,11 @@ Thank you`,
                         </div>
 
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingPrepMaterialEN">
+                            <h3 class="accordion-header" id="headingPrepMaterialEN">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqPrepMaterialEN" aria-expanded="false" aria-controls="faqPrepMaterialEN">
                                     <b>What material should I send, and how?</b>
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="faqPrepMaterialEN" class="accordion-collapse collapse" aria-labelledby="headingPrepMaterialEN" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body" style="text-align: justify;">
                                     Send us whatever material you would give a human interpreter to prepare for a session: a programme, slides, a press kit, product sheets, speaker biographies, term lists. Anything that names the people, places, products and topics that will be mentioned is useful.<br><br>
@@ -1701,11 +1442,11 @@ Thank you`,
                         </div>
 
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingPrepLimitsEN">
+                            <h3 class="accordion-header" id="headingPrepLimitsEN">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqPrepLimitsEN" aria-expanded="false" aria-controls="faqPrepLimitsEN">
                                     <b>Does preparation guarantee that every name and term will be correct?</b>
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="faqPrepLimitsEN" class="accordion-collapse collapse" aria-labelledby="headingPrepLimitsEN" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body" style="text-align: justify;">
                                     No. Preparation makes correct results more likely, but it does not replace good audio. Background noise, speaker pace and accents affect what the speech recognition hears, and a name spoken differently from how it is written can still be misunderstood.<br><br>
@@ -1716,11 +1457,11 @@ Thank you`,
                         </div>
 
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingPrepTrialEN">
+                            <h3 class="accordion-header" id="headingPrepTrialEN">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqPrepTrialEN" aria-expanded="false" aria-controls="faqPrepTrialEN">
                                     <b>Is the AI prepared for my event during the free trial?</b>
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="faqPrepTrialEN" class="accordion-collapse collapse" aria-labelledby="headingPrepTrialEN" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body" style="text-align: justify;">
                                     No. The free trial uses the standard system, without event-specific preparation. We prepare the AI for your event once your order is in place.<br><br>
@@ -1731,12 +1472,12 @@ Thank you`,
 
 
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingDelayEN">
+                            <h3 class="accordion-header" id="headingDelayEN">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                                         data-bs-target="#faqDelayEN" aria-expanded="false" aria-controls="faqDelayEN">
                                     <b>How much delay should I expect?</b>
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="faqDelayEN" class="accordion-collapse collapse"
                                  aria-labelledby="headingDelayEN" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body" style="text-align: justify;">
@@ -1759,11 +1500,11 @@ Thank you`,
                         </div>
 
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingTen">
+                            <h3 class="accordion-header" id="headingTen">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq10" aria-expanded="false" aria-controls="faq10">
                                     <b>Is it secure and GDPR-compliant?</b>
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="faq10" class="accordion-collapse collapse" aria-labelledby="headingTen" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body" style="text-align: justify;">
                                     Yes. Nubart TRANSLATE is designed for GDPR compliance. It runs mainly on secure cloud infrastructure in the European Union, and no audio recordings are stored. Nubart and its technology partners do not use your event content to train AI models; this is agreed by contract. Some services, such as speech output for certain languages or the preparation of your event from uploaded documents, may involve specialized AI providers outside the EU. These transfers are protected by Standard Contractual Clauses, and the providers are listed in Nubart's Data Processing Addendum. You stay in control of your data: you choose whether transcriptions and translations are deleted immediately, deleted after 30 days, or kept until you ask Nubart to delete them. You can also delete your uploaded preparation documents yourself at any time.
@@ -1772,11 +1513,11 @@ Thank you`,
                         </div>
 
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingTwelve">
+                            <h3 class="accordion-header" id="headingTwelve">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq12" aria-expanded="false" aria-controls="faq12">
                                     <b>Am I charged for muted or unused minutes?</b>
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="faq12" class="accordion-collapse collapse" aria-labelledby="headingTwelve" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body" style="text-align: justify;">
                                     No. Our pricing is based only on the time you actually use. When the speaker mutes the microphone or closes the tab, the usage timer stops immediately (the counter will turn black so you know it’s not counting). Minutes when you are not actively speaking are never billed. And if the speaker accidentally leaves the tab open and forgets to mute it, our system will automatically stop counting after one hour of silence. This ensures you pay only for the true translation time you use—never for gaps, silences, or technical oversights.
@@ -1784,11 +1525,11 @@ Thank you`,
                             </div>
                         </div>
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingActiveStream">
+                            <h3 class="accordion-header" id="headingActiveStream">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqActiveStream" aria-expanded="false" aria-controls="faqActiveStream">
                                     <b>What does "active translation stream" mean?</b>
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="faqActiveStream" class="accordion-collapse collapse" aria-labelledby="headingActiveStream" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body" style="text-align: justify;">
                                     Each speaker or room using live translation at the same time counts as one active stream. For example, if 3 speakers are talking in 3 different rooms for 1 hour, that's 3 hours in total.
@@ -1796,11 +1537,11 @@ Thank you`,
                             </div>
                         </div>
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingThirteen">
+                            <h3 class="accordion-header" id="headingThirteen">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq13" aria-expanded="false" aria-controls="faq13">
                                     <b>Can Nubart TRANSLATE be used in online meetings?</b>
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="faq13" class="accordion-collapse collapse" aria-labelledby="headingThirteen" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body" style="text-align: justify;">
                                     Yes. Although Nubart TRANSLATE was designed for face-to-face events, it can also be used online. The speaker logs into Nubart in one browser tab and joins Zoom, Google Meet, or a similar platform in another. The meeting platform allows participants to see who is speaking and to share screens, while Nubart provides the translation. The audience receives a QR code or link beforehand, so they can follow the meeting video in one tab (or device) and listen to the translation in another.
@@ -1816,11 +1557,11 @@ Thank you`,
                             </div>
                         </div>
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingSecurity">
+                            <h3 class="accordion-header" id="headingSecurity">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqSecurity" aria-expanded="false" aria-controls="faqSecurity">
                                     <b>How can I prevent unauthorized people from accessing my event's live translation?</b>
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="faqSecurity" class="accordion-collapse collapse" aria-labelledby="headingSecurity" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body" style="text-align: justify;">
                                     Most AI interpretation platforms rely on a generic QR code or shared link for listener access — which functions as an open URL that can be forwarded to anyone. A passcode adds little protection, since it can be shared just as easily.<br><br>
@@ -1837,30 +1578,30 @@ Thank you`,
                     </div> </div> </div> </div> </section>
 
     <!-- Early Access Pricing Section -->
-    <section class="py-5" style="background: #121d24;">
-        <div class="container">
+    <section class="nb-section nb-section--dark nb-dark-panel nb-final" aria-labelledby="nb-final-title">
+        <div class="nb-wrap">
             <div class="row justify-content-center">
                 <div class="col-lg-8 text-center">
 
                     <div class="mt-auto">
                         <a href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4"
-                           class="btn btn-primary px-4 py-3 text-start text-decoration-none" onclick="ZohoLightbox.open(); return false;">
-                            <div class="fw-bold fs-5">Start your 30-minute free trial</div>
-                            <div class="small text-light">No credit card required</div>
+                           class="nb-button nb-button--stack" data-nb-trial onclick="ZohoLightbox.open(); return false;">
+                            <span>Start your 30-minute free trial</span>
+                            <small>No credit card required</small>
                         </a>
-                        <p class="mt-3 mb-0" style="color: #999; font-size: 0.85rem;">By starting a trial, you agree to our <a href="terms-and-conditions.html" class="text-decoration-none" style="color: #2ec4b6;">Terms and Conditions</a></p>
+                        <p class="mt-3 mb-0 nb-final__note">By starting a trial, you agree to our <a href="terms-and-conditions.html">Terms and Conditions</a></p>
                     </div>
 
-                    <hr class="my-5" style="border-top: 1px solid #222; opacity: 0.6;">
-                    <h3 class="fw-bold mb-3" style="color: #fff;">P.S.</h3>
-                    <p class="mb-2" style="color: #ededed; font-size: 1.08rem;">
+                    <hr class="nb-final__rule">
+                    <h2 class="nb-title" id="nb-final-title">P.S.</h2>
+                    <p class="nb-lede">
                         With Nubart TRANSLATE, you're not just getting translation.<br>
                         You're making your event truly inclusive, scalable, and stress-free.
                     </p>
-                    <p class="mb-2" style="color: #ededed; font-size: 1.08rem;">
+                    <p class="nb-lede">
                         No interpreters. No app downloads. No surprises.
                     </p>
-                    <p class="fw-bold mb-0" style="color: #2ec4b6; font-size: 1.15rem;">
+                    <p class="nb-lede nb-final__accent">
                         Let your message travel further — starting now.
                     </p>
                 </div>
@@ -1888,14 +1629,14 @@ Thank you`,
                             <strong>Email:</strong> info@nubart.eu<br>
                         </p>
                         <div class="social-links mt-3">
-                            <a href="https://www.linkedin.com/company/nubart-eu/" class="linkedin" target="_blank"><i
-                                    class="bi bi-linkedin"></i></a> <a href="https://twitter.com/nubartEN"
-                                                                       class="twitter" target="_blank"><i
-                                class="bi bi-twitter"></i></a> <a href="https://www.facebook.com/Nubart/"
-                                                                  class="facebook" target="_blank"><i
-                                class="bi bi-facebook"></i></a> <a href="https://www.instagram.com/nubart.eu/"
-                                                                   class="instagram" target="_blank"><i
-                                class="bi bi-instagram"></i></a>
+                            <a href="https://www.linkedin.com/company/nubart-eu/" class="linkedin" aria-label="LinkedIn" target="_blank" rel="noopener"><svg
+                                    class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#linkedin"/></svg></a> <a href="https://twitter.com/nubartEN"
+                                                                       class="twitter" aria-label="X (Twitter)" target="_blank" rel="noopener"><svg
+                                class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#twitter"/></svg></a> <a href="https://www.facebook.com/Nubart/"
+                                                                  class="facebook" aria-label="Facebook" target="_blank" rel="noopener"><svg
+                                class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#facebook"/></svg></a> <a href="https://www.instagram.com/nubart.eu/"
+                                                                   class="instagram" aria-label="Instagram" target="_blank" rel="noopener"><svg
+                                class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#instagram"/></svg></a>
 
                         </div>
                     </div>
@@ -1905,20 +1646,20 @@ Thank you`,
                     <p class="fs-4">Useful Links</p>
                     <ul>
 
-                        <li><i class="bi bi-chevron-right"></i> <a href="../contact.html">Contact</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../legal-notice.html" rel="nofollow">Legal
+                        <li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chevron-right"/></svg> <a href="../contact.html">Contact</a></li>
+                        <li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chevron-right"/></svg> <a href="../legal-notice.html" rel="nofollow">Legal
                             notice</a>
                         </li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="terms-and-conditions.html" rel="nofollow">Terms and Conditions - Nubart TRANSLATE</a>
+                        <li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chevron-right"/></svg> <a href="terms-and-conditions.html" rel="nofollow">Terms and Conditions - Nubart TRANSLATE</a>
                         </li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../privacy-policy.html" rel="nofollow">Privacy
+                        <li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chevron-right"/></svg> <a href="../privacy-policy.html" rel="nofollow">Privacy
                             policy
                             website</a>
                         </li>
-                        <li><i class="bi bi-chevron-right"></i> <a data-cc="show-consentModal">Cookie Preferences</a>
+                        <li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chevron-right"/></svg> <button class="nb-cookie" type="button" data-cc="show-preferencesModal">Cookie Preferences</button>
                         </li>
 
-                        <li><i class="bi bi-chevron-right"></i> <a
+                        <li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chevron-right"/></svg> <a
                                 href="https://share.hsforms.com/1wMbMX3CMSdCDzitqTHmXiA1g33q" rel="nofollow">Subscribe
                             to our
                             newsletter</a>
@@ -1937,49 +1678,16 @@ Thank you`,
 
     </div>
 </footer><!-- End Footer -->
-<div id="preloader"></div>
-<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i
-        class="bi bi-arrow-up-short"></i></a>
+<a href="#top" class="nb-back-top" aria-label="Back to top" hidden><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#arrow-up-short"/></svg></a>
 
-<!-- Critical JS Files -->
 <script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
-<script src="../assets/vendor/swiper/swiper-bundle.min.js" defer></script>
 <script src="../assets/vendor/glightbox/js/glightbox.min.js" defer></script>
-
-<!-- Non-Critical JS Files - Still deferred but loaded directly -->
-<script src="../assets/vendor/aos/aos.js" defer></script>
-<script src="../assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-<script src="../assets/js/main-min.js" defer></script>
+<script src="../assets/js/translate-pilot.js" defer></script>
 
 <!-- Hubspot Analytics scripts with proper async loading -->
 <script type="text/plain" data-category="analytics" id="hs-script-loader" async
         src="//js.hs-scripts.com/2430134.js"></script>
 
-<!-- Scroll to hash - Inlined for critical functionality -->
-<script>
-    function getElementTopOffset(element) {
-        if (!element.getClientRects().length){
-            return 0;
-        }
-
-        let rect = element.getBoundingClientRect();
-        let win = element.ownerDocument.defaultView;
-        return rect.top + win.scrollY;
-    }
-
-    window.addEventListener('load', event => {
-        if (window.location.hash.length > 0) {
-            window.setTimeout(() => {
-                const target = document.getElementById(window.location.hash.substring(1));
-                if(target) {
-                    window.scrollTo(0, getElementTopOffset(target));
-                }
-            }, 1000);
-        }
-    });
-</script>
-
-<script type="module" src="/js/cookieconsent-config.js"></script>
 <script>
     plausible('Translate Page View')
 </script>

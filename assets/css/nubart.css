@@ -1,0 +1,224 @@
+/* Nubart foundation. Opt in with .nb-theme; components do not require Bootstrap. */
+.nb-theme {
+    --nb-font: "Open Sans", system-ui, sans-serif;
+    --nb-light-ink: #182d36;
+    --nb-light-muted: #4c656d;
+    --nb-light-surface: #fff;
+    --nb-light-line: #d7e4e5;
+    --nb-light-accent: #076e72;
+    --nb-ink: var(--nb-light-ink);
+    --nb-muted: var(--nb-light-muted);
+    --nb-surface: var(--nb-light-surface);
+    --nb-tint: #f2f7f7;
+    --nb-line: var(--nb-light-line);
+    --nb-action: #08777a;
+    --nb-action-hover: #065f63;
+    --nb-action-ink: #fff;
+    --nb-accent: var(--nb-light-accent);
+    --nb-accent-soft: #e1f4f2;
+    --nb-focus: var(--nb-light-accent);
+    --nb-dark: #121f27;
+    --nb-dark-raised: #1d303a;
+    --nb-on-dark: #f6fbfb;
+    --nb-on-dark-muted: #c7d7da;
+    --nb-on-dark-accent: #7de2d8;
+    --nb-on-dark-line: #3b525b;
+    --nb-success: #087647;
+    --nb-danger: #b72d35;
+    --nb-caution: #946100;
+
+    --nb-space-1: .25rem;
+    --nb-space-2: .5rem;
+    --nb-space-3: .75rem;
+    --nb-space-4: 1rem;
+    --nb-space-5: 1.5rem;
+    --nb-space-6: 2rem;
+    --nb-space-7: 3rem;
+    --nb-gutter: clamp(1.125rem, .75rem + 1.7vw, 2.5rem);
+    --nb-section-space: clamp(3rem, 2rem + 4vw, 6rem);
+    --nb-wide: 76rem;
+    --nb-measure: 65ch;
+    --nb-text-small: .875rem;
+    --nb-text: 1rem;
+    --nb-text-lede: clamp(1.02rem, .95rem + .4vw, 1.25rem);
+    --nb-text-card: clamp(1.15rem, 1.05rem + .4vw, 1.5rem);
+    --nb-text-section: clamp(1.75rem, 1.35rem + 1.55vw, 2.85rem);
+    --nb-text-display: clamp(2rem, 1.2rem + 3.2vw, 4.35rem);
+    --nb-leading: 1.62;
+    --nb-radius-small: .5rem;
+    --nb-radius: .875rem;
+    --nb-radius-large: 1.125rem;
+    --nb-shadow: 0 .65rem 2rem rgb(18 47 53 / 8%);
+    --nb-fast: 150ms;
+    --nb-normal: 250ms;
+    --nb-ease: cubic-bezier(.2, .65, .3, 1);
+    --nb-hit: 2.75rem;
+
+    margin: 0;
+    color: var(--nb-ink);
+    background: var(--nb-surface);
+    font: var(--nb-text)/var(--nb-leading) var(--nb-font);
+}
+
+.nb-theme, .nb-theme :where(*, *::before, *::after) { box-sizing: border-box; }
+
+.nb-theme :is(a, button, input, summary, [tabindex]):focus-visible {
+    outline: 2px solid var(--nb-focus);
+    outline-offset: 3px;
+}
+
+.nb-theme [hidden] { display: none; }
+
+.nb-wrap {
+    box-sizing: border-box;
+    inline-size: min(100%, var(--nb-wide));
+    margin-inline: auto;
+    padding-inline: var(--nb-gutter);
+}
+
+.nb-section { padding-block: var(--nb-section-space); }
+.nb-section--tint { background-color: var(--nb-tint); }
+.nb-section--dark {
+    --nb-ink: var(--nb-on-dark);
+    --nb-muted: var(--nb-on-dark-muted);
+    --nb-accent: var(--nb-on-dark-accent);
+    --nb-line: var(--nb-on-dark-line);
+    --nb-surface: var(--nb-dark-raised);
+    --nb-focus: var(--nb-on-dark-accent);
+    color: var(--nb-ink);
+    background-color: var(--nb-dark);
+}
+
+.nb-section-intro {
+    max-inline-size: var(--nb-measure);
+    margin: 0 auto var(--nb-space-6);
+    text-align: center;
+}
+
+.nb-title {
+    margin: 0;
+    color: var(--nb-ink);
+    font: 700 var(--nb-text-section)/1.14 var(--nb-font);
+    letter-spacing: -.027em;
+    text-wrap: balance;
+}
+
+.nb-title--display {
+    font-size: var(--nb-text-display);
+    line-height: 1.08;
+    letter-spacing: -.038em;
+}
+
+.nb-lede {
+    margin: var(--nb-space-3) 0 0;
+    color: var(--nb-muted);
+    font: 400 var(--nb-text-lede)/1.55 var(--nb-font);
+    text-wrap: pretty;
+}
+
+.nb-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--nb-grid-min, 20rem)), 1fr));
+    gap: var(--nb-grid-gap, var(--nb-space-5));
+}
+
+.nb-card {
+    padding: clamp(1.125rem, .75rem + 1.5vw, 2rem);
+    border: 1px solid var(--nb-line);
+    border-radius: var(--nb-radius-large);
+    background: var(--nb-surface);
+    color: var(--nb-ink);
+}
+
+.nb-card--light {
+    --nb-ink: var(--nb-light-ink);
+    --nb-muted: var(--nb-light-muted);
+    --nb-line: var(--nb-light-line);
+    --nb-surface: var(--nb-light-surface);
+    --nb-accent: var(--nb-light-accent);
+    --nb-focus: var(--nb-light-accent);
+}
+
+.nb-card__title {
+    margin: 0 0 var(--nb-space-3);
+    color: var(--nb-ink);
+    font: 700 var(--nb-text-card)/1.23 var(--nb-font);
+    letter-spacing: -.016em;
+    text-wrap: balance;
+}
+
+.nb-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--nb-space-3);
+    align-items: center;
+}
+
+.nb-theme .nb-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--nb-space-2);
+    min-block-size: var(--nb-hit);
+    padding: .7em 1.2em;
+    border: 1px solid transparent;
+    border-radius: var(--nb-radius-small);
+    background: var(--nb-action);
+    color: var(--nb-action-ink);
+    font: 700 var(--nb-text)/1.35 var(--nb-font);
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color var(--nb-fast) var(--nb-ease), border-color var(--nb-fast) var(--nb-ease), color var(--nb-fast) var(--nb-ease), box-shadow var(--nb-normal) var(--nb-ease);
+}
+
+.nb-theme .nb-button:active { background: var(--nb-action-hover); }
+.nb-button--stack { flex-direction: column; }
+.nb-button--stack small { font-weight: 400; }
+
+.nb-theme .nb-button--outline {
+    border-color: currentColor;
+    background: transparent;
+    color: var(--nb-ink);
+}
+
+.nb-theme .nb-button--outline:active { background: color-mix(in srgb, var(--nb-ink) 12%, transparent); }
+
+@media (hover: hover) {
+    .nb-theme .nb-button:not(.nb-button--outline):hover { background: var(--nb-action-hover); box-shadow: 0 .25rem .75rem rgb(5 41 45 / 25%); }
+    .nb-theme .nb-button--outline:hover { background: color-mix(in srgb, var(--nb-ink) 12%, transparent); }
+}
+
+.nb-icon {
+    display: inline-block;
+    flex: none;
+    inline-size: 1em;
+    block-size: 1em;
+    fill: currentColor;
+    vertical-align: -.125em;
+}
+
+.nb-photo { position: relative; isolation: isolate; }
+.nb-photo__media, .nb-photo::before {
+    position: absolute;
+    inset: 0;
+    inline-size: 100%;
+    block-size: 100%;
+    z-index: -1;
+}
+.nb-photo__media { z-index: -2; object-fit: cover; }
+.nb-photo::before { content: ""; background: var(--nb-photo-overlay, rgb(11 24 30 / 78%)); }
+
+.nb-visually-hidden {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .nb-theme { --nb-fast: 0ms; --nb-normal: 0ms; }
+}
