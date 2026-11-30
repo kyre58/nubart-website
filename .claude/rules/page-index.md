@@ -650,6 +650,7 @@
 
 **Master phone crew sheet (printable A5 portrait, front and back, to laminate and keep on board — customer-only, noindex, unlinked; linked from the launch guide; replaced a Canva PDF, deleted 2026-10-08):**
 - EN: audio-commentary-system/nubart-motion-master-phone-crew-sheet.html
+- ES: es/motion/nubart-motion-telefono-maestro-hoja-para-tripulacion.html (2026-11-30, translated from EN; noindex, unlinked)
 - Styles: assets/css/crew-sheet-a5.css
 - All other languages: (still pending)
 
