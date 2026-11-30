@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+    <title>Teléfono maestro: instrucciones para la tripulación (A5) | Nubart MOTION</title>
+    <!-- Página solo para clientes: sin indexar, fuera del sitemap y sin enlaces desde la navegación -->
+    <meta name="robots" content="noindex, nofollow">
+
+    <!-- Archivos CSS de terceros -->
+    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- CSS principal de la plantilla (tipografías del sitio) -->
+    <link href="../../assets/css/style.css" rel="stylesheet">
+
+    <!-- Hoja A5 imprimible para la tripulación -->
+    <link href="../../assets/css/crew-sheet-a5.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="sheet-toolbar no-print">
+    <button onclick="window.print()" class="btn btn-primary mb-3">
+        <i class="bi bi-printer" aria-hidden="true"></i>&nbsp; Imprimir la hoja para la tripulación (A5 vertical)
+    </button>
+    <ul>
+        <li>Puede escribir en los campos en blanco antes de imprimir o rellenarlos a mano después. Nada de lo que escriba se guarda ni se envía a ningún sitio.</li>
+        <li>Imprima una hoja por embarcación, a doble cara (girando por el lado largo), y plastifíquela.</li>
+        <li>Si su impresora solo admite papel A4, elija &ldquo;Páginas por hoja: 2&rdquo; en los ajustes de impresión y corte la hoja por la mitad.</li>
+    </ul>
+</div>
+
+<main>
+
+    <!-- ======= Anverso ======= -->
+    <section class="a5-page" aria-labelledby="sheet-title">
+
+        <div class="sheet-header">
+            <img src="../../assets/img/nubart-logo-horizontal-black.svg" alt="Nubart">
+            <span class="side">Hoja de tripulación &middot; Anverso</span>
+        </div>
+
+        <h1 id="sheet-title">Teléfono maestro: instrucciones para la tripulación</h1>
+        <p>Este teléfono inicia los comentarios en los móviles de los pasajeros. Si está apagado, bloqueado o cerrado, los comentarios se detienen.</p>
+
+        <div class="fill">
+            <label for="vessel">Embarcación:</label>
+            <input type="text" id="vessel" autocomplete="off">
+        </div>
+
+        <div class="always-box">
+            <h2>Siempre</h2>
+            <ul>
+                <li><i class="bi bi-arrow-up-circle" aria-hidden="true"></i> Colocar el teléfono en el punto más alto, cerca de una ventana y lejos de los radares.</li>
+                <li><i class="bi bi-plug" aria-hidden="true"></i> Mantenerlo enchufado.</li>
+                <li><i class="bi bi-unlock" aria-hidden="true"></i> Mantener la pantalla desbloqueada.</li>
+                <li><i class="bi bi-window" aria-hidden="true"></i> Mantener abierta la pestaña &ldquo;Remote Control&rdquo; durante todo el trayecto.</li>
+            </ul>
+        </div>
+
+        <h2>Volver a conectar tras un reinicio o si se cerró la página</h2>
+        <ol>
+            <li>Desbloquear el teléfono.
+                <div class="fill mt-1">
+                    <label for="pin">PIN:</label>
+                    <input type="text" id="pin" autocomplete="off">
+                </div>
+            </li>
+            <li>Abrir Chrome (Android) o Safari (iPhone). No usar otros navegadores.</li>
+            <li>Ir a <strong>www.nub.art/customer/login</strong> e iniciar sesión:
+                <div class="fill mt-1">
+                    <label for="login-email">Correo electrónico:</label>
+                    <input type="text" id="login-email" autocomplete="off">
+                </div>
+                <div class="fill">
+                    <label for="login-password">Contraseña:</label>
+                    <input type="text" id="login-password" autocomplete="off">
+                </div>
+            </li>
+            <li>Seleccionar &ldquo;Remote Control&rdquo;.</li>
+            <li>Seleccionar la embarcación correcta.</li>
+            <li>Si el teléfono pide acceso a la ubicación, pulsar &ldquo;Permitir&rdquo;.</li>
+        </ol>
+
+        <p><strong>Mantenimiento:</strong> reiniciar el teléfono cada dos o tres meses y volver a conectar como se indica arriba.</p>
+
+    </section>
+
+    <!-- ======= Reverso ======= -->
+    <section class="a5-page" aria-labelledby="sheet-back-title">
+
+        <div class="sheet-header">
+            <img src="../../assets/img/nubart-logo-horizontal-black.svg" alt="Nubart">
+            <span class="side">Hoja de tripulación &middot; Reverso</span>
+        </div>
+
+        <h2 id="sheet-back-title" class="mt-0">La pantalla Remote Control</h2>
+
+        <div class="screen-row">
+            <img src="../../assets/img/motion/remote-control-phone-for-instructions.webp" class="screen-img"
+                 alt="Pantalla Remote Control: el nombre de la embarcación arriba, un botón por cada pista y &ldquo;Restart Tour&rdquo; abajo.">
+            <div>
+            <p>Cada pista cambia de color:</p>
+            <ul class="legend">
+                <li><span class="swatch swatch-green" aria-hidden="true"></span><span><strong>Verde:</strong> aún no iniciada.</span></li>
+                <li><span class="swatch swatch-red" aria-hidden="true"></span><span><strong>Rojo, con barra de progreso:</strong> enviándose ahora.</span></li>
+                <li><span class="swatch swatch-grey" aria-hidden="true"></span><span><strong>Gris:</strong> enviada.</span></li>
+                <li><span class="swatch swatch-yellow" aria-hidden="true"></span><span><strong>Amarillo:</strong> no se pudo enviar, normalmente por falta de conectividad en ese punto.</span></li>
+            </ul>
+
+            <p>El icono de cada pista indica cómo se inicia: una <strong>chincheta</strong> la inicia en una ubicación, un <strong>reloj</strong> tras un tiempo determinado y una <strong>mano</strong> significa que se puede pulsar la pista para iniciarla. Si todas las pistas se inician del mismo modo, no se muestra ni chincheta ni reloj. Tras pulsar una pista, esperar a que se ponga gris antes de iniciar otra.</p>
+
+            <p>&ldquo;Restart Tour&rdquo;, abajo, es opcional. Solo vuelve a poner las pistas en verde en esta pantalla, listas para el siguiente tour.</p>
+            </div>
+        </div>
+
+        <h2>Resolución de problemas</h2>
+
+        <div class="trouble">
+            <p><strong>¿Un pasajero dice que una pista no se ha iniciado?</strong><br>
+                Pedirle que no pulse reproducir. Las pistas se inician solas y una pista reproducida a mano bloquea la siguiente.</p>
+        </div>
+
+        <div class="trouble">
+            <p><strong>¿No se inicia ninguna pista?</strong><br>
+                Comprobar que este teléfono está enchufado, desbloqueado y mostrando el Remote Control de la embarcación correcta. Si no, volver a conectar (ver anverso).</p>
+        </div>
+
+        <div class="trouble">
+            <p><strong>¿Una pista se inicia demasiado pronto, demasiado tarde o no se inicia?</strong><br>
+                Nubart puede ajustarla a distancia. Enviar por correo el nombre del disparador y la embarcación a info@nubart.eu.</p>
+        </div>
+
+        <div class="support-box">
+            <p><strong>Soporte de Nubart:</strong> +49 (0)30 216 02 001 &middot; info@nubart.eu<br>
+                De lunes a viernes, 9:00&ndash;17:00 (hora de Berlín)</p>
+            <div class="fill mb-0">
+                <label for="onboard-contact">Contacto a bordo:</label>
+                <input type="text" id="onboard-contact" autocomplete="off">
+            </div>
+        </div>
+
+    </section>
+
+</main>
+
+</body>
+</html>
