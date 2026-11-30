@@ -13,7 +13,8 @@
             "name": "Over Nubart",
             "url": "https://www.nubart.eu/nl/over-ons.html",
             "inLanguage": "nl",
-            "description": "Nubart is de geregistreerde merknaam voor browsergebaseerde audiogidsoplossingen die worden ontwikkeld en aangeboden door Digital Tangible SL en Nubart GmbH. Sinds 2013 zijn de bedrijven pioniers in innovatieve audiogidservaringen, zonder dat er apps of apparaten nodig zijn in musea en toeristische attracties wereldwijd.",
+            "dateModified": "2026-11-30",
+            "description": "Nubart is een technologiebedrijf dat voor 100% eigendom is van de oprichters en gespecialiseerd is in browsergebaseerde meertalige audio- en tolksystemen voor fysieke ruimtes en live-evenementen, die werken via QR-code zonder dat een app nodig is. Opgericht in 2013 in Barcelona, gevestigd in Berlijn en Barcelona, houder van twee verleende patenten en vertrouwde partner van bijna 200 instellingen op vijf continenten.",
             "mainEntity": {
                 "@id": "https://www.nubart.eu/#organization"
             },
@@ -23,17 +24,17 @@
                 {
                     "@type": "Person",
                     "name": "Dr. Rosa Sala",
-                    "jobTitle": "CEO, Digital Tangible SL en Nubart GmbH"
+                    "jobTitle": "Medeoprichter en CEO, Digital Tangible SL en Nubart GmbH"
                 },
                 {
                     "@type": "Person",
                     "name": "Simon Effing",
-                    "jobTitle": "CTO, Nubart GmbH"
+                    "jobTitle": "Medeoprichter en CTO, Nubart GmbH"
                 },
                 {
                     "@type": "Person",
                     "name": "Jordi Pérez",
-                    "jobTitle": "COO, Digital Tangible SL"
+                    "jobTitle": "Medeoprichter en COO, Digital Tangible SL"
                 }
             ],
             "award": "Seal of Excellence - SME Instrument by the EU's research and innovation funding programme Horizon 2020",
@@ -45,14 +46,37 @@
                 "areaServed": "Worldwide",
                 "availableLanguage": ["en", "de", "es", "fr", "it"]
             },
-            "foundingLocation": "Barcelona, Spain",
+            "foundingLocation": {
+                "@type": "Place",
+                "name": "Barcelona, Spain"
+            },
+            "location": [
+                {
+                    "@type": "Place",
+                    "name": "Berlin, Germany"
+                },
+                {
+                    "@type": "Place",
+                    "name": "Barcelona, Spain"
+                }
+            ],
+            "knowsAbout": [
+                "Audiogidsen",
+                "Progressive Web Apps",
+                "Groepsgeleidingssystemen",
+                "Simultaanvertolking met AI",
+                "GPS-gestuurde audiocommentaar",
+                "Productie van meertalige inhoud",
+                "Toegankelijke bezoekerservaring in musea"
+            ],
             "sameAs": [
                 "https://twitter.com/nubarten?lang=en",
                 "https://www.linkedin.com/company/nubart-eu/",
                 "https://www.facebook.com/Nubart/",
                 "https://www.crunchbase.com/organization/nubart",
                 "https://vimeo.com/nubart",
-                "https://www.youtube.com/@nubartinternational909"
+                "https://www.youtube.com/@nubartinternational909",
+                "https://www.instagram.com/nubart.eu/"
             ]
         }
     
@@ -62,25 +86,20 @@
     <script type="application/ld+json">
         
         {
-            "@context": "http://schema.org",
+            "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             "itemListElement": [
-                
                 {
                     "@type": "ListItem",
                     "position": 1,
-                    "item": {
-                        "@id": "https://www.nubart.eu/nl/",
-                        "name": "Nubart"
-                    }
+                    "name": "Nubart",
+                    "item": "https://www.nubart.eu/nl/"
                 },
                 {
                     "@type": "ListItem",
                     "position": 2,
-                    "item": {
-                        "@id": "https://www.nubart.eu/nl/over-ons.html",
-                        "name": "Over Nubart"
-                    }
+                    "name": "Over Nubart",
+                    "item": "https://www.nubart.eu/nl/over-ons.html"
                 }
             ]
         }
@@ -112,9 +131,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <script type="module" src="/js/cookieconsent-config.js"></script>
 
 
-    <title>Over Nubart – Geschiedenis, team en wereldwijde aanwezigheid</title>
+    <title>Over Nubart: geschiedenis, patenten en team</title>
     <meta name="description"
-          content="Nubart, opgericht in 2013, met kantoren in Barcelona en Berlijn, combineert innovatieve technologie en persoonlijke aandacht voor klanten op 5 continenten.">
+          content="Opgericht in 2013, gevestigd in Berlijn en Barcelona. Nubart maakt audiogidsen met QR-code, groepsgeleidingssystemen en AI-vertolking. Winstgevend sinds 2016.">
+
+    <!-- Open Graph / social sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nubart">
+    <meta property="og:title" content="Over Nubart: geschiedenis, patenten en team">
+    <meta property="og:description" content="Opgericht in 2013, gevestigd in Berlijn en Barcelona. Nubart maakt audiogidsen met QR-code, groepsgeleidingssystemen en AI-vertolking, met twee verleende patenten.">
+    <meta property="og:url" content="https://www.nubart.eu/nl/over-ons.html">
+    <meta property="og:image" content="https://www.nubart.eu/assets/img/logo-nubart.png">
+    <meta name="twitter:card" content="summary">
 
     <!-- hreflang -->
     <link rel="canonical" href="https://www.nubart.eu/nl/over-ons.html"/>
@@ -297,63 +325,29 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <div class="col-lg-10 offset-lg-1" data-aos="zoom-in" data-aos-delay="100">
 
                     <p class="lead">
-                        Nubart is een particulier technologiebedrijf gespecialiseerd in browsergebaseerde meertalige audio- en tolksystemen voor fysieke ruimtes en live-evenementen. Alle producten werken via een QR-code, rechtstreeks in de smartphonebrowser van de bezoeker of deelnemer — zonder dat er een app geïnstalleerd hoeft te worden.
+                        Nubart is een technologiebedrijf dat voor 100% eigendom is van de oprichters. We bouwen browsergebaseerde meertalige audio- en tolksystemen voor fysieke ruimtes en live-evenementen. Al onze producten werken via een QR-code, rechtstreeks in de smartphonebrowser van de bezoeker of deelnemer. Er hoeft geen app geïnstalleerd te worden.
                     </p>
                     <p class="lead">
-                        Opgericht in 2013, met kantoren in Berlijn en Barcelona, zijn we een vertrouwde partner geworden voor <a href="klanten-projecten.html"><strong>bijna 200 instellingen op vijf continenten</strong></a>.
+                        Opgericht in 2013 en gevestigd in Berlijn en Barcelona. Nubart is een vertrouwde partner van <a href="klanten-projecten.html"><strong>bijna 200 instellingen op vijf continenten</strong></a>.
                     </p>
                     <p class="lead">
-                        Toen we begonnen, wisten we maar één ding: audiogidsen kunnen beter. Geen verouderde apparaten meer, geen omslachtige apps.
+                        Ons productaanbod:
                     </p>
+                    <ul class="lead">
+                        <li><a href="audiogidsen/"><strong>NUBART GUIDE</strong></a>: audiogidsen voor zelfstandige bezoeken aan musea en erfgoedlocaties</li>
+                        <li><a href="digital-rondleidingsysteem/"><strong>NUBART LIVE</strong></a>: groepsgeleidingssysteem, met AI-vertaling in realtime</li>
+                        <li><a href="../ai-simultaneous-interpretation/"><strong>NUBART TRANSLATE</strong></a>: AI-vertolking in realtime voor congressen en evenementen</li>
+                        <li><a href="audiosysteem/boottochten-rondvaartbooten.html"><strong>NUBART MOTION</strong></a>: GPS-gestuurd commentaar voor toeristische bussen en boten</li>
+                        <li><a href="https://www.nubart.eu/sync/"><strong>NUBART SYNC</strong></a>: meertalige audio voor video's ter plaatse, perfect gesynchroniseerd</li>
+                        <li><a href="../audio-guides/ar-game-quiz.html"><strong>NUBART GAME</strong></a>: AR-game en quiz als aanvulling op audiogidsen</li>
+                    </ul>
                     <p class="lead">
-                        Al onze producten — van audiogidsen tot <a href="digital-rondleidingsysteem/"><strong>groepsgeleidingssystemen</strong></a>, <a href="../audio-guides/ar-game-quiz.html"><strong>interactieve games</strong></a>, <a href="../ai-simultaneous-interpretation/"><strong>AI-vertaling voor evenementen</strong></a>, <a href="../audio-commentary-system/"><strong>locatiegebaseerde audiogidsen voor toeristische voertuigen</strong></a> en <a href="https://www.nubart.eu/sync/"><strong>gesynchroniseerde videosoundtracks</strong></a> — zijn gebaseerd op QR-codes en werken direct in de smartphonebrowser. Geen apps, downloads of speciale hardware vereist.
-
+                        Geen apps, geen downloads en geen speciale apparaten.
                     </p>
                 </div>
             </div>
         </div>
     </section><!-- End Who We Are Section -->
-    <!-- Trust Badge Section BEGIN -->
-    <section id="no-startup" class="pt-5 pb-5" style="background: #15222b;">
-        <div class="container-fluid" data-aos="fade-up">
-            <div class="d-flex flex-column flex-md-row align-items-center justify-content-center gap-3">
-                <div class="d-flex align-items-center gap-2">
-                    <i class="bi bi-shield-check fs-1" style="color: #84efd8;"></i>
-                    <h5 class="mb-0 fs-2 fw-semibold text-white">
-                        Nubart is in privébezit, schuldenvrij en winstgevend sinds 2016
-                    </h5>
-                </div>
-
-            </div>
-        </div>
-
-    </section>
-    <!-- ======= Our Technology Section ======= -->
-    <section id="our-technology" class="team section light-background">
-
-        <div class="container" data-aos="fade-up">
-            <div class="section-title">
-                <h2>Over Nubarts technologie</h2>
-                <p>Onze technologie</p>
-            </div>
-            <div class="row">
-
-                <div class="col-lg-10 offset-lg-1" data-aos="zoom-in" data-aos-delay="100">
-
-                    <p class="lead">
-                        Nubart staat aan de frontlinie van Progressive Web App (PWA)-technologie voor bezoekersoriëntatie.
-                    </p>
-                    <p class="lead">
-
-                        Onze interne engineering, gebaseerd op enterprise-grade tools zoals Scala en MongoDB, garandeert ongeëvenaarde betrouwbaarheid, schaalbaarheid en veiligheid, inclusief optioneel offline gebruik en gegarandeerde nul downtime.
-                    </p>
-                    <p class="lead">
-                        Als het gaat om web-app audio-oplossingen, biedt Nubart de meest geavanceerde en robuuste technologie op de markt.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section><!-- End Our Technology Section -->
 
     <!-- ======= Our Products Section ======= -->
     <section id="our-products" class="pt-5 pb-5" style="background: #15222b;">
@@ -411,7 +405,88 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </div>
     </section><!-- End Our Products Section -->
 
+    <!-- ======= Our History Section ======= -->
+    <section id="our-history" class="section-bg">
+        <div class="container" data-aos="fade-up">
+            <div class="section-title">
+                <h2>De geschiedenis van Nubart sinds 2013</h2>
+                <p>Onze geschiedenis</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-10 offset-lg-1" data-aos="zoom-in" data-aos-delay="100">
+                    <ol class="list-unstyled mb-0">
+                        <li class="d-flex gap-4 mb-4">
+                            <span class="fs-3 fw-bold" style="min-width: 5rem;">2013</span>
+                            <p class="lead mb-0">Nubart wordt opgericht in Barcelona en werkt voor de uitgeverijsector. Datzelfde jaar ontwikkelen we ons systeem van niet-overdraagbare QR-codekaarten, waar later een patent op werd verleend.</p>
+                        </li>
+                        <li class="d-flex gap-4 mb-4">
+                            <span class="fs-3 fw-bold" style="min-width: 5rem;">2016</span>
+                            <p class="lead mb-0">We richten ons op één idee: audiogidsen kunnen beter. Geen verouderde apparaten en geen omslachtige apps. We lanceren audiogidsen met QR-code voor musea, winnen onze eerste internationale klanten en worden winstgevend.</p>
+                        </li>
+                        <li class="d-flex gap-4 mb-4">
+                            <span class="fs-3 fw-bold" style="min-width: 5rem;">2018</span>
+                            <p class="lead mb-0">Nubart verhuist zijn hoofdkantoor naar Berlijn.</p>
+                        </li>
+                        <li class="d-flex gap-4 mb-4">
+                            <span class="fs-3 fw-bold" style="min-width: 5rem;">2022</span>
+                            <p class="lead mb-0">Nubart GmbH wordt opgericht in Berlijn. Ons bedrijf in Barcelona, Digital Tangible SL, blijft klanten in Spanje, Italië, Portugal, Andorra en Latijns-Amerika bedienen.</p>
+                        </li>
+                        <li class="d-flex gap-4">
+                            <span class="fs-3 fw-bold" style="min-width: 5rem;">Vandaag</span>
+                            <p class="lead mb-0">Zes producten, van audiogidsen tot AI-vertolking voor evenementen, in gebruik bij bijna 200 instellingen op vijf continenten.</p>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section><!-- End Our History Section -->
+
+    <!-- Trust Badge Section BEGIN -->
+    <section id="no-startup" class="pt-5 pb-5" style="background: #15222b;">
+        <div class="container-fluid" data-aos="fade-up">
+            <div class="d-flex flex-column flex-md-row align-items-center justify-content-center gap-3">
+                <div class="d-flex align-items-center gap-2">
+                    <i class="bi bi-shield-check fs-1" style="color: #84efd8;"></i>
+                    <h5 class="mb-0 fs-3 fw-semibold text-white">
+                        Nubart is voor 100% eigendom van de oprichters, schuldenvrij en winstgevend sinds 2016
+                    </h5>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
     <!-- Trust Badge Section END -->
+    <!-- ======= Our Technology Section ======= -->
+    <section id="our-technology" class="team section light-background">
+
+        <div class="container" data-aos="fade-up">
+            <div class="section-title">
+                <h2>Over Nubarts technologie</h2>
+                <p>Onze technologie</p>
+            </div>
+            <div class="row">
+
+                <div class="col-lg-10 offset-lg-1" data-aos="zoom-in" data-aos-delay="100">
+
+                    <p class="lead">
+                        Nubart ontwikkelt Progressive Web Apps (PWA) voor bezoekersbegeleiding. De bezoeker scant een QR-code en de audiogids opent in de browser. Er is niets te installeren of bij te werken.
+                    </p>
+                    <p class="lead">
+                        Al onze software wordt intern ontwikkeld, met enterprise-grade tools zoals Scala en MongoDB. Onze systemen zijn gebouwd voor betrouwbaarheid, schaalbaarheid en veiligheid, met optioneel offline gebruik.
+                    </p>
+                    <p class="lead">
+                        Nubart heeft twee verleende patenten. Het eerste beschermt onze niet-overdraagbare QR-toegangskaarten: een QR-code die niet doorgegeven kan worden aan mensen die niet voor toegang hebben betaald. Het tweede beschermt <a href="https://www.nubart.eu/sync/"><strong>NUBART SYNC</strong></a>, dat de audio van video's ter plaatse perfect gesynchroniseerd naar smartphones stuurt.
+                    </p>
+                    <p class="lead">
+                        Onze technologie ontving het Seal of Excellence van het SME Instrument van Horizon 2020, het onderzoeks- en innovatieprogramma van de EU.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section><!-- End Our Technology Section -->
+
+
     <!-- ======= Our Identity Section ======= -->
     <section id="our-identity" class="services section-bg">
         <div class="container" data-aos="fade-up">
@@ -441,8 +516,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <h4>Geen zoveelste startup</h4>
                         <p>
                             Bezorgd over samenwerking met weer een tech-startup die over een paar jaar kan verdwijnen?
-                            Nubart is in privébezit, schuldenvrij en winstgevend sinds 2016.
-                            We groeien gestaag en duurzaam, en bouwen langetermijnrelaties op met klanten die waarde hechten aan continuïteit, betrouwbaarheid en vertrouwen.
+                            Nubart is voor 100% eigendom van de drie oprichters, zonder externe investeerders. We zijn schuldenvrij en winstgevend sinds 2016.
+                            Niemand dwingt ons om koste wat het kost te groeien. We groeien gestaag en bouwen langetermijnrelaties op met klanten die waarde hechten aan continuïteit, betrouwbaarheid en vertrouwen.
                         </p>
                     </div>
                 </div>
@@ -466,6 +541,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <h4>Dataverantwoordelijkheid</h4>
                         <p>
                             Al onze oplossingen voldoen aan de Europese regelgeving voor gegevensbescherming (AVG).
+                            NUBART GUIDE verzamelt geen persoonsgegevens: het slaat geen IP-adressen op, gebruikt geen tools van derden en plaatst alleen functionele cookies.
                             <a href="../audio-guides/pwa-for-visitor-insights.html">Onze analytics bieden klanten gedetailleerde, geanonimiseerde inzichten in bezoekersgedrag</a>, nooit ten koste van privacy.
                         </p>
                     </div>
@@ -510,23 +586,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <div class="container" data-aos="fade-up">
 
             <div class="section-title">
-
+                <h2>De mensen achter Nubart</h2>
                 <p>Ons team</p>
             </div>
             <p class="lead">We werken vanuit verschillende tijdzones en spreken meer dan een dozijn talen, maar we opereren als één team.</p>
-            <p class="lead">Wat ons verenigt is een gedeelde toewijding om technologische uitmuntendheid te combineren met persoonlijke service, en ervoor te zorgen dat elke klant zich gesteund voelt, waar hij ook is.</p>
+            <p class="lead">Wat ons verenigt is een gedeelde toewijding aan technologische uitmuntendheid en persoonlijke service, zodat elke klant zich gesteund voelt, waar hij ook is.</p>
+            <p class="lead">Nubart is opgericht door Dr. Rosa Sala (CEO), Simon Effing (CTO) en Jordi Pérez (COO). Rosa werkt al meer dan 30 jaar als tolk. Die ervaring bepaalt onze productie van meertalige inhoud en NUBART TRANSLATE.</p>
             <br>
 
             <div class="row">
                 <div class="section-heading" data-aos="fade-up">
-                    <h3>Kern</h3>
+                    <h3>Oprichters en kernteam</h3>
                 </div>
                 <div class="col-lg-3 col-md-6">
                     <div class="member" data-aos="fade-up" data-aos-delay="70">
-                        <div class="pic"><img data-src="../assets/img/team/rosa.webp" class="img-fluid lazyload" alt=""></div>
+                        <div class="pic"><img data-src="../assets/img/team/rosa.webp" class="img-fluid lazyload" alt="Dr. Rosa Sala, Nubart"></div>
                         <div class="member-info">
                             <h4>Dr. Rosa Sala</h4>
-                            <span>CEO - Partner</span>
+                            <span>Medeoprichter en CEO</span>
                             <div class="social">
                                 <a href="mailto:rosa.sala@nubart.eu" target="_blank"><i class="bi bi-envelope"></i></a>
                                 <a href="https://twitter.com/rosasala9?"><i class="bi bi-twitter"></i></a>
@@ -534,36 +611,33 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </div>
                     </div>
                 </div>
-
                 <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
                     <div class="member">
-                        <div class="pic"><img data-src="../assets/img/team/simon.webp" class="img-fluid lazyload" alt=""></div>
+                        <div class="pic"><img data-src="../assets/img/team/simon.webp" class="img-fluid lazyload" alt="Simon Effing, Nubart"></div>
                         <div class="member-info">
                             <h4>Simon Effing</h4>
-                            <span>CTO - Partner</span>
+                            <span>Medeoprichter en CTO</span>
                             <div class="social">
                                 <a href="https://github.com/sief" target="_blank" class="circle"><i class="bi bi-github"></i></a>
                             </div>
                         </div>
                     </div>
                 </div>
-
                 <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
                     <div class="member">
-                        <div class="pic"><img data-src="../assets/img/team/jordi.webp" class="img-fluid lazyload" alt=""></div>
+                        <div class="pic"><img data-src="../assets/img/team/jordi.webp" class="img-fluid lazyload" alt="Jordi Pérez, Nubart"></div>
                         <div class="member-info">
                             <h4>Jordi Pérez</h4>
-                            <span>COO - Partner</span>
+                            <span>Medeoprichter en COO</span>
                             <div class="social">
                                 <a href="mailto:jordi.perez@nubart.eu" target="_blank"><i class="bi bi-envelope"></i></a>
                             </div>
                         </div>
                     </div>
                 </div>
-
                 <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
                     <div class="member">
-                        <div class="pic"><img data-src="../assets/img/team/evelyn.webp" class="img-fluid lazyload" alt=""></div>
+                        <div class="pic"><img data-src="../assets/img/team/evelyn.webp" class="img-fluid lazyload" alt="Evelyn Crende, Nubart"></div>
                         <div class="member-info">
                             <h4>Evelyn Crende</h4>
                             <span>Verkoopmanager</span>
@@ -573,185 +647,151 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </div>
                     </div>
                 </div>
-
                 <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
                     <div class="member">
-                        <div class="pic"><img data-src="../assets/img/team/theres.webp" class="img-fluid lazyload" alt=""></div>
+                        <div class="pic"><img data-src="../assets/img/team/maria.webp" class="img-fluid lazyload" alt="María Pacheco, Nubart"></div>
                         <div class="member-info">
-                            <h4>Theres Preißler</h4>
-                            <span>Marketing</span>
+                            <h4>María Pacheco</h4>
+                            <span>BD internationaal</span>
                             <div class="social">
-                                <a href="mailto:theres.preissler@nubart.eu" target="_blank"><i class="bi bi-envelope"></i></a>
+                                <a href="mailto:maria.eduarda@nubart.eu" target="_blank"><i class="bi bi-envelope"></i></a>
                             </div>
                         </div>
                     </div>
                 </div>
-
-
-
             </div>
             <div class="row">
-
                 <div class="section-heading" data-aos="fade-up">
                     <h3>Productie van inhoud</h3>
                 </div>
-
-             
-
-                 <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
-                     <div class="member">
-                         <div class="pic"><img data-src="../assets/img/team/claudia.webp" class="img-fluid lazyload" alt=""></div>
-                         <div class="member-info">
-                             <h4>Claudia Casallas</h4>
-                             <span>Productiemanager EN-ES - Talent Werving</span>
-                             <div class="social">
-                                 <a href="mailto:claudia.casallas@nubart.eu" target="_blank"><i class="bi bi-envelope"></i></a>
-                             </div>
-                         </div>
-                     </div>
-                 </div>
-
-
-
-                 <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
-                     <div class="member">
-                         <div class="pic"><img data-src="../assets/img/team/maria.webp" class="img-fluid lazyload" alt=""></div>
-                         <div class="member-info">
-                             <h4>María Pacheco</h4>
-                             <span>Productie ES-EN-FR-PT</span>
-                             <div class="social">
-                                 <a href="mailto:maria.eduarda@nubart.eu" target="_blank"><i class="bi bi-envelope"></i></a>
-                             </div>
-                         </div>
-                     </div>
-                 </div>
-
-
-             </div>
-
-             <div class="row">
-
-                 <div class="section-heading" data-aos="fade-up">
-                     <h3>Verkoop Europa - UK - USA</h3>
-                 </div>
-
-                 <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
-                     <div class="member">
-                         <div class="pic"><img data-src="../assets/img/team/ulrike.webp" class="img-fluid lazyload" alt=""></div>
-                         <div class="member-info">
-                             <h4>Ulrike Kroll</h4>
-                             <span>BD Duitsland & Chili</span>
-                             <div class="social">
-                                 <a href="mailto:ulrike.kroll@nubart.eu" target="_blank"><i class="bi bi-envelope"></i></a>
-                             </div>
-                         </div>
-                     </div>
-                 </div>
-
-
-
-                 <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
-                     <div class="member">
-                         <div class="pic"><img data-src="../assets/img/team/evelyn.webp" class="img-fluid lazyload" alt=""></div>
-                         <div class="member-info">
-                             <h4>Evelyn Crende</h4>
-                             <span>BD USA</span>
-                             <div class="social">
-                                 <a href="mailto:evelyn.crende@nubart.eu" target="_blank"><i class="bi bi-envelope"></i></a>
-                             </div>
-                         </div>
-                     </div>
-                 </div>
-
-
-
-                 <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
-                     <div class="member">
-                         <div class="pic"><img data-src="../assets/img/team/gabriele.webp" class="img-fluid lazyload" alt=""></div>
-                         <div class="member-info">
-                             <h4>Gabriele Dipa</h4>
-                             <span>BD Italië</span>
-                             <div class="social">
-                                 <a href="mailto:gabriele.dipa@nubart.eu" target="_blank"><i class="bi bi-envelope"></i></a>
-                             </div>
-                         </div>
-                     </div>
-                 </div>
-
-
-                 <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
-                     <div class="member">
-                         <div class="pic"><img data-src="../assets/img/team/boris.webp" class="img-fluid lazyload" alt=""></div>
-                         <div class="member-info">
-                             <h4>Boris Marinov</h4>
-                             <span>Distributie Bulgarije</span>
-                             <div class="social">
-                                 <a href="mailto:boris.k.marinov@gmail.com" target="_blank"><i class="bi bi-envelope"></i></a>
-                             </div>
-                         </div>
-                     </div>
-                 </div>
-
-
-
-
-                 <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
-                     <div class="member">
-                         <div class="pic"><img data-src="../assets/img/team/anna.webp" class="img-fluid lazyload" alt=""></div>
-                         <div class="member-info">
-                             <h4>Anna Melcher</h4>
-                             <span>BD Polen</span>
-                             <div class="social">
-                                 <a href="mailto:anna.melcher@nubart.eu" target="_blank"><i class="bi bi-envelope"></i></a>
-                             </div>
-                         </div>
-                     </div>
-                 </div>
-
-                 <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
-                     <div class="member">
-                         <div class="pic"><img data-src="../assets/img/team/maria.webp" class="img-fluid lazyload" alt=""></div>
-                         <div class="member-info">
-                             <h4>María Pacheco</h4>
-                             <span>BD Frankrijk + Brazilië</span>
-                             <div class="social">
-                                 <a href="mailto:maria.eduarda@nubart.eu" target="_blank"><i class="bi bi-envelope"></i></a>
-                             </div>
-                         </div>
-                     </div>
-                 </div>
-
-
-                 <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
-                     <div class="member">
-                         <div class="pic"><img data-src="../assets/img/team/hector.webp" class="img-fluid lazyload" alt=""></div>
-                         <div class="member-info">
-                             <h4>Héctor Rospigliosi</h4>
-                             <span>Distributie Peru</span>
-                             <div class="social">
-                                 <a href="mailto:hector.rospigliosi@nubart.eu" target="_blank"><i class="bi bi-envelope"></i></a>
-                             </div>
-                         </div>
-                     </div>
-                 </div>
-
-
-                 <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
-                     <div class="member">
-                         <div class="pic"><img data-src="../assets/img/team/nami.webp" class="img-fluid lazyload" alt=""></div>
-                         <div class="member-info">
-                             <h4>Nami Hirota</h4>
-                             <span>BD Japan</span>
-                             <div class="social">
-                                 <a href="mailto:nami.hirota@nubart.eu" target="_blank"><i class="bi bi-envelope"></i></a>
-                             </div>
-                         </div>
-                     </div>
-                 </div>
-
-             </div>
-         </div>
-     </section><!-- End Team Section -->
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="member">
+                        <div class="pic"><img data-src="../assets/img/team/claudia.webp" class="img-fluid lazyload" alt="Claudia Casallas, Nubart"></div>
+                        <div class="member-info">
+                            <h4>Claudia Casallas</h4>
+                            <span>Productiemanager EN-ES - Talent Werving</span>
+                            <div class="social">
+                                <a href="mailto:claudia.casallas@nubart.eu" target="_blank"><i class="bi bi-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="member">
+                        <div class="pic"><img data-src="../assets/img/team/maria.webp" class="img-fluid lazyload" alt="María Pacheco, Nubart"></div>
+                        <div class="member-info">
+                            <h4>María Pacheco</h4>
+                            <span>Productie DE</span>
+                            <div class="social">
+                                <a href="mailto:maria.eduarda@nubart.eu" target="_blank"><i class="bi bi-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="member">
+                        <div class="pic"><img data-src="../assets/img/team/placeholder-profile.webp" class="img-fluid lazyload" alt="Elżbieta Marcinkowska, Nubart"></div>
+                        <div class="member-info">
+                            <h4>Elżbieta Marcinkowska</h4>
+                            <span>Productie PL</span>
+                            <div class="social">
+                                <a href="mailto:elzbieta@nubart.eu" target="_blank"><i class="bi bi-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="section-heading" data-aos="fade-up">
+                    <h3>Verkoop en distributie per land</h3>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="member">
+                        <div class="pic"><img data-src="../assets/img/team/evelyn.webp" class="img-fluid lazyload" alt="Evelyn Crende, Nubart"></div>
+                        <div class="member-info">
+                            <h4>Evelyn Crende</h4>
+                            <span>BD VK &amp; USA</span>
+                            <div class="social">
+                                <a href="mailto:evelyn.crende@nubart.eu" target="_blank"><i class="bi bi-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="member">
+                        <div class="pic"><img data-src="../assets/img/team/ulrike.webp" class="img-fluid lazyload" alt="Ulrike Kroll, Nubart"></div>
+                        <div class="member-info">
+                            <h4>Ulrike Kroll</h4>
+                            <span>BD Duitsland &amp; Chili</span>
+                            <div class="social">
+                                <a href="mailto:ulrike.kroll@nubart.eu" target="_blank"><i class="bi bi-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="member">
+                        <div class="pic"><img data-src="../assets/img/team/gabriele.webp" class="img-fluid lazyload" alt="Gabriele Dipa, Nubart"></div>
+                        <div class="member-info">
+                            <h4>Gabriele Dipa</h4>
+                            <span>BD Italië</span>
+                            <div class="social">
+                                <a href="mailto:gabriele.dipa@nubart.eu" target="_blank"><i class="bi bi-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="member">
+                        <div class="pic"><img data-src="../assets/img/team/boris.webp" class="img-fluid lazyload" alt="Boris Marinov, Nubart"></div>
+                        <div class="member-info">
+                            <h4>Boris Marinov</h4>
+                            <span>Distributie Bulgarije</span>
+                            <div class="social">
+                                <a href="mailto:boris.k.marinov@gmail.com" target="_blank"><i class="bi bi-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="member">
+                        <div class="pic"><img data-src="../assets/img/team/placeholder-profile.webp" class="img-fluid lazyload" alt="Elżbieta Marcinkowska, Nubart"></div>
+                        <div class="member-info">
+                            <h4>Elżbieta Marcinkowska</h4>
+                            <span>BD Polen</span>
+                            <div class="social">
+                                <a href="mailto:elzbieta@nubart.eu" target="_blank"><i class="bi bi-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="member">
+                        <div class="pic"><img data-src="../assets/img/team/hector.webp" class="img-fluid lazyload" alt="Héctor Rospigliosi, Nubart"></div>
+                        <div class="member-info">
+                            <h4>Héctor Rospigliosi</h4>
+                            <span>Distributie Peru</span>
+                            <div class="social">
+                                <a href="mailto:hector.rospigliosi@nubart.eu" target="_blank"><i class="bi bi-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="member">
+                        <div class="pic"><img data-src="../assets/img/team/nami.webp" class="img-fluid lazyload" alt="Nami Hirota, Nubart"></div>
+                        <div class="member-info">
+                            <h4>Nami Hirota</h4>
+                            <span>BD Japan</span>
+                            <div class="social">
+                                <a href="mailto:nami.hirota@nubart.eu" target="_blank"><i class="bi bi-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section><!-- End Team Section -->
 
 </main><!-- End #main -->
 
@@ -823,7 +863,5 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <script type="text/plain" data-category="analytics" id="hs-script-loader" async
         src="//js.hs-scripts.com/2430134.js"></script>
 
-
-<script type="module" src="/js/cookieconsent-config.js"></script>
 </body>
 </html>
