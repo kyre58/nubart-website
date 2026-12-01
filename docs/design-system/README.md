@@ -45,7 +45,11 @@ Claude Code will not automatically read a ZIP or an `APPLY.md` outside its check
 ### English GAME
 
 - Page: [`audio-guides/ar-game-quiz.html`](../../audio-guides/ar-game-quiz.html). Reuses GUIDE’s feature layout and shared product menus, illustrated case studies, numbered steps, and form adapters. See the [GAME notes](pages/game/APPLY.md).
-- The shared component check covers all five opted-in product pages. It does not modify any unlisted page. Keep the page notes current, but wait until the whole site is ready to package the final handoff.
+
+### English SYNC
+
+- Page: [`sync/`](../../sync/). Reuses the split hero, the shared calculator layout, illustrated use cases and customer logo cards. It keeps its two-device demo; unapproved preview hosts show the existing new-tab video link instead of a blocked frame. See the [SYNC notes](pages/sync/APPLY.md).
+- The shared component check covers all six opted-in product pages. It does not modify any unlisted page. Keep the page notes current, but wait until the whole site is ready to package the final handoff.
 
 ## Cloudflare Git preview (fork only)
 

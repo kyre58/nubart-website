@@ -255,7 +255,7 @@ function liveCalcCompute() {
 // ---- Quote request ----
 function liveCalcRequestQuote() {
     const s = liveCalcState;
-    const total = (document.getElementById('live-calc-result-total') || {}).textContent || '\u2014';
+    const total = (document.getElementById('live-calc-result-total') || {}).textContent || '\u2013';
 
     let cardLine = '';
     if (s.pkg === 'pyo') cardLine = 'Print-Your-Own (' + s.pkgQty + ' codes)';

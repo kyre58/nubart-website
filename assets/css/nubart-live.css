@@ -17,8 +17,7 @@
 .nb-live-card--highlight { background: var(--nb-accent-soft); }
 .nb-live-compare .nb-card__title .nb-icon { color: var(--nb-danger); }
 .nb-live-compare .nb-live-card--highlight .nb-card__title .nb-icon { color: var(--nb-accent); }
-.nb-live-process { display: grid; place-items: center; margin: 0 auto var(--nb-space-6); max-inline-size: 64rem; }
-.nb-live-process img, .nb-live-media { display: block; max-inline-size: 100%; block-size: auto; border-radius: var(--nb-radius-small); }
+.nb-live-media { display: block; max-inline-size: 100%; block-size: auto; border-radius: var(--nb-radius-small); }
 .nb-live-codes .nb-live-media { max-inline-size: min(100%, 18rem); margin-inline: auto; }
 .nb-live-code-list p:last-child, .nb-live-details li:last-child, .nb-live-benefits p:last-child { margin-block-end: 0; }
 .nb-live-code-list .nb-icon, .nb-live-final__action .nb-icon { color: var(--nb-accent); }

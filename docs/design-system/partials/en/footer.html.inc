@@ -23,7 +23,7 @@
                 </ul>
             </nav>
         </div>
-        <p class="nb-footer__copyright">&copy; Copyright <strong>Nubart 2026</strong>. All Rights Reserved</p>
+        <p class="nb-footer__copyright">&copy; Copyright <strong>Nubart 2026</strong>. All Rights Reserved{{footer_note}}</p>
     </div>
     <a href="#top" class="nb-back-top" aria-label="Back to top" hidden><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#arrow-up-short"/></svg></a>
 </footer>

@@ -266,7 +266,7 @@ html:has(> .nb-chrome) { scroll-padding-block-start: 8.5rem; }
     color: var(--nb-ink);
     text-align: center;
 }
-.nb-hero > picture { position: absolute; inset: 0; pointer-events: none; }
+.nb-hero > picture, .nb-photo__backdrop { position: absolute; inset: 0; pointer-events: none; }
 .nb-hero__image { object-position: 50% 54%; }
 .nb-hero__content { display: grid; justify-items: center; }
 .nb-hero__logo {
@@ -287,6 +287,38 @@ html:has(> .nb-chrome) { scroll-padding-block-start: 8.5rem; }
     .nb-hero { --nb-text-display: clamp(2.05rem, 1.25rem + 4vw, 2.6rem); }
     .nb-hero .nb-title { max-inline-size: 17ch; }
     .nb-hero .nb-actions { display: grid; justify-content: stretch; inline-size: min(100%, 18rem); }
+}
+
+.nb-hero--split {
+    --nb-photo-overlay: linear-gradient(180deg, rgb(12 24 26 / 55%), rgb(10 29 30 / 88%) 60%, rgb(12 31 32 / 68%));
+}
+.nb-hero__copy { display: grid; justify-items: center; }
+.nb-hero--split .nb-title { max-inline-size: 19ch; }
+.nb-hero--split .nb-lede { max-inline-size: 43ch; margin-block-start: var(--nb-space-5); }
+.nb-hero__product { display: none; margin: 0; }
+@media (min-width: 62rem) {
+    .nb-hero--split {
+        --nb-photo-overlay: linear-gradient(90deg, rgb(9 24 26 / 91%), rgb(12 29 30 / 73%) 55%, rgb(11 21 24 / 46%));
+        text-align: start;
+    }
+    .nb-hero--split .nb-hero__content {
+        grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+        align-items: center;
+        gap: clamp(var(--nb-space-4), 4vw, var(--nb-space-7));
+    }
+    .nb-hero__copy { justify-items: start; }
+    .nb-hero--split .nb-title { text-wrap: pretty; }
+    .nb-hero__product {
+        display: block;
+        float: none;
+        width: 100%;
+        padding: var(--nb-space-5);
+        border: 1px solid rgb(255 255 255 / 28%);
+        border-radius: var(--nb-radius-large);
+        background: rgb(7 30 32 / 45%);
+        box-shadow: var(--nb-shadow);
+    }
+    .nb-hero__product img { display: block; width: min(100%, 24rem); height: auto; margin-inline: auto; }
 }
 
 .nb-breadcrumb {
@@ -361,7 +393,7 @@ html:has(> .nb-chrome) { scroll-padding-block-start: 8.5rem; }
 }
 .nb-client-grid img { display: block; inline-size: min(100%, 9rem); block-size: auto; }
 .nb-client-grid__inverse { border-radius: var(--nb-radius-small); background: var(--nb-dark-raised); }
-@media (min-width: 36rem) { .nb-client-grid { --nb-logo-columns: 4; } }
+@media (min-width: 36rem) { .nb-client-grid { --nb-logo-columns: var(--nb-logo-columns-middle, 4); } }
 @media (min-width: 69rem) { .nb-client-grid { --nb-logo-columns: var(--nb-logo-columns-wide, 7); } }
 
 .nb-feature-layout { display: grid; gap: var(--nb-space-4); align-items: center; }
@@ -394,6 +426,9 @@ html:has(> .nb-chrome) { scroll-padding-block-start: 8.5rem; }
     font-weight: 700;
     content: counter(nb-step);
 }
+
+.nb-process-figure { display: grid; place-items: center; margin: 0 auto var(--nb-space-6); max-inline-size: 64rem; }
+.nb-process-figure img { display: block; max-inline-size: 100%; block-size: auto; border-radius: var(--nb-radius-small); }
 
 /* Static illustrated cards stay flat. Linked cards highlight without moving or lifting. */
 .nb-card--media { position: relative; overflow: clip; padding: 0; }
@@ -476,7 +511,12 @@ html:has(> .nb-chrome) { scroll-padding-block-start: 8.5rem; }
     .nb-pricing .card::after { content: none; }
     .nb-pricing .card > .card-body { padding: var(--nb-card-padding) !important; }
     .nb-pricing :is(.btn, .form-control) { min-block-size: var(--nb-hit); border-radius: var(--nb-radius-small); }
-    .nb-pricing .btn { transition: color var(--nb-feedback), background-color var(--nb-feedback), border-color var(--nb-feedback); }
+    .nb-pricing .btn {
+        font: var(--nb-button-font);
+        transition: color var(--nb-feedback), background-color var(--nb-feedback), border-color var(--nb-feedback);
+    }
+    .nb-pricing .btn-sm { font-size: var(--nb-text-small); }
+    .nb-pricing .btn small { font-weight: 400; }
     .nb-pricing .form-control:not(.is-invalid):focus { border-color: var(--nb-accent); box-shadow: none; }
     .nb-pricing .btn-outline-secondary { color: var(--nb-ink); border-color: var(--nb-muted); }
     .nb-pricing .btn-outline-secondary:focus-visible { background-color: var(--nb-tint); color: var(--nb-accent); border-color: var(--nb-accent); }

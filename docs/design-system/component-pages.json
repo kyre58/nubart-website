@@ -38,5 +38,14 @@
     "contact_label": "Contact Nubart",
     "terms_path": "terms-conditions.html",
     "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "sync/index.html": {
+    "language": "en",
+    "header_variant": "hero",
+    "product": "sync",
+    "contact_label": "Contact Nubart",
+    "terms_path": "../terms-conditions.html",
+    "terms_label": "Nubart's terms and conditions",
+    "footer_note": "Page last updated: December 2026"
   }
 }
