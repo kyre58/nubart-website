@@ -37,6 +37,7 @@
     --nb-space-6: 2rem;
     --nb-space-7: 3rem;
     --nb-gutter: clamp(1.125rem, .75rem + 1.7vw, 2.5rem);
+    --nb-card-padding: clamp(1.125rem, .75rem + 1.5vw, 2rem);
     --nb-section-space: clamp(3rem, 2rem + 4vw, 6rem);
     --nb-wide: 76rem;
     --nb-measure: 65ch;
@@ -144,7 +145,7 @@
 }
 
 .nb-card {
-    padding: clamp(1.125rem, .75rem + 1.5vw, 2rem);
+    padding: var(--nb-card-padding);
     border: 1px solid var(--nb-line);
     border-radius: var(--nb-radius-large);
     background: var(--nb-surface);
