@@ -266,6 +266,7 @@ html:has(> .nb-chrome) { scroll-padding-block-start: 8.5rem; }
     color: var(--nb-ink);
     text-align: center;
 }
+.nb-hero > picture { position: absolute; inset: 0; pointer-events: none; }
 .nb-hero__image { object-position: 50% 54%; }
 .nb-hero__content { display: grid; justify-items: center; }
 .nb-hero__logo {
@@ -362,6 +363,15 @@ html:has(> .nb-chrome) { scroll-padding-block-start: 8.5rem; }
 .nb-client-grid__inverse { border-radius: var(--nb-radius-small); background: var(--nb-dark-raised); }
 @media (min-width: 36rem) { .nb-client-grid { --nb-logo-columns: 4; } }
 @media (min-width: 69rem) { .nb-client-grid { --nb-logo-columns: var(--nb-logo-columns-wide, 7); } }
+
+.nb-feature-layout { display: grid; gap: var(--nb-space-4); align-items: center; }
+.nb-feature-layout__side { display: grid; gap: var(--nb-space-4); }
+.nb-feature-layout .nb-card { padding: var(--nb-space-5); }
+.nb-feature-layout .nb-card p { margin: 0; }
+.nb-feature-layout__image { display: block; width: min(100%, 19rem); height: auto; margin-inline: auto; }
+@media (min-width: 62rem) {
+    .nb-feature-layout { grid-template-columns: minmax(0, 1fr) minmax(0, .84fr) minmax(0, 1fr); }
+}
 
 .nb-form-card { min-block-size: 26rem; }
 .nb-form-card [role="status"] { color: var(--nb-muted); }

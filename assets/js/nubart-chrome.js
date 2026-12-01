@@ -74,6 +74,23 @@
       toggle.focus();
     }
   });
+  // Secondary product disclosures are shared by pages that have related-page dropdowns.
+  const productNav = root.querySelector('.nb-product-nav');
+  if (productNav?.querySelector('details')) {
+    const closeProductMenus = () => productNav.querySelectorAll('details[open]').forEach(item => { item.open = false; });
+    document.addEventListener('click', event => { if (!productNav.contains(event.target)) closeProductMenus(); });
+    productNav.addEventListener('focusout', event => {
+      if (event.relatedTarget && !productNav.contains(event.relatedTarget)) closeProductMenus();
+    });
+    productNav.addEventListener('keydown', event => {
+      if (event.key !== 'Escape') return;
+      const open = productNav.querySelector('details[open]');
+      if (!open) return;
+      event.preventDefault();
+      open.open = false;
+      open.querySelector('summary').focus();
+    });
+  }
   const past = (entry) => !entry.isIntersecting && entry.boundingClientRect.bottom <= 0;
   if (zone) new IntersectionObserver(([entry]) => header.toggleAttribute('data-scrolled', past(entry))).observe(zone);
   if (backToTop && hero) {

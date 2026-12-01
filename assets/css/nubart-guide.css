@@ -85,15 +85,6 @@
     font-size: var(--nb-text-small);
     font-weight: 700;
 }
-.nb-guide-feature-grid { display: grid; gap: var(--nb-space-4); align-items: center; }
-.nb-guide-feature-grid__side { display: grid; gap: var(--nb-space-4); }
-.nb-guide-feature-grid .nb-card { padding: var(--nb-space-5); }
-.nb-guide-feature-grid .nb-card p { margin: 0; }
-.nb-guide-feature-grid__image { display: block; width: min(100%, 19rem); height: auto; margin-inline: auto; }
-@media (min-width: 62rem) {
-    .nb-guide-feature-grid { grid-template-columns: minmax(0, 1fr) minmax(0, .84fr) minmax(0, 1fr); }
-}
-
 .nb-guide-samples { align-items: start; }
 .nb-guide-samples figure { margin: 0; }
 .nb-guide-samples figure img { display: block; width: 100%; height: auto; border-radius: var(--nb-radius); }

@@ -13,7 +13,6 @@ Use the current Nubart page as the source of truth. Apply the structural and cla
 | `assets/css/nubart-chrome.css` | Shared header, footer, and landing patterns |
 | `assets/css/nubart-guide.css` | GUIDE-specific styles |
 | `assets/js/nubart-chrome.js` | Shared native menu, video lightbox, and Zoho focus behavior |
-| `assets/js/nubart-guide.js` | GUIDE product menu |
 | `assets/js/nubart-hubspot.js` | Shared deferred sample/demo forms and submit-button styling |
 | `assets/img/icons/nubart-icons.svg` | Shared local icon sprite, including GUIDE icons |
 | `assets/img/guide/pilot/hero-480.webp`, `hero-768.webp`, `hero-1280.webp` | Responsive versions of the existing museum hero |

@@ -41,7 +41,11 @@ Claude Code will not automatically read a ZIP or an `APPLY.md` outside its check
 ### English MOTION
 
 - Page: [`audio-commentary-system/`](../../audio-commentary-system/). Uses the shared product shell, comparison table, illustrated cards, FAQs, and HubSpot form adapter. Keep prerecorded vehicle commentary and the live translation option distinct. See the [MOTION notes](pages/motion/APPLY.md).
-- The shared component check covers all four opted-in product pages. It does not modify any unlisted page. Keep the page notes current, but wait until the whole site is ready to package the final handoff.
+
+### English GAME
+
+- Page: [`audio-guides/ar-game-quiz.html`](../../audio-guides/ar-game-quiz.html). Reuses GUIDE’s feature layout and shared product menus, illustrated case studies, numbered steps, and form adapters. See the [GAME notes](pages/game/APPLY.md).
+- The shared component check covers all five opted-in product pages. It does not modify any unlisted page. Keep the page notes current, but wait until the whole site is ready to package the final handoff.
 
 ## Cloudflare Git preview (fork only)
 

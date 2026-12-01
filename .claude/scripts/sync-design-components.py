@@ -43,6 +43,7 @@ def render(page, settings, text):
         'current_guide': ' aria-current="page"' if settings['product'] == 'guide' else '',
         'current_live': ' aria-current="page"' if settings['product'] == 'live' else '',
         'current_motion': ' aria-current="page"' if settings['product'] == 'motion' else '',
+        'current_game': ' aria-current="page"' if settings['product'] == 'game' else '',
         'current_translate': ' aria-current="page"' if settings['product'] == 'translate' else '',
         'mobile_items': mobile,
     }

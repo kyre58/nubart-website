@@ -30,5 +30,13 @@
     "contact_label": "Contact Nubart",
     "terms_path": "../terms-conditions.html",
     "terms_label": "Nubart's terms and conditions for audio guides"
+  },
+  "audio-guides/ar-game-quiz.html": {
+    "language": "en",
+    "header_variant": "hero",
+    "product": "game",
+    "contact_label": "Contact Nubart",
+    "terms_path": "terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
   }
 }
