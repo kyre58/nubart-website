@@ -297,6 +297,8 @@ html:has(> .nb-chrome) { scroll-padding-block-start: 8.5rem; }
     font-size: var(--nb-text-small);
 }
 .nb-breadcrumb .nb-icon { font-size: .7em; }
+.nb-breadcrumb__context { margin-inline-start: auto; text-align: end; }
+@media (max-width: 47.99rem) { .nb-breadcrumb__context { display: none; } }
 .nb-about { padding-block-start: clamp(2rem, 1.25rem + 2vw, 4rem); }
 .nb-about__layout { align-items: center; --nb-grid-gap: clamp(1.5rem, 4vw, 4rem); }
 @media (max-width: 43.99rem) {
@@ -360,6 +362,79 @@ html:has(> .nb-chrome) { scroll-padding-block-start: 8.5rem; }
 .nb-client-grid__inverse { border-radius: var(--nb-radius-small); background: var(--nb-dark-raised); }
 @media (min-width: 36rem) { .nb-client-grid { --nb-logo-columns: 4; } }
 @media (min-width: 69rem) { .nb-client-grid { --nb-logo-columns: var(--nb-logo-columns-wide, 7); } }
+
+.nb-form-card { min-block-size: 26rem; }
+.nb-form-card [role="status"] { color: var(--nb-muted); }
+.nb-form-card iframe { display: block; max-inline-size: 100%; }
+
+.nb-grid--two { --nb-grid-min: min(100%, 23rem); }
+.nb-grid--three { --nb-grid-min: min(100%, 17rem); }
+.nb-steps { display: grid; gap: var(--nb-space-3); margin: var(--nb-space-4) 0 0; padding: 0; list-style: none; counter-reset: nb-step; }
+.nb-steps li { display: flex; align-items: baseline; gap: var(--nb-space-3); counter-increment: nb-step; }
+.nb-steps li::before {
+    display: grid;
+    place-items: center;
+    flex: none;
+    inline-size: 1.6rem;
+    block-size: 1.6rem;
+    border-radius: 50%;
+    background: var(--nb-accent-soft);
+    color: var(--nb-accent);
+    font-size: .82rem;
+    font-weight: 700;
+    content: counter(nb-step);
+}
+
+/* Static illustrated cards stay flat. Linked cards highlight without moving or lifting. */
+.nb-card--media { position: relative; overflow: clip; padding: 0; }
+.nb-card--media > img { display: block; inline-size: 100%; block-size: auto; aspect-ratio: 3/2; object-fit: cover; }
+.nb-card__media-body { padding: var(--nb-card-padding); }
+.nb-card__media-body p { color: var(--nb-muted); }
+.nb-card__media-body p:last-child { margin-block-end: 0; }
+.nb-card--media:has(.stretched-link) {
+    --nb-media-card-highlight: color-mix(in srgb, var(--nb-accent) 12%, var(--nb-surface));
+    transition: background-color var(--nb-feedback), border-color var(--nb-feedback);
+}
+.nb-card--media:has(.stretched-link:focus-visible) {
+    background-color: var(--nb-media-card-highlight);
+    border-color: var(--nb-accent);
+}
+@media (hover: hover) {
+    .nb-card--media:has(.stretched-link:hover) {
+        background-color: var(--nb-media-card-highlight);
+        border-color: var(--nb-accent);
+    }
+}
+
+.nb-comparison__hint { display: none; margin: 0 0 var(--nb-space-2); color: var(--nb-muted); font-size: var(--nb-text-small); }
+.nb-comparison__scroll {
+    overflow: auto;
+    border: 1px solid var(--nb-line);
+    border-radius: var(--nb-radius);
+    box-shadow: var(--nb-shadow);
+    scrollbar-color: var(--nb-accent) var(--nb-tint);
+}
+.nb-comparison table { inline-size: 100%; min-inline-size: 43rem; border-collapse: separate; border-spacing: 0; table-layout: fixed; color: var(--nb-ink); font-size: var(--nb-text-small); line-height: 1.5; }
+.nb-comparison :is(th, td) { padding: clamp(.75rem, .5rem + .75vw, 1.25rem); border-block-end: 1px solid var(--nb-line); text-align: start; overflow-wrap: anywhere; }
+.nb-comparison tr > :first-child { position: sticky; z-index: 1; inset-inline-start: 0; inline-size: 25%; background-color: var(--nb-surface); box-shadow: 1px 0 var(--nb-line); }
+.nb-comparison thead th { background: var(--nb-tint); font-weight: 700; }
+.nb-comparison thead tr > :first-child { background: var(--nb-tint); }
+.nb-comparison tbody th { font-weight: 600; }
+.nb-comparison :is(th, td):nth-child(2),
+.nb-comparison--two-options :is(th, td):nth-child(3) { background: var(--nb-accent-soft); }
+.nb-comparison thead tr > :nth-child(2),
+.nb-comparison--two-options thead tr > :nth-child(3) { background: var(--nb-action-hover); color: #fff; }
+.nb-comparison thead small { color: inherit; }
+.nb-comparison tbody tr:last-child > * { border-block-end: 0; }
+.nb-comparison small { color: var(--nb-muted); }
+.nb-comparison .nb-icon { margin-inline-end: .2em; }
+.nb-comparison .nb-positive { color: var(--nb-success); }
+.nb-comparison .nb-negative { color: var(--nb-danger); }
+.nb-comparison .nb-caution { color: var(--nb-caution); }
+@media (max-width: 47.99rem) {
+    .nb-comparison__hint { display: block; }
+    .nb-comparison tr > :first-child { inline-size: 8.25rem; }
+}
 
 /* Shared pricing on opted-in product pages. Keep Bootstrap markup for the calculators and print hooks. */
 @media screen {

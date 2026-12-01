@@ -337,8 +337,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <link href="../assets/css/custom.css" rel="stylesheet">
     <link href="../assets/css/zoho-lightbox.css" rel="stylesheet">
     <link href="../assets/css/nubart.css?v=10" rel="stylesheet">
-    <link href="../assets/css/nubart-chrome.css?v=10" rel="stylesheet">
-    <link href="../assets/css/nubart-guide.css?v=10" rel="stylesheet">
+    <link href="../assets/css/nubart-chrome.css?v=13" rel="stylesheet">
+    <link href="../assets/css/nubart-guide.css?v=12" rel="stylesheet">
     <link rel="preload" href="../assets/img/bg/bg-guide-2.webp" as="image">
     <link rel="preconnect" href="https://vimeo.com">
 
@@ -966,10 +966,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <img src="../assets/img/about-samples-1.webp" alt="Sample Nubart cards" width="640" height="480" loading="lazy" decoding="async">
                     <figcaption>A folder similar to this one will be sent to you by post.</figcaption>
                 </figure>
-                <div class="nb-card nb-guide-sample-form" data-guide-sample data-portal="2430134" data-form="ffc6d291-6706-43bd-9a9b-32d6292f9602">
+                <div class="nb-card nb-form-card" data-nb-hubspot data-form-title="Request a Free Nubart Guide Sample" data-form-loading="Loading sample request form…" data-form-error="The sample request form could not load. Try again." data-region="na1" data-portal="2430134" data-form="ffc6d291-6706-43bd-9a9b-32d6292f9602">
                     <p role="status">Loading sample request form…</p>
-                    <div id="nb-guide-sample-embed" data-guide-sample-embed></div>
-                    <button type="button" class="nb-button" hidden>Try again</button>
+                    <div id="nb-guide-sample-embed" data-nb-hubspot-embed></div>
+                    <button type="button" class="nb-button" data-nb-hubspot-retry hidden>Try again</button>
                 </div>
             </div>
         </div>
@@ -1018,55 +1018,115 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <section id="portfolio" class="nb-section nb-section--tint" aria-labelledby="nb-guide-venues-title">
         <div class="nb-wrap">
             <div class="nb-section-intro"><h2 class="nb-title" id="nb-guide-venues-title">Museums and Attractions using Nubart</h2><p class="nb-lede">Leading venues worldwide rely on Nubart GUIDE</p></div>
-            <div class="nb-grid nb-guide-venues">
-                <a class="nb-guide-venue" href="../portfolio/ohio-state-reformatory-audioguide.html" title="More Details about Nubart's audio guide and AR-game for the Ohio State Reformatory"><img aria-hidden="true"
+            <div class="nb-grid nb-grid--three">
+                <article class="nb-card nb-card--media">
+                    <img aria-hidden="true"
                             src="../assets/img/audioguides/audioguide-ohio-state-reformatory.webp"
                             alt="Nubart's audio guide for Ohio State Reformatory - Mansfield, OH" width="800" height="550" loading="lazy" decoding="async">
-                    <span class="nb-guide-venue__text"><strong>Ohio State Reformatory - Mansfield, OH</strong><small>Permanent Exhibition</small></span></a>
-                <a class="nb-guide-venue" href="../portfolio/state-hall-austrian-library-audioguide.html" title="More about Nubart's audio guide for the State Hall of the Austrian National Library in Vienna"><img aria-hidden="true"
+                    <div class="nb-card__media-body">
+                        <h3 class="nb-card__title"><a class="nb-link stretched-link" href="../portfolio/ohio-state-reformatory-audioguide.html">Ohio State Reformatory - Mansfield, OH</a></h3>
+                        <p>Permanent Exhibition</p>
+                    </div>
+                </article>
+                <article class="nb-card nb-card--media">
+                    <img aria-hidden="true"
                             src="../assets/img/audioguides/audioguide-prunksaal-nationalbibliothek.webp"
                             alt="Nubart's audio guide for the State Hall of the Austrian National Library in Vienna" width="800" height="550" loading="lazy" decoding="async">
-                    <span class="nb-guide-venue__text"><strong>State Hall - Austrian National Library, Vienna</strong><small>Permanent exhibition</small></span></a>
-                <a class="nb-guide-venue" href="../portfolio/albertina-audioguide.html" title="Details about Nubart's audioguide for the Albertina Museum in Vienna"><img aria-hidden="true"
+                    <div class="nb-card__media-body">
+                        <h3 class="nb-card__title"><a class="nb-link stretched-link" href="../portfolio/state-hall-austrian-library-audioguide.html">State Hall - Austrian National Library, Vienna</a></h3>
+                        <p>Permanent exhibition</p>
+                    </div>
+                </article>
+                <article class="nb-card nb-card--media">
+                    <img aria-hidden="true"
                             src="../assets/img/audioguides/audioguide-albertina.webp"
                             alt="Nubart's audioguide for the Alberitna Museum in Vienna" width="800" height="550" loading="lazy" decoding="async">
-                    <span class="nb-guide-venue__text"><strong>Albertina - Vienna</strong><small>Permanent + special exhibitions</small></span></a>
-                <a class="nb-guide-venue" href="../portfolio/atenea-valencia-audioguide.html" title="More Details about Nubart's audio guide with interactive panoramic view of Atenea Sky in Valencia"><img aria-hidden="true"
+                    <div class="nb-card__media-body">
+                        <h3 class="nb-card__title"><a class="nb-link stretched-link" href="../portfolio/albertina-audioguide.html">Albertina - Vienna</a></h3>
+                        <p>Permanent + special exhibitions</p>
+                    </div>
+                </article>
+                <article class="nb-card nb-card--media">
+                    <img aria-hidden="true"
                             src="../assets/img/audioguides/audioguia-atenea-valencia.webp"
                             alt="Audio guide for Atenea Sky Rooftop, Valencia" width="800" height="550" loading="lazy" decoding="async">
-                    <span class="nb-guide-venue__text"><strong>Atenea Sky Rooftop, Valencia</strong><small>Interactive Panorama</small></span></a>
-                <a class="nb-guide-venue" href="../portfolio/sea-life-arizona-audioguide.html" title="More Details about Nubart's audio guide for Sea Life Arizona"><img aria-hidden="true"
+                    <div class="nb-card__media-body">
+                        <h3 class="nb-card__title"><a class="nb-link stretched-link" href="../portfolio/atenea-valencia-audioguide.html">Atenea Sky Rooftop, Valencia</a></h3>
+                        <p>Interactive Panorama</p>
+                    </div>
+                </article>
+                <article class="nb-card nb-card--media">
+                    <img aria-hidden="true"
                             src="../assets/img/audioguides/audioguide-sea-life-arizona.webp"
                             alt="Nubart's audio guide for Sea Life Arizona" width="800" height="550" loading="lazy" decoding="async">
-                    <span class="nb-guide-venue__text"><strong>SEA LIFE Aquarium - Tempe, AZ</strong><small>Permanent exhibition</small></span></a>
-                <a class="nb-guide-venue" href="../portfolio/alcazar-segovia-audioguide.html" title="More Details about Nubart's audio guide of the AlcÃ¡zar de Segovia in Spain"><img aria-hidden="true"
+                    <div class="nb-card__media-body">
+                        <h3 class="nb-card__title"><a class="nb-link stretched-link" href="../portfolio/sea-life-arizona-audioguide.html">SEA LIFE Aquarium - Tempe, AZ</a></h3>
+                        <p>Permanent exhibition</p>
+                    </div>
+                </article>
+                <article class="nb-card nb-card--media">
+                    <img aria-hidden="true"
                             src="../assets/img/audioguides/audioguia-alcazar-segovia.webp"
                             alt="Audio guide Alcazar of Segovia, Segovia" width="800" height="558" loading="lazy" decoding="async">
-                    <span class="nb-guide-venue__text"><strong>Alcazar of Segovia, Segovia</strong><small>Permanent exhibition</small></span></a>
-                <a class="nb-guide-venue" href="../portfolio/imagine-royal-museums-belgium-audioguide.html" title="More Details about Nubart's Audio GuideCard for the Expo Imagine in the MusÃ©es Royaux de Belgique"><img aria-hidden="true"
+                    <div class="nb-card__media-body">
+                        <h3 class="nb-card__title"><a class="nb-link stretched-link" href="../portfolio/alcazar-segovia-audioguide.html">Alcazar of Segovia, Segovia</a></h3>
+                        <p>Permanent exhibition</p>
+                    </div>
+                </article>
+                <article class="nb-card nb-card--media">
+                    <img aria-hidden="true"
                             src="../assets/img/audioguides/audioguide-imagine-musees-royaux-belgique.webp"
                             alt="Audio guide Temporary exhibition IMAGINE !, The Royal Museums of Fine Arts, Belgium" width="800" height="550" loading="lazy" decoding="async">
-                    <span class="nb-guide-venue__text"><strong>IMAGINE !, The Royal Museums of Fine Arts, Brussels</strong><small>Temporary exhibition</small></span></a>
-                <a class="nb-guide-venue" href="../portfolio/bourscheid-castle-audioguide.html" title="More information about the Nubart audioguide for Bourscheid Castle"><img aria-hidden="true"
+                    <div class="nb-card__media-body">
+                        <h3 class="nb-card__title"><a class="nb-link stretched-link" href="../portfolio/imagine-royal-museums-belgium-audioguide.html">IMAGINE !, The Royal Museums of Fine Arts, Brussels</a></h3>
+                        <p>Temporary exhibition</p>
+                    </div>
+                </article>
+                <article class="nb-card nb-card--media">
+                    <img aria-hidden="true"
                             src="../assets/img/audioguides/audioguide-bourscheid.webp"
                             alt="Audio guide castle Bourscheid" width="800" height="550" loading="lazy" decoding="async">
-                    <span class="nb-guide-venue__text"><strong>Castle Bourscheid - Luxembourg</strong><small>Permanent exhibition</small></span></a>
-                <a class="nb-guide-venue" href="../portfolio/ktm-motohall-audioguide.html" title="More aboutNubart's audio guide card for the KTM Museum Motohall in Mattighofen"><img aria-hidden="true"
+                    <div class="nb-card__media-body">
+                        <h3 class="nb-card__title"><a class="nb-link stretched-link" href="../portfolio/bourscheid-castle-audioguide.html">Castle Bourscheid - Luxembourg</a></h3>
+                        <p>Permanent exhibition</p>
+                    </div>
+                </article>
+                <article class="nb-card nb-card--media">
+                    <img aria-hidden="true"
                             src="../assets/img/audioguides/audioguide-ktm-motohall.webp"
                             alt="Nubart's audio guide for the KTM Museum Motohall in Mattighofen, Austria" width="800" height="550" loading="lazy" decoding="async">
-                    <span class="nb-guide-venue__text"><strong>KTM Motohall - Mattighofen</strong><small>Permanent exhibition</small></span></a>
-                <a class="nb-guide-venue" href="../portfolio/antikenmuseum-basel-audioguide.html" title="More Details about Nubart's audio guide card for the Antikenmuseum in Basel, Switzerland"><img aria-hidden="true"
+                    <div class="nb-card__media-body">
+                        <h3 class="nb-card__title"><a class="nb-link stretched-link" href="../portfolio/ktm-motohall-audioguide.html">KTM Motohall - Mattighofen</a></h3>
+                        <p>Permanent exhibition</p>
+                    </div>
+                </article>
+                <article class="nb-card nb-card--media">
+                    <img aria-hidden="true"
                             src="../assets/img/audioguides/audioguide-antikenmuseum-basel.webp"
                             alt="Nubart's audio guide card for the Basel Museum of Ancient Art (Antikenmuseum) in Basel, Switzerland" width="800" height="550" loading="lazy" decoding="async">
-                    <span class="nb-guide-venue__text"><strong>Antikenmuseum - Basel</strong><small>Permanent exhibition</small></span></a>
-                <a class="nb-guide-venue" href="../portfolio/caves-campanet-audioguide.html" title="More details about Nubart's audio guide for the Caves of Campanet in Majorca"><img aria-hidden="true"
+                    <div class="nb-card__media-body">
+                        <h3 class="nb-card__title"><a class="nb-link stretched-link" href="../portfolio/antikenmuseum-basel-audioguide.html">Antikenmuseum - Basel</a></h3>
+                        <p>Permanent exhibition</p>
+                    </div>
+                </article>
+                <article class="nb-card nb-card--media">
+                    <img aria-hidden="true"
                             src="../assets/img/audioguides/audioguia-coves-campanet.webp"
                             alt="Nubart's audio guide for the Caves of Campanet in Majorca" width="800" height="550" loading="lazy" decoding="async">
-                    <span class="nb-guide-venue__text"><strong>Campanet Caves - Mallorca</strong><small>Natural monument</small></span></a>
-                <a class="nb-guide-venue" href="../portfolio/national-museum-slovenia-audioguide.html" title="More about Nubart's audio guide for the national Museum of Slovenia in Ljubljana"><img aria-hidden="true"
+                    <div class="nb-card__media-body">
+                        <h3 class="nb-card__title"><a class="nb-link stretched-link" href="../portfolio/caves-campanet-audioguide.html">Campanet Caves - Mallorca</a></h3>
+                        <p>Natural monument</p>
+                    </div>
+                </article>
+                <article class="nb-card nb-card--media">
+                    <img aria-hidden="true"
                             src="../assets/img/audioguides/audioguide-nat-museum-slovenia.webp"
                             alt="Nubart's audio guide for the national Museum of Slovenia in Ljubljana" width="800" height="550" loading="lazy" decoding="async">
-                    <span class="nb-guide-venue__text"><strong>National Museum Slovenia - Ljubljana</strong><small>Permanent Exhibition</small></span></a>
+                    <div class="nb-card__media-body">
+                        <h3 class="nb-card__title"><a class="nb-link stretched-link" href="../portfolio/national-museum-slovenia-audioguide.html">National Museum Slovenia - Ljubljana</a></h3>
+                        <p>Permanent Exhibition</p>
+                    </div>
+                </article>
             </div>
             <div class="nb-actions nb-guide-section-actions"><a class="nb-button" href="../portfolio/" target="_blank" rel="noopener">See all 177 Nubart customers</a></div>
         </div>
@@ -1181,7 +1241,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <!-- Non-Critical JS Files - Still deferred but loaded directly -->
 <script src="../assets/js/nubart-chrome.js?v=10" defer></script>
-<script src="../assets/js/nubart-guide.js?v=4" defer></script>
+<script src="../assets/js/nubart-guide.js?v=11" defer></script>
+<script src="../assets/js/nubart-hubspot.js" defer></script>
 
 <!-- Hubspot Analytics scripts with proper async loading -->
 <script type="text/plain" data-category="analytics" id="hs-script-loader" async

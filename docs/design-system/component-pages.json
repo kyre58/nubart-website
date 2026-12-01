@@ -22,5 +22,13 @@
     "contact_label": "Contact",
     "terms_path": "../terms-conditions.html",
     "terms_label": "Nubart's terms and conditions"
+  },
+  "audio-commentary-system/index.html": {
+    "language": "en",
+    "header_variant": "hero",
+    "product": "motion",
+    "contact_label": "Contact Nubart",
+    "terms_path": "../terms-conditions.html",
+    "terms_label": "Nubart's terms and conditions for audio guides"
   }
 }

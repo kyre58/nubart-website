@@ -13,7 +13,8 @@ Use the current Nubart page as the source of truth. Apply the structural and cla
 | `assets/css/nubart-chrome.css` | Shared header, footer, and landing patterns |
 | `assets/css/nubart-guide.css` | GUIDE-specific styles |
 | `assets/js/nubart-chrome.js` | Shared native menu, video lightbox, and Zoho focus behavior |
-| `assets/js/nubart-guide.js` | GUIDE product menu and deferred sample-form loading |
+| `assets/js/nubart-guide.js` | GUIDE product menu |
+| `assets/js/nubart-hubspot.js` | Shared deferred sample/demo forms and submit-button styling |
 | `assets/img/icons/nubart-icons.svg` | Shared local icon sprite, including GUIDE icons |
 | `assets/img/guide/pilot/hero-480.webp`, `hero-768.webp`, `hero-1280.webp` | Responsive versions of the existing museum hero |
 
@@ -23,7 +24,7 @@ Keep `style.css`, `custom.css`, Bootstrap (CSS and JS), GLightbox (CSS and JS), 
 
 1. Add `nb-theme nb-chrome nb-guide` to the body, with the reference's `data-nb-form-*` labels. Adopt the shared `nubart:header` and `nubart:footer` blocks and the adjacent skip/back-to-top controls. Keep GUIDE's original footer Terms link (`terms-conditions.html`), its active product entry, and GUIDE's mobile product links inside `nubart:mobile-items`. Keep the mint GUIDE product bar separate from the header.
 2. Apply the reference hero `<picture>`, the `.nb-section` and `.nb-grid` layouts, the delivery and capabilities cards, and the closing business-model section. Keep the two closing actions in the `nb-guide-end__actions` stack. Use the shared `nb-accordion` in the two GUIDE accordion groups, with labels and icons in their own slots and each panel assigned to its own group. Carry all current headings, labels, links, and copy into the new structure. The existing sample link moves into the hero; portfolio tiles combine duplicate image/details links while keeping each destination. Reviews use a scrollable layout on phone widths, with all original reviews present.
-3. Preserve `#main`, `#samples`, `#delivery-options`, `#concerns`, `#business`, and the existing FAQ targets. Keep both Vimeo destinations and `ZohoLightbox.init()` with GUIDE's existing URL; apply `data-nb-quote` to its triggers. For `#samples`, keep HubSpot region `na1`, portal `2430134`, and form `ffc6d291-6706-43bd-9a9b-32d6292f9602` and use the reference's `data-guide-sample*` hooks instead of a second inline form initialization. Keep the same-origin form styling hook so the actual HubSpot submit uses the shared button and motion tokens. Keep the break-even calculator destination `monetise-museum-audio-guide.html`; the calculator page and its scripts are out of scope.
+3. Preserve `#main`, `#samples`, `#delivery-options`, `#concerns`, `#business`, and the existing FAQ targets. Keep both Vimeo destinations and `ZohoLightbox.init()` with GUIDE's existing URL; apply `data-nb-quote` to its triggers. For `#samples`, keep HubSpot region `na1`, portal `2430134`, and form `ffc6d291-6706-43bd-9a9b-32d6292f9602` and use the reference's `data-nb-hubspot*` hooks instead of a second inline form initialization. Keep the same-origin form styling hook so the actual HubSpot submit uses the shared button and motion tokens. Keep the break-even calculator destination `monetise-museum-audio-guide.html`; the calculator page and its scripts are out of scope.
 4. Remove only this page's old AOS, Swiper, Isotope, lazysizes, icon-font, and `main-min.js` includes once the old markup is replaced. Retain the existing HubSpot tracking, Plausible/GTM, and cookie preference behavior. Keep one copy of the existing cookie consent module. The component sync tool is optional and does not change how the site publishes.
 
 ## Verify
