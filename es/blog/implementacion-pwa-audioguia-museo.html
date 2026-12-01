@@ -12,9 +12,9 @@
             "@context": "https://schema.org",
             "@type": "TechArticle",
             "@id": "https://www.nubart.eu/es/blog/implementacion-pwa-audioguia-museo.html#article",
-            "headline": "Audioguías con código QR para museos: lo que conviene saber antes de firmar un contrato",
-            "alternativeHeadline": "Lo que los museos suelen pasar por alto al encargar una audioguía con código QR",
-            "description": "Seis comprobaciones antes de firmar: tipo de proveedor, CMS, quién hace las actualizaciones, seguimiento de terceros, datos de visitantes y modelo de negocio. Con cifras de uso de museos reales.",
+            "headline": "Audioguías con código QR para museos: 7 comprobaciones antes de firmar un contrato",
+            "alternativeHeadline": "Audioguías para museos: 7 comprobaciones antes de elegir proveedor",
+            "description": "Siete comprobaciones antes de firmar: tipo de proveedor, estabilidad financiera, CMS, quién hace las actualizaciones, seguimiento de terceros, datos de visitantes y modelo de negocio. Con cifras de uso de museos reales.",
             "proficiencyLevel": "Intermediate",
             "inLanguage": "es",
             "image": [
@@ -44,7 +44,7 @@
                 }
             },
             "datePublished": "2024-05-23T00:00:00+00:00",
-            "dateModified": "2026-11-24T00:00:00+00:00",
+            "dateModified": "2026-11-30",
             "mainEntityOfPage": {
                 "@type": "WebPage",
                 "@id": "https://www.nubart.eu/es/blog/implementacion-pwa-audioguia-museo.html"
@@ -81,12 +81,12 @@
             ],
             "articleSection": [
                 "Selección del tipo de proveedor",
+                "Estabilidad financiera del proveedor",
                 "CMS para audioguías",
                 "Modelos de acceso al CMS",
                 "Scripts de seguimiento externos y RGPD",
                 "Análisis de visitantes",
-                "Modelos de monetización",
-                "Modelos de negocio"
+                "Monetización y modelos de negocio"
             ]
         }
     </script>
@@ -102,7 +102,15 @@
                     "name": "¿Qué debe verificar un museo antes de contratar una audioguía con código QR?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Antes de firmar, los museos deben verificar el tipo de proveedor (especialista o agencia generalista), si el CMS está desarrollado específicamente para audioguías, quién gestiona y actualiza la guía, si se utilizan scripts de seguimiento externos que generen riesgos bajo el RGPD, qué análisis de visitantes se proporcionan y qué modelo de negocio se ajusta al presupuesto del museo. Nubart GUIDE cubre todas estas áreas con un CMS propio, procesamiento de datos en la UE y un panel de análisis de visitantes desarrollado específicamente para audioguías."
+                        "text": "Antes de firmar, los museos deben verificar el tipo de proveedor (especialista o agencia generalista), si el proveedor tiene la solidez financiera para respaldar la guía durante años, si el CMS está desarrollado específicamente para audioguías, quién gestiona y actualiza la guía, si se utilizan scripts de seguimiento externos que generen riesgos bajo el RGPD, qué análisis de visitantes se proporcionan y qué modelo de negocio se ajusta al presupuesto del museo. Nubart GUIDE cubre todas estas áreas con un CMS propio, procesamiento de datos en la UE y un panel de análisis de visitantes desarrollado específicamente para audioguías."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "¿Cómo puede un museo comprobar si una empresa de audioguías es financieramente estable?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Consulte las cuentas anuales del proveedor en el registro público de empresas de su país, por ejemplo Companies House en el Reino Unido, el Unternehmensregister en Alemania o el Registro Mercantil en España. Compruebe si el patrimonio neto es negativo, cuánto efectivo tiene la empresa en comparación con sus deudas, si depende de inversores, de préstamos de socios o de una empresa matriz, y si las cuentas mencionan dudas sobre su capacidad para continuar como empresa en funcionamiento. Tenga cuidado con los grandes proyectos que se ofrecen gratis: alguien más los está pagando, y el museo debe preguntar qué ocurre cuando ese dinero se acabe. Nubart, la empresa detrás de Nubart GUIDE, es propiedad íntegra de sus fundadores, no tiene inversores externos y se financia con sus propios ingresos."
                     }
                 },
                 {
@@ -118,7 +126,7 @@
                     "name": "¿Debe una audioguía QR para museos cumplir con el RGPD?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Sí, especialmente para museos que atienden visitantes europeos. El riesgo principal está en incorporar scripts de seguimiento externos — como Google Analytics en configuración estándar — que transfieren datos de visitantes a servidores fuera de la UE, algo que han cuestionado autoridades europeas de protección de datos. Los museos deben pedir a los proveedores una auditoría de scripts de terceros en la audioguía y solicitar que expliquen la base legal de cualquier tratamiento externo de datos. Nubart GUIDE no utiliza scripts de seguimiento externos y procesa todos los datos en infraestructura AWS ubicada en la UE."
+                        "text": "Sí. El RGPD y las normas de la UE sobre cookies se aplican a cualquier audioguía que utilicen visitantes en la UE. El riesgo principal son los scripts externos, como Google Analytics, Google Maps, YouTube o Google Fonts: transmiten datos de los visitantes a otras empresas, a menudo en Estados Unidos, y normalmente requieren un banner de consentimiento, de modo que los visitantes que lo rechazan desaparecen de las estadísticas. Los museos deben preguntar a los proveedores qué servicios externos utiliza la guía, qué datos recibe cada uno y con qué base legal. Nubart GUIDE no utiliza herramientas ni scripts de seguimiento de terceros, no almacena direcciones IP, solo establece cookies funcionales y funciona en servidores de AWS en la UE."
                     }
                 },
                 {
@@ -126,7 +134,7 @@
                     "name": "¿Cuántos visitantes de un museo usan realmente la audioguía QR?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "La tasa de uso varía considerablemente según el modelo de distribución. Las apps nativas de museos alcanzan de media solo el 2,47 % de los visitantes (según un análisis de Nubart sobre 175 apps de museos). Las tarjetas con código QR intransferible incluidas en el precio de entrada alcanzan una tasa de uso media del 48 % en despliegues de Nubart GUIDE, con valores entre el 23 % y el 70 % según el centro. Cuando se venden como complemento de pago, la media desciende a alrededor del 5 % — aun así superior a la mayoría de las apps nativas."
+                        "text": "La tasa de uso varía considerablemente según el modelo de distribución. Las apps nativas de museos alcanzan de media solo el 2,47 % de los visitantes (según un análisis de Nubart sobre 175 apps de museos). Las tarjetas con código QR intransferible incluidas en el precio de la entrada alcanzan una tasa de uso media del 48 % en los despliegues de Nubart GUIDE, con valores entre el 23 % y el 70 % según el centro. Cuando se venden como complemento de pago, la media ronda el 5 %, aun así superior a la de la mayoría de las apps nativas. Estas cifras no son una comparación en igualdad de condiciones: una guía incluida en la entrada llega a todos los visitantes, mientras que una app o un complemento de pago depende de la decisión de cada visitante. Muestran hasta qué punto la distribución determina el uso."
                     }
                 },
                 {
@@ -142,7 +150,7 @@
                     "name": "¿Qué datos de visitantes puede proporcionar una audioguía con código QR?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Una audioguía QR bien implementada puede proporcionar el país de origen, el idioma, el comportamiento de escucha por pieza, el tiempo de permanencia y los patrones de movimiento de los visitantes — sin registro previo y de forma conforme al RGPD. Esto requiere un sistema de análisis desarrollado específicamente para audioguías, ya que herramientas de uso general como Google Analytics introducen requisitos de consentimiento que reducen significativamente la cobertura de datos. Nubart GUIDE incluye de serie un panel de análisis de visitantes dedicado para todos sus clientes."
+                        "text": "Una audioguía QR bien implementada puede proporcionar el país de origen, el idioma, el comportamiento de escucha por pieza, el tiempo de permanencia y los patrones de movimiento de los visitantes, sin registro previo y de forma conforme al RGPD. Esto requiere un sistema de análisis desarrollado específicamente para audioguías, ya que herramientas de uso general como Google Analytics introducen requisitos de consentimiento que reducen significativamente la cobertura de datos. Nubart GUIDE incluye de serie un panel de análisis de visitantes dedicado para todos sus clientes."
                     }
                 }
             ]
@@ -170,7 +178,7 @@
                 {
                     "@type": "ListItem",
                     "position": 3,
-                    "name": "Audioguías con código QR para museos: lo que conviene saber antes de firmar un contrato",
+                    "name": "Audioguías con código QR para museos: 7 comprobaciones antes de firmar un contrato",
                     "item": "https://www.nubart.eu/es/blog/implementacion-pwa-audioguia-museo.html"
                 }
             ]
@@ -203,13 +211,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <script type="module" src="/js/cookieconsent-config.js"></script>
 
 
-    <title>Cómo elegir una audioguía con código QR para su museo: 6 comprobaciones</title>
-    <meta name="description" content="Seis comprobaciones antes de firmar: tipo de proveedor, CMS, quién hace las actualizaciones, seguimiento de terceros, datos de visitantes y modelo de negocio. Con cifras de uso de museos reales.">
+    <title>Audioguías para museos: 7 comprobaciones antes de elegir proveedor</title>
+    <meta name="description" content="Siete comprobaciones antes de firmar: tipo de proveedor, estabilidad financiera, CMS, quién hace las actualizaciones, seguimiento de terceros, datos de visitantes y modelo de negocio. Con cifras de uso de museos reales.">
     <meta name="author" content="Nubart">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Cómo elegir una audioguía con código QR para su museo: 6 comprobaciones">
-    <meta name="twitter:description" content="Seis comprobaciones antes de firmar: tipo de proveedor, CMS, quién hace las actualizaciones, seguimiento de terceros, datos de visitantes y modelo de negocio. Con cifras de uso de museos reales.">
+    <meta name="twitter:title" content="Audioguías para museos: 7 comprobaciones antes de elegir proveedor">
+    <meta name="twitter:description" content="Siete comprobaciones antes de firmar: tipo de proveedor, estabilidad financiera, CMS, quién hace las actualizaciones, seguimiento de terceros, datos de visitantes y modelo de negocio. Con cifras de uso de museos reales.">
     <meta name="twitter:site" content="@nub_art">
     <meta name="twitter:creator" content="@nub_art">
     <meta name="twitter:image" content="https://www.nubart.eu/assets/img/blog/cover-pwa-museum.webp">
@@ -232,10 +240,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     <!-- OpenGraph for LinkedIn -->
 
-    <meta property="og:title" content="Cómo elegir una audioguía con código QR para su museo: 6 comprobaciones"/>
+    <meta property="og:title" content="Audioguías para museos: 7 comprobaciones antes de elegir proveedor"/>
     <meta property="og:image" content="https://www.nubart.eu/assets/img/blog/cover-pwa-museum.webp"/>
     <meta property="og:author" content="Nubart International"/>
-    <meta property="og:description" content="Seis comprobaciones antes de firmar: tipo de proveedor, CMS, quién hace las actualizaciones, seguimiento de terceros, datos de visitantes y modelo de negocio. Con cifras de uso de museos reales.">
+    <meta property="og:description" content="Siete comprobaciones antes de firmar: tipo de proveedor, estabilidad financiera, CMS, quién hace las actualizaciones, seguimiento de terceros, datos de visitantes y modelo de negocio. Con cifras de uso de museos reales.">
     <meta property="og:type" content="article"/>
     <meta property="og:url" content="https://www.nubart.eu/es/blog/implementacion-pwa-audioguia-museo.html">
 
@@ -452,7 +460,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <ol>
             <li><a href="../">Inicio</a></li>
             <li><a href="../blog/">Blog</a></li>
-            <li>Audioguías con código QR para museos</li>
+            <li>Audioguías con código QR para museos: 7 comprobaciones antes de firmar un contrato</li>
         </ol>
 
     </div>
@@ -479,44 +487,58 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                                 <div class="col-md-7 nubart-blog">
 
-                    <h1>Audioguías con código QR para museos: lo que conviene saber antes de firmar un contrato</h1>
+                    <h1>Audioguías con código QR para museos: 7 comprobaciones antes de firmar un contrato</h1>
 
-                    <p class="lead">Antes de firmar un contrato de audioguía con código QR, conviene comprobar seis cosas: el tipo de proveedor (especialista o agencia generalista), si el CMS está desarrollado específicamente para audioguías, quién mantiene y actualiza la guía tras el lanzamiento, si hay scripts de seguimiento externos que generen riesgos bajo el RGPD, qué análisis de visitantes recibirá y qué modelo de negocio se ajusta a su presupuesto. Las secciones siguientes explican qué preguntar en cada punto, a partir de los errores evitables que vemos repetirse en museos de todo tamaño.</p>
+                    <p class="lead">Antes de firmar un contrato de audioguía con código QR, conviene comprobar siete cosas: el tipo de proveedor (especialista o agencia generalista), si tiene la solidez financiera para seguir ahí dentro de cinco años, si el CMS está desarrollado específicamente para audioguías, quién mantiene y actualiza la guía tras el lanzamiento, si envía datos de los visitantes a terceros, qué estadísticas de visitantes recibirá y qué modelo de precio se ajusta a su presupuesto. Las secciones siguientes explican qué preguntar en cada punto, a partir de los errores evitables que vemos repetirse en museos de todo tamaño.</p>
 
                     <hr class="hr hr-blurry" style="color:#6ec7ba;" />
 
                     <figure class="figure">
                         <img src="../../assets/img/blog/cover-pwa-museum.webp" class="figure-img img-fluid rounded" alt="Audioguía con código QR en un museo – Nubart GUIDE" />
-                        <figcaption class="figure-caption text-center">La mayoría de las audioguías basadas en QR se desarrollan hoy como Progressive Web Apps y se abren directamente en el navegador del smartphone del visitante.</figcaption>
+                        <figcaption class="figure-caption text-center">Hoy muchas audioguías basadas en QR se desarrollan como Progressive Web Apps y se abren directamente en el navegador del smartphone del visitante.</figcaption>
                     </figure>
 
-                    <p>La mayoría de las audioguías basadas en códigos QR se desarrollan hoy en día como aplicaciones web progresivas (PWA), que se abren directamente en el smartphone del visitante sin necesidad de descarga. Lo relevante no es el detalle técnico, sino las posibilidades que ofrecen: una experiencia multimedia completa, caché sin conexión una vez que los contenidos se han cargado con buena conectividad, datos de visitantes y contenidos actualizables en cualquier momento. Lo que varía enormemente entre los distintos proveedores es la calidad de la implementación y el esfuerzo que le supondrá al sistema elegido dos años después.</p>
+                    <p>Desarrollamos <a href="../audioguias.html">Nubart GUIDE, una audioguía con código QR para museos</a>, y estas son las preguntas que nos gustaría que cualquier museo hiciera a las empresas de audioguías, incluida la nuestra. Hoy muchas audioguías basadas en códigos QR se desarrollan como aplicaciones web progresivas (PWA): aplicaciones que funcionan en el navegador y se abren directamente en el smartphone del visitante, sin necesidad de descargar nada. Para el museo, esto supone una experiencia multimedia completa, estadísticas de visitantes, contenidos que se pueden actualizar en cualquier momento y, como opción, uso sin conexión una vez que los contenidos se han cargado con buena conectividad. «Interactivo» significa aquí mapas, imágenes y vídeo junto al audio y, opcionalmente, un juego o cuestionario de realidad aumentada; la página de <a href="../audioguia-multimedia.html">elementos multimedia</a> muestra cómo se ve en la práctica. Lo que varía enormemente entre proveedores es lo bien que han desarrollado realmente esas posibilidades y cuántos problemas tendrá usted conviviendo con su sistema dentro de dos años.</p>
 
                     <hr class="hr hr-blurry" style="color:#6ec7ba;" />
 
-                    <h2 id="tipo-empresa">¿Qué tipo de empresa debe desarrollar la audioguía QR?</h2>
+                    <h2 id="tipo-empresa">1. ¿Qué tipo de empresa debe desarrollar la audioguía QR?</h2>
 
                     <p>El mercado se divide a grandes rasgos en tres tipos de proveedores, y la elección tiene más consecuencias de las que la mayoría de los museos anticipa.</p>
 
-                    <p><b>Las agencias de desarrollo de software generalistas</b> son capaces de desarrollar técnicamente una audioguía QR, pero rara vez entienden qué es lo que ésta debe hacer. No disponen de un sistema de gestión de contenidos diseñado específicamente para audioguías, lo que significa que cada actualización futura — añadir una pista, corregir una traducción, retirar una pieza — se convierte en un trabajo de desarrollo personalizado. Lo que en el momento del contrato parece un simple pago único se convierte con frecuencia en una dependencia operativa permanente.</p>
+                    <p><b>Las agencias de desarrollo de software generalistas</b> son capaces de desarrollar técnicamente una audioguía QR, pero rara vez entienden qué es lo que ésta debe hacer. No disponen de un sistema de gestión de contenidos diseñado específicamente para audioguías, lo que significa que cada actualización futura (añadir una pista, corregir una traducción, retirar una pieza) se convierte en un trabajo de desarrollo personalizado. Lo que en el momento del contrato parece un simple pago único se convierte con frecuencia en una dependencia operativa permanente.</p>
 
-                    <p><b>Las empresas tradicionales de audioguías</b> conocen bien el mundo museístico y hablan su idioma. El riesgo es que su verdadero punto fuerte es el hardware, mientras que el desarrollo de software no forma parte de su ADN. Antes de comprometerse, pregunte explícitamente si el desarrollo de la audioguía se subcontratará a terceros y pida enlaces a aplicaciones web progresivas (PWA) que hayan desarrollado y que mantengan activas. Analícelos a fondo, no solo su apariencia exterior, sino también cómo funcionan en distintos dispositivos y en zonas con mala cobertura.</p>
+                    <p><b>Las empresas tradicionales de audioguías</b> conocen bien el mundo museístico y hablan su idioma. El riesgo es que su verdadero punto fuerte es el hardware, mientras que el desarrollo de software no forma parte de su ADN. Antes de comprometerse, pregunte explícitamente si el desarrollo de la audioguía se subcontratará a terceros y pida enlaces a aplicaciones web progresivas (PWA) que hayan desarrollado y que mantengan activas. Analícelos a fondo, no solo su apariencia exterior, sino también cómo funcionan en distintos dispositivos (incluidos los móviles Android antiguos) y en zonas con mala cobertura.</p>
 
-                    <p><b>Las empresas tecnológicas especializadas en audioguías</b> combinan con frecuencia experiencia museística y capacidad de desarrollo propia, lo que para muchas instituciones supone un equilibrio atractivo entre conocimiento del sector y capacidad técnica. El inconveniente es que muchas son empresas relativamente jóvenes, algunas financiadas con inversión externa, que aún no han conseguido hacer sostenible su negocio. Un portfolio de clientes impresionante no es garantía suficiente, ya que los primeros clientes suelen ser proyectos piloto gratuitos. En muchos países, los registros mercantiles o las cuentas anuales de las empresas son de acceso público, por lo que revisar esa información puede ayudarle a evaluar si el proveedor tiene la estabilidad financiera necesaria para respaldar su audioguía a largo plazo. Si un proveedor cesa su actividad, mantener o actualizar la audioguía puede volverse difícil y costoso.</p>
+                    <p><b>Las empresas tecnológicas especializadas en audioguías</b> combinan con frecuencia experiencia museística y capacidad de desarrollo propia, lo que para muchas instituciones supone un equilibrio atractivo entre conocimiento del sector y capacidad técnica. El inconveniente es que muchas son empresas jóvenes, lo que nos lleva a la siguiente comprobación.</p>
 
-                    <h2 id="cms">¿El proveedor dispone de un CMS desarrollado para audioguías?</h2>
+                    <h2 id="financial-stability">2. ¿Tiene el proveedor la solidez financiera para respaldar su audioguía durante años?</h2>
+
+                    <p>Desarrollar audioguías para museos es un trabajo atractivo para los desarrolladores. Se trabaja con arte, historia y ciencia, y se pueden probar cosas nuevas como la realidad aumentada, los juegos y, ahora, la IA. Por eso, probablemente, siguen entrando nuevas startups tecnológicas en este mercado, y el auge de la IA ha traído una nueva oleada. Nubart fue una de ellas en su día.</p>
+
+                    <p>Muchas están financiadas por inversores, a menudo personas a las que también les apasionan los museos. El dinero de los inversores es una buena forma de empezar, pero tarde o temprano el negocio tiene que sostenerse por sí mismo. Cuando eso no ocurre en unos pocos años y los inversores pierden el interés, la empresa cierra. El capital riesgo, además, viene con fecha límite: un fondo suele tener una vida fija de unos diez años, a veces ampliada, y al cabo de ese tiempo sus inversores quieren recuperar su dinero. Eso normalmente significa vender la empresa, fusionarla con otra o, si ninguna de las dos cosas funciona, cerrarla.</p>
+
+                    <p>Para un museo, esto puede significar una audioguía que deja de funcionar, un nuevo propietario con otras prioridades o una guía que hay que rehacer con otro proveedor. Por eso conviene preguntar directamente a cada proveedor: ¿qué ocurre con nuestra audioguía, nuestros contenidos y los datos de nuestros visitantes si su empresa se vende o cierra? Y asegúrese de que el contrato le garantice una copia completa de sus contenidos (textos, audios, imágenes) en formatos que pueda utilizar en otro sitio.</p>
+
+                    <p>Una larga lista de clientes o socios no demuestra gran cosa: los primeros clientes suelen ser proyectos piloto que no pagaron nada. Tenga cuidado con los grandes proyectos que se ofrecen gratis. La investigación, los guiones, la traducción, la grabación de voces y el software cuestan dinero de verdad, así que si un proveedor los regala, alguien más está pagando. Pregunte qué ocurrirá dentro de tres años, cuando ese dinero tenga que recuperarse. Un contrato de reparto de ingresos es distinto (véanse los <a href="#modelo-negocio">modelos de negocio</a> más abajo): el proveedor también prefinancia la guía, pero el contrato dice exactamente cómo cobra.</p>
+
+                    <p>Comprobar a un proveedor es más fácil de lo que parece, porque la mayoría de los países publican las cuentas de las empresas: <a href="https://find-and-update.company-information.service.gov.uk/" target="_blank" rel="nofollow noopener">Companies House</a> en el Reino Unido, el <a href="https://www.unternehmensregister.de/" target="_blank" rel="nofollow noopener">Unternehmensregister</a> en Alemania (el <a href="https://www.bundesanzeiger.de/" target="_blank" rel="nofollow noopener">Bundesanzeiger</a> para los años anteriores a 2022) y el <a href="https://www.registradores.org/" target="_blank" rel="nofollow noopener">Registro Mercantil</a> en España. Plataformas como <a href="https://www.northdata.com/" target="_blank" rel="nofollow noopener">North Data</a> reúnen esta información en un solo lugar, pero algunas de sus cifras son estimaciones, así que fíjese en cómo se etiqueta cada una. Incluso un balance breve dice mucho. ¿Es negativo el patrimonio neto? ¿Cuánto efectivo hay en comparación con las deudas? ¿Depende la empresa de inversores, de préstamos de socios o de una empresa matriz? ¿Mencionan las notas dudas sobre su capacidad para continuar como «empresa en funcionamiento» (<i>going concern</i>)?</p>
+
+                    <p>¿Quiere comprobarnos también a nosotros? Hágalo, por favor. Encontrará a Nubart GmbH en el <a href="https://www.unternehmensregister.de/" target="_blank" rel="nofollow noopener">Unternehmensregister</a> alemán y a nuestra empresa hermana española, Digital Tangible SL, en el <a href="https://www.registradores.org/" target="_blank" rel="nofollow noopener">Registro Mercantil</a>.</p>
+
+                    <h2 id="cms">3. ¿El proveedor dispone de un CMS desarrollado para audioguías?</h2>
 
                     <p>Un sistema de gestión de contenidos (CMS) es el software que permite crear y actualizar los contenidos de la audioguía sin modificar el código fuente. Tanto si accede a él directamente como si no, el CMS de su proveedor determinará la rapidez con la que se realizan los cambios, su coste y la dependencia de desarrolladores externos durante toda la vida de la audioguía.</p>
 
                     <p>Hay tres niveles que conviene conocer.</p>
 
-                    <p>Una <b>audioguía desarrollada desde cero sin CMS</b> ofrece la máxima flexibilidad inicial y, posiblemente, un pago único sin costes recurrentes. En la práctica, esto significa que cualquier cambio futuro requerirá la intervención de un desarrollador. Si la agencia original ya no está disponible —lo que no es infrecuente—, una nueva agencia tendrá que empezar prácticamente desde cero. Este modelo es adecuado para exposiciones permanentes muy estables que nunca necesiten actualizarse. Para casi todo lo demás, resulta inadecuado.</p>
+                    <p>Una <b>audioguía desarrollada desde cero sin CMS</b> ofrece la máxima flexibilidad inicial y, posiblemente, un pago único sin costes recurrentes. En la práctica, esto significa que cualquier cambio futuro requerirá la intervención de un desarrollador. Si la agencia original ya no está disponible (algo que no es infrecuente), una nueva agencia tendrá que empezar prácticamente desde cero. Este modelo es adecuado para exposiciones permanentes muy estables que nunca necesiten actualizarse. Para casi todo lo demás, resulta inadecuado.</p>
 
-                    <p>Un <b>CMS de uso general</b> como WordPress, o plataformas más complejas orientadas a desarrolladores como Craft o Glue pueden alojar una audioguía, pero pronto mostrarán sus limitaciones. Los mapas interactivos, las fechas de validez para exposiciones temporales y los elementos de realidad aumentada son funciones para las que estos sistemas no fueron diseñados. Ese límite se alcanzará cuando su museo quiera expandirse.</p>
+                    <p>Un <b>CMS de uso general</b> como WordPress, o una plataforma más compleja orientada a desarrolladores como Craft pueden alojar una audioguía, pero pronto mostrarán sus limitaciones. Los mapas interactivos, las fechas de validez para exposiciones temporales y los elementos de realidad aumentada son funciones para las que estos sistemas no fueron diseñados. Ese límite se alcanzará cuando su museo quiera expandirse.</p>
 
                     <p>Un <b>CMS desarrollado específicamente para audioguías</b> es la opción más práctica para la mayoría de los museos. La navegación, el reproductor de audio y la estructura de contenidos están diseñados en función del funcionamiento real de las audioguías. Las actualizaciones son más rápidas, más económicas y no requieren personal técnico especializado. Lo ideal es que el CMS haya sido desarrollado internamente por el equipo del proveedor, ya que así se pueden incorporar nuevas funcionalidades de forma continua sin necesidad de soluciones provisionales.</p>
 
-                                    <h2 id="acceso-cms">¿Tendrá usted acceso directo al CMS? ¿Y es eso realmente lo que le conviene?</h2>
+                                    <h2 id="acceso-cms">4. ¿Tendrá usted acceso directo al CMS? ¿Y es eso realmente lo que le conviene?</h2>
 
                     <p>Es una pregunta que los museos con frecuencia no se plantean, y la respuesta depende de su equipo y de su calendario de exposiciones.</p>
 
@@ -528,55 +550,59 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                     <p>Sea cual sea el modelo, solicite una prueba gratuita de al menos una semana antes de firmar, y pruebe el CMS usted mismo. Pida una copia del contrato antes de tomar ninguna decisión, y preste especial atención a las cláusulas de salida.</p>
 
-                    <h2 id="cookies-terceros">¿La audioguía utiliza scripts de seguimiento externos?</h2>
+                    <h2 id="cookies-terceros">5. ¿La audioguía utiliza scripts de seguimiento externos?</h2>
 
-                    <p>Este aspecto importa más de lo que la mayoría de los museos percibe, y es una de las preguntas que se pasa por alto con más frecuencia en los procesos de contratación.</p>
+                    <p>Es una de las preguntas que más se pasan por alto en los procesos de contratación.</p>
 
-                    <p>La cuestión no se limita a las cookies en sentido estricto, ya que el panorama de las cookies ha evolucionado considerablemente en los últimos años. El problema real estriba en si la audioguía incorpora scripts externos que transmiten datos de los visitantes a servidores de terceros, generalmente los de grandes empresas tecnológicas. Google Analytics es el ejemplo más común: incluso en su forma actual, una implementación estándar de GA4 implica transferir datos de los visitantes a la infraestructura de Google, algo que las autoridades europeas de protección de datos, como la DSB austriaca y la CNIL francesa, han cuestionado repetidamente por incumplimiento del RGPD. Otras dependencias externas habituales son Google Maps, para funciones de geolocalización, y Hotjar, para el seguimiento de interacciones.</p>
+                    <p>La cuestión es si la audioguía incorpora scripts externos que envían datos de los visitantes a otras empresas: por ejemplo, Google Analytics para las estadísticas, Google Maps para los mapas, YouTube para los vídeos o Google Fonts para la tipografía. Cada uno de ellos añade una empresa que recibe datos sobre sus visitantes, para sus propios fines y con sus propias condiciones. Cuando esa empresa tiene su sede en Estados Unidos, la transferencia se apoya actualmente en el Marco de Privacidad de Datos UE-EE. UU. El Tribunal de Justicia de la UE anuló los dos marcos anteriores, en 2015 y 2020, y el actual vuelve a estar recurrido ante el mismo tribunal. Con aquellas normas anteriores, las autoridades de protección de datos de Austria y Francia dictaminaron en contra de determinadas configuraciones de Google Analytics.</p>
 
-                    <p>En particular, para los museos de titularidad pública, incorporar tecnologías que transfieran datos de visitantes fuera del ámbito jurídico de la UE conlleva riesgos legales y de reputación. Esto tiene consecuencias prácticas para la experiencia del visitante: cualquier tratamiento de datos externo que requiera consentimiento según el RGPD implica la aparición de un banner de consentimiento dentro de la audioguía. Un visitante que rechaza el consentimiento simplemente desaparece de los análisis, y una solicitud de consentimiento en el momento en que alguien intenta iniciar una pista de audio no es una interrupción bienvenida.</p>
+                    <p>Hay además una consecuencia práctica. La mayoría de estas herramientas almacenan o leen información en el teléfono del visitante y, según las normas de la UE sobre cookies y tecnologías similares, eso suele requerir su consentimiento. El resultado es un banner de consentimiento dentro de la audioguía, justo cuando alguien quiere empezar a escuchar, y todo visitante que lo rechaza desaparece de sus estadísticas. Los museos de titularidad pública, que a menudo tienen que explicar a sus órganos de gobierno adónde van los datos de los visitantes, deberían aclararlo antes de firmar.</p>
 
-                    <p>La forma más sencilla de verificarlo es pedir a su proveedor potencial un enlace a una audioguía existente y realizar una auditoría de cookies y scripts. Puede hacerlo en Chrome a través de las herramientas para desarrolladores: recargue la página y revise la pestaña Red en busca de solicitudes externas, o utilice alguna de las plataformas especializadas disponibles en el mercado. Solicite al proveedor que le explique cuál es la base legal de cualquier tratamiento de datos externo y cómo gestiona los requisitos de consentimiento.</p>
+                    <p>La forma más sencilla de comprobarlo es pedir a su proveedor potencial un enlace a una de sus audioguías existentes y pasarlo por una auditoría de cookies y scripts. Puede hacerlo en Chrome abriendo las herramientas para desarrolladores, recargando la página y revisando la pestaña Red en busca de solicitudes externas, o utilizar alguna de las plataformas de auditoría especializadas disponibles en línea. Después pregunte al proveedor qué servicios externos utiliza la audioguía, qué datos recibe cada uno y con qué base legal.</p>
 
-                    <p>Nubart GUIDE no incorpora scripts de seguimiento externos. Todos los datos de los visitantes se procesan en la infraestructura de AWS ubicada en la UE, lo que facilita el cumplimiento de los requisitos de localización de datos exigidos por muchas instituciones públicas, un aspecto relevante para los museos que necesitan acreditar la soberanía de sus datos ante sus organismos tutelares.</p>
+                    <p>Nubart GUIDE no utiliza herramientas ni scripts de seguimiento de terceros. No almacena direcciones IP, solo establece cookies funcionales, que según las normas de la UE sobre cookies no requieren consentimiento, y funciona en servidores de AWS en la UE.</p>
 
-                    <h2 id="estadisticas">¿Qué datos de visitantes proporcionará la audioguía?</h2>
+                    <h2 id="estadisticas">6. ¿Qué datos de visitantes proporcionará la audioguía?</h2>
 
                     <p>Una audioguía basada en códigos QR es una de las pocas herramientas que permiten a los museos obtener información real sobre sus visitantes, de forma anónima, legítima y sin realizar un seguimiento invasivo: ¿de qué países provienen?, ¿qué idiomas utilizan?, ¿qué piezas retuvieron su atención y cuáles se saltaron?, ¿por qué zonas del museo se movieron? Este tipo de datos es extremadamente difícil de obtener por otros medios y muchos museos encargan una audioguía sin pensar en si los proporcionará.</p>
 
                     <p>No todos los proveedores lo consideran una prioridad. Las plataformas de análisis de uso general pueden ofrecer datos útiles, pero sus informes suelen ser menos específicos para el contexto museístico que los sistemas dedicados a audioguías. Además, como se ha comentado en la sección anterior, las implementaciones estándar pueden introducir requisitos de consentimiento que reducen significativamente la cobertura de datos. Un visitante que rechaza el seguimiento es un visitante del que no se sabe nada.</p>
 
-                    <p>La mejor opción es un panel de análisis desarrollado específicamente para datos de audioguías. Nubart GUIDE incluye una <a href="como-obtener-datos-visitantes-museo.html" target="_blank">plataforma estadística que ofrece a los museos acceso protegido por contraseña e información detallada sobre los visitantes</a>: idioma, país de origen, comportamiento de escucha por sala y patrones de movimiento, sin necesidad de depender de servicios de seguimiento externos. Los museos que se toman en serio conocer a su público deberían preguntar explícitamente por esta opción durante el proceso de contratación y no descubrirla después de haber firmado.</p>
+                    <p>La mejor opción es un panel de análisis desarrollado específicamente para datos de audioguías. Nubart GUIDE incluye una <a href="como-obtener-datos-visitantes-museo.html">plataforma estadística que ofrece a los museos acceso protegido por contraseña e información detallada sobre los visitantes</a>: idioma, país de origen, comportamiento de escucha por sala y patrones de movimiento, sin necesidad de depender de servicios de seguimiento externos. Los museos que se toman en serio conocer a su público deberían preguntar explícitamente por esta opción durante el proceso de contratación y no descubrirla después de haber firmado.</p>
 
-                    <h2 id="monetizacion">¿Deben pagar los visitantes por la audioguía — y si es así, cómo?</h2>
+                    <h2 id="who-pays">7. ¿Quién paga la audioguía y qué modelo de negocio se ajusta a su presupuesto?</h2>
+
+                    <p>Esta última comprobación tiene dos partes: si sus visitantes pagan por la audioguía y cómo paga su museo al proveedor.</p>
+
+                    <h3 id="monetizacion">¿Deben pagar los visitantes por la audioguía y, en ese caso, cómo?</h3>
 
                     <p>Muchos museos quieren ofrecer su audioguía de forma gratuita, y es una decisión legítima. Sin embargo, el coste de producir contenidos de audio en varios idiomas es considerable y los argumentos para establecer un precio o, al menos, para elegir un modelo de distribución que lo haga posible son más sólidos de lo que parece a primera vista.</p>
 
-                    <p>Los datos son elocuentes. Las apps nativas de museos alcanzan de media apenas el 2,47 % de los visitantes, <a href="tasa-adopcion-app-audioguia-para-museos.html" target="_blank">según un análisis de Nubart sobre 175 apps de museos en Europa y Estados Unidos</a>. Los dispositivos de hardware funcionan algo mejor, con una tasa de uso entre el 5 y el 10 % cuando se alquilan, pero conllevan costes logísticos significativos. Las audioguías basadas en códigos QR, que se distribuyen en tarjetas intransferibles incluidas en el precio de la entrada, muestran un panorama radicalmente distinto: los despliegues de Nubart Guide alcanzan una tasa de uso media del 48 %, con valores entre el 23 % y el 70 % según el centro. Cuando se venden como complemento de pago, la media desciende a alrededor del 5 % — aun así, el doble que la mayoría de las aplicaciones móviles, y sin su coste de desarrollo. Para las instituciones de titularidad pública, establecer un precio moderado evita, además, que el coste íntegro de la producción de contenidos recaiga sobre el contribuyente.</p>
+                    <p>Los datos son elocuentes. Las apps nativas de museos alcanzan de media apenas el 2,47 % de los visitantes, <a href="tasa-adopcion-app-audioguia-para-museos.html">según un análisis de Nubart sobre 175 apps de museos en Europa y Estados Unidos</a>. Los dispositivos de hardware funcionan algo mejor, con una tasa de uso entre el 5 y el 10 % cuando se alquilan, pero conllevan costes logísticos significativos. Las audioguías basadas en códigos QR, que se distribuyen en tarjetas intransferibles incluidas en el precio de la entrada, muestran un panorama muy distinto: los despliegues de Nubart GUIDE alcanzan una tasa de uso media del 48 %, con valores entre el 23 % y el 70 % según el centro. Cuando se venden como complemento de pago, la media desciende a alrededor del 5 %, aun así el doble que la mayoría de las aplicaciones móviles y sin su coste de desarrollo. Estas cifras proceden de situaciones distintas, por lo que no son una comparación en igualdad de condiciones: una guía incluida en la entrada se entrega a todos los visitantes, mientras que una app o un complemento de pago depende de la decisión de cada visitante. Lo que muestran es hasta qué punto la forma de distribuir una guía determina cuántas personas la utilizan. Para las instituciones de titularidad pública, establecer un precio moderado evita, además, que el coste íntegro de la producción de contenidos recaiga sobre el contribuyente.</p>
 
                     <p>Existen dos métodos prácticos para monetizar una audioguía QR.</p>
 
                     <p>El primero utiliza un <b>código numérico de desbloqueo</b>. El visitante accede a la audioguía mediante un código QR o un enlace y, a continuación, introduce el código que ha recibido al comprar la entrada o al llegar a la recepción del museo. Este sistema tiene un problema de usabilidad considerable, ya que requiere dos pasos separados y los visitantes menos familiarizados con la tecnología pueden tener dificultades. Incluso pequeños obstáculos en el proceso de entrada pueden reducir significativamente la tasa de uso, y el tiempo que el personal dedica a resolver dudas puede superar con creces la supuesta ventaja de la sencillez del sistema. Estos códigos suelen tener una caducidad para evitar la reutilización, pero eso no impide que el mismo código sea utilizado simultáneamente por varias personas.</p>
 
-                    <p>El segundo método entrega a cada visitante un <b>código QR único e intransferible</b> —impreso en una tarjeta o proporcionado digitalmente mediante API— que, al escanearlo, abre directamente la audioguía sin pasos intermedios. Nubart GUIDE utiliza este sistema con un método patentado que hace que cada código sea intransferible y permite que el usuario original acceda a la audioguía mucho tiempo después de su visita. De este modo, se preserva el valor comercial del código sin generar fricciones para el visitante.</p>
+                    <p>El segundo método entrega a cada visitante un <b>código QR único e intransferible</b>, impreso en una tarjeta o proporcionado digitalmente mediante API, que, al escanearlo, abre directamente la audioguía sin pasos intermedios. Nubart GUIDE utiliza este sistema con un método patentado que hace que cada código sea intransferible y permite que el usuario original acceda a la audioguía mucho tiempo después de su visita. De este modo, se preserva el valor comercial del código sin generar fricciones para el visitante.</p>
 
                     <p>Si está sopesando si merece la pena un modelo de pago, nuestra guía dedicada sobre <a href="../audioguias/cobrar-audioguia-codigo-qr.html">cómo monetizan los museos una audioguía con código QR</a> desarrolla ambos modelos de ingresos con datos reales de uso según el precio y una calculadora interactiva de rentabilidad.</p>
 
-                    <h2 id="modelo-negocio">¿Qué modelo de negocio se ajusta al presupuesto de su museo?</h2>
+                    <h3 id="modelo-negocio">¿Qué modelo de negocio se ajusta al presupuesto de su museo?</h3>
 
-                    <p>Los proveedores suelen trabajar con uno de estos cuatro modelos, y el más adecuado depende del número de visitantes, de la estabilidad de la exposición y de las preferencias presupuestarias. Para comparar cómo interactúan estos modelos con distintos formatos de distribución, consulte nuestra <a href="../por-que-nubart.html" target="_blank">comparativa de soluciones de audioguía digital</a>.</p>
+                    <p>Los proveedores suelen trabajar con uno de estos cuatro modelos, y el más adecuado depende del número de visitantes, de la estabilidad de la exposición y de las preferencias presupuestarias. Para comparar cómo interactúan estos modelos con distintos formatos de distribución, consulte nuestra <a href="../por-que-nubart.html">comparativa de soluciones de audioguía digital</a>.</p>
 
-                    <p>El modelo <b>Software as a Service (SaaS)</b> cobra una cuota mensual que suele oscilar entre 50 € y 500 € e incluye alojamiento, soporte técnico y acceso al CMS. Es fácil de presupuestar a corto plazo, pero conviene calcularlo a lo largo de toda la vida útil prevista de la audioguía. Una cuota de 200 € al mes durante cinco años supone 12 000 €, más que muchas opciones de pago único. Si el museo tiene un volumen de visitantes modesto o una exposición permanente estable, un modelo de suscripción puede que no sea la opción más económica. Preste atención a las cláusulas de permanencia, ya que algunos contratos SaaS incluyen periodos mínimos de compromiso que pueden pasar desapercibidos en la letra pequeña.</p>
+                    <p>El modelo <b>Software as a Service (SaaS)</b> cobra una cuota mensual que suele oscilar entre 50 € y 500 € e incluye alojamiento, soporte técnico y acceso al CMS. Es adecuado para museos que quieren un coste previsible y un servicio continuo, pero conviene calcularlo a lo largo de toda la vida útil prevista de la audioguía. Una cuota de 200 € al mes durante cinco años supone 12 000 €, más que muchas opciones de pago único. Si el museo tiene un volumen de visitantes modesto o una exposición permanente estable, un modelo de suscripción puede que no sea la opción más económica. Pregunte también por las cláusulas de permanencia: algunos contratos SaaS incluyen periodos mínimos de compromiso que pueden pasar desapercibidos en la letra pequeña.</p>
 
                     <p>El <b>pago único</b>, que suele oscilar entre 3000 y 15 000 €, cubre el desarrollo y la entrega de la audioguía. La tarifa tiende a ser más elevada cuando la audioguía se desarrolla desde cero sin sistema de gestión de contenidos (CMS). Antes de firmar, establezca claramente qué se incluye en el precio para futuras actualizaciones (compatibilidad con navegadores, incorporación de contenidos, mejoras funcionales) y qué se facturará aparte. Una audioguía digital nunca está verdaderamente terminada, por lo que siempre habrá algún coste de mantenimiento.</p>
 
                     <p>El <b>pago por tokens</b> es adecuado para museos que quieren evitar costes fijos recurrentes. El museo adquiere un lote de códigos únicos e intransferibles, impresos en tarjetas o proporcionados digitalmente, y los distribuye a los visitantes hasta agotarlos. Los códigos no caducan, por lo que el saldo restante se traslada al período siguiente. Este modelo se adapta con naturalidad a los ciclos presupuestarios de los museos: el gasto sube y baja con el número de visitantes, y el presupuesto sobrante a fin de año puede destinarse a adquirir más códigos para la siguiente temporada.  Conviene tener en cuenta que este modelo cubre la distribución del software; el coste de producir el contenido de audio (grabación, traducción y locución) es una partida independiente del modelo elegido. Nubart GUIDE trabaja principalmente con este modelo.</p>
 
-                    <p>El <b>reparto de ingresos</b> es poco frecuente en el ámbito de las audioguías digitales, ya que requiere un proveedor dispuesto a asumir los costes iniciales a cambio de ingresos futuros. Cuando existe, funciona a través del modelo de tokens: el museo recibe la audioguía y los contenidos sin coste inicial y el proveedor solo factura los códigos distribuidos. Esto puede reducir considerablemente la barrera de entrada para encargar una audioguía multilingüe, especialmente para museos con presupuestos de inversión limitados. Nubart ofrece este modelo bajo determinadas condiciones.</p>
+                    <p>El <b><a href="../audioguias/reparto-beneficios-audioguias.html">reparto de ingresos</a></b> es poco frecuente en el ámbito de las audioguías digitales, ya que requiere un proveedor dispuesto a asumir los costes iniciales a cambio de ingresos futuros. Cuando existe, funciona a través del modelo de tokens: el museo recibe la audioguía y los contenidos sin coste inicial y el proveedor solo factura los códigos distribuidos. Esto puede reducir considerablemente la barrera de entrada para encargar una audioguía multilingüe, especialmente para museos con presupuestos de inversión limitados. Como en cualquier contrato largo, asegúrese de que indique con claridad cuánto dura y cuánto se paga por código. Nubart ofrece este modelo bajo determinadas condiciones.</p>
 
-                    <p>Encargar una audioguía QR no supone una gran inversión para un museo, pero las decisiones que se toman al principio suelen tener consecuencias durante muchos años. Una guía construida sobre un sistema de gestión de contenidos (CMS) equivocado, vinculada a un proveedor con una situación financiera precaria o que transmite datos de visitantes a servicios externos innecesarios es costoso de deshacer, mucho más que haber hecho las preguntas correctas antes de firmar. La mayoría de los aspectos tratados aquí no requieren conocimientos técnicos, sino saber qué preguntar. Si desea hablar sobre alguno de estos aspectos en el contexto de su situación concreta, puede ponerse en contacto con nosotros.</p>
+                    <p>Encargar una audioguía QR no supone una gran inversión para un museo, pero las decisiones que se toman al principio suelen tener consecuencias durante muchos años. Una guía construida sobre un sistema de gestión de contenidos (CMS) equivocado, vinculada a un proveedor con una situación financiera precaria o que envía datos de los visitantes a empresas que usted nunca eligió es costoso de deshacer, mucho más que haber hecho las preguntas correctas antes de firmar. La mayoría de los aspectos tratados aquí no requieren conocimientos técnicos, sino saber qué preguntar. Si desea hablar sobre alguno de estos aspectos en el contexto de su situación concreta, puede ponerse en contacto con nosotros.</p>
 
-                    <p>Esperamos que este artículo le haya resultado útil. <a href="https://share.hsforms.com/1qnT5HOkyQnuyCe83QMqP7Q1g33q" rel="nofollow">Suscríbase a nuestra newsletter</a> para no perderse ninguno de nuestros artículos.</p>
+                    <p>Si desea seguir leyendo artículos como este, <a href="https://share.hsforms.com/1qnT5HOkyQnuyCe83QMqP7Q1g33q" rel="nofollow">suscríbase a nuestra newsletter</a>.</p>
 
 
 

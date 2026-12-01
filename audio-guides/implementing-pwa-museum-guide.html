@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -10,9 +10,9 @@
             "@context": "https://schema.org",
             "@type": "TechArticle",
             "@id": "https://www.nubart.eu/audio-guides/implementing-pwa-museum-guide.html#article",
-            "headline": "Museum audio guide software: 6 checks before you choose",
-            "alternativeHeadline": "What museums get wrong when commissioning a QR code audio guide",
-            "description": "Before you buy museum audio guide software, check six things: provider type, CMS, updates, third-party tracking, visitor data and price model. With take-up data from real museums.",
+            "headline": "Museum audio guide software: 7 checks before you choose",
+            "alternativeHeadline": "QR code audio guide for museums: 7 checks before you choose",
+            "description": "Before you buy museum audio guide software, check seven things: provider type, financial stability, CMS, updates, third-party tracking, visitor data and price model. With take-up data from real museums.",
             "proficiencyLevel": "Intermediate",
             "inLanguage": "en",
             "image": [
@@ -38,7 +38,7 @@
                 }
             },
             "datePublished": "2024-06-04",
-            "dateModified": "2026-11-24",
+            "dateModified": "2026-11-30",
             "mainEntityOfPage": {
                 "@type": "WebPage",
                 "@id": "https://www.nubart.eu/audio-guides/implementing-pwa-museum-guide.html"
@@ -70,12 +70,12 @@
             ],
             "articleSection": [
                 "Provider type selection",
+                "Provider financial stability",
                 "CMS for audio guides",
                 "CMS access models",
                 "Third-party tracking and GDPR",
                 "Visitor analytics",
-                "Monetisation models",
-                "Business models"
+                "Monetisation and business models"
             ]
         }
     </script>
@@ -91,7 +91,15 @@
                     "name": "What should a museum check before signing a contract for a QR code audio guide?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Before signing, museums should verify the provider type (specialist vs. generalist agency), whether the CMS is built specifically for audio guides, who maintains and updates the guide, whether any external tracking scripts are used that could create GDPR exposure, what visitor analytics are provided, and which business model fits the museum budget. Nubart GUIDE covers all of these areas with an in-house CMS, EU-based data processing, and a purpose-built visitor analytics dashboard."
+                        "text": "Before signing, museums should verify the provider type (specialist vs. generalist agency), whether the provider is financially stable enough to support the guide for years, whether the CMS is built specifically for audio guides, who maintains and updates the guide, whether any external tracking scripts are used that could create GDPR exposure, what visitor analytics are provided, and which business model fits the museum budget. Nubart GUIDE covers all of these areas with an in-house CMS, EU-based data processing, and a purpose-built visitor analytics dashboard."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How can a museum check if an audio guide provider is financially stable?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Look at the provider's annual accounts in the public company register of its country, for example Companies House in the UK, the Unternehmensregister in Germany or the Registro Mercantil in Spain. Check whether equity is negative, how much cash the company has compared with its debts, whether it depends on investors, shareholder loans or a parent company, and whether the accounts mention doubts about the company's ability to continue as a going concern. Be careful with large projects offered for free: someone else is paying for them, and the museum should ask what happens when that money stops. Nubart, the company behind Nubart GUIDE, is fully owned by its founders, has no external investors and is financed from its own revenue."
                     }
                 },
                 {
@@ -107,7 +115,7 @@
                     "name": "Does a museum QR audio guide need to comply with GDPR?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Yes, especially for museums serving European visitors. The key risk is embedding external tracking scripts — such as standard Google Analytics — that transfer visitor data to servers outside the EU, which has been challenged by EU data protection authorities. Museums should ask providers to audit their audio guides for third-party scripts and confirm the legal basis for any external data processing. Nubart GUIDE does not use external tracking scripts and processes all data on EU-based AWS infrastructure."
+                        "text": "Yes. The GDPR and EU cookie rules apply to any audio guide used by visitors in the EU. The main risk is external scripts such as Google Analytics, Google Maps, YouTube or Google Fonts: they pass visitor data to other companies, often in the US, and usually require a consent banner, so visitors who decline disappear from the statistics. Museums should ask providers which external services the guide uses, what data each receives and on what legal basis. Nubart GUIDE uses no third-party tools or tracking scripts, does not store IP addresses, sets only functional cookies and runs on AWS servers in the EU."
                     }
                 },
                 {
@@ -115,7 +123,7 @@
                     "name": "How many museum visitors actually use a QR code audio guide?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Take-up rates vary significantly by delivery model. Native museum apps reach an average of just 2.47% of visitors (based on Nubart's analysis of 175 museum apps). Non-transferable QR code cards included with admission average 48% take-up in Nubart GUIDE deployments, ranging from 23% to 70% across venues. When sold as a paid add-on, the average is around 5% — still higher than most native apps."
+                        "text": "Take-up rates vary significantly by delivery model. Native museum apps reach an average of just 2.47% of visitors (based on Nubart's analysis of 175 museum apps). Non-transferable QR code cards included with admission average 48% take-up in Nubart GUIDE deployments, ranging from 23% to 70% across venues. When sold as a paid add-on, the average is around 5%, still higher than most native apps. These figures are not a like-for-like comparison: a guide included with admission reaches every visitor, while an app or a paid add-on depends on each visitor's own decision. They show how strongly distribution decides take-up."
                     }
                 },
                 {
@@ -131,7 +139,7 @@
                     "name": "What visitor data can a QR code audio guide provide to a museum?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "A well-implemented QR audio guide can provide visitor country of origin, language, listening behaviour by exhibit, dwell time, and movement patterns — all without visitor registration and in compliance with GDPR. This requires a purpose-built analytics system rather than general-purpose tools like Google Analytics, which introduce consent requirements that reduce data coverage. Nubart GUIDE includes a dedicated visitor analytics dashboard as standard for all customers."
+                        "text": "A well-implemented QR audio guide can provide visitor country of origin, language, listening behaviour by exhibit, dwell time, and movement patterns, all without visitor registration and in compliance with GDPR. This requires a purpose-built analytics system rather than general-purpose tools like Google Analytics, which introduce consent requirements that reduce data coverage. Nubart GUIDE includes a dedicated visitor analytics dashboard as standard for all customers."
                     }
                 }
             ]
@@ -159,7 +167,7 @@
                 {
                     "@type": "ListItem",
                     "position": 3,
-                    "name": "Museum audio guide software: 6 checks before you choose",
+                    "name": "Museum audio guide software: 7 checks before you choose",
                     "item": "https://www.nubart.eu/audio-guides/implementing-pwa-museum-guide.html"
                 }
             ]
@@ -192,14 +200,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <script type="module" src="/js/cookieconsent-config.js"></script>
 
 
-    <title>Museum audio guide software: 6 checks before you choose</title>
-    <meta name="description" content="Before you buy museum audio guide software, check six things: provider type, CMS, updates, third-party tracking, visitor data and price model. With take-up data from real museums." />
+    <title>QR code audio guide for museums: 7 checks before you choose</title>
+    <meta name="description" content="Before you buy museum audio guide software, check seven things: provider type, financial stability, CMS, updates, third-party tracking, visitor data and price model. With take-up data from real museums." />
 
     <meta name="author" content="Nubart" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Museum audio guide software: 6 checks before you choose" />
-    <meta name="twitter:description" content="Before you buy museum audio guide software, check six things: provider type, CMS, updates, third-party tracking, visitor data and price model. With take-up data from real museums." />
+    <meta name="twitter:title" content="QR code audio guide for museums: 7 checks before you choose" />
+    <meta name="twitter:description" content="Before you buy museum audio guide software, check seven things: provider type, financial stability, CMS, updates, third-party tracking, visitor data and price model. With take-up data from real museums." />
     <meta name="twitter:site" content="@nubartEN" />
     <meta name="twitter:creator" content="@nubartEN" />
     <meta name="twitter:image" content="https://www.nubart.eu/assets/img/blog/cover-pwa-museum.webp" />
@@ -222,10 +230,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     <!-- OpenGraph for LinkedIn -->
 
-    <meta property="og:title" content="Museum audio guide software: 6 checks before you choose" />
+    <meta property="og:title" content="QR code audio guide for museums: 7 checks before you choose" />
     <meta property="og:image" content="https://www.nubart.eu/assets/img/blog/cover-pwa-museum.webp" />
     <meta property="og:author" content="Nubart International" />
-    <meta property="og:description" content="Before you buy museum audio guide software, check six things: provider type, CMS, updates, third-party tracking, visitor data and price model. With take-up data from real museums." />
+    <meta property="og:description" content="Before you buy museum audio guide software, check seven things: provider type, financial stability, CMS, updates, third-party tracking, visitor data and price model. With take-up data from real museums." />
     <meta property="og:type" content="article" />
     <meta property="og:url" content="https://www.nubart.eu/audio-guides/implementing-pwa-museum-guide.html" />
 
@@ -434,7 +442,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <ol>
             <li><a href="../">Home</a></li>
             <li><a href=".">Nubart GUIDE</a></li>
-            <li>Museum audio guide software: 6 checks before you choose</li>
+            <li>Museum audio guide software: 7 checks before you choose</li>
         </ol>
     
     </div>
@@ -461,32 +469,46 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                 <div class="col-md-8 nubart-blog">
 
-                    <h1>Museum audio guide software: 6 checks before you choose</h1>
+                    <h1>Museum audio guide software: 7 checks before you choose</h1>
 
-                    <p class="lead">Before you choose museum audio guide software, check six things: who builds it (a specialist or a general agency), whether it has a CMS made for audio guides, who makes the updates, whether it sends visitor data to third parties, what visitor statistics you get, and which price model fits your budget. Nubart GUIDE is <a href="../audio-guides/">museum audio guide software</a> based on QR codes, with its own CMS and no external tracking.</p>
+                    <p class="lead">Before you choose museum audio guide software, check seven things: who builds it (a specialist or a general agency), whether the provider is financially stable enough to be there in five years, whether it has a CMS made for audio guides, who makes the updates, whether it sends visitor data to third parties, what visitor statistics you get, and which price model fits your budget. The sections below explain what to ask about each one, based on mistakes we see again and again in museums of all sizes.</p>
 
                     <hr class="hr hr-blurry" style="color:#6ec7ba;" />
 
                     <figure class="figure">
                         <img src="../assets/img/blog/cover-pwa-museum.webp" class="figure-img img-fluid rounded" alt="QR code audio guide in a museum - Nubart GUIDE" />
-                        <figcaption class="figure-caption text-center">Most QR-based audio guides today are built as Progressive Web Apps, opening directly in the visitor's smartphone browser.</figcaption>
+                        <figcaption class="figure-caption text-center">Many QR-based audio guides today are built as Progressive Web Apps, opening directly in the visitor's smartphone browser.</figcaption>
                     </figure>
 
-                    <p>Most QR-based audio guides today are built as Progressive Web Apps (PWAs): browser-based applications that open directly on the visitor's smartphone without requiring any download. That technical detail matters less than what it enables: a full multimedia experience, offline caching once content has been loaded under good connectivity, visitor analytics, and content that can be updated instantly. "Interactive" here means maps, images and video alongside the audio, and optionally an AR game or quiz; the <a href="multimedia-features.html">multimedia features</a> page shows what that looks like in practice. What varies enormously between providers is how well they've actually built around those possibilities, and how much trouble you'll have living with their system two years from now.</p>
+                    <p>We build <a href="../audio-guides/">Nubart GUIDE, a QR code audio guide for museums</a>, and these are the questions we would want any museum to ask a provider, including us. Many QR-based audio guides today are built as Progressive Web Apps (PWAs): browser-based applications that open directly on the visitor's smartphone without requiring any download. For the museum, this means a full multimedia experience, visitor statistics, content that can be updated at any time and, as an option, offline use once the content has loaded on a good connection. "Interactive" here means maps, images and video alongside the audio, and optionally an AR game or quiz; the <a href="multimedia-features.html">multimedia features</a> page shows what that looks like in practice. What varies enormously between providers is how well they've actually built around those possibilities, and how much trouble you'll have living with their system two years from now.</p>
 
                     <hr class="hr hr-blurry" style="color:#6ec7ba;" />
 
-                    <h2 id="kind-of-company">What type of company should develop your QR audio guide?</h2>
+                    <h2 id="kind-of-company">1. What type of company should develop your QR audio guide?</h2>
 
                     <p>The market broadly divides into three types of provider, and the choice matters more than most museums realise.</p>
 
                     <p><b>General software development agencies</b> can technically build a QR audio guide, but they rarely understand what one needs to do. They won't have a content management system designed for audio guides, which means every future update (adding a track, correcting a translation, retiring an exhibit) becomes a bespoke development job. What appears as a one-time cost at contract stage often turns into an ongoing operational dependency.</p>
 
-                    <p><b>Traditional audio guide companies</b> know the museum world well and speak your language. The risk is the opposite: their roots are in hardware, and software development may not be a core competency. Before committing, ask explicitly whether they will outsource development to a third party, and request working links to PWAs they have built and currently maintain. Explore those examples thoroughly: not just how they look, but how they behave on different devices and in areas with poor connectivity.</p>
+                    <p><b>Traditional audio guide companies</b> know the museum world well and speak your language. The risk is the opposite: their roots are in hardware, and software development may not be a core competency. Before committing, ask explicitly whether they will outsource development to a third party, and request working links to PWAs they have built and currently maintain. Explore those examples thoroughly: not just how they look, but how they behave on different devices (including older Android phones) and in areas with poor connectivity.</p>
 
-                    <p><b>Technology companies specialising in audio guides</b> often combine museum expertise with in-house development capabilities, which for many institutions is an attractive balance between domain knowledge and technical depth. The caveat is that many are relatively young companies, some built on external investment that has not yet translated into a sustainable business. A strong client portfolio is not sufficient reassurance: early clients are often pilot projects offered at no cost. Many countries provide public access to company filings or annual accounts; reviewing these records can help you assess whether a provider is financially stable enough to support your guide over the long term. If a provider ceases operations, maintaining or updating the audio guide can become difficult and expensive.</p>
+                    <p><b>Technology companies specialising in audio guides</b> often combine museum expertise with in-house development capabilities, which for many institutions is an attractive balance between domain knowledge and technical depth. The caveat is that many are young companies, which brings us to the next check.</p>
 
-                    <h2 id="cms">Does the provider have a CMS built for audio guides?</h2>
+                    <h2 id="financial-stability">2. Is the provider financially stable enough to support your guide for years?</h2>
+
+                    <p>Building audio guides for museums is an attractive job for developers. You work with art, history and science, and you get to try out new things like augmented reality, games and, now, AI. That is probably why new tech start-ups keep entering this market, and the AI boom has brought a new wave of them. Nubart was one of these start-ups once.</p>
+
+                    <p>Many of them are financed by investors, often people who love museums themselves. Investor money is a good way to start, but sooner or later the business has to pay for itself. When that does not happen within a few years and the investors lose interest, the company closes. Venture capital also comes with a deadline: a VC fund usually has a fixed life of around ten years, sometimes extended, and by then its investors want their money back. That normally means selling the company, merging it with another one or, if neither works, closing it.</p>
+
+                    <p>For a museum, this can mean a guide that stops working, a new owner with different priorities, or a guide that has to be rebuilt with someone else. So ask every provider directly: what happens to our guide, our content and our visitor data if your company is sold or closes? And make sure the contract gives you a complete copy of your content (texts, audio, images) in formats you can use elsewhere.</p>
+
+                    <p>A long list of clients or partners does not prove much: early clients are often pilot projects that paid nothing. Be careful with large projects offered for free. Research, scripts, translation, voice recording and software cost real money, so if a provider gives them away, someone else is paying. Ask what happens in three years, when that money has to be earned back. A revenue-sharing contract is different (see <a href="#business-model">business models</a> below): the provider also pre-finances the guide, but the contract says exactly how it gets paid.</p>
+
+                    <p>Checking a provider is easier than it sounds, because most countries publish company accounts: <a href="https://find-and-update.company-information.service.gov.uk/" target="_blank" rel="nofollow noopener">Companies House</a> in the UK, the <a href="https://www.unternehmensregister.de/" target="_blank" rel="nofollow noopener">Unternehmensregister</a> in Germany (the <a href="https://www.bundesanzeiger.de/" target="_blank" rel="nofollow noopener">Bundesanzeiger</a> for years before 2022) and the <a href="https://www.registradores.org/" target="_blank" rel="nofollow noopener">Registro Mercantil</a> in Spain. Platforms such as <a href="https://www.northdata.com/" target="_blank" rel="nofollow noopener">North Data</a> collect this information in one place, but some of their figures are estimates, so check how each one is labelled. Even a short balance sheet tells you a lot. Is the equity negative? How much cash is there compared with the debts? Does the company depend on investors, shareholder loans or a parent company? Do the notes mention doubts about its ability to continue as a "going concern"?</p>
+
+                    <p>Want to check us too? Please do. You will find Nubart GmbH in the German <a href="https://www.unternehmensregister.de/" target="_blank" rel="nofollow noopener">Unternehmensregister</a>, and our Spanish sister company, Digital Tangible SL, in the <a href="https://www.registradores.org/" target="_blank" rel="nofollow noopener">Registro Mercantil</a>.</p>
+
+                    <h2 id="cms">3. Does the provider have a CMS built for audio guides?</h2>
 
                     <p>A CMS (Content Management System) is the software used to create and update the contents of your audio guide without touching the underlying code. Whether you ever log into it yourself or not, the CMS your provider uses will determine how quickly changes get made, how much they cost, and how dependent you remain on external developers for the life of the guide.</p>
 
@@ -494,11 +516,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                     <p>An <b>audio guide built entirely from scratch, with no CMS</b>, offers maximum flexibility at the outset and potentially a one-time fee with no recurring costs. In practice, it means that every future change requires a developer. If the agency that built it is no longer available (which is not uncommon), a new agency will essentially have to start over. This model works for very stable, permanent exhibitions that will never need updating. It is poorly suited to almost everything else.</p>
 
-                    <p>A <b>general-purpose CMS</b> such as WordPress, or more complex developer-oriented platforms like Craft or Glue, can host an audio guide but will hit limits quickly. Interactive maps, validity dates for temporary exhibits, augmented reality elements: none of these is what those systems were designed for. You will reach the ceiling at the moment you most want to expand.</p>
+                    <p>A <b>general-purpose CMS</b> such as WordPress, or a more complex developer-oriented platform like Craft, can host an audio guide but will hit limits quickly. Interactive maps, validity dates for temporary exhibits, augmented reality elements: none of these is what those systems were designed for. You will reach the ceiling at the moment you most want to expand.</p>
 
                     <p>A <b>CMS built specifically for audio guides</b> is the most practical choice for most museums. The navigation, audio player, and content structure are designed around how audio guides actually work. Updates are faster, cheaper, and don't require specialist technical staff. Ideally the CMS has been developed in-house by your provider's own team, which means new features can be added over time rather than requiring workarounds.</p>
 
-                    <h2 id="access-cms">Will you have access to the CMS yourself — and do you actually want it?</h2>
+                    <h2 id="access-cms">4. Will you have access to the CMS yourself, and do you actually want it?</h2>
 
                     <p>This is a question museums often don't think to ask, and the answer depends on your team and your exhibition schedule.</p>
 
@@ -510,55 +532,59 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                     <p>Whatever the arrangement, ask for a free trial of at least one week before signing, and test the CMS yourself rather than watching a demo. Request a copy of the contract before making any decision, and pay particular attention to exit clauses.</p>
 
-                    <h2 id="third-party-cookies">Does the audio guide use third-party tracking?</h2>
+                    <h2 id="third-party-cookies">5. Does the audio guide use third-party tracking?</h2>
 
-                    <p>This matters more than most museums realise, and it is one of the most commonly overlooked questions in procurement.</p>
+                    <p>This is one of the most commonly overlooked questions in procurement.</p>
 
-                    <p>The concern is not simply about cookies in the technical sense. The browser cookie landscape has shifted considerably in recent years. The real issue is whether your audio guide embeds external scripts that send visitor data to third-party servers, typically those of large technology companies. Google Analytics is the most common example: even in its current form, a standard GA4 deployment involves transferring visitor data to Google's infrastructure, which has been repeatedly challenged by European data protection authorities (including Austria's DSB and France's CNIL) for non-compliance with GDPR. Other common external dependencies include Google Maps for geolocation features and Hotjar for interaction tracking.</p>
+                    <p>The issue is whether your audio guide embeds external scripts that send visitor data to other companies: Google Analytics for statistics, Google Maps for maps, YouTube for videos or Google Fonts for typography, for example. Each of these adds a company that receives data about your visitors, for its own purposes and under its own terms. When that company is based in the US, the transfer currently relies on the EU-US Data Privacy Framework. The EU Court of Justice struck down the two earlier frameworks, in 2015 and 2020, and the current one is again being challenged before the same court. Under those earlier rules, data protection authorities in Austria and France ruled against specific Google Analytics setups.</p>
 
-                    <p>For publicly owned museums in particular, embedding technologies that route visitor data outside EU jurisdiction creates both reputational and legal exposure. The practical consequence also affects the visitor experience directly: any external data processing that requires consent under GDPR means a consent banner inside the audio guide. A visitor who declines simply disappears from your analytics, and a consent prompt at the moment someone is trying to listen to an audio track is not a welcome interruption.</p>
+                    <p>There is also a practical consequence. Most of these tools store or read information on the visitor's phone, and under EU rules on cookies and similar technologies, that usually requires the visitor's consent. The result is a consent banner inside the audio guide, at the very moment someone wants to start listening, and every visitor who declines disappears from your statistics. Publicly funded museums, which often have to explain to their governing bodies where visitor data goes, should clarify this before signing.</p>
 
-                    <p>The simplest way to check is to ask your prospective provider for a working link to one of their existing audio guides and run it through a cookie and script audit. You can do this in Chrome by opening developer tools, reloading the page, and checking the Network tab for external requests, or use one of the specialist audit platforms available online. Ask your provider to explain the legal basis for any external data processing and how consent requirements are handled.</p>
+                    <p>The simplest way to check is to ask your prospective provider for a working link to one of their existing audio guides and run it through a cookie and script audit. You can do this in Chrome by opening developer tools, reloading the page, and checking the Network tab for external requests, or use one of the specialist audit platforms available online. Then ask the provider which external services the guide uses, what data each one receives, and on what legal basis.</p>
 
-                    <p>Nubart GUIDE does not embed external tracking scripts. All visitor data is processed on AWS infrastructure located within the EU, which addresses data residency requirements under GDPR and is relevant for museums that need to demonstrate data sovereignty to their governing bodies.</p>
+                    <p>Nubart GUIDE uses no third-party tools or tracking scripts. It does not store IP addresses, sets only functional cookies, which do not require consent under EU cookie rules, and runs on AWS servers in the EU.</p>
 
-                    <h2 id="stats">What visitor data will the audio guide give you?</h2>
+                    <h2 id="stats">6. What visitor data will the audio guide give you?</h2>
 
                     <p>A QR-based audio guide is one of the few tools that gives museums genuine insight into their visitors: anonymously, legitimately, and without intrusive tracking. Which countries are your visitors coming from? Which languages do they use? Which exhibits held their attention and which were skipped? Where in the museum did people spend their time? This kind of data is extremely difficult to obtain through any other means, and many museums commission an audio guide without ever thinking to ask whether it will provide it.</p>
 
                     <p>Not all providers make this a priority. General-purpose analytics platforms can provide useful data, but their reporting is often less specific to the museum context than dedicated audio guide systems, and as discussed in the previous section, standard implementations may introduce consent requirements that reduce data coverage significantly. A visitor who declines tracking consent is a visitor you know nothing about.</p>
 
-                    <p>The better option is a purpose-built analytics dashboard developed specifically for audio guide data. Nubart GUIDE includes a <a href="pwa-for-visitor-insights.html" target="_blank">statistics platform that gives museums password-protected access to detailed visitor insights</a>: language, country of origin, listening behaviour by exhibit, and movement patterns — without relying on external tracking services. For museums that take audience development seriously, this is worth asking about explicitly during procurement, not discovering after the contract is signed.</p>
+                    <p>The better option is a purpose-built analytics dashboard developed specifically for audio guide data. Nubart GUIDE includes a <a href="pwa-for-visitor-insights.html">statistics platform that gives museums password-protected access to detailed visitor insights</a>: language, country of origin, listening behaviour by exhibit, and movement patterns, without relying on external tracking services. For museums that take audience development seriously, this is worth asking about explicitly during procurement, not discovering after the contract is signed.</p>
 
-                    <h2 id="monetize">How do you charge visitors for the audio guide — and should you?</h2>
+                    <h2 id="who-pays">7. Who pays for the guide, and which business model fits your budget?</h2>
+
+                    <p>This last check has two parts: whether your visitors pay for the guide, and how your museum pays the provider.</p>
+
+                    <h3 id="monetize">Should visitors pay for the audio guide, and how?</h3>
 
                     <p>Many museums intend to offer their audio guide free of charge, and that is a legitimate choice. But the cost of producing multilingual audio content is substantial, and the case for charging (or at least for choosing a delivery model that makes charging possible) is stronger than it might appear.</p>
 
-                    <p>The numbers are instructive. Native museum apps reach an average of just 2.47% of visitors, <a href="museum-audio-guide-app-adoption-rates.html" target="_blank">based on Nubart's analysis of 175 museum apps across Europe and the United States</a>. Hardware devices fare somewhat better — typically 5 to 10% when rented — but come with significant logistics costs. QR-based audio guides distributed on non-transferable cards and included with admission show a dramatically different picture: Nubart GUIDE deployments average a 48% take-up rate, with a range of 23% to 70% across venues. When sold as a paid add-on rather than included with admission, the average drops to around 5% — still double what most apps achieve, and with none of the development overhead. For publicly funded institutions, charging a modest fee also avoids placing the full cost of multilingual content production on the taxpayer.</p>
+                    <p>The numbers are instructive. Native museum apps reach an average of just 2.47% of visitors, <a href="museum-audio-guide-app-adoption-rates.html">based on Nubart's analysis of 175 museum apps across Europe and the United States</a>. Hardware devices fare somewhat better (typically 5 to 10% when rented), but come with significant logistics costs. QR-based audio guides distributed on non-transferable cards and included with admission show a very different picture: Nubart GUIDE deployments average a 48% take-up rate, with a range of 23% to 70% across venues. When sold as a paid add-on rather than included with admission, the average drops to around 5%, still double what most apps achieve, and with none of the development overhead. These figures come from different situations, so they are not a like-for-like comparison: a guide included with admission is handed to every visitor, while an app or a paid add-on depends on each visitor's own decision. What they show is how strongly the way you distribute a guide decides how many people use it. For publicly funded institutions, charging a modest fee also avoids placing the full cost of multilingual content production on the taxpayer.</p>
 
                     <p>There are two practical methods for monetising a QR audio guide.</p>
 
                     <p>The first uses a <b>numerical unlock code</b>. The visitor accesses the audio guide via a QR code or link, then enters a code received at the ticket desk or during online booking. This approach has a meaningful usability problem: it requires two separate steps, and visitors who are less comfortable with digital interfaces will struggle. Even small amounts of friction at the entrance can significantly reduce uptake rates, and staff time spent helping confused visitors can quickly outweigh the operational simplicity of the system. These codes are usually time-limited to prevent reuse, but that does not prevent multiple visitors from using the same code simultaneously.</p>
 
-                    <p>The second method gives each visitor a <b>unique, non-transferable QR code</b> — printed on a card or delivered digitally via API — that opens the audio guide directly when scanned, with no intermediate step. Nubart GUIDE uses this approach, with a patented method that makes each code non-transferable while still allowing the original user to return to the guide long after their visit. The commercial value of the code is preserved without inconveniencing the visitor.</p>
+                    <p>The second method gives each visitor a <b>unique, non-transferable QR code</b>, printed on a card or delivered digitally via API, that opens the audio guide directly when scanned, with no intermediate step. Nubart GUIDE uses this approach, with a patented method that makes each code non-transferable while still allowing the original user to return to the guide long after their visit. The commercial value of the code is preserved without inconveniencing the visitor.</p>
 
-                    <p>If you're weighing whether a paid model is worth it, our dedicated guide on <a href="monetise-museum-audio-guide.html" target="_blank">how museums monetise a QR-code audio guide</a> works through both revenue models with real take-up-by-price figures and an interactive break-even calculator.</p>
+                    <p>If you're weighing whether a paid model is worth it, our dedicated guide on <a href="monetise-museum-audio-guide.html">how museums monetise a QR-code audio guide</a> works through both revenue models with real take-up-by-price figures and an interactive break-even calculator.</p>
 
-                    <h2 id="business-model">Which business model fits your museum's budget?</h2>
+                    <h3 id="business-model">Which business model fits your museum's budget?</h3>
 
-                    <p>Providers typically offer one of four arrangements, and the right one depends on your visitor numbers, exhibition stability, and budgeting preferences. For a side-by-side comparison of how these models interact with different delivery formats, see our <a href="compare-digital-guide-solutions.html" target="_blank">comparison of digital audio guide solutions</a>.</p>
+                    <p>Providers typically offer one of four arrangements, and the right one depends on your visitor numbers, exhibition stability, and budgeting preferences. For a side-by-side comparison of how these models interact with different delivery formats, see our <a href="compare-digital-guide-solutions.html">comparison of digital audio guide solutions</a>.</p>
 
-                    <p><b>Software as a Service (SaaS)</b> charges a monthly fee, typically between €50 and €500, covering hosting, technical support, and CMS access. This model is easy to budget for in the short term, but worth calculating over the full expected lifespan of the guide. A €200 monthly fee over five years amounts to €12,000, more than many one-time payment options. If your museum has modest visitor numbers or a stable permanent exhibition, a recurring fee may not be the most economical choice. Also ask about permanence clauses: some SaaS contracts include minimum commitment periods that are easy to miss in the small print.</p>
+                    <p><b>Software as a Service (SaaS)</b> charges a monthly fee, typically between €50 and €500, covering hosting, technical support, and CMS access. It suits museums that want a predictable cost and ongoing service, but it is worth calculating over the full expected lifespan of the guide. A €200 monthly fee over five years amounts to €12,000, more than many one-time payment options. If your museum has modest visitor numbers or a stable permanent exhibition, a recurring fee may not be the most economical choice. Also ask about permanence clauses: some SaaS contracts include minimum commitment periods that are easy to miss in the small print.</p>
 
                     <p>A <b>one-time payment</b>, typically between €3,000 and €15,000, covers development and delivery of the audio guide. The fee tends to be higher when the guide is built from scratch without a CMS. Before signing, establish clearly what is included for future updates (browser compatibility changes, content additions, functional improvements) and what will be charged separately. A digital audio guide is never truly finished; some maintenance cost is inevitable.</p>
 
-                    <p><b>Payment by tokens</b> suits museums that want to avoid fixed recurring costs. The museum purchases a batch of unique, non-transferable codes — printed on cards or delivered digitally — and distributes them to visitors until the batch runs out. Codes don't expire, so surplus stock carries over. This model aligns naturally with museum budgeting cycles: spend rises and falls with visitor numbers, and end-of-year budget can be used to pre-purchase stock for the following season. Note that this model covers software delivery; the cost of producing audio content — recording, translation, voiceover — is a separate line item regardless of which delivery model you choose. Nubart GUIDE works primarily on this model.</p>
+                    <p><b>Payment by tokens</b> suits museums that want to avoid fixed recurring costs. The museum purchases a batch of unique, non-transferable codes, printed on cards or delivered digitally, and distributes them to visitors until the batch runs out. Codes don't expire, so surplus stock carries over. This model aligns naturally with museum budgeting cycles: spend rises and falls with visitor numbers, and end-of-year budget can be used to pre-purchase stock for the following season. Note that this model covers software delivery; the cost of producing audio content (recording, translation, voiceover) is a separate line item regardless of which delivery model you choose. Nubart GUIDE works primarily on this model.</p>
 
-                    <p><b><a href="revenue-share-history.html" target="_blank">Revenue sharing</a></b> is rare in the digital audio guide space: it requires a provider willing to absorb upfront production costs against future income. Where it exists, it works through the token model: the museum receives the guide and content production at no upfront cost, and the provider invoices only for codes actually distributed. This can significantly lower the barrier to commissioning a multilingual guide, particularly for museums with limited capital budgets. Nubart offers this arrangement under certain conditions.</p>
+                    <p><b><a href="revenue-share-for-audio-guides.html">Revenue sharing</a></b> is rare in the digital audio guide space: it requires a provider willing to absorb upfront production costs against future income. Where it exists, it works through the token model: the museum receives the guide and content production at no upfront cost, and the provider invoices only for codes actually distributed. This can significantly lower the barrier to commissioning a multilingual guide, particularly for museums with limited capital budgets. As with any long contract, make sure it states clearly how long it runs and what you pay per code. Nubart offers this arrangement under certain conditions.</p>
 
-                    <p>Commissioning a QR audio guide is not a large procurement by museum standards, but the decisions made at the outset tend to stay with you for a long time. A guide built on the wrong CMS, tied to a provider with shaky finances, or routing visitor data through external servers it shouldn't be near is expensive to unpick, far more so than asking the right questions before signing. Most of the issues covered here don't require technical expertise to evaluate: they require knowing what to ask. If you'd like to discuss any of them in the context of your specific situation, we're easy to reach.</p>
+                    <p>Commissioning a QR audio guide is not a large procurement by museum standards, but the decisions made at the outset tend to stay with you for a long time. A guide built on the wrong CMS, tied to a provider with shaky finances, or sending visitor data to companies you never chose is expensive to unpick, far more so than asking the right questions before signing. Most of the issues covered here don't require technical expertise to evaluate: they require knowing what to ask. If you'd like to discuss any of them in the context of your specific situation, we're easy to reach.</p>
 
-                    <p>We hope you found this article useful. <a href="https://share.hsforms.com/1wMbMX3CMSdCDzitqTHmXiA1g33q" rel="nofollow">Subscribe to our newsletter</a> so you don't miss any of our posts.</p>
+                    <p>If you would like to read more articles like this one, <a href="https://share.hsforms.com/1wMbMX3CMSdCDzitqTHmXiA1g33q" rel="nofollow">subscribe to our newsletter</a>.</p>
 
 
 
@@ -648,7 +674,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                 <div class="col-lg-6 col-md-6 footer-newsletter">
                     <h4>Our Newsletter</h4>
-
+                    <p><a href="https://share.hsforms.com/1wMbMX3CMSdCDzitqTHmXiA1g33q" rel="nofollow">Subscribe to our newsletter</a></p>
                 </div>
 
             </div>
