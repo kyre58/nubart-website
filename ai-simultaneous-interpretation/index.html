@@ -376,16 +376,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <link href="../assets/css/custom.css" rel="stylesheet">
     <link href="../assets/css/zoho-lightbox.css" rel="stylesheet">
     <link href="../assets/css/translate-calculator.css" rel="stylesheet">
-    <link href="../assets/css/nubart.css" rel="stylesheet">
-    <link href="../assets/css/nubart-translate-pilot.css" rel="stylesheet">
+    <link href="../assets/css/nubart.css?v=8" rel="stylesheet">
+    <link href="../assets/css/nubart-chrome.css?v=8" rel="stylesheet">
+    <link href="../assets/css/nubart-translate-pilot.css?v=4" rel="stylesheet">
 
 </head>
 
-<body class="nb-theme nb-translate">
+<body class="nb-theme nb-chrome nb-translate" data-nb-form-label="Nubart TRANSLATE trial" data-nb-form-close="Close trial form">
 <a class="nb-button nb-skip" href="#main">Skip to main content</a>
 
 <span id="top"></span>
 <span class="nb-scroll-marker" aria-hidden="true"></span>
+<!-- nubart:header:start -->
 <header class="nb-site-header">
     <div class="nb-wrap nb-site-header__bar">
         <a href="../" class="nb-site-header__brand"><img src="../assets/img/logo.png" width="270" height="48" alt="Nubart home"></a>
@@ -435,14 +437,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </ul>
                     </details>
                 </li>
+                <!-- nubart:mobile-items:start -->
                 <li class="nb-site-nav__mobile"><a href="nubart-translate-instructions.html">Instructions</a></li>
                 <li class="nb-site-nav__mobile"><a href="#pricing">Pricing</a></li>
                 <li class="nb-site-nav__mobile"><a href="#faq">FAQ</a></li>
                 <li class="nb-site-nav__mobile"><a href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4" data-nb-trial onclick="ZohoLightbox.open(); return false;">Request a free trial</a></li>
+                <!-- nubart:mobile-items:end -->
             </ul>
         </nav>
     </div>
 </header>
+<!-- nubart:header:end -->
 
 <main id="main" tabindex="-1">
     <section class="nb-hero nb-photo nb-section--dark" id="translate-hero" aria-labelledby="nb-hero-title">
@@ -1207,15 +1212,15 @@ Thank you`,
     </section>
     <!-- FAQ section -->
     <section id="faq" class="nb-section nb-section--dark nb-dark-panel" aria-labelledby="nb-faq-title">
-        <div class="nb-wrap nb-faq__wrap">
+        <div class="nb-wrap nb-wrap--narrow">
             <div class="row justify-content-center">
                 <div class="col-12">
                     <div class="nb-section-intro"><h2 class="nb-title" id="nb-faq-title">FAQ</h2></div>
-                    <div class="accordion" id="faqAccordion">
+                    <div class="accordion nb-accordion" id="faqAccordion">
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="headingOne">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="false" aria-controls="faq1">
-                                    <b>What exactly do I get with the free trial?</b>
+                                    <span class="nb-accordion__label">What exactly do I get with the free trial?</span>
                                 </button>
                             </h3>
                             <div id="faq1" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
@@ -1228,7 +1233,7 @@ Thank you`,
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="headingEleven">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq11" aria-expanded="false" aria-controls="faq11">
-                                    <b>What happens when my 30 free minutes are used up?</b>
+                                    <span class="nb-accordion__label">What happens when my 30 free minutes are used up?</span>
                                 </button>
                             </h3>
                             <div id="faq11" class="accordion-collapse collapse" aria-labelledby="headingEleven" data-bs-parent="#faqAccordion">
@@ -1240,7 +1245,7 @@ Thank you`,
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="headingThree">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
-                                    <b>Do I need to download or install anything?</b>
+                                    <span class="nb-accordion__label">Do I need to download or install anything?</span>
                                 </button>
                             </h3>
                             <div id="faq3" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
@@ -1255,7 +1260,7 @@ Thank you`,
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="headingFour">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
-                                    <b>Does it work without an internet connection? </b>
+                                    <span class="nb-accordion__label">Does it work without an internet connection?</span>
                                 </button>
                             </h3>
                             <div id="faq4" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#faqAccordion">
@@ -1268,7 +1273,7 @@ Thank you`,
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="headingBandwidthEN">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqBandwidthEN" aria-expanded="false" aria-controls="faqBandwidthEN">
-                                    <b>What internet bandwidth is required for Nubart TRANSLATE?</b>
+                                    <span class="nb-accordion__label">What internet bandwidth is required for Nubart TRANSLATE?</span>
                                 </button>
                             </h3>
                             <div id="faqBandwidthEN" class="accordion-collapse collapse" aria-labelledby="headingBandwidthEN" data-bs-parent="#faqAccordion">
@@ -1281,7 +1286,7 @@ Thank you`,
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="headingWifiEN">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqWifiEN" aria-expanded="false" aria-controls="faqWifiEN">
-                                    <b>Is a separate Wi-Fi network required for participants?</b>
+                                    <span class="nb-accordion__label">Is a separate Wi-Fi network required for participants?</span>
                                 </button>
                             </h3>
                             <div id="faqWifiEN" class="accordion-collapse collapse" aria-labelledby="headingWifiEN" data-bs-parent="#faqAccordion">
@@ -1294,7 +1299,7 @@ Thank you`,
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="headingFive">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
-                                    <b>How many participants can listen at once?</b>
+                                    <span class="nb-accordion__label">How many participants can listen at once?</span>
                                 </button>
                             </h3>
                             <div id="faq5" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#faqAccordion">
@@ -1307,7 +1312,7 @@ Thank you`,
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="headingTwo">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
-                                    <b>Can the audience ask questions? </b>
+                                    <span class="nb-accordion__label">Can the audience ask questions?</span>
                                 </button>
                             </h3>
                             <div id="faq2" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
@@ -1319,7 +1324,7 @@ Thank you`,
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="headingSix">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6" aria-expanded="false" aria-controls="faq6">
-                                    <b>What languages are supported?</b>
+                                    <span class="nb-accordion__label">What languages are supported?</span>
                                 </button>
                             </h3>
                             <div id="faq6" class="accordion-collapse collapse" aria-labelledby="headingSix" data-bs-parent="#faqAccordion">
@@ -1336,7 +1341,7 @@ Thank you`,
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="headingNine">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq9" aria-expanded="false" aria-controls="faq9">
-                                    <b>Can the audience choose their preferred language?</b>
+                                    <span class="nb-accordion__label">Can the audience choose their preferred language?</span>
                                 </button>
                             </h3>
                             <div id="faq9" class="accordion-collapse collapse" aria-labelledby="headingNine" data-bs-parent="#faqAccordion">
@@ -1348,7 +1353,7 @@ Thank you`,
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="heading-accuracy">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-accuracy" aria-expanded="false" aria-controls="collapse-accuracy">
-                                    <b>How accurate is the AI translation?</b>
+                                    <span class="nb-accordion__label">How accurate is the AI translation?</span>
                                 </button>
                             </h3>
                             <div id="collapse-accuracy" class="accordion-collapse collapse" aria-labelledby="heading-accuracy" data-bs-parent="#faqAccordion">
@@ -1361,7 +1366,7 @@ Thank you`,
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="headingPrepEN">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqPrepEN" aria-expanded="false" aria-controls="faqPrepEN">
-                                    <b>How do you prepare the AI for my event?</b>
+                                    <span class="nb-accordion__label">How do you prepare the AI for my event?</span>
                                 </button>
                             </h3>
                             <div id="faqPrepEN" class="accordion-collapse collapse" aria-labelledby="headingPrepEN" data-bs-parent="#faqAccordion">
@@ -1376,7 +1381,7 @@ Thank you`,
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="headingPrepMaterialEN">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqPrepMaterialEN" aria-expanded="false" aria-controls="faqPrepMaterialEN">
-                                    <b>What material should I send, and how?</b>
+                                    <span class="nb-accordion__label">What material should I send, and how?</span>
                                 </button>
                             </h3>
                             <div id="faqPrepMaterialEN" class="accordion-collapse collapse" aria-labelledby="headingPrepMaterialEN" data-bs-parent="#faqAccordion">
@@ -1393,7 +1398,7 @@ Thank you`,
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="headingPrepLimitsEN">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqPrepLimitsEN" aria-expanded="false" aria-controls="faqPrepLimitsEN">
-                                    <b>Does preparation guarantee that every name and term will be correct?</b>
+                                    <span class="nb-accordion__label">Does preparation guarantee that every name and term will be correct?</span>
                                 </button>
                             </h3>
                             <div id="faqPrepLimitsEN" class="accordion-collapse collapse" aria-labelledby="headingPrepLimitsEN" data-bs-parent="#faqAccordion">
@@ -1408,7 +1413,7 @@ Thank you`,
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="headingPrepTrialEN">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqPrepTrialEN" aria-expanded="false" aria-controls="faqPrepTrialEN">
-                                    <b>Is the AI prepared for my event during the free trial?</b>
+                                    <span class="nb-accordion__label">Is the AI prepared for my event during the free trial?</span>
                                 </button>
                             </h3>
                             <div id="faqPrepTrialEN" class="accordion-collapse collapse" aria-labelledby="headingPrepTrialEN" data-bs-parent="#faqAccordion">
@@ -1424,7 +1429,7 @@ Thank you`,
                             <h3 class="accordion-header" id="headingDelayEN">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                                         data-bs-target="#faqDelayEN" aria-expanded="false" aria-controls="faqDelayEN">
-                                    <b>How much delay should I expect?</b>
+                                    <span class="nb-accordion__label">How much delay should I expect?</span>
                                 </button>
                             </h3>
                             <div id="faqDelayEN" class="accordion-collapse collapse"
@@ -1451,7 +1456,7 @@ Thank you`,
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="headingTen">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq10" aria-expanded="false" aria-controls="faq10">
-                                    <b>Is it secure and GDPR-compliant?</b>
+                                    <span class="nb-accordion__label">Is it secure and GDPR-compliant?</span>
                                 </button>
                             </h3>
                             <div id="faq10" class="accordion-collapse collapse" aria-labelledby="headingTen" data-bs-parent="#faqAccordion">
@@ -1464,7 +1469,7 @@ Thank you`,
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="headingTwelve">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq12" aria-expanded="false" aria-controls="faq12">
-                                    <b>Am I charged for muted or unused minutes?</b>
+                                    <span class="nb-accordion__label">Am I charged for muted or unused minutes?</span>
                                 </button>
                             </h3>
                             <div id="faq12" class="accordion-collapse collapse" aria-labelledby="headingTwelve" data-bs-parent="#faqAccordion">
@@ -1476,7 +1481,7 @@ Thank you`,
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="headingActiveStream">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqActiveStream" aria-expanded="false" aria-controls="faqActiveStream">
-                                    <b>What does "active translation stream" mean?</b>
+                                    <span class="nb-accordion__label">What does "active translation stream" mean?</span>
                                 </button>
                             </h3>
                             <div id="faqActiveStream" class="accordion-collapse collapse" aria-labelledby="headingActiveStream" data-bs-parent="#faqAccordion">
@@ -1488,7 +1493,7 @@ Thank you`,
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="headingThirteen">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq13" aria-expanded="false" aria-controls="faq13">
-                                    <b>Can Nubart TRANSLATE be used in online meetings?</b>
+                                    <span class="nb-accordion__label">Can Nubart TRANSLATE be used in online meetings?</span>
                                 </button>
                             </h3>
                             <div id="faq13" class="accordion-collapse collapse" aria-labelledby="headingThirteen" data-bs-parent="#faqAccordion">
@@ -1508,7 +1513,7 @@ Thank you`,
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="headingSecurity">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqSecurity" aria-expanded="false" aria-controls="faqSecurity">
-                                    <b>How can I prevent unauthorized people from accessing my event's live translation?</b>
+                                    <span class="nb-accordion__label">How can I prevent unauthorized people from accessing my event's live translation?</span>
                                 </button>
                             </h3>
                             <div id="faqSecurity" class="accordion-collapse collapse" aria-labelledby="headingSecurity" data-bs-parent="#faqAccordion">
@@ -1548,7 +1553,7 @@ Thank you`,
 
 </main><!-- End #main -->
 
-<!-- ======= Footer ======= -->
+<!-- nubart:footer:start -->
 <footer id="footer" class="nb-footer nb-section--dark">
     <div class="nb-wrap">
         <div class="nb-footer__layout">
@@ -1576,11 +1581,13 @@ Thank you`,
         </div>
         <p class="nb-footer__copyright">&copy; Copyright <strong>Nubart 2026</strong>. All Rights Reserved</p>
     </div>
-</footer><!-- End Footer -->
+</footer>
+<!-- nubart:footer:end -->
 <a href="#top" class="nb-back-top" aria-label="Back to top" hidden><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#arrow-up-short"/></svg></a>
 
 <script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
 <script src="../assets/vendor/glightbox/js/glightbox.min.js" defer></script>
+<script src="../assets/js/nubart-chrome.js" defer></script>
 <script src="../assets/js/translate-pilot.js" defer></script>
 
 <!-- Hubspot Analytics scripts with proper async loading -->

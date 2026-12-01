@@ -28,6 +28,15 @@ Some products/languages have a subdirectory for a specific product. Reference li
 - Always place all new dedicated CSS files in assets/css/
 - **Polish exception — do NOT use the `lead` class on Polish pages.** It renders some Polish diacritics incorrectly (certain characters appear bold/broken). On Polish (`/pl/`) pages use inline `style="font-size: 18px;"` instead. Affects Polish only, and only the `lead` class.
 
+## Interactive UI motion (required)
+- Every interactive element must use shared tokens for animation/transition duration and easing. Use the same timing for the same interaction everywhere: 220 ms for visible hover feedback (including link underlines) on pointer enter and leave, and for panel fades; 260 ms for disclosure chevrons. Do not hardcode timings or use instant hover changes in normal motion mode.
+- Reuse `--nb-feedback`, `--nb-fade`, and `--nb-disclosure` from `assets/css/nubart.css`. Keep keyboard focus outlines immediate and disable nonessential motion through the shared `prefers-reduced-motion` tokens. Leave inaccessible third-party iframes to their providers and report any exceptions.
+- Before shipping, verify real hover-in and hover-out, pressed/open states, keyboard focus, and reduced motion across the changed components and reference pages. A declared transition alone is not proof that it runs.
+
+## Design pilot and handoffs (fork only)
+- Before design work on an opted-in reference page, read `docs/design-system/README.md` and `docs/design-system/SHARED-COMPONENTS.md`. Use the Nubart foundation CSS for its new components without changing legacy styles for other pages.
+- For a handoff, fill out `docs/design-system/APPLY.md` and put it at the root of the delivery. The maintainer applies its listed changes to her current pages; reference HTML is not a replacement. Do not transfer this fork's `CLAUDE.md` or preview settings as part of a batch.
+
 ## Images & Media
 - Location: `/assets/img/` (with subdirectories)
 - Format priority: WebP first, keep JPG/PNG as reference files

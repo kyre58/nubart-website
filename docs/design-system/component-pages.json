@@ -1,0 +1,18 @@
+{
+  "ai-simultaneous-interpretation/index.html": {
+    "language": "en",
+    "header_variant": "hero",
+    "product": "translate",
+    "contact_label": "Contact",
+    "terms_path": "terms-and-conditions.html",
+    "terms_label": "Terms and Conditions - Nubart TRANSLATE"
+  },
+  "audio-guides/index.html": {
+    "language": "en",
+    "header_variant": "hero",
+    "product": "guide",
+    "contact_label": "Contact Nubart",
+    "terms_path": "terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  }
+}

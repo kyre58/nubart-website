@@ -1,0 +1,41 @@
+# Shared HTML components
+
+The English GUIDE and TRANSLATE landing pages now share a header, footer, and menu behavior. Other pages still use the legacy site chrome.
+
+- **Foundation:** `assets/css/nubart.css` owns tokens and reusable `.nb-*` classes.
+- **Shared shell:** `assets/css/nubart-chrome.css` and `assets/js/nubart-chrome.js` own the header, footer, menu behavior, shared landing patterns, and adapters for the existing video and Zoho widgets. Load the foundation first, the shell second, and the page's stylesheet last. Opt in with `nb-theme nb-chrome` on the body.
+- **Page-specific:** Product bars, form URLs and IDs, calculator behavior, and content remain with each page. Mobile product items stay in a nested `nubart:mobile-items` slot in the header, which the sync tool preserves. Per-page active links, contact labels, and Terms destinations come from [`component-pages.json`](component-pages.json).
+- **Variants and languages:** Only the English hero shell is implemented. Do not roll it out other places by default. Legacy blog headers still need `fixed-top header-inner-pages`; review a new inner-page header on one page before adding that variant. Localized pages keep their own labels and regional links and need approval before opt-in.
+
+## Product navigation, logos, and motion
+
+- Both pilots use the same `.nb-product-nav` markup and chrome styles. Products set the surface and hover colors; alignment, type, CTA treatment, responsive rules, and interaction timing are shared. Use `.nb-product-nav__extra` for items already provided by the main menu on mobile and `.nb-product-nav--dense` for bars that need the extra tablet width.
+- Size `.nb-hero__logo` by height, not width. The product wordmarks have different proportions and should keep their natural widths. Use `.nb-wrap--narrow` for readable FAQ sections with the same width and gutters.
+- Header and product dropdowns use the shared fade token on open and close in browsers with `::details-content`; older browsers fade in and close immediately.
+
+## Accordions and buttons
+
+- Use `accordion nb-accordion` for both simple questions and FAQ lists. The shared styles in `nubart.css` own spacing, typography, alignment, focus, and chevrons. Place all question text in `.nb-accordion__label`; an optional leading decorative icon uses `.nb-accordion__icon` and never shares the text column. Set each Bootstrap panel's `data-bs-parent` to its own group. Use the surrounding light/dark theme rather than adding page-specific accordion CSS.
+- Use `.nb-button` for actions, including same-origin embedded submit controls where possible. GUIDE's HubSpot adapter installs the same `nubart.css` inside the form's iframe and applies `.nb-button` without changing the form configuration. Cross-origin forms, such as Zoho's, keep their vendor styles and must be themed in the provider if necessary.
+
+## Required motion for all interactive elements
+
+- Use `--nb-feedback` (the shared `--nb-fade`, 220 ms) for visible hover, press, and other visual feedback on links, buttons, form controls, and menu items. Opening and closing panels use that same fade; chevron rotation uses `--nb-disclosure` (260 ms). Use the shared easing through those tokens. Never set ad hoc durations or leave hover feedback instant in normal motion mode.
+- Draw link underlines as lines and animate their length in and out, rather than toggling `text-decoration`. Keep a visible resting cue on inline content links and a native underline in forced colors. Keep keyboard focus outlines immediate.
+- Fade accordion answers at their full height rather than animating height, so content length does not change the perceived speed. Transitions between hover, press, and open must not flash or resize the control. Respect `prefers-reduced-motion` through the tokens instead of overriding timings locally. Report vendor controls that cannot be themed from the host page.
+- In the browser, check hover enter and leave, press, open/close, keyboard focus, and reduced motion. Confirm visible progress mid-transition, not just a nonzero computed duration. Compare equivalent components across all reference pages in scope.
+
+## Edit or check the two shared blocks
+
+The English markup lives in [`partials/en/header.html.inc`](partials/en/header.html.inc) and [`partials/en/footer.html.inc`](partials/en/footer.html.inc). It is rendered into the `nubart:header:start/end` and `nubart:footer:start/end` comments in each listed page. Site-relative links in partials use `{{root}}`, resolved relative to the target page. Keep product navigation, editorial copy, metadata, and page-specific scripts outside the blocks.
+
+From the repo root:
+
+```sh
+python3 .claude/scripts/sync-design-components.py --check
+python3 .claude/scripts/sync-design-components.py --write audio-guides/index.html ai-simultaneous-interpretation/index.html
+```
+
+`--check` reports drift without writing. `--write` requires explicit allowlisted HTML paths and only replaces markup inside the named blocks; it keeps the mobile product slot as authored. Missing, duplicate, and malformed markers are errors. Review the diff after syncing, even for a small link change. For a page not listed in the manifest, do not add markers or run sync until that rollout has been reviewed.
+
+The generated HTML is checked in. There is no deployment build step and no browser fetch for the shared markup. Before a handoff, test the mobile menu, disclosure keyboard behavior, footer links and cookie preferences, and product-specific form and calculator controls. The maintainer can apply the blocks manually using `APPLY.md`; she does not need the script to publish.

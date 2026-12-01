@@ -18,6 +18,7 @@
     --nb-accent: var(--nb-light-accent);
     --nb-accent-soft: #e1f4f2;
     --nb-focus: var(--nb-light-accent);
+    --nb-accordion-answer: var(--nb-light-surface);
     --nb-link-hover: var(--nb-action-hover);
     --nb-dark: #121f27;
     --nb-dark-raised: #1d303a;
@@ -53,13 +54,12 @@
     --nb-radius-large: 1.125rem;
     --nb-shadow: 0 .65rem 2rem rgb(18 47 53 / 8%);
     --nb-motion-instant: 0ms;
-    --nb-motion-feedback: 150ms;
     --nb-motion-fade: 220ms;
     --nb-motion-disclosure: 260ms;
     --nb-motion-loop: 800ms;
-    --nb-ease: cubic-bezier(.2, .65, .3, 1);
-    --nb-feedback: var(--nb-motion-feedback) var(--nb-ease);
+    --nb-ease: cubic-bezier(.4, 0, .2, 1);
     --nb-fade: var(--nb-motion-fade) var(--nb-ease);
+    --nb-feedback: var(--nb-fade);
     --nb-disclosure: var(--nb-motion-disclosure) var(--nb-ease);
     --nb-hit: 2.75rem;
 
@@ -71,6 +71,12 @@
 
 .nb-theme, .nb-theme :where(*, *::before, *::after) { box-sizing: border-box; }
 
+/* Baseline for native controls and links that do not have component-specific states. */
+.nb-theme :where(a[href], button, input:not([type="hidden"]), textarea, select, summary, [role="button"], [role="tab"]) {
+    transition: color var(--nb-feedback), background-color var(--nb-feedback), border-color var(--nb-feedback),
+        text-decoration-color var(--nb-feedback), box-shadow var(--nb-feedback), opacity var(--nb-feedback);
+}
+
 .nb-theme :is(a, button, input, textarea, select, summary, [tabindex]):focus-visible {
     outline: 2px solid var(--nb-focus);
     outline-offset: 3px;
@@ -78,16 +84,35 @@
 
 .nb-theme [hidden] { display: none; }
 
-.nb-link {
-    color: var(--nb-accent);
-    text-decoration: underline;
-    text-decoration-color: color-mix(in srgb, currentColor 55%, transparent);
-    text-underline-offset: .18em;
-    transition: color var(--nb-feedback), text-decoration-color var(--nb-feedback);
+/* Draw the underline as a line on each wrapped fragment; animate its length, not text decoration. */
+.nb-theme :is(a.nb-link, .nb-accordion .accordion-body a, .nb-footer__links :is(a, .nb-cookie)) {
+    --nb-link-line: 0%;
+    text-decoration: none;
+    background-image: linear-gradient(currentColor, currentColor),
+        linear-gradient(color-mix(in srgb, currentColor 55%, transparent), color-mix(in srgb, currentColor 55%, transparent));
+    background-repeat: no-repeat;
+    background-position: 0 var(--nb-link-line-position, 100%);
+    background-size: var(--nb-link-line) 1px, var(--nb-link-line-rest, 100%) 1px;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+    transition: color var(--nb-feedback), background-size var(--nb-feedback);
 }
-.nb-theme a.nb-link:is(:focus-visible, :active) { color: var(--nb-link-hover); text-decoration-color: currentColor; }
+.nb-theme :is(a.nb-link, .nb-accordion .accordion-body a) { color: var(--nb-accent); }
+.nb-theme :is(a.nb-link, .nb-accordion .accordion-body a, .nb-footer__links :is(a, .nb-cookie)):is(:focus-visible, :active) {
+    --nb-link-line: 100%;
+    color: var(--nb-link-hover);
+}
 @media (hover: hover) {
-    .nb-theme a.nb-link:hover { color: var(--nb-link-hover); text-decoration-color: currentColor; }
+    .nb-theme :is(a.nb-link, .nb-accordion .accordion-body a, .nb-footer__links :is(a, .nb-cookie)):hover {
+        --nb-link-line: 100%;
+        color: var(--nb-link-hover);
+    }
+}
+@media (forced-colors: active) {
+    .nb-theme :is(a.nb-link, .nb-accordion .accordion-body a, .nb-footer__links :is(a, .nb-cookie)) {
+        background-image: none;
+        text-decoration: underline;
+    }
 }
 
 .nb-wrap {
@@ -106,6 +131,7 @@
     --nb-line: var(--nb-on-dark-line);
     --nb-surface: var(--nb-dark-raised);
     --nb-focus: var(--nb-on-dark-accent);
+    --nb-accordion-answer: var(--nb-dark);
     --nb-link-hover: var(--nb-on-dark);
     color: var(--nb-ink);
     background-color: var(--nb-dark);
@@ -159,6 +185,7 @@
     --nb-surface: var(--nb-light-surface);
     --nb-accent: var(--nb-light-accent);
     --nb-focus: var(--nb-light-accent);
+    --nb-accordion-answer: var(--nb-light-surface);
     --nb-link-hover: var(--nb-action-hover);
 }
 
@@ -177,7 +204,12 @@
     align-items: center;
 }
 
-.nb-theme .nb-button {
+.nb-theme.nb-embedded-form { background: transparent; }
+.nb-theme.nb-embedded-form input.hs-button.nb-button { min-inline-size: 7rem; }
+
+/* Match the specificity of HubSpot's state rules so they cannot reset the font and resize the button. */
+.nb-theme .nb-button,
+.nb-theme.nb-embedded-form input.hs-button.nb-button[type="submit"] {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -192,7 +224,7 @@
     text-align: center;
     text-decoration: none;
     cursor: pointer;
-    transition: background-color var(--nb-feedback), border-color var(--nb-feedback), color var(--nb-feedback), box-shadow var(--nb-feedback);
+    transition: background-color var(--nb-feedback), border-color var(--nb-feedback), color var(--nb-feedback);
 }
 
 .nb-button--stack { flex-direction: column; }
@@ -204,14 +236,26 @@
     color: var(--nb-ink);
 }
 
-.nb-theme .nb-button:not(.nb-button--outline):focus-visible { background: var(--nb-action-hover); }
+.nb-theme .nb-button:not(.nb-button--outline):focus-visible,
+.nb-theme.nb-embedded-form input.hs-button.nb-button:focus-visible {
+    background: var(--nb-action-hover);
+    outline: 2px solid var(--nb-focus);
+    outline-offset: 3px;
+}
 .nb-theme .nb-button--outline:focus-visible { background: color-mix(in srgb, var(--nb-ink) 13%, transparent); }
 @media (hover: hover) {
-    .nb-theme .nb-button:not(.nb-button--outline):hover { background: var(--nb-action-hover); box-shadow: 0 .25rem .75rem rgb(5 41 45 / 25%); }
+    .nb-theme .nb-button:not(.nb-button--outline, :disabled):hover,
+    .nb-theme.nb-embedded-form input.hs-button.nb-button:enabled:not(.inactive):hover {
+        background: var(--nb-action-hover);
+    }
     .nb-theme .nb-button--outline:hover { background: color-mix(in srgb, var(--nb-ink) 13%, transparent); }
 }
-.nb-theme .nb-button:not(.nb-button--outline):active { background: var(--nb-action-pressed); box-shadow: none; }
+.nb-theme .nb-button:not(.nb-button--outline, :disabled):active,
+.nb-theme.nb-embedded-form input.hs-button.nb-button:enabled:not(.inactive):active {
+    background: var(--nb-action-pressed);
+}
 .nb-theme .nb-button--outline:active { background: color-mix(in srgb, var(--nb-ink) 22%, transparent); }
+.nb-theme.nb-embedded-form input.hs-button.nb-button:is(:disabled, .inactive) { opacity: .65; cursor: not-allowed; }
 
 .nb-icon {
     display: inline-block;
@@ -222,6 +266,84 @@
     vertical-align: -.125em;
 }
 
+/* Shared accordion styling; the opted-in pages currently use Bootstrap for collapse state. */
+.nb-theme .nb-accordion {
+    --nb-accordion-highlight: color-mix(in srgb, var(--nb-accent) 14%, var(--nb-surface));
+    display: grid;
+    gap: var(--nb-space-2);
+}
+.nb-theme .nb-accordion .accordion-item {
+    overflow: clip;
+    border: 1px solid var(--nb-line);
+    border-radius: var(--nb-radius-small);
+    background-color: var(--nb-accordion-answer);
+    transition: border-color var(--nb-feedback);
+}
+.nb-theme .nb-accordion .accordion-header { margin: 0; }
+.nb-theme .nb-accordion .accordion-button {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 1rem;
+    align-items: center;
+    gap: var(--nb-space-3);
+    min-block-size: var(--nb-hit);
+    padding: var(--nb-space-4);
+    border: 0;
+    border-radius: 0;
+    background-color: var(--nb-surface);
+    color: var(--nb-ink);
+    font: 600 var(--nb-text)/1.45 var(--nb-font);
+    text-align: start;
+    box-shadow: none;
+    -webkit-tap-highlight-color: transparent;
+    transition: background-color var(--nb-feedback), color var(--nb-feedback);
+}
+.nb-theme .nb-accordion .accordion-button:has(> .nb-accordion__icon) { grid-template-columns: 1rem minmax(0, 1fr) 1rem; }
+.nb-accordion__icon { align-self: start; margin-block-start: .22em; color: var(--nb-accent); }
+.nb-accordion__label { min-inline-size: 0; }
+.nb-theme .nb-accordion .accordion-button:is(:not(.collapsed), :active, :focus-visible) {
+    background-color: var(--nb-accordion-highlight);
+}
+.nb-theme .nb-accordion .accordion-button:focus { box-shadow: none; }
+.nb-theme .nb-accordion .accordion-button:focus-visible {
+    outline: 2px solid var(--nb-focus);
+    outline-offset: -4px;
+}
+@media (hover: hover) {
+    .nb-theme .nb-accordion .accordion-item:has(.accordion-button:hover) { border-color: var(--nb-accent); }
+    .nb-theme .nb-accordion .accordion-button:hover { background-color: var(--nb-accordion-highlight); }
+}
+.nb-theme .nb-accordion .accordion-button::after,
+.nb-theme .nb-accordion .accordion-button:not(.collapsed)::after {
+    justify-self: center;
+    width: .55rem;
+    height: .55rem;
+    margin: 0;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    background-image: none;
+    filter: none;
+    transform: rotate(45deg);
+    transition: transform var(--nb-disclosure);
+}
+.nb-theme .nb-accordion .accordion-button:not(.collapsed)::after { transform: rotate(225deg); }
+/* Bootstrap owns the open state; fade the whole answer without animating its height. */
+.nb-theme .nb-accordion .collapsing {
+    height: auto !important; /* Override Bootstrap's temporary inline height. */
+    opacity: 1;
+    transition: opacity var(--nb-fade);
+}
+.nb-theme .nb-accordion .accordion-item:has(> .accordion-header > .accordion-button.collapsed) > .collapsing {
+    opacity: 0;
+    pointer-events: none;
+    interactivity: inert;
+}
+@starting-style {
+    .nb-theme .nb-accordion .collapsing { opacity: 0; }
+}
+.nb-theme .nb-accordion :is(.accordion-collapse, .accordion-body) { background-color: var(--nb-accordion-answer); color: var(--nb-muted); }
+.nb-theme .nb-accordion .accordion-body { padding: var(--nb-space-4); text-align: start; }
+.nb-theme .nb-accordion .accordion-body .lead { font: inherit; }
+.nb-theme .nb-accordion .accordion-body :last-child { margin-block-end: 0; }
 .nb-photo { position: relative; isolation: isolate; }
 .nb-photo__media, .nb-photo::before {
     position: absolute;
@@ -245,7 +367,6 @@
 
 @media (prefers-reduced-motion: reduce) {
     .nb-theme {
-        --nb-motion-feedback: var(--nb-motion-instant);
         --nb-motion-fade: var(--nb-motion-instant);
         --nb-motion-disclosure: var(--nb-motion-instant);
         --nb-motion-loop: var(--nb-motion-instant);
