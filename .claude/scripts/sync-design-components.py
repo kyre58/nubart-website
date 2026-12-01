@@ -41,6 +41,7 @@ def render(page, settings, text):
         'terms_path': escape(settings['terms_path'], quote=True),
         'terms_label': escape(settings['terms_label']),
         'current_guide': ' aria-current="page"' if settings['product'] == 'guide' else '',
+        'current_live': ' aria-current="page"' if settings['product'] == 'live' else '',
         'current_translate': ' aria-current="page"' if settings['product'] == 'translate' else '',
         'mobile_items': mobile,
     }

@@ -34,7 +34,8 @@ Some products/languages have a subdirectory for a specific product. Reference li
 - Before shipping, verify real hover-in and hover-out, pressed/open states, keyboard focus, and reduced motion across the changed components and reference pages. A declared transition alone is not proof that it runs.
 
 ## Design pilot and handoffs (fork only)
-- Before design work on an opted-in reference page, read `docs/design-system/README.md` and `docs/design-system/SHARED-COMPONENTS.md`. Use the Nubart foundation CSS for its new components without changing legacy styles for other pages.
+- Before design work on an opted-in reference page, read `docs/design-system/README.md` and `docs/design-system/SHARED-COMPONENTS.md`. Compare existing reference pages and reuse their components, layouts, and icon styles. Introduce a new pattern only when it serves a different purpose or the existing pattern cannot meet a real requirement. Use opted-in styles instead of changing legacy styles for unrelated pages.
+- Do not add hover styling to static cards or other non-interactive surfaces. Compare matching components side by side before calling a new page ready.
 - For a handoff, fill out `docs/design-system/APPLY.md` and put it at the root of the delivery. The maintainer applies its listed changes to her current pages; reference HTML is not a replacement. Do not transfer this fork's `CLAUDE.md` or preview settings as part of a batch.
 
 ## Images & Media

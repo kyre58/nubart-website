@@ -9,6 +9,8 @@
   if (!menu || !toggle) return;
   const disclosures = [...menu.querySelectorAll('details')];
   const mobile = matchMedia('(max-width: 47.99rem)');
+  const canHover = matchMedia('(any-hover: hover)');
+  let hoverOpened;
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const backToTop = document.querySelector('.nb-back-top');
   const zone = document.querySelector('.nb-scroll-marker');
@@ -18,12 +20,34 @@
     toggle.setAttribute('aria-expanded', String(open));
     toggle.querySelector('[data-menu-icon]').toggleAttribute('hidden', open);
     toggle.querySelector('[data-close-icon]').toggleAttribute('hidden', !open);
-    if (!open) disclosures.forEach((item) => { item.open = false; });
+    if (!open) {
+      hoverOpened = undefined;
+      disclosures.forEach((item) => { item.open = false; });
+    }
   };
 
   toggle.hidden = false;
   toggle.addEventListener('click', () => setMenu(!header.hasAttribute('data-menu-open')));
   mobile.addEventListener('change', () => setMenu(false));
+  for (const item of disclosures) {
+    const summary = item.querySelector('summary');
+    item.addEventListener('pointerenter', event => {
+      if (mobile.matches || !canHover.matches || event.pointerType !== 'mouse' || item.open) return;
+      // Don't remove a keyboard user from an already focused submenu.
+      if (disclosures.some(other => other !== item && other.open && other.querySelector('.nb-site-nav__panel').contains(document.activeElement))) return;
+      hoverOpened = item;
+      item.open = true;
+    });
+    item.addEventListener('pointerleave', event => {
+      if (event.pointerType !== 'mouse' || hoverOpened !== item) return;
+      hoverOpened = undefined;
+      if (!item.querySelector('.nb-site-nav__panel').contains(document.activeElement)) item.open = false;
+    });
+    summary.addEventListener('click', event => {
+      // Do not close a menu just because the mouse clicks after opening it by hovering.
+      if (event.pointerType === 'mouse' && hoverOpened === item && item.open) event.preventDefault();
+    });
+  }
   menu.addEventListener('focusin', (event) => {
     disclosures.forEach((item) => {
       if (item.open && !item.contains(event.target)) item.open = false;
@@ -36,12 +60,14 @@
     if (event.relatedTarget && !header.contains(event.relatedTarget)) setMenu(false);
   });
   document.addEventListener('keydown', (event) => {
-    if (event.key !== 'Escape' || !header.contains(document.activeElement)) return;
-    const open = disclosures.find(item => item.open);
+    if (event.key !== 'Escape') return;
+    const focusInHeader = header.contains(document.activeElement);
+    const open = disclosures.find(item => item.open && (focusInHeader || item === hoverOpened));
     if (open) {
       event.preventDefault();
+      hoverOpened = undefined;
       open.open = false;
-      open.querySelector('summary').focus();
+      if (focusInHeader) open.querySelector('summary').focus();
     } else if (header.hasAttribute('data-menu-open')) {
       event.preventDefault();
       setMenu(false);

@@ -376,9 +376,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <link href="../assets/css/custom.css" rel="stylesheet">
     <link href="../assets/css/zoho-lightbox.css" rel="stylesheet">
     <link href="../assets/css/translate-calculator.css" rel="stylesheet">
-    <link href="../assets/css/nubart.css?v=8" rel="stylesheet">
-    <link href="../assets/css/nubart-chrome.css?v=8" rel="stylesheet">
-    <link href="../assets/css/nubart-translate-pilot.css?v=4" rel="stylesheet">
+    <link href="../assets/css/nubart.css?v=10" rel="stylesheet">
+    <link href="../assets/css/nubart-chrome.css?v=10" rel="stylesheet">
+    <link href="../assets/css/nubart-translate-pilot.css?v=10" rel="stylesheet">
 
 </head>
 
@@ -639,25 +639,22 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     </section>
 
     <!-- ======= Start of pricing and calculator Section ======= -->
-    <section id="pricing" class="nb-section nb-section--tint" aria-labelledby="nb-pricing-title">
+    <section id="pricing" class="nb-section nb-section--tint nb-pricing" aria-labelledby="nb-pricing-title">
         <div class="nb-wrap">
 
-            <!-- Header -->
-            <div class="row justify-content-center">
-                <div class="col-12 text-center mb-4">
-                    <h2 class="nb-title" id="nb-pricing-title">Pricing &amp; Cost Calculator</h2>
-                    <p class="nb-lede">Calculate your exact event cost in seconds</p>
-                </div>
+            <div class="nb-section-intro">
+                <h2 class="nb-title" id="nb-pricing-title">Pricing &amp; Cost Calculator</h2>
+                <p class="nb-lede">Calculate your exact event cost in seconds</p>
             </div>
 
             <div class="row nb-pricing__layout">
 
                 <!-- LEFT: Pricing -->
                 <div class="col-lg-5">
-                    <div class="card h-100 border card-static">
+                    <div class="card h-100">
                         <div class="card-body d-flex flex-column">
 
-                            <h3 class="nb-card__title">Pay-as-you-go</h3>
+                            <div class="d-flex align-items-center mb-3"><span class="nb-card__badge nb-card__badge--inline me-2"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#cash-coin"/></svg></span><h3 class="nb-card__title mb-0">Pay-as-you-go</h3></div>
 
                             <div class="nb-price-summary">
                                 <span class="nb-price-summary__value">€349</span>
@@ -711,7 +708,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     </div>
 
                     <!-- Step 1 -->
-                        <div class="card shadow-lg border mb-3" id="calc-step-1">
+                        <div class="card mb-3" id="calc-step-1">
                             <div class="card-body">
                                 <h3 class="nb-card__title">Your event cost</h3>
                                 <p class="text-muted small mb-3">Calculate in seconds</p>
@@ -737,7 +734,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </div>
 
                         <!-- Step 2: Multi-room -->
-                        <div class="card shadow-sm border mb-3 d-none" id="calc-step-2">
+                        <div class="card mb-3 d-none" id="calc-step-2">
                             <div class="card-body">
                                 <p class="nb-calc-step mb-1">Step 2 of 4</p>
                                 <h3 class="nb-card__title">Is this a multi-room event?</h3>
@@ -763,7 +760,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </div>
 
                         <!-- Step 4: Confidentiality / LWAC -->
-                        <div class="card shadow-sm border mb-3 d-none" id="calc-step-4">
+                        <div class="card mb-3 d-none" id="calc-step-4">
                             <div class="card-body">
                                 <p class="nb-calc-step mb-1">Step 3 of 4</p>
                                 <h3 class="nb-card__title">Is what will be discussed at this event confidential?</h3>
@@ -810,7 +807,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </div>
 
                         <!-- Step 5: Result -->
-                        <div class="card shadow-sm border mb-3 d-none" id="calc-step-5">
+                        <div class="card mb-3 d-none" id="calc-step-5">
                             <div class="card-body">
                                 <p class="nb-calc-step mb-1">Step 4 of 4</p>
                                 <h3 class="nb-card__title mb-3">Your estimate</h3>
@@ -854,7 +851,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                         <!-- Quote request fallback panel -->
                         <div id="calc-quote-panel" class="d-none mt-2" data-calc-instant-scroll>
-                            <div class="card border shadow-sm">
+                            <div class="card">
                                 <div class="card-body">
                                     <div class="d-flex justify-content-between align-items-start mb-3">
                                         <h4 class="nb-card__title mb-0">Your quote request is ready</h4>
@@ -1587,7 +1584,7 @@ Thank you`,
 
 <script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
 <script src="../assets/vendor/glightbox/js/glightbox.min.js" defer></script>
-<script src="../assets/js/nubart-chrome.js" defer></script>
+<script src="../assets/js/nubart-chrome.js?v=10" defer></script>
 <script src="../assets/js/translate-pilot.js" defer></script>
 
 <!-- Hubspot Analytics scripts with proper async loading -->

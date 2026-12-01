@@ -1,6 +1,6 @@
 # Shared HTML components
 
-The English GUIDE and TRANSLATE landing pages now share a header, footer, and menu behavior. Other pages still use the legacy site chrome.
+The English GUIDE, LIVE, and TRANSLATE landing pages share a header, footer, and menu behavior. Other pages still use the legacy site chrome.
 
 - **Foundation:** `assets/css/nubart.css` owns tokens and reusable `.nb-*` classes.
 - **Shared shell:** `assets/css/nubart-chrome.css` and `assets/js/nubart-chrome.js` own the header, footer, menu behavior, shared landing patterns, and adapters for the existing video and Zoho widgets. Load the foundation first, the shell second, and the page's stylesheet last. Opt in with `nb-theme nb-chrome` on the body.
@@ -9,9 +9,11 @@ The English GUIDE and TRANSLATE landing pages now share a header, footer, and me
 
 ## Product navigation, logos, and motion
 
-- Both pilots use the same `.nb-product-nav` markup and chrome styles. Products set the surface and hover colors; alignment, type, CTA treatment, responsive rules, and interaction timing are shared. Use `.nb-product-nav__extra` for items already provided by the main menu on mobile and `.nb-product-nav--dense` for bars that need the extra tablet width.
-- Size `.nb-hero__logo` by height, not width. The product wordmarks have different proportions and should keep their natural widths. Use `.nb-wrap--narrow` for readable FAQ sections with the same width and gutters.
-- Header and product dropdowns use the shared fade token on open and close in browsers with `::details-content`; older browsers fade in and close immediately.
+- All three product pages use the same `.nb-product-nav` markup and chrome styles. Products set the surface and hover colors; alignment, type, CTA treatment, responsive rules, and interaction timing are shared. Use `.nb-product-nav__extra` for items already provided by the main menu on mobile and `.nb-product-nav--dense` for bars that need the extra tablet width.
+- Use `.nb-hero` for a full-height opening section (`min-block-size: 100svh`), letting content grow on small screens rather than clipping it. Size `.nb-hero__logo` by height so the wordmarks keep their natural proportions. Use `.nb-client-grid` for static customer logos and `.nb-wrap--narrow` for FAQ width and gutters.
+- The main header’s dropdowns open on hover with a desktop mouse. Keep the trigger and panel contiguous; the user must be able to move into the panel and dismiss it with Escape. Touch and keyboard use native disclosure activation. Header and product dropdowns use the shared fade token on open and close in browsers with `::details-content`; older browsers fade in and close immediately.
+- Use the shared SVG sprite and `.nb-card__badge` for decorative feature icons. Reuse the same glyph for the same action or concept; use `.nb-card__badge--inline` for a badge beside a heading.
+- Use `.nb-pricing` and `.nb-pricing__layout` for the calculator sections. Cards are flat, bordered surfaces without hover effects, scale, or shadow. Only actual controls have hover feedback. Preserve product-specific calculator rules and print hooks.
 
 ## Accordions and buttons
 
@@ -33,7 +35,7 @@ From the repo root:
 
 ```sh
 python3 .claude/scripts/sync-design-components.py --check
-python3 .claude/scripts/sync-design-components.py --write audio-guides/index.html ai-simultaneous-interpretation/index.html
+python3 .claude/scripts/sync-design-components.py --write audio-guides/index.html digital-tour-guide-app/index.html ai-simultaneous-interpretation/index.html
 ```
 
 `--check` reports drift without writing. `--write` requires explicit allowlisted HTML paths and only replaces markup inside the named blocks; it keeps the mobile product slot as authored. Missing, duplicate, and malformed markers are errors. Review the diff after syncing, even for a small link change. For a page not listed in the manifest, do not add markers or run sync until that rollout has been reviewed.

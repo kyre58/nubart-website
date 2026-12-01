@@ -7,17 +7,6 @@
 .nb-work { --nb-grid-min: 17rem; }
 .nb-work .nb-card { box-shadow: var(--nb-shadow); }
 .nb-work .nb-card:nth-child(2) { --nb-surface: var(--nb-accent-soft); }
-.nb-card__badge {
-    display: inline-grid;
-    place-items: center;
-    inline-size: 2.75rem;
-    block-size: 2.75rem;
-    margin-block-end: var(--nb-space-4);
-    border-radius: var(--nb-radius-small);
-    background: var(--nb-accent-soft);
-    color: var(--nb-accent);
-    font-size: 1.4rem;
-}
 .nb-work .nb-card:nth-child(2) .nb-card__badge,
 .nb-work .nb-card:nth-child(2) .nb-steps li::before { background: #c5ebe7; }
 .nb-steps { display: grid; gap: var(--nb-space-3); margin: var(--nb-space-4) 0 0; padding: 0; list-style: none; counter-reset: nb-step; }
@@ -156,45 +145,8 @@
 }
 
 .nb-translate #clients { border-block: 1px solid var(--nb-line); background: var(--nb-tint); }
-.nb-client-grid {
-    --nb-logo-columns: 2;
-    --nb-logo-gap: clamp(.5rem, 1vw, .875rem);
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: var(--nb-logo-gap);
-    margin: 0;
-    padding: 0;
-    list-style: none;
-}
-.nb-client-grid > li {
-    display: grid;
-    place-items: center;
-    flex: 0 0 calc((100% - (var(--nb-logo-columns) - 1) * var(--nb-logo-gap)) / var(--nb-logo-columns));
-    min-inline-size: 0;
-    min-block-size: clamp(4.5rem, 8vw, 6.25rem);
-    padding: var(--nb-space-2);
-    border: 1px solid var(--nb-line);
-    border-radius: var(--nb-radius);
-    background: var(--nb-surface);
-}
-.nb-client-grid img { display: block; inline-size: min(100%, 9rem); block-size: auto; }
-.nb-client-grid__inverse { border-radius: var(--nb-radius-small); background: var(--nb-dark-raised); }
-@media (min-width: 36rem) { .nb-client-grid { --nb-logo-columns: 4; } }
-@media (min-width: 69rem) { .nb-client-grid { --nb-logo-columns: 7; } }
-
 /* The calculator retains Bootstrap's state and print hooks; its composition is Nubart-owned. */
 @media screen {
-    .nb-pricing__layout {
-        display: grid;
-        gap: clamp(var(--nb-space-4), 2.5vw, var(--nb-space-6));
-        max-inline-size: 40rem;
-        margin: 0 auto;
-    }
-    .nb-pricing__layout > * { width: auto; min-inline-size: 0; padding: 0; }
-    @media (min-width: 48rem) {
-        .nb-pricing__layout { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); max-inline-size: none; }
-    }
     .nb-price-summary {
         display: grid;
         gap: var(--nb-space-2);
@@ -206,47 +158,4 @@
     .nb-price-summary__details, .nb-price-features { font-size: var(--nb-text-small); }
     .nb-price-summary__details small { font-size: inherit; }
     .nb-price-features { margin-block-end: var(--nb-space-5); }
-    .nb-translate #pricing .text-muted { color: var(--nb-muted) !important; }
-    .nb-translate #pricing .card {
-        padding: 0;
-        border-color: var(--nb-line) !important;
-        border-radius: var(--nb-radius-large);
-        box-shadow: var(--nb-shadow) !important;
-        transform: none;
-        backface-visibility: visible;
-        will-change: auto;
-    }
-    .nb-translate #pricing .card-body { padding: var(--nb-card-padding); }
-    .nb-translate #pricing .card::after { transition: none; }
-    .nb-translate #pricing :is(.btn, .form-control) { min-block-size: var(--nb-hit); border-radius: var(--nb-radius-small); }
-    .nb-translate #pricing .btn { transition: background-color var(--nb-feedback), color var(--nb-feedback), border-color var(--nb-feedback), box-shadow var(--nb-feedback); }
-    .nb-translate #pricing .form-control { transition: border-color var(--nb-feedback), background-color var(--nb-feedback), box-shadow var(--nb-feedback); }
-    .nb-translate #pricing .form-control:not(.is-invalid):focus { border-color: var(--nb-accent); box-shadow: none; }
-    .nb-translate #pricing .btn-outline-secondary {
-        --bs-btn-color: var(--nb-ink);
-        --bs-btn-border-color: var(--nb-muted);
-        --bs-btn-hover-color: var(--nb-accent);
-        --bs-btn-hover-bg: var(--nb-tint);
-        --bs-btn-hover-border-color: var(--nb-accent);
-        --bs-btn-active-color: var(--nb-accent);
-        --bs-btn-active-bg: var(--nb-accent-soft);
-        --bs-btn-active-border-color: var(--nb-accent);
-    }
-    /* custom.css declares the legacy button colors !important. The calculator toggles these classes. */
-    .nb-translate #pricing .btn-primary { background: var(--nb-action) !important; border-color: var(--nb-action) !important; color: #fff; }
-    .nb-translate #pricing .btn-primary:is(:hover, :focus-visible) { background: var(--nb-action-hover) !important; border-color: var(--nb-action-hover) !important; }
-    .nb-translate #pricing .btn-primary:active { background: var(--nb-action-pressed) !important; border-color: var(--nb-action-pressed) !important; }
-    @media (hover: hover) {
-        .nb-translate #pricing .form-control:not(:is(:disabled, :focus, .is-invalid)):hover { border-color: var(--nb-muted); }
-    }
-    .nb-translate #pricing .nb-calc-step {
-        inline-size: fit-content;
-        padding: .2em .65em;
-        border-radius: var(--nb-radius-small);
-        background: var(--nb-accent-soft);
-        color: var(--nb-accent);
-        font-size: var(--nb-text-small);
-        font-weight: 700;
-    }
-    .nb-translate #pricing .nb-icon { flex-shrink: 0; }
 }

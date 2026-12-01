@@ -90,7 +90,6 @@
 .nb-guide-feature-grid .nb-card { padding: var(--nb-space-5); }
 .nb-guide-feature-grid .nb-card p { margin: 0; }
 .nb-guide-feature-grid__image { display: block; width: min(100%, 19rem); height: auto; margin-inline: auto; }
-.nb-guide-feature-icon { color: var(--nb-accent); font-size: 1.35em; }
 @media (min-width: 62rem) {
     .nb-guide-feature-grid { grid-template-columns: minmax(0, 1fr) minmax(0, .84fr) minmax(0, 1fr); }
 }

@@ -90,7 +90,7 @@ html:has(> .nb-chrome) { scroll-padding-block-start: 8.5rem; }
 .nb-site-nav .nb-site-nav__panel {
     --nb-focus: var(--nb-light-accent);
     position: absolute;
-    inset-block-start: calc(100% + .375rem);
+    inset-block-start: 100%; /* Keep the trigger and hoverable panel contiguous. */
     inset-inline-end: 0;
     inline-size: max-content;
     min-inline-size: 10rem;
@@ -261,7 +261,7 @@ html:has(> .nb-chrome) { scroll-padding-block-start: 8.5rem; }
     --nb-photo-overlay: linear-gradient(180deg, rgb(13 19 25 / 29%), rgb(15 25 30 / 77%) 43%, rgb(13 24 29 / 86%) 70%, rgb(13 24 29 / 37%));
     display: grid;
     align-items: center;
-    min-block-size: clamp(35rem, 78svh, 49rem);
+    min-block-size: 100svh;
     padding-block: calc(var(--nb-site-bar) + clamp(2.5rem, 7svh, 5rem)) clamp(3rem, 8svh, 6rem);
     color: var(--nb-ink);
     text-align: center;
@@ -333,6 +333,88 @@ html:has(> .nb-chrome) { scroll-padding-block-start: 8.5rem; }
     .nb-chrome .nb-back-top:hover { background: var(--nb-action); color: #fff; }
 }
 .nb-chrome .nb-back-top:active { background: var(--nb-action-pressed); color: #fff; }
+
+.nb-client-grid {
+    --nb-logo-columns: 2;
+    --nb-logo-gap: clamp(.5rem, 1vw, .875rem);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--nb-logo-gap);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.nb-client-grid > li {
+    display: grid;
+    place-items: center;
+    flex: 0 0 calc((100% - (var(--nb-logo-columns) - 1) * var(--nb-logo-gap)) / var(--nb-logo-columns));
+    min-inline-size: 0;
+    min-block-size: clamp(4.5rem, 8vw, 6.25rem);
+    padding: var(--nb-space-2);
+    border: 1px solid var(--nb-line);
+    border-radius: var(--nb-radius);
+    background: var(--nb-surface);
+}
+.nb-client-grid img { display: block; inline-size: min(100%, 9rem); block-size: auto; }
+.nb-client-grid__inverse { border-radius: var(--nb-radius-small); background: var(--nb-dark-raised); }
+@media (min-width: 36rem) { .nb-client-grid { --nb-logo-columns: 4; } }
+@media (min-width: 69rem) { .nb-client-grid { --nb-logo-columns: var(--nb-logo-columns-wide, 7); } }
+
+/* Shared pricing on opted-in product pages. Keep Bootstrap markup for the calculators and print hooks. */
+@media screen {
+    .nb-pricing__layout {
+        display: grid;
+        gap: clamp(var(--nb-space-4), 2.5vw, var(--nb-space-6));
+        max-inline-size: 40rem;
+        margin: 0 auto;
+    }
+    .nb-pricing__layout > * { width: auto; min-inline-size: 0; padding: 0; }
+    @media (min-width: 48rem) {
+        .nb-pricing__layout { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); max-inline-size: none; }
+    }
+    .nb-pricing .text-muted { color: var(--nb-muted) !important; }
+    .nb-pricing .card {
+        padding: 0;
+        border: 1px solid var(--nb-line) !important;
+        border-radius: var(--nb-radius-large);
+        background-color: var(--nb-surface);
+        color: var(--nb-ink);
+    }
+    /* Neutralize the legacy global card hover, including its important shadow and scale. */
+    .nb-pricing .card, .nb-pricing .card:hover {
+        box-shadow: none !important;
+        transform: none !important;
+        backface-visibility: visible;
+        will-change: auto;
+    }
+    .nb-pricing .card::after { content: none; }
+    .nb-pricing .card > .card-body { padding: var(--nb-card-padding) !important; }
+    .nb-pricing :is(.btn, .form-control) { min-block-size: var(--nb-hit); border-radius: var(--nb-radius-small); }
+    .nb-pricing .btn { transition: color var(--nb-feedback), background-color var(--nb-feedback), border-color var(--nb-feedback); }
+    .nb-pricing .form-control:not(.is-invalid):focus { border-color: var(--nb-accent); box-shadow: none; }
+    .nb-pricing .btn-outline-secondary { color: var(--nb-ink); border-color: var(--nb-muted); }
+    .nb-pricing .btn-outline-secondary:focus-visible { background-color: var(--nb-tint); color: var(--nb-accent); border-color: var(--nb-accent); }
+    .nb-pricing .btn-primary { background-color: var(--nb-action) !important; border-color: var(--nb-action) !important; color: var(--nb-action-ink); }
+    .nb-pricing .btn-primary:focus-visible { background-color: var(--nb-action-hover) !important; border-color: var(--nb-action-hover) !important; }
+    @media (hover: hover) {
+        .nb-pricing .btn-outline-secondary:not(:disabled):hover { background-color: var(--nb-tint); color: var(--nb-accent); border-color: var(--nb-accent); }
+        .nb-pricing .btn-primary:not(:disabled):hover { background-color: var(--nb-action-hover) !important; border-color: var(--nb-action-hover) !important; }
+    }
+    .nb-pricing .btn-outline-secondary:not(:disabled):active { background-color: var(--nb-accent-soft); color: var(--nb-accent); border-color: var(--nb-accent); }
+    .nb-pricing .btn-primary:not(:disabled):active { background-color: var(--nb-action-pressed) !important; border-color: var(--nb-action-pressed) !important; }
+    .nb-pricing .nb-calc-step {
+        inline-size: fit-content;
+        padding: .2em .65em;
+        border-radius: var(--nb-radius-small);
+        background: var(--nb-accent-soft);
+        color: var(--nb-accent);
+        font-size: var(--nb-text-small);
+        font-weight: 700;
+    }
+    .nb-pricing .nb-icon { flex-shrink: 0; }
+}
+@media print { .nb-pricing .nb-section-intro { display: none !important; } }
 
 /* Same page gutter and tap targets as the header and main panels. */
 .nb-chrome #footer.nb-footer {

@@ -197,6 +197,19 @@
     text-wrap: balance;
 }
 
+.nb-card__badge {
+    display: inline-grid;
+    place-items: center;
+    inline-size: 2.75rem;
+    block-size: 2.75rem;
+    margin-block-end: var(--nb-space-4);
+    border-radius: var(--nb-radius-small);
+    background: var(--nb-accent-soft);
+    color: var(--nb-accent);
+    font-size: 1.4rem;
+}
+.nb-card__badge--inline { flex: none; margin-block-end: 0; }
+
 .nb-actions {
     display: flex;
     flex-wrap: wrap;

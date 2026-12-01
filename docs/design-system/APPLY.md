@@ -29,7 +29,7 @@ Repeat this section for each page. Include a short snippet or focused diff if th
 - **Behavior to preserve:** [Relevant IDs, JS hooks, form URLs and calculator actions.]
 - **Differences to flag:** [Known upstream edits or proposed exceptions that need approval.]
 
-Preserve current text, URLs and link destinations, meta tags, canonical, hreflang, JSON-LD (including dates), and analytics. Add or remove stylesheet and script includes only as specified. Do not apply the changes to other pages or languages unless they are listed. If your normal project rules require a metadata change, flag it for the maintainer rather than making an unlisted edit.
+Reuse the matching shared component as shown in the reference pages. Do not introduce a one-off layout, icon style, or motion variant without a documented functional reason. Preserve current text, URLs and link destinations, meta tags, canonical, hreflang, JSON-LD (including dates), and analytics. Add or remove stylesheet and script includes only as specified. Do not apply the changes to other pages or languages unless they are listed. If your normal project rules require a metadata change, flag it for the maintainer rather than making an unlisted edit.
 
 ## Verify before reporting back
 

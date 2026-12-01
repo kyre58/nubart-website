@@ -6,8 +6,8 @@ This fork is where we develop and test design changes. Nubart applies the approv
 
 1. Sync with `upstream/master` and record the upstream commit used for the batch. `upstream` is `nubart/nubart.github.io`; `origin` is `kyre58/nubart-website`.
 2. Pick a few English reference pages. Make scoped layout and markup changes, keeping editorial copy, existing destinations, meta tags, JSON-LD (including dates), canonical and hreflang out of the handoff diff. Flag proposed copy or metadata changes for the maintainer rather than bundling them. Don't edit translations as part of a design batch.
-3. Opt in page by page. Add reusable tokens and primitives to [`nubart.css`](../../assets/css/nubart.css) under `.nb-theme`. [`nubart-chrome.css`](../../assets/css/nubart-chrome.css) and [`nubart-chrome.js`](../../assets/js/nubart-chrome.js) provide the shared shell on opted-in pages. Keep page composition and compatibility rules in that page's CSS. Leave shared legacy files alone; unlink a legacy dependency only on a tested page when nothing there still needs it.
-4. Test desktop, tablet and mobile. Every interactive element must use the shared motion tokens and the same easing and timing for equivalent interactions across pages. Verify visible hover feedback in both directions, press/open behavior, keyboard focus, and reduced motion. Exercise menus, forms (without submitting test leads), calculators, and page links. Store visual checks outside the repo. Record useful performance results with the test setup, separately from the handoff instructions.
+3. Before editing a new page, inventory its sections and controls against the reference pages. Start from the closest matching shared component: full-viewport hero and logo sizing, main and product nav, buttons and link lines, feature badges and sprite icons, flat cards, comparison tables, customer grids, accordions, and pricing where applicable. Reuse the existing markup and states rather than recreating them in page CSS. Introduce a variant only for a different purpose, a distinct layout need, or an integration constraint; document why. Put reusable tokens and primitives in [`nubart.css`](../../assets/css/nubart.css) and shared landing patterns in [`nubart-chrome.css`](../../assets/css/nubart-chrome.css) and [`nubart-chrome.js`](../../assets/js/nubart-chrome.js). Keep page-specific composition and compatibility rules scoped. Leave legacy styles alone outside opted-in pages.
+4. Test desktop, tablet and mobile. Every interactive element must use the shared motion tokens and the same easing and timing for equivalent interactions across pages. Compare the new page side by side with the references at identical viewport sizes. Verify visible hover feedback in both directions, press/open behavior, pointer and touch menus, keyboard focus, reduced motion, and that static cards do not move, tint, or gain a shadow. Exercise menus, forms (without submitting test leads), calculators, and page links. Store visual checks outside the repo. Record useful performance results with the test setup, separately from the handoff instructions.
 5. When ready to hand off, compare against the latest upstream again. Bundle only explicitly listed files. The maintainer should apply the design to her current HTML, not replace a page that may have changed since the reference was made.
 
 See the [shared component contract](SHARED-COMPONENTS.md) for header/footer ownership, variants, and how to sync marked blocks without changing deployment.
@@ -35,7 +35,10 @@ Claude Code will not automatically read a ZIP or an `APPLY.md` outside its check
 ### English GUIDE
 
 - Page: [`audio-guides/`](../../audio-guides/). Uses the same shared shell with a separate GUIDE product menu and its original Terms route. See the [apply instructions](pages/guide/APPLY.md) and [performance results](pages/guide/PERFORMANCE.md).
-- The shared component check covers both pages. It does not opt in or modify other pages automatically.
+### English LIVE
+
+- Page: [`digital-tour-guide-app/`](../../digital-tour-guide-app/). Reuses the product navigation, hero, logo grid, accordion and action styles. Keeps the guided-tour copy and original trial-kit form, calculator, media, and quote paths. See the [LIVE notes](pages/live/APPLY.md).
+- The shared component check covers all three opted-in product pages. It does not opt in or modify other pages automatically. Keep the page notes current, but wait until the whole site is ready to package the final handoff.
 
 ## Cloudflare Git preview (fork only)
 
