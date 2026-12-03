@@ -25,7 +25,7 @@
                         <summary>Contact <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
                         <ul class="nb-site-nav__panel" role="list">
                             <li><a href="{{root}}about.html">About us</a></li>
-                            <li><a href="{{root}}contact.html">{{contact_label}}</a></li>
+                            <li><a href="{{root}}contact.html"{{current_contact}}>{{contact_label}}</a></li>
                         </ul>
                     </details>
                 </li>

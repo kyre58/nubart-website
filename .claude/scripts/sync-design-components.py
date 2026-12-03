@@ -50,6 +50,7 @@ def render(page, settings, text):
         'current_sync': ' aria-current="page"' if settings['product'] == 'sync' else '',
         'footer_note': f"<br><small>{escape(settings['footer_note'])}</small>" if settings.get('footer_note') else '',
         'current_translate': ' aria-current="page"' if settings['product'] == 'translate' else '',
+        'current_contact': ' aria-current="page"' if settings['product'] == 'contact' else '',
         'mobile_items': mobile,
     }
     for block in BLOCKS:

@@ -1,20 +1,10 @@
-/* The catalog starts under the fixed inner header, without a full-height product hero. */
+/* Keep the GUIDE product palette on its catalog. */
 .nb-customers {
-    padding-block-start: var(--nb-site-bar);
     --nb-product-nav-surface: var(--nb-action);
     --nb-product-nav-hover: var(--nb-action-hover);
 }
 .nb-customers .nb-product-nav [aria-current="page"] { text-decoration: underline; text-underline-offset: .22em; }
 
-.nb-customers__intro {
-    --nb-section-space: clamp(1.5rem, 1rem + 2vw, 3.5rem);
-    border-block-end: 1px solid var(--nb-line);
-}
-.nb-customers__intro .nb-breadcrumb {
-    padding-block: 0;
-    margin-block-end: var(--nb-space-3);
-}
-.nb-customers__intro .nb-title { text-wrap: pretty; }
 .nb-customers__stats {
     display: flex;
     flex-wrap: wrap;

@@ -14,7 +14,7 @@
             <nav aria-labelledby="nb-footer-links-title">
                 <h2 class="nb-footer__title" id="nb-footer-links-title">Useful Links</h2>
                 <ul class="nb-footer__links" role="list">
-                    <li><a href="{{root}}contact.html">Contact</a></li>
+                    <li><a href="{{root}}contact.html"{{current_contact}}>Contact</a></li>
                     <li><a href="{{root}}legal-notice.html" rel="nofollow">Legal notice</a></li>
                     <li><a href="{{terms_path}}" rel="nofollow">{{terms_label}}</a></li>
                     <li><a href="{{root}}privacy-policy.html" rel="nofollow">Privacy policy website</a></li>

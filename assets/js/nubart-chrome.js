@@ -128,8 +128,9 @@
       const dialog = formOverlay.querySelector('#zf-lightbox-container');
       dialog.setAttribute('role', 'dialog');
       dialog.setAttribute('aria-modal', 'true');
-      dialog.setAttribute('aria-label', formLabel);
-      formOverlay.querySelector('iframe')?.setAttribute('title', `${formLabel} request form`);
+      const label = formTrigger?.dataset.nbZoho || formLabel;
+      dialog.setAttribute('aria-label', label);
+      formOverlay.querySelector('iframe')?.setAttribute('title', `${label} request form`);
       const close = formOverlay.querySelector('.zf-lightbox-close');
       close.setAttribute('role', 'button');
       close.setAttribute('aria-label', closeLabel);
@@ -144,10 +145,16 @@
     }
   };
   document.addEventListener('click', (event) => {
-    const link = event.target.closest('[data-nb-trial], [data-nb-quote]');
+    const link = event.target.closest('[data-nb-trial], [data-nb-quote], a[data-nb-zoho]');
     if (!link) return;
+    if (link.hasAttribute('data-nb-zoho')) {
+      // Preserve the real destination for modified clicks and when the widget is unavailable.
+      if (typeof ZohoLightbox === 'undefined' || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      ZohoLightbox.open(link.href);
+    }
     formTrigger = link;
-    // The page keeps Zoho's existing inline click handlers. Sync after they run.
+    // Legacy pages keep their inline handlers; synchronize after those handlers run.
     setTimeout(syncTrial, 0);
   }, true);
   document.addEventListener('keydown', (event) => {

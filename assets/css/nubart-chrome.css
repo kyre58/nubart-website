@@ -47,6 +47,8 @@ html:has(> .nb-chrome) { scroll-padding-block-start: 8.5rem; }
     transition: opacity var(--nb-fade);
 }
 .nb-site-header--inner { background: var(--nb-action-hover); }
+.nb-chrome:has(> .nb-site-header--inner) { padding-block-start: var(--nb-site-bar); }
+html:has(.nb-site-header--inner):not(:has(.nb-product-nav)) { scroll-padding-block-start: 5rem; }
 .nb-site-header:is([data-scrolled], [data-menu-open])::before { opacity: 1; }
 .nb-site-header__bar {
     position: relative;
@@ -328,6 +330,12 @@ html:has(> .nb-chrome) { scroll-padding-block-start: 8.5rem; }
 }
 .nb-breadcrumb .nb-icon { font-size: .7em; }
 .nb-breadcrumb__context { margin-inline-start: auto; text-align: end; }
+.nb-inner-intro {
+    --nb-section-space: clamp(1.5rem, 1rem + 2vw, 3.5rem);
+    border-block-end: 1px solid var(--nb-line);
+}
+.nb-inner-intro .nb-breadcrumb { padding-block: 0; margin-block-end: var(--nb-space-3); }
+.nb-inner-intro .nb-title { text-wrap: pretty; }
 @media (max-width: 47.99rem) { .nb-breadcrumb__context { display: none; } }
 .nb-about { padding-block-start: clamp(2rem, 1.25rem + 2vw, 4rem); }
 .nb-about__layout { align-items: center; --nb-grid-gap: clamp(1.5rem, 4vw, 4rem); }
@@ -586,11 +594,23 @@ html:has(> .nb-chrome) { scroll-padding-block-start: 8.5rem; }
     .nb-footer__links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
+@supports (transition-behavior: allow-discrete) {
+    .nb-chrome #zf-lightbox-overlay {
+        transition: opacity var(--nb-feedback), display var(--nb-feedback) allow-discrete;
+    }
+    .nb-chrome #zf-lightbox-overlay[style*="display: none"] { opacity: 0; pointer-events: none; }
+    @starting-style { .nb-chrome #zf-lightbox-overlay { opacity: 0; } }
+}
 .nb-chrome #zf-lightbox-container { border-radius: var(--nb-radius); transition: height var(--nb-disclosure); }
 .nb-chrome .zf-lightbox-close {
     --nb-focus: var(--nb-on-dark-accent);
+    inset: -.875rem -.625rem auto auto;
+    inline-size: var(--nb-hit);
+    block-size: var(--nb-hit);
     transition: background-color var(--nb-feedback), border-color var(--nb-feedback);
 }
+.nb-chrome .zf-lightbox-close::before,
+.nb-chrome .zf-lightbox-close::after { inset: calc(50% - 9px) auto auto calc(50% - 1px); }
 .nb-chrome .zf-lightbox-close:is(:hover, :focus-visible) { background-color: var(--nb-dark-hover); border-color: var(--nb-on-dark-accent); }
 .nb-chrome .zf-lightbox-close:active { background-color: var(--nb-dark-pressed); }
 
