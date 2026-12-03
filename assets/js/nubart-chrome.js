@@ -14,7 +14,7 @@
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const backToTop = document.querySelector('.nb-back-top');
   const zone = document.querySelector('.nb-scroll-marker');
-  const hero = root.querySelector('.nb-hero, #hero');
+  const backToTopThreshold = root.querySelector('[data-nb-back-top-threshold], .nb-hero, #hero');
   const setMenu = (open) => {
     header.toggleAttribute('data-menu-open', open);
     toggle.setAttribute('aria-expanded', String(open));
@@ -93,8 +93,8 @@
   }
   const past = (entry) => !entry.isIntersecting && entry.boundingClientRect.bottom <= 0;
   if (zone) new IntersectionObserver(([entry]) => header.toggleAttribute('data-scrolled', past(entry))).observe(zone);
-  if (backToTop && hero) {
-    new IntersectionObserver(([entry]) => { backToTop.hidden = !past(entry); }).observe(hero);
+  if (backToTop && backToTopThreshold) {
+    new IntersectionObserver(([entry]) => { backToTop.hidden = !past(entry); }).observe(backToTopThreshold);
     backToTop.addEventListener('click', () => {
       header.querySelector('.nb-site-header__brand').focus({ preventScroll: true });
     });

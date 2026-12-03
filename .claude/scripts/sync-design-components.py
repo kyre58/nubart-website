@@ -28,7 +28,7 @@ def inside(text, block):
 def render(page, settings, text):
     language = settings['language']
     variant = settings['header_variant']
-    if not re.fullmatch(r'[a-z]{2}(?:-[a-z]{2})?', language) or variant not in {'hero', 'inner'}:
+    if not re.fullmatch(r'[a-z]{2}(?:-[a-z]{2})?', language) or variant not in {'hero', 'inner', 'blog'}:
         raise ValueError('unsupported language or header variant')
     _, content, end, _ = inside(text, 'header')
     before, _, _, after = inside(text[content:end], 'mobile-items')
@@ -38,7 +38,9 @@ def render(page, settings, text):
     root = relpath('.', str(PurePosixPath(page).parent)) + '/'
     values = {
         'root': root,
-        'header_modifier': ' nb-site-header--inner' if variant == 'inner' else '',
+        'header_open': ('<header id="header" class="fixed-top header-inner-pages">\n<div class="nb-site-header nb-site-header--inner">'
+                        if variant == 'blog' else '<header class="nb-site-header' + (' nb-site-header--inner' if variant == 'inner' else '') + '">'),
+        'header_close': '</div>\n</header>' if variant == 'blog' else '</header>',
         'contact_label': escape(settings['contact_label']),
         'terms_path': escape(settings['terms_path'], quote=True),
         'terms_label': escape(settings['terms_label']),
@@ -52,6 +54,7 @@ def render(page, settings, text):
         'current_translate': ' aria-current="page"' if settings['product'] == 'translate' else '',
         'current_contact': ' aria-current="page"' if settings['product'] == 'contact' else '',
         'current_about': ' aria-current="page"' if settings['product'] == 'about' else '',
+        'current_blog': ' aria-current="page"' if settings['product'] == 'blog' else '',
         'mobile_items': mobile,
     }
     for block in BLOCKS:

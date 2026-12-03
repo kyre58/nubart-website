@@ -62,7 +62,10 @@ Claude Code will not automatically read a ZIP or an `APPLY.md` outside its check
 ### English About
 
 - Page: [`about.html`](../../about.html). Uses the shared inner shell and product badges, a dated history list, and compact staff cards grouped by role. See the [About notes](pages/about/APPLY.md).
-- The shared component check covers the homepage, all six opted-in product pages, Customers, Contact, and About. It does not modify any unlisted page. Keep the page notes current, but wait until the whole site is ready to package the final handoff.
+### English Blog Hub
+
+- Page: [`x-blog/`](../../x-blog/). Reuses the solid inner header and illustrated cards, with the existing product filters and cover art. See the [Blog Hub notes](pages/blog/APPLY.md).
+- The shared component check covers the homepage, all six opted-in product pages, Customers, Contact, About, and the English Blog hub. It does not modify any unlisted page. Keep the page notes current, but wait until the whole site is ready to package the final handoff.
 
 ## Cloudflare Git preview (fork only)
 

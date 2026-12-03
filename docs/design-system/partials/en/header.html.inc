@@ -1,4 +1,4 @@
-<header class="nb-site-header{{header_modifier}}">
+{{header_open}}
     <div class="nb-wrap nb-site-header__bar">
         <a href="{{root}}" class="nb-site-header__brand"{{current_home}}><img src="{{root}}assets/img/logo.png" width="270" height="48" alt="Nubart home"></a>
         <button type="button" class="nb-menu-toggle" aria-controls="nb-site-nav" aria-expanded="false" aria-label="Main menu" hidden>
@@ -19,7 +19,7 @@
                         </ul>
                     </details>
                 </li>
-                <li><a href="{{root}}x-blog/">Blog</a></li>
+                <li><a href="{{root}}x-blog/"{{current_blog}}>Blog</a></li>
                 <li>
                     <details name="nb-site-navigation">
                         <summary>Contact <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
@@ -51,4 +51,4 @@
             </ul>
         </nav>
     </div>
-</header>
+{{header_close}}
