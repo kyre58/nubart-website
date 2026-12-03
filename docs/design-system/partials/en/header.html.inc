@@ -10,12 +10,12 @@
                     <details name="nb-site-navigation">
                         <summary>Products <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
                         <ul class="nb-site-nav__panel" role="list">
-                            <li><a href="{{root}}audio-guides/"{{current_guide}}><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#headphones"/></svg><span><strong>NUBART GUIDE</strong><small>Self-guided QR-based audio tours (PWA)</small></span></a></li>
-                            <li><a href="{{root}}digital-tour-guide-app/"{{current_live}}><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#headset"/></svg><span><strong>NUBART LIVE</strong><small>Tour guide system with live AI translation</small></span></a></li>
-                            <li><a href="{{root}}audio-commentary-system/"{{current_motion}}><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#bus-front-fill"/></svg><span><strong>NUBART MOTION</strong><small>Triggered commentary system for boats, buses &amp; other vehicles</small></span></a></li>
-                            <li><a href="{{root}}ai-simultaneous-interpretation/"{{current_translate}}><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#translate"/></svg><span><strong>NUBART TRANSLATE</strong><small>Simultaneous AI-translation in real-time for your events</small></span></a></li>
-                            <li><a href="{{root}}audio-guides/ar-game-quiz.html"{{current_game}}><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#controller"/></svg><span><strong>NUBART GAME</strong><small>Interactive AR game and quiz to integrate in your audio guide.</small></span></a></li>
-                            <li><a href="{{root}}sync/"{{current_sync}}><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#person-video3"/></svg><span><strong>NUBART SYNC</strong><small>A QR-code to stream the multilingual audio of your on-site videos in perfect sync.</small></span></a></li>
+                            <li><a href="{{root}}audio-guides/"{{current_guide}}><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#headphones"/></svg><span><strong>Nubart GUIDE</strong><small>Self-guided QR-based audio tours (PWA)</small></span></a></li>
+                            <li><a href="{{root}}digital-tour-guide-app/"{{current_live}}><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#headset"/></svg><span><strong>Nubart LIVE</strong><small>Tour guide system with live AI translation</small></span></a></li>
+                            <li><a href="{{root}}audio-commentary-system/"{{current_motion}}><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#bus-front-fill"/></svg><span><strong>Nubart MOTION</strong><small>Triggered commentary system for boats, buses &amp; other vehicles</small></span></a></li>
+                            <li><a href="{{root}}ai-simultaneous-interpretation/"{{current_translate}}><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#translate"/></svg><span><strong>Nubart TRANSLATE</strong><small>Simultaneous AI-translation in real-time for your events</small></span></a></li>
+                            <li><a href="{{root}}audio-guides/ar-game-quiz.html"{{current_game}}><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#controller"/></svg><span><strong>Nubart GAME</strong><small>Interactive AR game and quiz to integrate in your audio guide.</small></span></a></li>
+                            <li><a href="{{root}}sync/"{{current_sync}}><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#person-video3"/></svg><span><strong>Nubart SYNC</strong><small>A QR-code to stream the multilingual audio of your on-site videos in perfect sync.</small></span></a></li>
                         </ul>
                     </details>
                 </li>
@@ -24,7 +24,7 @@
                     <details name="nb-site-navigation">
                         <summary>Contact <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
                         <ul class="nb-site-nav__panel" role="list">
-                            <li><a href="{{root}}about.html">About us</a></li>
+                            <li><a href="{{root}}about.html"{{current_about}}>About us</a></li>
                             <li><a href="{{root}}contact.html"{{current_contact}}>{{contact_label}}</a></li>
                         </ul>
                     </details>

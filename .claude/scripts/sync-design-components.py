@@ -51,6 +51,7 @@ def render(page, settings, text):
         'footer_note': f"<br><small>{escape(settings['footer_note'])}</small>" if settings.get('footer_note') else '',
         'current_translate': ' aria-current="page"' if settings['product'] == 'translate' else '',
         'current_contact': ' aria-current="page"' if settings['product'] == 'contact' else '',
+        'current_about': ' aria-current="page"' if settings['product'] == 'about' else '',
         'mobile_items': mobile,
     }
     for block in BLOCKS:

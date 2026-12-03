@@ -1,11 +1,11 @@
 # Shared HTML components
 
-The English homepage, Customers catalog, Contact, and GUIDE, LIVE, MOTION, TRANSLATE, GAME, and SYNC pages share a header, footer, and menu behavior. Other pages still use the legacy site chrome.
+The English homepage, Customers catalog, Contact, About, and GUIDE, LIVE, MOTION, TRANSLATE, GAME, and SYNC pages share a header, footer, and menu behavior. Other pages still use the legacy site chrome.
 
 - **Foundation:** `assets/css/nubart.css` owns tokens and reusable `.nb-*` classes.
 - **Shared shell:** `assets/css/nubart-chrome.css` and `assets/js/nubart-chrome.js` own the header, footer, menu behavior, shared landing patterns, and adapters for the existing video and Zoho widgets. Load the foundation first, the shell second, and the page's stylesheet last. Opt in with `nb-theme nb-chrome` on the body.
 - **Page-specific:** Product bars, form URLs and IDs, calculator behavior, and content remain with each page. Mobile product items stay in a nested `nubart:mobile-items` slot in the header, which the sync tool preserves. Per-page active links, contact labels, and Terms destinations come from [`component-pages.json`](component-pages.json).
-- **Variants and languages:** The English `hero` header overlays a photo. The `inner` header uses the same menu with a solid surface for pages that have no dark photo behind it; Customers and Contact use it with the compact `.nb-inner-intro`. The shell reserves a `--nb-site-bar` offset beneath this fixed header. Legacy blog headers still need `fixed-top header-inner-pages` until migrated. Localized pages keep their own labels and regional links and need approval before opt-in.
+- **Variants and languages:** The English `hero` header overlays a photo. The `inner` header uses the same menu with a solid surface for pages that have no dark photo behind it; Customers, Contact, and About use it with the compact `.nb-inner-intro`. The shell reserves a `--nb-site-bar` offset beneath this fixed header. Legacy blog headers still need `fixed-top header-inner-pages` until migrated. Localized pages keep their own labels and regional links and need approval before opt-in.
 
 ## Product navigation, logos, and motion
 
@@ -15,7 +15,9 @@ The English homepage, Customers catalog, Contact, and GUIDE, LIVE, MOTION, TRANS
 - Reuse `.nb-feature-layout` when feature cards flank a product image, as on GUIDE and GAME. Use the shared SVG sprite and `.nb-card__badge` for decorative feature icons. Reuse the same glyph for the same action or concept; use `.nb-card__badge--inline` for a badge beside a heading.
 - Use `.nb-pricing` and `.nb-pricing__layout` for the calculator sections. Cards are flat, bordered surfaces without hover effects, scale, or shadow. Only actual controls have hover feedback. Preserve product-specific calculator rules and print hooks.
 
-## Accordions and buttons
+## Page titles, accordions, and buttons
+
+- Use Title Case for English page titles, including the document title, main heading, and corresponding shared and structured titles. Lowercase short prepositions, articles and coordinating conjunctions unless they begin or end a title or subtitle. Preserve names and acronyms as written, and use the capitalization conventions of each locale on translated pages.
 
 - Use `accordion nb-accordion` for both simple questions and FAQ lists. The shared styles in `nubart.css` own spacing, typography, alignment, focus, and chevrons. Place all question text in `.nb-accordion__label`; an optional leading decorative icon uses `.nb-accordion__icon` and never shares the text column. Set each Bootstrap panel's `data-bs-parent` to its own group. Use the surrounding light/dark theme rather than adding page-specific accordion CSS.
 - Use `.nb-button` for actions; calculator `.btn` controls use the same `--nb-button-font`. Write English action labels in Title Case in the HTML, keeping articles, short prepositions, and short conjunctions lowercase unless first or last. Keep FAQ questions and supporting button copy in sentence case. For HubSpot, GUIDE, MOTION, and GAME share `assets/js/nubart-hubspot.js` and `.nb-form-card`. Supply each form’s original portal, form ID, and optional region in the HTML. The adapter loads near the form, handles retry, and applies the shared button in same-origin iframes. Cross-origin forms keep vendor styles inside the frame. For multiple Zoho forms on one page, keep each form URL in a real link with `data-nb-zoho="Nubart PRODUCT"`. The shared chrome opens that link in the existing lightbox and labels it; there is no duplicated embed or live request until activation. Preserve `ZohoLightbox.init()` and existing triggers on single-form pages.
@@ -37,7 +39,7 @@ From the repo root:
 
 ```sh
 python3 .claude/scripts/sync-design-components.py --check
-python3 .claude/scripts/sync-design-components.py --write index.html audio-guides/index.html digital-tour-guide-app/index.html audio-commentary-system/index.html ai-simultaneous-interpretation/index.html audio-guides/ar-game-quiz.html sync/index.html portfolio/index.html contact.html
+python3 .claude/scripts/sync-design-components.py --write index.html audio-guides/index.html digital-tour-guide-app/index.html audio-commentary-system/index.html ai-simultaneous-interpretation/index.html audio-guides/ar-game-quiz.html sync/index.html portfolio/index.html contact.html about.html
 ```
 
 `--check` reports drift without writing. `--write` requires explicit allowlisted HTML paths and only replaces markup inside the named blocks; it keeps the mobile product slot as authored. Missing, duplicate, and malformed markers are errors. Review the diff after syncing, even for a small link change. For a page not listed in the manifest, do not add markers or run sync until that rollout has been reviewed.

@@ -59,7 +59,10 @@ Claude Code will not automatically read a ZIP or an `APPLY.md` outside its check
 ### English Contact
 
 - Page: [`contact.html`](../../contact.html). Reuses the solid inner header, compact intro, and product icons. It groups existing request routes by product and keeps direct contact details separate. See the [Contact notes](pages/contact/APPLY.md).
-- The shared component check covers the homepage, all six opted-in product pages, Customers, and Contact. It does not modify any unlisted page. Keep the page notes current, but wait until the whole site is ready to package the final handoff.
+### English About
+
+- Page: [`about.html`](../../about.html). Uses the shared inner shell and product badges, a dated history list, and compact staff cards grouped by role. See the [About notes](pages/about/APPLY.md).
+- The shared component check covers the homepage, all six opted-in product pages, Customers, Contact, and About. It does not modify any unlisted page. Keep the page notes current, but wait until the whole site is ready to package the final handoff.
 
 ## Cloudflare Git preview (fork only)
 

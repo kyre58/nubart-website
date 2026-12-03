@@ -64,6 +64,14 @@
     "terms_path": "terms-conditions.html",
     "terms_label": "Nubart's terms and conditions"
   },
+  "about.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "about",
+    "contact_label": "Contact Nubart",
+    "terms_path": "terms-conditions.html",
+    "terms_label": "Nubart's terms and conditions"
+  },
   "index.html": {
     "language": "en",
     "header_variant": "hero",
