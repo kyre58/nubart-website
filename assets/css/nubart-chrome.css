@@ -46,6 +46,7 @@ html:has(> .nb-chrome) { scroll-padding-block-start: 8.5rem; }
     content: "";
     transition: opacity var(--nb-fade);
 }
+.nb-site-header--inner { background: var(--nb-action-hover); }
 .nb-site-header:is([data-scrolled], [data-menu-open])::before { opacity: 1; }
 .nb-site-header__bar {
     position: relative;

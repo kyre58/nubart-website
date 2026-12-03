@@ -27,7 +27,8 @@ def inside(text, block):
 
 def render(page, settings, text):
     language = settings['language']
-    if not re.fullmatch(r'[a-z]{2}(?:-[a-z]{2})?', language) or settings['header_variant'] != 'hero':
+    variant = settings['header_variant']
+    if not re.fullmatch(r'[a-z]{2}(?:-[a-z]{2})?', language) or variant not in {'hero', 'inner'}:
         raise ValueError('unsupported language or header variant')
     _, content, end, _ = inside(text, 'header')
     before, _, _, after = inside(text[content:end], 'mobile-items')
@@ -37,6 +38,7 @@ def render(page, settings, text):
     root = relpath('.', str(PurePosixPath(page).parent)) + '/'
     values = {
         'root': root,
+        'header_modifier': ' nb-site-header--inner' if variant == 'inner' else '',
         'contact_label': escape(settings['contact_label']),
         'terms_path': escape(settings['terms_path'], quote=True),
         'terms_label': escape(settings['terms_label']),

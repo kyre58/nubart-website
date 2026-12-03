@@ -53,7 +53,10 @@ Claude Code will not automatically read a ZIP or an `APPLY.md` outside its check
 ### English homepage
 
 - Page: [`index.html`](../../index.html). Reuses the shared hero and illustrated cards for a six-product overview. The existing legacy card-code form is linked from the hero and remains separate from product navigation. See the [homepage notes](pages/home/APPLY.md).
-- The shared component check covers the homepage and all six opted-in product pages. It does not modify any unlisted page. Keep the page notes current, but wait until the whole site is ready to package the final handoff.
+### English Customers
+
+- Page: [`portfolio/`](../../portfolio/). Reuses the GUIDE product navigation and illustrated cards, with the solid inner-page header, native filters and shareable filter URLs. See the [Customers notes](pages/customers/APPLY.md).
+- The shared component check covers the homepage, all six opted-in product pages, and Customers. It does not modify any unlisted page. Keep the page notes current, but wait until the whole site is ready to package the final handoff.
 
 ## Cloudflare Git preview (fork only)
 

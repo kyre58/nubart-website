@@ -1,11 +1,11 @@
 # Shared HTML components
 
-The English homepage and GUIDE, LIVE, MOTION, TRANSLATE, GAME, and SYNC pages share a header, footer, and menu behavior. Other pages still use the legacy site chrome.
+The English homepage, Customers catalog, and GUIDE, LIVE, MOTION, TRANSLATE, GAME, and SYNC pages share a header, footer, and menu behavior. Other pages still use the legacy site chrome.
 
 - **Foundation:** `assets/css/nubart.css` owns tokens and reusable `.nb-*` classes.
 - **Shared shell:** `assets/css/nubart-chrome.css` and `assets/js/nubart-chrome.js` own the header, footer, menu behavior, shared landing patterns, and adapters for the existing video and Zoho widgets. Load the foundation first, the shell second, and the page's stylesheet last. Opt in with `nb-theme nb-chrome` on the body.
 - **Page-specific:** Product bars, form URLs and IDs, calculator behavior, and content remain with each page. Mobile product items stay in a nested `nubart:mobile-items` slot in the header, which the sync tool preserves. Per-page active links, contact labels, and Terms destinations come from [`component-pages.json`](component-pages.json).
-- **Variants and languages:** Only the English hero shell is implemented. Do not roll it out other places by default. Legacy blog headers still need `fixed-top header-inner-pages`; review a new inner-page header on one page before adding that variant. Localized pages keep their own labels and regional links and need approval before opt-in.
+- **Variants and languages:** The English `hero` header overlays a photo. The `inner` header uses the same menu with a solid surface for pages that have no dark photo behind it; Customers is the first reference. Reserve a `--nb-site-bar` offset in the page layout beneath this fixed header. Legacy blog headers still need `fixed-top header-inner-pages` until migrated. Localized pages keep their own labels and regional links and need approval before opt-in.
 
 ## Product navigation, logos, and motion
 
@@ -19,7 +19,7 @@ The English homepage and GUIDE, LIVE, MOTION, TRANSLATE, GAME, and SYNC pages sh
 
 - Use `accordion nb-accordion` for both simple questions and FAQ lists. The shared styles in `nubart.css` own spacing, typography, alignment, focus, and chevrons. Place all question text in `.nb-accordion__label`; an optional leading decorative icon uses `.nb-accordion__icon` and never shares the text column. Set each Bootstrap panel's `data-bs-parent` to its own group. Use the surrounding light/dark theme rather than adding page-specific accordion CSS.
 - Use `.nb-button` for actions; calculator `.btn` controls use the same `--nb-button-font`. Write English action labels in Title Case in the HTML, keeping articles, short prepositions, and short conjunctions lowercase unless first or last. Keep FAQ questions and supporting button copy in sentence case. For HubSpot, GUIDE, MOTION, and GAME share `assets/js/nubart-hubspot.js` and `.nb-form-card`. Supply each form’s original portal, form ID, and optional region in the HTML. The adapter loads near the form, handles retry, and applies the shared button in same-origin iframes. Cross-origin forms, such as Zoho’s, keep vendor styles.
-- Use `.nb-grid--three` with `.nb-card--media` for illustrated case studies and use cases: same image crop, title, caption, and padding. If a card has one destination, use `.nb-link.stretched-link` on its title so the image and card remain clickable without adding a second tab stop or making the surface lift. Unlinked cards are static. Keep logo-only endorsements in `.nb-client-grid`; they are not case studies.
+- Use `.nb-grid--three` with `.nb-card--media` for illustrated case studies and use cases: same image crop, title, caption, and padding. If a card has one destination, use `.nb-link.stretched-link` on its title so the image and card remain clickable without adding a second tab stop or making the surface lift. Unlinked cards are static. In a filterable catalog use `auto-fill` with the same grid minimum so a short result set does not stretch the cards. Keep logo-only endorsements in `.nb-client-grid`; they are not case studies.
 - Reuse `.nb-comparison` for responsive comparison tables. Use the focusable scrolling region and persistent row labels when the table does not fit a narrow screen.
 
 ## Required motion for all interactive elements
@@ -37,7 +37,7 @@ From the repo root:
 
 ```sh
 python3 .claude/scripts/sync-design-components.py --check
-python3 .claude/scripts/sync-design-components.py --write index.html audio-guides/index.html digital-tour-guide-app/index.html audio-commentary-system/index.html ai-simultaneous-interpretation/index.html audio-guides/ar-game-quiz.html sync/index.html
+python3 .claude/scripts/sync-design-components.py --write index.html audio-guides/index.html digital-tour-guide-app/index.html audio-commentary-system/index.html ai-simultaneous-interpretation/index.html audio-guides/ar-game-quiz.html sync/index.html portfolio/index.html
 ```
 
 `--check` reports drift without writing. `--write` requires explicit allowlisted HTML paths and only replaces markup inside the named blocks; it keeps the mobile product slot as authored. Missing, duplicate, and malformed markers are errors. Review the diff after syncing, even for a small link change. For a page not listed in the manifest, do not add markers or run sync until that rollout has been reviewed.

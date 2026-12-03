@@ -1,4 +1,4 @@
-<header class="nb-site-header">
+<header class="nb-site-header{{header_modifier}}">
     <div class="nb-wrap nb-site-header__bar">
         <a href="{{root}}" class="nb-site-header__brand"{{current_home}}><img src="{{root}}assets/img/logo.png" width="270" height="48" alt="Nubart home"></a>
         <button type="button" class="nb-menu-toggle" aria-controls="nb-site-nav" aria-expanded="false" aria-label="Main menu" hidden>
