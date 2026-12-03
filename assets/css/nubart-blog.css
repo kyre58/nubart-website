@@ -1,6 +1,3 @@
-/* Keep the legacy blog header landmark and reuse the solid inner-page shell within it. */
-.nb-blog { padding-block-start: var(--nb-site-bar); }
-.nb-blog .nb-site-header { position: relative; }
 .nb-blog .nb-site-nav__links > li > a[aria-current="page"] { text-decoration: underline; text-underline-offset: .22em; }
 .nb-blog .nb-inner-intro .nb-lede { max-inline-size: var(--nb-measure); }
 

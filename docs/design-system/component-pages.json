@@ -72,6 +72,14 @@
     "terms_path": "terms-conditions.html",
     "terms_label": "Nubart's terms and conditions"
   },
+  "audio-guides/qr-code-audio-guides-without-headphones.html": {
+    "language": "en",
+    "header_variant": "blog",
+    "product": "article",
+    "contact_label": "Contact Nubart",
+    "terms_path": "../terms-conditions.html",
+    "terms_label": "Nubart's terms and conditions"
+  },
   "x-blog/index.html": {
     "language": "en",
     "header_variant": "blog",

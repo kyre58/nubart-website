@@ -65,7 +65,10 @@ Claude Code will not automatically read a ZIP or an `APPLY.md` outside its check
 ### English Blog Hub
 
 - Page: [`x-blog/`](../../x-blog/). Reuses the solid inner header and illustrated cards, with the existing product filters and cover art. See the [Blog Hub notes](pages/blog/APPLY.md).
-- The shared component check covers the homepage, all six opted-in product pages, Customers, Contact, About, and the English Blog hub. It does not modify any unlisted page. Keep the page notes current, but wait until the whole site is ready to package the final handoff.
+### English Article Pilot
+
+- Page: [`audio-guides/qr-code-audio-guides-without-headphones.html`](../../audio-guides/qr-code-audio-guides-without-headphones.html). The first long-form article uses the shared blog shell, reading layout, native chapter and citation links, and a neutral comparison table with persistent row labels. See the [article apply notes](pages/article/APPLY.md).
+- The shared component check covers the homepage, all six opted-in product pages, Customers, Contact, About, the English Blog hub, and the article pilot. It does not modify any unlisted page. Keep the page notes current, but wait until the whole site is ready to package the final handoff.
 
 ## Cloudflare Git preview (fork only)
 
