@@ -49,7 +49,11 @@ Claude Code will not automatically read a ZIP or an `APPLY.md` outside its check
 ### English SYNC
 
 - Page: [`sync/`](../../sync/). Reuses the split hero, the shared calculator layout, illustrated use cases and customer logo cards. It keeps its two-device demo; unapproved preview hosts show the existing new-tab video link instead of a blocked frame. See the [SYNC notes](pages/sync/APPLY.md).
-- The shared component check covers all six opted-in product pages. It does not modify any unlisted page. Keep the page notes current, but wait until the whole site is ready to package the final handoff.
+
+### English homepage
+
+- Page: [`index.html`](../../index.html). Reuses the shared hero and illustrated cards for a six-product overview. The existing legacy card-code form is linked from the hero and remains separate from product navigation. See the [homepage notes](pages/home/APPLY.md).
+- The shared component check covers the homepage and all six opted-in product pages. It does not modify any unlisted page. Keep the page notes current, but wait until the whole site is ready to package the final handoff.
 
 ## Cloudflare Git preview (fork only)
 

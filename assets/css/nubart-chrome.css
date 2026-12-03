@@ -310,13 +310,9 @@ html:has(> .nb-chrome) { scroll-padding-block-start: 8.5rem; }
     .nb-hero--split .nb-title { text-wrap: pretty; }
     .nb-hero__product {
         display: block;
-        float: none;
-        width: 100%;
-        padding: var(--nb-space-5);
-        border: 1px solid rgb(255 255 255 / 28%);
-        border-radius: var(--nb-radius-large);
-        background: rgb(7 30 32 / 45%);
-        box-shadow: var(--nb-shadow);
+        inline-size: 100%;
+        /* Keep the cutout unframed; the light fades into the hero photo. */
+        background: radial-gradient(ellipse closest-side, color-mix(in srgb, var(--nb-on-dark-accent) 17%, transparent), transparent);
     }
     .nb-hero__product img { display: block; width: min(100%, 24rem); height: auto; margin-inline: auto; }
 }

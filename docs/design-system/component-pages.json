@@ -47,5 +47,13 @@
     "terms_path": "../terms-conditions.html",
     "terms_label": "Nubart's terms and conditions",
     "footer_note": "Page last updated: December 2026"
+  },
+  "index.html": {
+    "language": "en",
+    "header_variant": "hero",
+    "product": "home",
+    "contact_label": "Contact Nubart",
+    "terms_path": "terms-conditions.html",
+    "terms_label": "Nubart's terms and conditions"
   }
 }

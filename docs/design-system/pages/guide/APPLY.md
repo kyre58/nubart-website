@@ -16,6 +16,7 @@ Use the current Nubart page as the source of truth. Apply the structural and cla
 | `assets/js/nubart-hubspot.js` | Shared deferred sample/demo forms and submit-button styling |
 | `assets/img/icons/nubart-icons.svg` | Shared local icon sprite, including GUIDE icons |
 | `assets/img/guide/pilot/hero-480.webp`, `hero-768.webp`, `hero-1280.webp` | Responsive versions of the existing museum hero |
+| `assets/img/guide/pilot/hero-product-trim.webp` | Unframed product cutout with its outer transparency trimmed |
 
 Keep `style.css`, `custom.css`, Bootstrap (CSS and JS), GLightbox (CSS and JS), the Zoho lightbox (CSS and JS), and cookie consent. Load the three Nubart CSS files above in order after those existing styles; load the deferred Nubart scripts in order after Bootstrap and GLightbox. The rest of the imagery is already present in Nubart's repo. Do not copy `_headers`, screenshots, fork settings, or this page's full reference as a replacement.
 

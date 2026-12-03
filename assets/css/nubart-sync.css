@@ -4,6 +4,9 @@
     --nb-product-nav-hover: var(--nb-action-hover);
 }
 
+/* The tightly cropped portrait cutout follows the available hero height. */
+.nb-sync .nb-hero__product img { block-size: min(28rem, 58svh); inline-size: auto; max-inline-size: 100%; }
+
 .nb-sync-demo { --nb-photo-overlay: linear-gradient(180deg, rgb(9 22 28 / 67%), rgb(9 22 28 / 80%)); }
 .nb-sync-how { --nb-photo-overlay: linear-gradient(180deg, rgb(9 22 28 / 60%), rgb(9 22 28 / 75%)); }
 .nb-sync-demo .nb-photo__media { object-position: 72% center; }

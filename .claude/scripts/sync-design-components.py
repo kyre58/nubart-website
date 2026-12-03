@@ -44,6 +44,7 @@ def render(page, settings, text):
         'current_live': ' aria-current="page"' if settings['product'] == 'live' else '',
         'current_motion': ' aria-current="page"' if settings['product'] == 'motion' else '',
         'current_game': ' aria-current="page"' if settings['product'] == 'game' else '',
+        'current_home': ' aria-current="page"' if settings['product'] == 'home' else '',
         'current_sync': ' aria-current="page"' if settings['product'] == 'sync' else '',
         'footer_note': f"<br><small>{escape(settings['footer_note'])}</small>" if settings.get('footer_note') else '',
         'current_translate': ' aria-current="page"' if settings['product'] == 'translate' else '',

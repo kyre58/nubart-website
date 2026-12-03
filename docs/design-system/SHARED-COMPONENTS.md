@@ -1,6 +1,6 @@
 # Shared HTML components
 
-The English GUIDE, LIVE, MOTION, TRANSLATE, GAME, and SYNC pages share a header, footer, and menu behavior. Other pages still use the legacy site chrome.
+The English homepage and GUIDE, LIVE, MOTION, TRANSLATE, GAME, and SYNC pages share a header, footer, and menu behavior. Other pages still use the legacy site chrome.
 
 - **Foundation:** `assets/css/nubart.css` owns tokens and reusable `.nb-*` classes.
 - **Shared shell:** `assets/css/nubart-chrome.css` and `assets/js/nubart-chrome.js` own the header, footer, menu behavior, shared landing patterns, and adapters for the existing video and Zoho widgets. Load the foundation first, the shell second, and the page's stylesheet last. Opt in with `nb-theme nb-chrome` on the body.
@@ -10,7 +10,7 @@ The English GUIDE, LIVE, MOTION, TRANSLATE, GAME, and SYNC pages share a header,
 ## Product navigation, logos, and motion
 
 - All six product pages use the same `.nb-product-nav` markup and chrome styles. Products set the surface and hover colors; alignment, type, CTA treatment, responsive rules, and interaction timing are shared. Use `.nb-product-nav__extra` for items already provided by the main menu on mobile and `.nb-product-nav--dense` for bars that need the extra tablet width.
-- Use `.nb-hero` for a full-height opening section (`min-block-size: 100svh`), letting content grow on small screens rather than clipping it. For an existing desktop product illustration beside the copy, reuse `.nb-hero--split` (GUIDE and SYNC). Size `.nb-hero__logo` by height so the wordmarks keep their natural proportions. Do not repeat the hero photograph farther down the page; use a distinct section image when the section needs a backdrop. Use `.nb-client-grid` for static customer logos and `.nb-wrap--narrow` for FAQ width and gutters.
+- Use `.nb-hero` for a full-height opening section (`min-block-size: 100svh`), letting content grow on small screens rather than clipping it. For an existing desktop product illustration beside the copy, reuse `.nb-hero--split` (homepage, GUIDE, and SYNC). Crop fully transparent outer margins from product cutouts, preserve their alpha, and keep them unframed. A soft radial glow can separate the art from the photo without adding a visible panel. Size `.nb-hero__logo` by height so the wordmarks keep their natural proportions. Do not repeat the hero photograph farther down the page; use a distinct section image when the section needs a backdrop. Use `.nb-client-grid` for static customer logos and `.nb-wrap--narrow` for FAQ width and gutters.
 - The main header’s dropdowns open on hover with a desktop mouse. Keep the trigger and panel contiguous; the user must be able to move into the panel and dismiss it with Escape. Touch and keyboard use native disclosure activation. Header and product dropdowns use the shared fade token on open and close in browsers with `::details-content`; older browsers fade in and close immediately.
 - Reuse `.nb-feature-layout` when feature cards flank a product image, as on GUIDE and GAME. Use the shared SVG sprite and `.nb-card__badge` for decorative feature icons. Reuse the same glyph for the same action or concept; use `.nb-card__badge--inline` for a badge beside a heading.
 - Use `.nb-pricing` and `.nb-pricing__layout` for the calculator sections. Cards are flat, bordered surfaces without hover effects, scale, or shadow. Only actual controls have hover feedback. Preserve product-specific calculator rules and print hooks.
@@ -37,7 +37,7 @@ From the repo root:
 
 ```sh
 python3 .claude/scripts/sync-design-components.py --check
-python3 .claude/scripts/sync-design-components.py --write audio-guides/index.html digital-tour-guide-app/index.html audio-commentary-system/index.html ai-simultaneous-interpretation/index.html audio-guides/ar-game-quiz.html sync/index.html
+python3 .claude/scripts/sync-design-components.py --write index.html audio-guides/index.html digital-tour-guide-app/index.html audio-commentary-system/index.html ai-simultaneous-interpretation/index.html audio-guides/ar-game-quiz.html sync/index.html
 ```
 
 `--check` reports drift without writing. `--write` requires explicit allowlisted HTML paths and only replaces markup inside the named blocks; it keeps the mobile product slot as authored. Missing, duplicate, and malformed markers are errors. Review the diff after syncing, even for a small link change. For a page not listed in the manifest, do not add markers or run sync until that rollout has been reviewed.
