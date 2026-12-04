@@ -110,6 +110,32 @@
     "twitter_url": "https://twitter.com/nub_art",
     "newsletter_url": "https://share.hsforms.com/1IO1Es54OSVOrAJQh7gwFTw1g33q"
   },
+  "audio-guides/revenue-share-for-audio-guides.html": {
+    "language": "en",
+    "header_variant": "blog",
+    "product": "article",
+    "contact_label": "Contact Nubart",
+    "terms_path": "terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "audio-guides/revenue-share-history.html": {
+    "language": "en",
+    "header_variant": "blog",
+    "product": "article",
+    "contact_label": "Contact Nubart",
+    "terms_path": "terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "ai-simultaneous-interpretation/nubart-translate-comparison.html": {
+    "language": "en",
+    "header_variant": "blog",
+    "product": "article",
+    "contact_label": "Contact Nubart",
+    "terms_path": "../terms-conditions.html",
+    "terms_label": "Terms and conditions of use",
+    "twitter_url": "https://twitter.com/nub_art",
+    "newsletter_url": "https://share.hsforms.com/1IO1Es54OSVOrAJQh7gwFTw1g33q"
+  },
   "x-blog/index.html": {
     "language": "en",
     "header_variant": "blog",

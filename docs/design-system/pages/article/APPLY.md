@@ -18,6 +18,14 @@ Apply separately to `ai-simultaneous-interpretation/ai-interpretation-guest-noti
 
 Verified nine viewport widths, seven contents links, exact sample wording, axe, no-JS fragment navigation, 49 local destinations or assets, and the trial dialog with mocked navigation. Initial local mobile transfer under the conditions below fell from 1,109 KiB to 364 KiB.
 
+## Comparison and revenue-share references
+
+- `audio-guides/revenue-share-for-audio-guides.html`: keep the three original schematic diagrams and `assets/css/revenue-share-figures.css`. Preserve the highlighted GUIDE column, all commercial terms as written, the GUIDE quote, the sample link, and both related article cards.
+- `audio-guides/revenue-share-history.html`: keep the concession figures and revenue-model comparison exactly as published. The compact two-column figures table fits without horizontal scrolling; the wider comparison retains row labels while scrolling. Keep the existing inline quote, samples and related links.
+- `ai-simultaneous-interpretation/nubart-translate-comparison.html`: keep the compact feature table and original phone screenshots at a sensible reading width. Retain the TRANSLATE trial in the product bar and the inline trial in the article, plus the article’s newsletter and social destinations. Keep `speakable` selectors scoped to the live title, headings, and introduction.
+
+Chromium checks covered nine widths per page, original table cells and editorial copy, 25 contents links, 173 local links or assets, keyboard scrolling in the wider tables, mocked form dialogs, and mobile/desktop axe. Initial local mobile transfer was 1,237 → 379 KiB, 1,218 → 399 KiB, and 1,168 → 366 KiB, respectively, under the conditions below.
+
 ## Verification: headphones reference
 
 Local Chromium checks covered nine viewport widths, all nine contents links, direct fragment URLs, citation links, a keyboard-scrollable mobile table, sticky row labels, axe on desktop and mobile, 69 local targets or assets, and the existing quote dialog with mocked navigation only. Initial transfer in a fresh 390 px context with third-party traffic blocked was 1,450 KiB before and 373 KiB after, including HTML. This is not a production speed benchmark.

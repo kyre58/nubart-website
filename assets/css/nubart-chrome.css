@@ -143,6 +143,12 @@ html:has(.nb-site-header--inner):not(:has(.nb-product-nav)) { scroll-padding-blo
 }
 .nb-product-nav a.nb-product-nav__brand { margin-inline-start: calc(-1 * var(--nb-space-2)); font-weight: 700; white-space: nowrap; }
 .nb-product-nav .nb-button { min-block-size: 2.5rem; padding-inline: var(--nb-space-3); font-size: var(--nb-text-small); white-space: nowrap; }
+/* Darken the product-bar action on interaction; a white tint loses contrast on teal. */
+.nb-theme .nb-product-nav .nb-button--outline:focus-visible { background-color: var(--nb-product-nav-hover); }
+@media (hover: hover) {
+    .nb-theme .nb-product-nav .nb-button--outline:hover { background-color: var(--nb-product-nav-hover); }
+}
+.nb-theme .nb-product-nav .nb-button--outline:active { background-color: var(--nb-product-nav-pressed); }
 .nb-product-nav summary { list-style: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .nb-product-nav summary::-webkit-details-marker { display: none; }
 .nb-product-nav summary > .nb-icon { width: .75em; transition: rotate var(--nb-disclosure); }

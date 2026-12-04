@@ -70,7 +70,8 @@ Claude Code will not automatically read a ZIP or an `APPLY.md` outside its check
 - Page: [`audio-guides/qr-code-audio-guides-without-headphones.html`](../../audio-guides/qr-code-audio-guides-without-headphones.html). The first long-form article uses the shared blog shell, reading layout, native chapter and citation links, and a neutral comparison table with persistent row labels. See the [article apply notes](pages/article/APPLY.md).
 - Page: [`ai-simultaneous-interpretation/why-ai-interpretation-gets-names-wrong.html`](../../ai-simultaneous-interpretation/why-ai-interpretation-gets-names-wrong.html). Uses the same reading layout for a TRANSLATE article with a numbered process, pull quote, and existing trial and newsletter routes. See the [article apply notes](pages/article/APPLY.md).
 - Page: [`ai-simultaneous-interpretation/ai-interpretation-guest-notice.html`](../../ai-simultaneous-interpretation/ai-interpretation-guest-notice.html). The shared article layout adds direct contents links to the two original sample clauses. See the [article apply notes](pages/article/APPLY.md).
-- The shared component check covers the homepage, all six opted-in product pages, Customers, Contact, About, the English Blog hub, and the three article references. It does not modify any unlisted page. Keep the page notes current, but wait until the whole site is ready to package the final handoff.
+- Also migrated the two GUIDE revenue-share articles and the TRANSLATE comparison. Their diagrams, historical figures, multi-column tables, and trial or sample routes are documented in the [article apply notes](pages/article/APPLY.md).
+- The shared component check covers the homepage, all six opted-in product pages, Customers, Contact, About, the English Blog hub, and the six article references. It does not modify any unlisted page. Keep the page notes current, but wait until the whole site is ready to package the final handoff.
 
 ## Cloudflare Git preview (fork only)
 
