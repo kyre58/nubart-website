@@ -38,6 +38,12 @@ Apply separately to `audio-guides/audio-guide-facts-comparisons.html`. Keep the 
 
 Verified nine viewport widths, all six contents links, original table cells and editorial copy, keyboard table scrolling, mobile/desktop axe, 57 local targets, and mocked quote dialogs. Initial local mobile transfer under the conditions below fell from 1,268 KiB to 379 KiB.
 
+## GUIDE monetisation and calculator reference
+
+Apply separately to `audio-guides/monetise-museum-audio-guide.html`. Keep both take-up datasets, the worked example, the calculator’s input/output IDs and `assets/js/breakeven-calculator-nubart-guide.js` unchanged. The new `#break-even-calculator` link jumps directly to the existing calculator. Reuse compact comparison tables, the flat pricing panel and focus styles, and the original GUIDE quote, samples, and editorial destinations. A separate existing postcard image replaces the repeated cover on the related postcard card. Calculator CSS additions are scoped to the redesigned theme; do not alter localized calculators.
+
+Verified ten widths and ten contents links, 65 local targets, original table cells, equivalent outputs for the default and six scenarios (including zero visitors and no margin), keyboard input, reduced motion, automated accessibility, no-JS guidance, and a mocked quote. Initial local mobile transfer under the conditions below fell from 1,244 KiB to 381 KiB.
+
 ## Verification: headphones reference
 
 Local Chromium checks covered nine viewport widths, all nine contents links, direct fragment URLs, citation links, a keyboard-scrollable mobile table, sticky row labels, axe on desktop and mobile, 69 local targets or assets, and the existing quote dialog with mocked navigation only. Initial transfer in a fresh 390 px context with third-party traffic blocked was 1,450 KiB before and 373 KiB after, including HTML. This is not a production speed benchmark.
