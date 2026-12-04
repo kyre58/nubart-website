@@ -10,7 +10,7 @@ This fork is where we develop and test design changes. Nubart applies the approv
 4. Test desktop, tablet and mobile. Every interactive element must use the shared motion tokens and the same easing and timing for equivalent interactions across pages. Compare the new page side by side with the references at identical viewport sizes. Verify visible hover feedback in both directions, press/open behavior, pointer and touch menus, keyboard focus, reduced motion, and that static cards do not move, tint, or gain a shadow. Exercise menus, forms (without submitting test leads), calculators, and page links. Store visual checks outside the repo. Record useful performance results with the test setup, separately from the handoff instructions.
 5. When ready to hand off, compare against the latest upstream again. Bundle only explicitly listed files. The maintainer should apply the design to her current HTML, not replace a page that may have changed since the reference was made.
 
-See the [shared component contract](SHARED-COMPONENTS.md) for header/footer ownership, variants, and how to sync marked blocks without changing deployment.
+See the [shared component contract](SHARED-COMPONENTS.md) for header/footer ownership, variants, and how to sync marked blocks without changing deployment. For approved marks, favicon provenance, and platform fallbacks, see [Brand Assets](BRAND-ASSETS.md).
 
 ## Handing a batch to the maintainer and Claude Code
 

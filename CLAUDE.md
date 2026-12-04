@@ -44,6 +44,7 @@ Use Title Case for English page titles (`<title>`, the main `<h1>`, and correspo
 - For a handoff, fill out `docs/design-system/APPLY.md` and put it at the root of the delivery. The maintainer applies its listed changes to her current pages; reference HTML is not a replacement. Do not transfer this fork's `CLAUDE.md` or preview settings as part of a batch.
 
 ## Images & Media
+- For Nubart logos and favicons, use the approved SVG-derived artwork documented in `docs/design-system/BRAND-ASSETS.md`. Match the variant to the background: white on dark navigation, black on light surfaces, and mint only where it remains clear. Do not substitute a customer, product, or favicon mark for the Nubart wordmark.
 - Location: `/assets/img/` (with subdirectories)
 - Format priority: WebP first, keep JPG/PNG as reference files
 - Both formats should exist in same directory

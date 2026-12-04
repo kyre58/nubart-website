@@ -1,6 +1,6 @@
 {{header_open}}
     <div class="nb-wrap nb-site-header__bar">
-        <a href="{{root}}" class="nb-site-header__brand"{{current_home}}><img src="{{root}}assets/img/logo.png" width="270" height="48" alt="Nubart home"></a>
+        <a href="{{root}}" class="nb-site-header__brand"{{current_home}}><img src="{{root}}assets/img/brand/nubart-horizontal-white.svg" width="408" height="72" alt="Nubart home"></a>
         <button type="button" class="nb-menu-toggle" aria-controls="nb-site-nav" aria-expanded="false" aria-label="Main menu" hidden>
             <svg class="nb-icon" data-menu-icon aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#list"/></svg><svg class="nb-icon" data-close-icon hidden aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#x-lg"/></svg>
         </button>
