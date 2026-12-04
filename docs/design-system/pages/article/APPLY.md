@@ -32,6 +32,12 @@ Apply separately to `digital-tour-guide-app/interpreter-booth-alternative.html`.
 
 Verified nine viewport widths, 12 section links, keyboard scrolling, original workflow and comparison copy, 51 local links or assets, mobile and desktop axe, and the trial links with mocked navigation. Initial mobile transfer under the conditions below fell from 1,134 KiB to 371 KiB.
 
+## GUIDE fact-check reference
+
+Apply separately to `audio-guides/audio-guide-facts-comparisons.html`. Keep the visible **Last fact-checked: 2 November 2026** date and all pricing, customer and feature claims as written. The reference’s structured `dateModified` records the design change, not a new fact-check. Preserve the eight table rows and their verification links, the GUIDE quote and sample destinations, both related cards, and all six existing section IDs. Use the shared comparison with row headers and a focusable horizontal scroll region.
+
+Verified nine viewport widths, all six contents links, original table cells and editorial copy, keyboard table scrolling, mobile/desktop axe, 57 local targets, and mocked quote dialogs. Initial local mobile transfer under the conditions below fell from 1,268 KiB to 379 KiB.
+
 ## Verification: headphones reference
 
 Local Chromium checks covered nine viewport widths, all nine contents links, direct fragment URLs, citation links, a keyboard-scrollable mobile table, sticky row labels, axe on desktop and mobile, 69 local targets or assets, and the existing quote dialog with mocked navigation only. Initial transfer in a fresh 390 px context with third-party traffic blocked was 1,450 KiB before and 373 KiB after, including HTML. This is not a production speed benchmark.

@@ -144,6 +144,14 @@
     "terms_path": "../terms-conditions.html",
     "terms_label": "Nubart's terms and conditions"
   },
+  "audio-guides/audio-guide-facts-comparisons.html": {
+    "language": "en",
+    "header_variant": "blog",
+    "product": "article",
+    "contact_label": "Contact Nubart",
+    "terms_path": "terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
   "x-blog/index.html": {
     "language": "en",
     "header_variant": "blog",

@@ -72,7 +72,8 @@ Claude Code will not automatically read a ZIP or an `APPLY.md` outside its check
 - Page: [`ai-simultaneous-interpretation/ai-interpretation-guest-notice.html`](../../ai-simultaneous-interpretation/ai-interpretation-guest-notice.html). The shared article layout adds direct contents links to the two original sample clauses. See the [article apply notes](pages/article/APPLY.md).
 - Also migrated the two GUIDE revenue-share articles and the TRANSLATE comparison. Their diagrams, historical figures, multi-column tables, and trial or sample routes are documented in the [article apply notes](pages/article/APPLY.md).
 - Page: [`digital-tour-guide-app/interpreter-booth-alternative.html`](../../digital-tour-guide-app/interpreter-booth-alternative.html). Compares traditional equipment and Nubart LIVE using the same article layout, numbered workflows, and a responsive table. See the [article apply notes](pages/article/APPLY.md).
-- The shared component check covers the homepage, all six opted-in product pages, Customers, Contact, About, the English Blog hub, and the seven article references. It does not modify any unlisted page. Keep the page notes current, but wait until the whole site is ready to package the final handoff.
+- Page: [`audio-guides/audio-guide-facts-comparisons.html`](../../audio-guides/audio-guide-facts-comparisons.html). Keeps the dated fact check and verification links while reusing the article layout and keyboard-scrollable comparison table. See the [article apply notes](pages/article/APPLY.md).
+- The shared component check covers the homepage, all six opted-in product pages, Customers, Contact, About, the English Blog hub, and the eight article references. It does not modify any unlisted page. Keep the page notes current, but wait until the whole site is ready to package the final handoff.
 
 ## Cloudflare Git preview (fork only)
 
