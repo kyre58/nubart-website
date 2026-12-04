@@ -6,6 +6,18 @@ Apply to the maintainer’s current `audio-guides/qr-code-audio-guides-without-h
 - Install `assets/css/nubart-article.css` after the shared CSS. Use the shared byline, reading layout, static summary, and native chapter/citation links. The table of contents is inline on small screens and sticky beside the article only on wide, tall viewports. Keep the browser’s native fragment navigation so the article remains usable without JavaScript. The `x-blog/` shell stylesheet update moves shared blog-header positioning into chrome without changing the hub's content or behavior.
 - Reuse the focusable `.nb-comparison` region and sticky row labels. The neutral modifier keeps all options visually equal. Do not duplicate a second mobile table or change its data. Keep the existing body figures and related links, with lazy loading below the fold and intrinsic image dimensions.
 
-## Verification
+## Second reference: names in AI interpretation
+
+Apply separately to `ai-simultaneous-interpretation/why-ai-interpretation-gets-names-wrong.html`. Reuse the same article styles, the red `.nb-product-nav--translate` treatment from the product page, and a real fallback link to the existing TRANSLATE Zoho trial. Preserve the article’s distinct newsletter and social destinations, all seven section anchors, citations, and the three-step explanation. Its structured data retains publication, citations, FAQ, and translation links; update `dateModified` and keep the `speakable` selectors tied to the actual title, introduction, and editorial headings.
+
+This reference passed nine viewport widths, keyboard navigation, all seven contents links, mobile and desktop axe, no-JS fragment navigation, 50 local destinations or assets, and trial-dialog checks with mocked navigation. Initial local mobile transfer under the conditions below fell from 1,125 KiB to 362 KiB.
+
+## Third reference: what to tell guests and clients
+
+Apply separately to `ai-simultaneous-interpretation/ai-interpretation-guest-notice.html`. Use the same TRANSLATE shell and trial URL. Keep both existing sample clauses verbatim in `blockquote` elements, styled with `.nb-article__sample`; do not treat them as changes to the published Terms. The contents list links directly to the existing `#guests` and `#own-client` headings. Preserve the rest of the editorial text, metadata, publication date, and all article links. Keep the updated `speakable` selectors scoped to the article.
+
+Verified nine viewport widths, seven contents links, exact sample wording, axe, no-JS fragment navigation, 49 local destinations or assets, and the trial dialog with mocked navigation. Initial local mobile transfer under the conditions below fell from 1,109 KiB to 364 KiB.
+
+## Verification: headphones reference
 
 Local Chromium checks covered nine viewport widths, all nine contents links, direct fragment URLs, citation links, a keyboard-scrollable mobile table, sticky row labels, axe on desktop and mobile, 69 local targets or assets, and the existing quote dialog with mocked navigation only. Initial transfer in a fresh 390 px context with third-party traffic blocked was 1,450 KiB before and 373 KiB after, including HTML. This is not a production speed benchmark.

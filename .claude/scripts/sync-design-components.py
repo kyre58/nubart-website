@@ -44,6 +44,8 @@ def render(page, settings, text):
         'contact_label': escape(settings['contact_label']),
         'terms_path': escape(settings['terms_path'], quote=True),
         'terms_label': escape(settings['terms_label']),
+        'twitter_url': escape(settings.get('twitter_url', 'https://twitter.com/nubartEN'), quote=True),
+        'newsletter_url': escape(settings.get('newsletter_url', 'https://share.hsforms.com/1wMbMX3CMSdCDzitqTHmXiA1g33q'), quote=True),
         'current_guide': ' aria-current="page"' if settings['product'] == 'guide' else '',
         'current_live': ' aria-current="page"' if settings['product'] == 'live' else '',
         'current_motion': ' aria-current="page"' if settings['product'] == 'motion' else '',

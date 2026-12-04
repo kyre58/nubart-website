@@ -1,9 +1,4 @@
 /* English TRANSLATE composition and legacy widgets. */
-.nb-translate {
-    --nb-product-nav-surface: #a83126;
-    --nb-product-nav-hover: #8c251e;
-}
-
 .nb-work { --nb-grid-min: 17rem; }
 .nb-work .nb-card { box-shadow: var(--nb-shadow); }
 .nb-work .nb-card:nth-child(2) { --nb-surface: var(--nb-accent-soft); }

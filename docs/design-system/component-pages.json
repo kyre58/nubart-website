@@ -80,6 +80,36 @@
     "terms_path": "../terms-conditions.html",
     "terms_label": "Nubart's terms and conditions"
   },
+  "ai-simultaneous-interpretation/why-ai-interpretation-gets-names-wrong.html": {
+    "language": "en",
+    "header_variant": "blog",
+    "product": "article",
+    "contact_label": "Contact Nubart",
+    "terms_path": "../terms-conditions.html",
+    "terms_label": "Terms and conditions of use",
+    "twitter_url": "https://twitter.com/nub_art",
+    "newsletter_url": "https://share.hsforms.com/1IO1Es54OSVOrAJQh7gwFTw1g33q"
+  },
+  "ai-simultaneous-interpretation/ai-interpretation-guest-notice.html": {
+    "language": "en",
+    "header_variant": "blog",
+    "product": "article",
+    "contact_label": "Contact",
+    "terms_path": "../terms-conditions.html",
+    "terms_label": "Terms and conditions of use",
+    "twitter_url": "https://twitter.com/nub_art",
+    "newsletter_url": "https://share.hsforms.com/1IO1Es54OSVOrAJQh7gwFTw1g33q"
+  },
+  "ai-simultaneous-interpretation/ai-interpretation-guest-notice.html": {
+    "language": "en",
+    "header_variant": "blog",
+    "product": "article",
+    "contact_label": "Contact",
+    "terms_path": "../terms-conditions.html",
+    "terms_label": "Terms and conditions of use",
+    "twitter_url": "https://twitter.com/nub_art",
+    "newsletter_url": "https://share.hsforms.com/1IO1Es54OSVOrAJQh7gwFTw1g33q"
+  },
   "x-blog/index.html": {
     "language": "en",
     "header_variant": "blog",

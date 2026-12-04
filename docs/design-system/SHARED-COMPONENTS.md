@@ -4,7 +4,7 @@ The English homepage, Customers catalog, Contact, About, Blog hub, and GUIDE, LI
 
 - **Foundation:** `assets/css/nubart.css` owns tokens and reusable `.nb-*` classes.
 - **Shared shell:** `assets/css/nubart-chrome.css` and `assets/js/nubart-chrome.js` own the header, footer, menu behavior, shared landing patterns, and adapters for the existing video and Zoho widgets. Load the foundation first, the shell second, and the page's stylesheet last. Opt in with `nb-theme nb-chrome` on the body.
-- **Page-specific:** Product bars, form URLs and IDs, calculator behavior, and content remain with each page. Mobile product items stay in a nested `nubart:mobile-items` slot in the header, which the sync tool preserves. Per-page active links, contact labels, and Terms destinations come from [`component-pages.json`](component-pages.json).
+- **Page-specific:** Product bars, form URLs and IDs, calculator behavior, and content remain with each page. Mobile product items stay in a nested `nubart:mobile-items` slot in the header, which the sync tool preserves. Per-page active links, contact labels, Terms destinations, and explicit legacy newsletter or social destinations come from [`component-pages.json`](component-pages.json).
 - **Variants and languages:** The English `hero` header overlays a photo. The `inner` header uses the same menu with a solid surface for pages that have no dark photo behind it; Customers, Contact, and About use it with the compact `.nb-inner-intro`. The shell reserves a `--nb-site-bar` offset beneath this fixed header. All blog pages retain `<header id="header" class="fixed-top header-inner-pages">`. The `blog` variant mounts the same solid inner shell inside that required landmark, without adding a second header landmark. Localized pages keep their own labels and regional links and need approval before opt-in.
 
 ## Product navigation, logos, and motion
@@ -26,7 +26,7 @@ The English homepage, Customers catalog, Contact, About, Blog hub, and GUIDE, LI
 
 ## Long-form articles
 
-Use `nubart-article.css` for the compact title and byline, images with intrinsic dimensions, summary callout, and narrow reading measure. The table of contents is inline below the opening on small screens and stays to the side on sufficiently tall desktop screens. Use native fragment links for the table of contents and citations, keep established IDs, and leave clearance for the shared headers. When the article already has a product bar, retain its destinations using the shared product navigation. Related reading uses the same media cards as the Blog hub, without duplicating focus stops.
+Use `nubart-article.css` for the compact title and byline, images with intrinsic dimensions, summary callout, and narrow reading measure. The table of contents is inline below the opening on small screens and stays to the side on sufficiently tall desktop screens. Use native fragment links for the table of contents and citations, keep established IDs, and leave clearance for the shared headers. When the article already has a product bar, retain its destinations using the shared product navigation and a shared product palette such as `.nb-product-nav--translate`. Use `.nb-steps` for actual sequences and `.nb-article__pull-quote` for a highlighted line of the author’s own prose. Related reading uses the same media cards as the Blog hub, without duplicating focus stops.
 
 ## Required motion for all interactive elements
 
@@ -43,7 +43,7 @@ From the repo root:
 
 ```sh
 python3 .claude/scripts/sync-design-components.py --check
-python3 .claude/scripts/sync-design-components.py --write index.html audio-guides/index.html digital-tour-guide-app/index.html audio-commentary-system/index.html ai-simultaneous-interpretation/index.html audio-guides/ar-game-quiz.html sync/index.html portfolio/index.html contact.html about.html x-blog/index.html audio-guides/qr-code-audio-guides-without-headphones.html
+python3 .claude/scripts/sync-design-components.py --write index.html audio-guides/index.html digital-tour-guide-app/index.html audio-commentary-system/index.html ai-simultaneous-interpretation/index.html audio-guides/ar-game-quiz.html sync/index.html portfolio/index.html contact.html about.html x-blog/index.html audio-guides/qr-code-audio-guides-without-headphones.html ai-simultaneous-interpretation/why-ai-interpretation-gets-names-wrong.html
 ```
 
 `--check` reports drift without writing. `--write` requires explicit allowlisted HTML paths and only replaces markup inside the named blocks; it keeps the mobile product slot as authored. Missing, duplicate, and malformed markers are errors. Review the diff after syncing, even for a small link change. For a page not listed in the manifest, do not add markers or run sync until that rollout has been reviewed.
