@@ -26,6 +26,12 @@ Verified nine viewport widths, seven contents links, exact sample wording, axe, 
 
 Chromium checks covered nine widths per page, original table cells and editorial copy, 25 contents links, 173 local links or assets, keyboard scrolling in the wider tables, mocked form dialogs, and mobile/desktop axe. Initial local mobile transfer was 1,237 → 379 KiB, 1,218 → 399 KiB, and 1,168 → 366 KiB, respectively, under the conditions below.
 
+## LIVE interpreter-booth reference
+
+Apply separately to `digital-tour-guide-app/interpreter-booth-alternative.html`. Reuse the article layout and the LIVE bar’s shared `.nb-product-nav--live` palette and original trial-kit URL. Keep the distinction between relaying a human interpreter’s voice and using optional AI translation; the article does not claim to replace acoustic isolation. Preserve both original workflows as numbered lists, six comparison rows, five FAQs, the example, and the call to action. Use a scrollable comparison with sticky row labels; keep the five answers visible without requiring JavaScript. Preserve the full metadata and schema except for the reference Article’s `dateModified`.
+
+Verified nine viewport widths, 12 section links, keyboard scrolling, original workflow and comparison copy, 51 local links or assets, mobile and desktop axe, and the trial links with mocked navigation. Initial mobile transfer under the conditions below fell from 1,134 KiB to 371 KiB.
+
 ## Verification: headphones reference
 
 Local Chromium checks covered nine viewport widths, all nine contents links, direct fragment URLs, citation links, a keyboard-scrollable mobile table, sticky row labels, axe on desktop and mobile, 69 local targets or assets, and the existing quote dialog with mocked navigation only. Initial transfer in a fresh 390 px context with third-party traffic blocked was 1,450 KiB before and 373 KiB after, including HTML. This is not a production speed benchmark.

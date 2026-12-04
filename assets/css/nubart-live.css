@@ -1,9 +1,4 @@
 /* English LIVE composition; shared states and motion live in the Nubart foundation. */
-.nb-live {
-    --nb-product-nav-surface: #783119;
-    --nb-product-nav-hover: #612612;
-}
-
 .nb-live .nb-hero {
     --nb-photo-overlay: linear-gradient(180deg, rgb(12 24 26 / 53%), rgb(10 25 30 / 85%));
 }

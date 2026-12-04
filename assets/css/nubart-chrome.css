@@ -126,6 +126,10 @@ html:has(.nb-site-header--inner):not(:has(.nb-product-nav)) { scroll-padding-blo
     --nb-product-nav-surface: #a83126;
     --nb-product-nav-hover: #8c251e;
 }
+.nb-product-nav--live {
+    --nb-product-nav-surface: #783119;
+    --nb-product-nav-hover: #612612;
+}
 .nb-product-nav__inner { display: flex; align-items: center; justify-content: space-between; min-block-size: var(--nb-product-bar); gap: var(--nb-space-3); }
 .nb-product-nav__links { display: flex; align-items: center; gap: var(--nb-space-1); }
 .nb-product-nav :is(.nb-product-nav__brand, .nb-product-nav__links > a:not(.nb-button), summary, .nb-product-nav__panel a) {

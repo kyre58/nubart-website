@@ -136,6 +136,14 @@
     "twitter_url": "https://twitter.com/nub_art",
     "newsletter_url": "https://share.hsforms.com/1IO1Es54OSVOrAJQh7gwFTw1g33q"
   },
+  "digital-tour-guide-app/interpreter-booth-alternative.html": {
+    "language": "en",
+    "header_variant": "blog",
+    "product": "article",
+    "contact_label": "Contact Nubart",
+    "terms_path": "../terms-conditions.html",
+    "terms_label": "Nubart's terms and conditions"
+  },
   "x-blog/index.html": {
     "language": "en",
     "header_variant": "blog",

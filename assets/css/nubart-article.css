@@ -100,6 +100,12 @@ html:has(> .nb-article-page) { scroll-behavior: auto; }
 .nb-article__process li + li { margin-block-start: 0; }
 .nb-article__process li :is(span, small) { display: block; }
 .nb-article__process li small { color: var(--nb-muted); font-size: var(--nb-text-small); }
+.nb-article__workflows {
+    --nb-grid-min: min(100%, 17rem);
+    margin-block: var(--nb-space-5);
+}
+.nb-article__workflows .nb-steps p { margin: var(--nb-space-1) 0 0; color: var(--nb-muted); }
+.nb-article__workflows .nb-steps h4 { margin: 0; font: 700 var(--nb-text)/1.35 var(--nb-font); }
 .nb-article__pull-quote,
 .nb-article__sample {
     margin: var(--nb-space-5) 0;
