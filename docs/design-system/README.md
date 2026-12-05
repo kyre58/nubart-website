@@ -82,8 +82,10 @@ Claude Code will not automatically read a ZIP or an `APPLY.md` outside its check
 - Page: [`audio-guides/qr-codes-in-museums-visitor-experience.html`](../../audio-guides/qr-codes-in-museums-visitor-experience.html). Uses the GUIDE article layout, keeping eight chapters, three figures, and the original product link. See the [article apply notes](pages/article/APPLY.md).
 - Page: [`audio-guides/pwa-for-visitor-insights.html`](../../audio-guides/pwa-for-visitor-insights.html). Uses the GUIDE article layout with two responsive comparisons, ten chapter links, and the original dashboard figures. See the [article apply notes](pages/article/APPLY.md).
 - Page: [`audio-guides/remote-controlled-guides-solution.html`](../../audio-guides/remote-controlled-guides-solution.html). Uses the GUIDE article layout with nested chapter links and retains the Vimeo demo and activation email. See the [article apply notes](pages/article/APPLY.md).
+- Page: [`audio-guides/content-structure-digital-guides.html`](../../audio-guides/content-structure-digital-guides.html). Uses the GUIDE article layout with nested contents, two navigation diagrams, and a summary callout. See the [article apply notes](pages/article/APPLY.md).
 - Use English title case for the current-page breadcrumb label, even when the label is shorter than the article’s H1.
-- The shared component check covers the homepage, all six opted-in product pages, Customers, Contact, About, the English Blog hub, and the seventeen article references. It does not modify any unlisted page. Keep the page notes current, but wait until the whole site is ready to package the final handoff.
+- The remaining eleven English hub articles and the unlisted [GPS trigger lines article](../../audio-commentary-system/gps-trigger-lines-vs-radius-circles.html) also use the shared layout. See the [English article rollout notes](pages/article/APPLY.md#remaining-english-articles).
+- The shared component check covers the homepage, all six opted-in product pages, Customers, Contact, About, the English Blog hub, and all thirty English article references. It does not modify any unlisted page. Keep the page notes current, but wait until the whole site is ready to package the final handoff.
 
 ## Cloudflare Git preview (fork only)
 

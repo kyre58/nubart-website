@@ -228,6 +228,112 @@
     "terms_path": "terms-conditions.html",
     "terms_label": "Terms and Conditions of Nubart GUIDE"
   },
+  "audio-guides/content-structure-digital-guides.html": {
+    "language": "en",
+    "header_variant": "blog",
+    "product": "article",
+    "contact_label": "Contact Nubart",
+    "terms_path": "terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "ai-simultaneous-interpretation/qr-code-security-gap-ai-interpretation.html": {
+    "language": "en",
+    "header_variant": "blog",
+    "product": "article",
+    "contact_label": "Contact Nubart",
+    "terms_path": "../terms-conditions.html",
+    "terms_label": "Terms and conditions of use",
+    "twitter_url": "https://twitter.com/nub_art",
+    "newsletter_url": "https://share.hsforms.com/1IO1Es54OSVOrAJQh7gwFTw1g33q"
+  },
+  "audio-commentary-system/gps-triggered-commentary-sightseeing-vehicles.html": {
+    "language": "en",
+    "header_variant": "blog",
+    "product": "article",
+    "contact_label": "Contact Nubart",
+    "terms_path": "../terms-conditions.html",
+    "terms_label": "Terms and Conditions"
+  },
+  "audio-guides/content-production/translation-guidelines-audio-guides.html": {
+    "language": "en",
+    "header_variant": "blog",
+    "product": "article",
+    "contact_label": "Contact Nubart",
+    "terms_path": "../terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "digital-tour-guide-app/tips-usage-field-trips.html": {
+    "language": "en",
+    "header_variant": "blog",
+    "product": "article",
+    "contact_label": "Contact Nubart",
+    "terms_path": "../terms-conditions.html",
+    "terms_label": "Nubart's terms and conditions"
+  },
+  "audio-guides/implementing-pwa-museum-guide.html": {
+    "language": "en",
+    "header_variant": "blog",
+    "product": "article",
+    "contact_label": "Contact Nubart",
+    "terms_path": "terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "audio-guides/inclusive-museum-qr-codes.html": {
+    "language": "en",
+    "header_variant": "blog",
+    "product": "article",
+    "contact_label": "Contact Nubart",
+    "terms_path": "terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "audio-guides/content-production/ai-voices-for-museums.html": {
+    "language": "en",
+    "header_variant": "blog",
+    "product": "article",
+    "contact_label": "Contact Nubart",
+    "terms_path": "../terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "audio-guides/tsuruga-museum-hebrew-voiceover.html": {
+    "language": "en",
+    "header_variant": "blog",
+    "product": "article",
+    "contact_label": "Contact Nubart",
+    "terms_path": "terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "audio-guides/content-production/writing-scripts-for-children.html": {
+    "language": "en",
+    "header_variant": "blog",
+    "product": "article",
+    "contact_label": "Contact Nubart",
+    "terms_path": "../terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "audio-guides/postcard-qr-code-souvenirs.html": {
+    "language": "en",
+    "header_variant": "blog",
+    "product": "article",
+    "contact_label": "Contact Nubart",
+    "terms_path": "terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "audio-guides/content-production/writing-museum-guide-scripts.html": {
+    "language": "en",
+    "header_variant": "blog",
+    "product": "article",
+    "contact_label": "Contact Nubart",
+    "terms_path": "../terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "audio-commentary-system/gps-trigger-lines-vs-radius-circles.html": {
+    "language": "en",
+    "header_variant": "blog",
+    "product": "article",
+    "contact_label": "Contact Nubart",
+    "terms_path": "../terms-conditions.html",
+    "terms_label": "Terms and Conditions"
+  },
   "x-blog/index.html": {
     "language": "en",
     "header_variant": "blog",

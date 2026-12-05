@@ -78,6 +78,21 @@ Apply separately to `audio-guides/pwa-for-visitor-insights.html` (upstream check
 
 Apply separately to `audio-guides/remote-controlled-guides-solution.html` (upstream checked at `06038f8e`). Use the GUIDE article shell and nest five subsection links under the original three chapters. Preserve the two figures, the Vimeo demo in a responsive, lazy-loaded iframe, the GUIDE quote, and the activation email’s original recipients and subject. Leave Vimeo’s in-player controls to the provider. Only `dateModified` changes in the reference schema.
 
+## GUIDE audio guide navigation
+
+Apply separately to `audio-guides/content-structure-digital-guides.html` (upstream checked at `06038f8e`). Reuse the GUIDE reading layout, all 16 existing section links, the two navigation diagrams, and the shared summary callout. Preserve the published wording, original cover, captions, and quote route. Only `dateModified` changes in the reference schema. No new CSS or JavaScript.
+
+## Remaining English articles
+
+Apply these individually against upstream `06038f8e`, preserving existing titles, copy, bylines, editorial links, figures, captions, and metadata. Keep original chapter IDs and add stable IDs only where chapters lacked them. Update the reference articles’ `dateModified` and repoint existing `speakable` selectors where needed. Do not change translations or add cards to the blog hub.
+
+- `ai-simultaneous-interpretation/qr-code-security-gap-ai-interpretation.html`: use the shared TRANSLATE bar and the existing Zoho trial, newsletter, and social routes.
+- `audio-commentary-system/gps-triggered-commentary-sightseeing-vehicles.html` and `audio-commentary-system/gps-trigger-lines-vs-radius-circles.html`: keep the MOTION pricing, FAQ, and demo routes. Share the existing charcoal MOTION bar palette with the product landing page via `.nb-product-nav--motion`. Keep the trigger-lines article’s original six comparison rows in the shared keyboard-scrollable table with row headers.
+- `digital-tour-guide-app/tips-usage-field-trips.html`: keep the original LIVE instructions, pricing, and both in-article trial links, using the shared form adapter.
+- `audio-guides/implementing-pwa-museum-guide.html`, `audio-guides/content-production/translation-guidelines-audio-guides.html`, and `audio-guides/content-production/writing-museum-guide-scripts.html`: keep the existing related stories in shared media cards.
+- `audio-guides/inclusive-museum-qr-codes.html`: retain the existing nested contents, accessibility images, and responsive Vimeo embed. Provider controls stay with Vimeo.
+- `audio-guides/content-production/ai-voices-for-museums.html`, `audio-guides/content-production/writing-scripts-for-children.html`, `audio-guides/tsuruga-museum-hebrew-voiceover.html`, and `audio-guides/postcard-qr-code-souvenirs.html`: keep original editorial images and author credits, the children’s article author biography, and both postcard detail views. Retain the GUIDE quote route on all GUIDE articles.
+
 ## Verification: headphones reference
 
 Local Chromium checks covered nine viewport widths, all nine contents links, direct fragment URLs, citation links, a keyboard-scrollable mobile table, sticky row labels, axe on desktop and mobile, 69 local targets or assets, and the existing quote dialog with mocked navigation only. Initial transfer in a fresh 390 px context with third-party traffic blocked was 1,450 KiB before and 373 KiB after, including HTML. This is not a production speed benchmark.

@@ -1,9 +1,4 @@
 /* English MOTION composition. UI states, card styles and motion are shared. */
-.nb-motion {
-    --nb-product-nav-surface: #333;
-    --nb-product-nav-hover: #242424;
-}
-
 .nb-motion .nb-hero__tagline { max-inline-size: 54ch; }
 .nb-motion .nb-hero__image { object-position: 50% 48%; }
 .nb-motion-why { --nb-photo-overlay: linear-gradient(rgb(12 22 28 / 75%), rgb(12 22 28 / 91%)); }
