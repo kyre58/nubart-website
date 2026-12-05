@@ -50,6 +50,10 @@ Apply separately to `audio-guides/museum-audio-guide-app-adoption-rates.html` (u
 
 Verified three viewport widths, all ten contents links, mocked quote opening, and axe on desktop and mobile. No new CSS or JavaScript.
 
+## TRANSLATE backup interpretation
+
+Apply separately to `ai-simultaneous-interpretation/interpreter-shortage-ai-backup.html` (upstream checked at `06038f8e`). Reuse the TRANSLATE article shell and add contents links to the six existing section IDs. Keep the original cover, byline, fallback advice, trial and instructions routes, Blog breadcrumb, and footer destinations. Only `dateModified` and the markup-dependent `speakable` selectors change in the reference schema. No new CSS or JavaScript.
+
 ## Verification: headphones reference
 
 Local Chromium checks covered nine viewport widths, all nine contents links, direct fragment URLs, citation links, a keyboard-scrollable mobile table, sticky row labels, axe on desktop and mobile, 69 local targets or assets, and the existing quote dialog with mocked navigation only. Initial transfer in a fresh 390 px context with third-party traffic blocked was 1,450 KiB before and 373 KiB after, including HTML. This is not a production speed benchmark.
