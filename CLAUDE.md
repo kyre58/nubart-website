@@ -110,9 +110,8 @@ Consequently **§12.9 states the SAME rule in every language version** — it is
 - Respect GDPR requirements
 
 ## Git Commits & Pushes
-- The user ALWAYS commits and pushes themselves. Never run `git commit` or `git push` unless explicitly asked in that specific instance.
-- Make and verify the file changes, then stop and let the user handle version control.
-- **Never rewrite git history on this repo**, and never hand-edit a Terms & Conditions file outside the normal deploy flow. The commit history of the T&C files is the only record of which text was in force on any given date — treat them as **append-only**.
+- Do not assume the user will handle Git operations. The assistant may commit and push when asked; confirm the target branch/remote if unclear and report the result.
+- Keep unrelated user changes out of commits. **Never rewrite git history on this repo**, and never hand-edit a Terms & Conditions file outside the normal deploy flow. The commit history of the T&C files is the only record of which text was in force on any given date — treat them as **append-only**.
 
 ## Creating Blog Articles & Blog Hubs
 - **Header class (CRITICAL):** every blog article and every blog hub page uses `<header id="header" class="fixed-top header-inner-pages">`. Never `class="fixed-top header"`: that is the home-page/product-page hero header and is wrong on blog pages. When copying the header/nav from a product page (e.g. a landing page), change the class.
