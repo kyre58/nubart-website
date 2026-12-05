@@ -74,6 +74,10 @@ Apply separately to `audio-guides/qr-codes-in-museums-visitor-experience.html` (
 
 Apply separately to `audio-guides/pwa-for-visitor-insights.html` (upstream checked at `06038f8e`). Reuse the GUIDE layout with ten chapter links. Convert the existing visit/visitor graphic to a shared comparison with text equivalents for its checks and crosses, and retain the three access-format rows in a neutral comparison. Preserve the four images, existing copy, byline, quote route and schema except for `dateModified`. Use English title case in the current-page breadcrumb, retaining deliberately short labels. No new CSS or JavaScript.
 
+## GUIDE remote-controlled audio guides
+
+Apply separately to `audio-guides/remote-controlled-guides-solution.html` (upstream checked at `06038f8e`). Use the GUIDE article shell and nest five subsection links under the original three chapters. Preserve the two figures, the Vimeo demo in a responsive, lazy-loaded iframe, the GUIDE quote, and the activation email’s original recipients and subject. Leave Vimeo’s in-player controls to the provider. Only `dateModified` changes in the reference schema.
+
 ## Verification: headphones reference
 
 Local Chromium checks covered nine viewport widths, all nine contents links, direct fragment URLs, citation links, a keyboard-scrollable mobile table, sticky row labels, axe on desktop and mobile, 69 local targets or assets, and the existing quote dialog with mocked navigation only. Initial transfer in a fresh 390 px context with third-party traffic blocked was 1,450 KiB before and 373 KiB after, including HTML. This is not a production speed benchmark.
