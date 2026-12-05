@@ -102,11 +102,17 @@
 
   // Reuse the existing lightbox but only initialize the interactions present here.
   if (typeof GLightbox === 'function') {
-    GLightbox({
+    const mediaLightbox = GLightbox({
       selector: '.glightbox',
       openEffect: reducedMotion ? 'none' : 'fade',
       closeEffect: reducedMotion ? 'none' : 'fade',
       autoplayVideos: !reducedMotion
+    });
+    mediaLightbox.on('open', () => {
+      const dialog = document.querySelector('#glightbox-body[role="dialog"]');
+      if (dialog && !dialog.hasAttribute('aria-label') && !dialog.hasAttribute('aria-labelledby')) {
+        dialog.setAttribute('aria-label', root.dataset.nbMediaLabel || 'Nubart media viewer');
+      }
     });
   }
 

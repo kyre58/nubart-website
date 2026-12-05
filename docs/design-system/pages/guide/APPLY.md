@@ -32,3 +32,11 @@ Keep `style.css`, `custom.css`, Bootstrap (CSS and JS), GLightbox (CSS and JS), 
 Every interactive element must use the shared duration and easing tokens in `assets/css/nubart.css`: 220 ms for hover feedback (including underline lines) and panel fades; 260 ms for disclosure chevrons. Verify both hover directions, press/open behavior, keyboard focus, and reduced motion. Report inaccessible third-party controls separately.
 
 Compare protected content and metadata against the current checkout. Check desktop, tablet, mobile, keyboard menus, accordion answers, quote and video lightboxes, the sample form loading when reached, and the break-even link. Do not submit forms. Report the diff and anything not verified for maintainer review.
+
+## Multimedia Features reference
+
+Apply separately to `audio-guides/multimedia-features.html` (upstream checked at `06038f8e`). Keep all 23 feature IDs and their order, descriptions, fee labels, original Vimeo links, and GUIDE quote form. Keep current metadata, canonical, hreflang, and analytics. The reference CollectionPage’s `dateModified` records the redesign. The existing title says “25+” while the page lists 23 sections; leave that editorial discrepancy for separate review.
+
+Reuse the inner shell, GUIDE product bar, article contents panel, shared flat cards, and shared GLightbox adapter. Load `assets/css/nubart-guide-features.css` after `nubart-article.css`; it only arranges the catalog, contents, and media. Install the 17 static WebP posters in `assets/img/tivfl/previews/`, derived from the first frame of the original GIFs. Leave the original GIFs in place: each is linked through a unique lightbox gallery and is not loaded or animated until opened. The shared chrome script supplies an accessible name for the media dialog. In-player Vimeo controls stay with the provider.
+
+Checked five viewport widths, all 23 anchors, the shared dialogs, keyboard focus return, reduced motion, and automated accessibility on desktop and mobile. No animated GIF requests occur before activation. Vimeo playback and form submission were not exercised.

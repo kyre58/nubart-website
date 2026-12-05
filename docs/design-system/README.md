@@ -35,6 +35,10 @@ Claude Code will not automatically read a ZIP or an `APPLY.md` outside its check
 ### English GUIDE
 
 - Page: [`audio-guides/`](../../audio-guides/). Uses the same shared shell with a separate GUIDE product menu and its original Terms route. See the [apply instructions](pages/guide/APPLY.md) and [performance results](pages/guide/PERFORMANCE.md).
+### English GUIDE Multimedia Features
+
+- Page: [`audio-guides/multimedia-features.html`](../../audio-guides/multimedia-features.html). Uses the solid inner shell, GUIDE bar, sticky contents, and flat feature cards. The 17 animated GIFs use still WebP previews and open only on request in the shared media lightbox. See the [GUIDE apply notes](pages/guide/APPLY.md#multimedia-features-reference).
+
 ### English LIVE
 
 - Page: [`digital-tour-guide-app/`](../../digital-tour-guide-app/). Reuses the product navigation, hero, logo grid, accordion and action styles. Keeps the guided-tour copy and original trial-kit form, calculator, media, and quote paths. See the [LIVE notes](pages/live/APPLY.md).

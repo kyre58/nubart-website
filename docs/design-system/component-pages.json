@@ -334,6 +334,14 @@
     "terms_path": "../terms-conditions.html",
     "terms_label": "Terms and Conditions"
   },
+  "audio-guides/multimedia-features.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "guide-reference",
+    "contact_label": "Contact Nubart",
+    "terms_path": "terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
   "x-blog/index.html": {
     "language": "en",
     "header_variant": "blog",
