@@ -29,6 +29,16 @@ html:has(> .nb-article-page) { scroll-behavior: auto; }
     max-inline-size: 54rem;
     padding-block: var(--nb-article-gap) var(--nb-section-space);
 }
+/* Reference pages share the contents rail without reserving an article opening row. */
+.nb-article__layout--reference { grid-template-areas: 'toc' 'prose'; }
+.nb-article__section-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--nb-space-5); }
+@media (max-width: 61.99rem) {
+    .nb-article__layout--reference .nb-article__toc > ul {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: var(--nb-space-4);
+    }
+}
 .nb-article__opening { grid-area: opening; min-inline-size: 0; }
 .nb-article__rail { grid-area: toc; min-inline-size: 0; }
 .nb-article__body { grid-area: prose; min-inline-size: 0; }
@@ -38,6 +48,7 @@ html:has(> .nb-article-page) { scroll-behavior: auto; }
         grid-template-areas: 'opening toc' 'prose toc';
         grid-template-columns: minmax(0, 1fr) minmax(15rem, .38fr);
     }
+    .nb-article__layout--reference { grid-template-areas: 'prose toc'; }
 }
 @media (min-width: 62rem) and (min-height: 46rem) {
     .nb-article__toc {

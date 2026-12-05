@@ -1,11 +1,4 @@
-/* Reuse the article index for this longer, illustrated product catalog. */
-.nb-features__layout {
-    grid-template-areas: 'toc' 'prose';
-}
-.nb-features__list {
-    display: grid;
-    gap: var(--nb-space-5);
-}
+/* Media composition within illustrated GUIDE feature cards. */
 .nb-features__media {
     display: grid;
     justify-items: center;
@@ -19,14 +12,4 @@
     inline-size: auto;
     block-size: auto;
     border-radius: var(--nb-radius-small);
-}
-@media (max-width: 61.99rem) {
-    .nb-features__layout .nb-article__toc > ul {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        column-gap: var(--nb-space-4);
-    }
-}
-@media (min-width: 62rem) {
-    .nb-features__layout { grid-template-areas: 'prose toc'; }
 }
