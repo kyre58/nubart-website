@@ -80,7 +80,9 @@ Claude Code will not automatically read a ZIP or an `APPLY.md` outside its check
 - Page: [`audio-guides/content-production/pronunciation-guides-for-voice-artists.html`](../../audio-guides/content-production/pronunciation-guides-for-voice-artists.html). Uses the GUIDE article layout with seven chapter links, two production examples, and the original related articles. See the [article apply notes](pages/article/APPLY.md).
 - Page: [`audio-guides/offline-mode-best-practices.html`](../../audio-guides/offline-mode-best-practices.html). Uses the GUIDE article layout and the shared responsive comparison for its offline-mode decision matrix. See the [article apply notes](pages/article/APPLY.md).
 - Page: [`audio-guides/qr-codes-in-museums-visitor-experience.html`](../../audio-guides/qr-codes-in-museums-visitor-experience.html). Uses the GUIDE article layout, keeping eight chapters, three figures, and the original product link. See the [article apply notes](pages/article/APPLY.md).
-- The shared component check covers the homepage, all six opted-in product pages, Customers, Contact, About, the English Blog hub, and the fifteen article references. It does not modify any unlisted page. Keep the page notes current, but wait until the whole site is ready to package the final handoff.
+- Page: [`audio-guides/pwa-for-visitor-insights.html`](../../audio-guides/pwa-for-visitor-insights.html). Uses the GUIDE article layout with two responsive comparisons, ten chapter links, and the original dashboard figures. See the [article apply notes](pages/article/APPLY.md).
+- Use English title case for the current-page breadcrumb label, even when the label is shorter than the article’s H1.
+- The shared component check covers the homepage, all six opted-in product pages, Customers, Contact, About, the English Blog hub, and the sixteen article references. It does not modify any unlisted page. Keep the page notes current, but wait until the whole site is ready to package the final handoff.
 
 ## Cloudflare Git preview (fork only)
 
