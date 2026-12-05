@@ -44,6 +44,12 @@ Apply separately to `audio-guides/monetise-museum-audio-guide.html`. Keep both t
 
 Verified ten widths and ten contents links, 65 local targets, original table cells, equivalent outputs for the default and six scenarios (including zero visitors and no margin), keyboard input, reduced motion, automated accessibility, no-JS guidance, and a mocked quote. Initial local mobile transfer under the conditions below fell from 1,244 KiB to 381 KiB.
 
+## GUIDE museum app adoption study
+
+Apply separately to `audio-guides/museum-audio-guide-app-adoption-rates.html` (upstream checked at `06038f8e`). Reuse the GUIDE article shell, byline, related cards, and original quote and newsletter destinations. Keep all ten section IDs and the published study, including its methodology, figures, and limitations. Nest the six methodology headings in the contents; use the shared numbered list for the three-step calculation. Link the existing sample image at full size and include the chart's existing country values as text in its caption. Preserve publication metadata and schema; update the reference ScholarlyArticle's `dateModified` and repoint its `speakable` selectors to the redesigned markup. The pre-existing FAQ schema is not reflected as an on-page FAQ; leave that editorial/schema decision out of the design handoff.
+
+Verified three viewport widths, all ten contents links, mocked quote opening, and axe on desktop and mobile. No new CSS or JavaScript.
+
 ## Verification: headphones reference
 
 Local Chromium checks covered nine viewport widths, all nine contents links, direct fragment URLs, citation links, a keyboard-scrollable mobile table, sticky row labels, axe on desktop and mobile, 69 local targets or assets, and the existing quote dialog with mocked navigation only. Initial transfer in a fresh 390 px context with third-party traffic blocked was 1,450 KiB before and 373 KiB after, including HTML. This is not a production speed benchmark.

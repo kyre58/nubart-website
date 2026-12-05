@@ -74,7 +74,8 @@ Claude Code will not automatically read a ZIP or an `APPLY.md` outside its check
 - Page: [`digital-tour-guide-app/interpreter-booth-alternative.html`](../../digital-tour-guide-app/interpreter-booth-alternative.html). Compares traditional equipment and Nubart LIVE using the same article layout, numbered workflows, and a responsive table. See the [article apply notes](pages/article/APPLY.md).
 - Page: [`audio-guides/audio-guide-facts-comparisons.html`](../../audio-guides/audio-guide-facts-comparisons.html). Keeps the dated fact check and verification links while reusing the article layout and keyboard-scrollable comparison table. See the [article apply notes](pages/article/APPLY.md).
 - Page: [`audio-guides/monetise-museum-audio-guide.html`](../../audio-guides/monetise-museum-audio-guide.html). Uses the shared article layout, compact take-up tables, and flat calculator styling without changing the break-even formula. See the [article apply notes](pages/article/APPLY.md).
-- The shared component check covers the homepage, all six opted-in product pages, Customers, Contact, About, the English Blog hub, and the nine article references. It does not modify any unlisted page. Keep the page notes current, but wait until the whole site is ready to package the final handoff.
+- Page: [`audio-guides/museum-audio-guide-app-adoption-rates.html`](../../audio-guides/museum-audio-guide-app-adoption-rates.html). Uses the shared reading layout with nested methodology links, the original figures, and readable country values in the chart caption. See the [article apply notes](pages/article/APPLY.md).
+- The shared component check covers the homepage, all six opted-in product pages, Customers, Contact, About, the English Blog hub, and the ten article references. It does not modify any unlisted page. Keep the page notes current, but wait until the whole site is ready to package the final handoff.
 
 ## Cloudflare Git preview (fork only)
 
