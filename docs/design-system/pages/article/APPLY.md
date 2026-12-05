@@ -54,6 +54,14 @@ Verified three viewport widths, all ten contents links, mocked quote opening, an
 
 Apply separately to `ai-simultaneous-interpretation/interpreter-shortage-ai-backup.html` (upstream checked at `06038f8e`). Reuse the TRANSLATE article shell and add contents links to the six existing section IDs. Keep the original cover, byline, fallback advice, trial and instructions routes, Blog breadcrumb, and footer destinations. Only `dateModified` and the markup-dependent `speakable` selectors change in the reference schema. No new CSS or JavaScript.
 
+## TRANSLATE AI vs. human interpretation
+
+Apply separately to `ai-simultaneous-interpretation/ai-vs-human-interpretation.html` (upstream checked at `06038f8e`). Reuse the TRANSLATE article shell and keep the cover, booth photo and caption, byline, trial and newsletter destinations, and published copy. Preserve all nine contents links, including the four nested fallacies. Only `dateModified` and the markup-dependent `speakable` selectors change in the reference schema. No new CSS or JavaScript.
+
+## GUIDE pronunciation briefs for voice artists
+
+Apply separately to `audio-guides/content-production/pronunciation-guides-for-voice-artists.html` (upstream checked at `06038f8e`). Reuse the GUIDE article layout and add seven chapter links. Keep the Content Production breadcrumb, both production figures and captions, the related reading cards, and the original GUIDE quote route. Preserve the published wording and reference schema except for `dateModified`. No new CSS or JavaScript.
+
 ## Verification: headphones reference
 
 Local Chromium checks covered nine viewport widths, all nine contents links, direct fragment URLs, citation links, a keyboard-scrollable mobile table, sticky row labels, axe on desktop and mobile, 69 local targets or assets, and the existing quote dialog with mocked navigation only. Initial transfer in a fresh 390 px context with third-party traffic blocked was 1,450 KiB before and 373 KiB after, including HTML. This is not a production speed benchmark.

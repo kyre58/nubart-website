@@ -48,6 +48,15 @@ def old_bitmap(source, target, background='none'):
     bitmap(source, target, width, height, background)
 
 
+def render_team_avatar():
+    # Leave enough space for the mark to sit inside the circular byline crop.
+    mark = call('rsvg-convert', '-w', '205', str(BRAND / 'nubart-icon-teal.svg'))
+    square = call('magick', 'png:-', '-background', DARK, '-gravity', 'center', '-extent', '325x325',
+                  '-alpha', 'remove', '-alpha', 'off', '-strip', 'png:-', data=mark)
+    for extension in ('webp', 'jpg'):
+        call('magick', 'png:-', f'assets/img/team/nubart-profile.{extension}', data=square)
+
+
 def tint_product(svg, color):
     # Match only the previous and current mint fills, never the path data or geometry.
     result, count = re.subn(rb'#(?:6bcaba|6dc7b9)(?![\da-f])', color.encode(), svg, flags=re.I)
@@ -120,7 +129,7 @@ def main(logos, favicons):
             old_bitmap(black, target)
         old_bitmap(BRAND / 'nubart-horizontal-teal.svg','img/customers/logo-nubart-horizontal-teal.png','#ffffff')
         old_bitmap(BRAND / 'nubart-vertical-teal.svg','assets/img/logos/logo-vertical-teal.png')
-        old_bitmap(BRAND / 'nubart-icon-teal.svg','assets/img/team/nubart-profile.webp',DARK)
+        render_team_avatar()
         for name, target in [('GUIDE','img/customers/logo-nubart-guide.png'),('LIVE','img/customers/logo-nubart-live.png'),('MOTION','img/customers/logo-nubart-motion-teal.png'),('TRANSLATE','img/customers/logo-nubart-translate.png'),('TRANSLATE','assets/img/guide-insterted/logo-translate-form.png')]:
             old_bitmap(products[name], target)
 
