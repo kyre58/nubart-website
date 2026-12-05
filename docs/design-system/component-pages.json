@@ -196,6 +196,14 @@
     "terms_path": "../terms-conditions.html",
     "terms_label": "Terms and Conditions of Nubart GUIDE"
   },
+  "audio-guides/offline-mode-best-practices.html": {
+    "language": "en",
+    "header_variant": "blog",
+    "product": "article",
+    "contact_label": "Contact Nubart",
+    "terms_path": "terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
   "x-blog/index.html": {
     "language": "en",
     "header_variant": "blog",

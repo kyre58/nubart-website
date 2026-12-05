@@ -62,6 +62,10 @@ Apply separately to `ai-simultaneous-interpretation/ai-vs-human-interpretation.h
 
 Apply separately to `audio-guides/content-production/pronunciation-guides-for-voice-artists.html` (upstream checked at `06038f8e`). Reuse the GUIDE article layout and add seven chapter links. Keep the Content Production breadcrumb, both production figures and captions, the related reading cards, and the original GUIDE quote route. Preserve the published wording and reference schema except for `dateModified`. No new CSS or JavaScript.
 
+## GUIDE offline mode
+
+Apply separately to `audio-guides/offline-mode-best-practices.html` (upstream checked at `06038f8e`). Reuse the GUIDE article layout, six existing chapter links, and neutral comparison with a keyboard-scrollable region and sticky row labels. Keep all five decision-matrix rows and the published advice, cover, byline, and quote destination. Preserve the reference schema except for `dateModified`. No new CSS or JavaScript.
+
 ## Verification: headphones reference
 
 Local Chromium checks covered nine viewport widths, all nine contents links, direct fragment URLs, citation links, a keyboard-scrollable mobile table, sticky row labels, axe on desktop and mobile, 69 local targets or assets, and the existing quote dialog with mocked navigation only. Initial transfer in a fresh 390 px context with third-party traffic blocked was 1,450 KiB before and 373 KiB after, including HTML. This is not a production speed benchmark.
