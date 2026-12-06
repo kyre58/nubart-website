@@ -64,6 +64,10 @@ Claude Code will not automatically read a ZIP or an `APPLY.md` outside its check
 
 - Page: [`panoramic-guide/`](../../panoramic-guide/). Uses the centered full-viewport photo hero, shared product navigation, and the original custom-demo form. See the [GUIDE apply notes](pages/guide/APPLY.md#panoramic-audio-guide-reference).
 
+### English GUIDE AI
+
+- Page: [`audio-guides/nubart-guide-ai.html`](../../audio-guides/nubart-guide-ai.html). Uses the shared split hero, navigation, cards and accordions while keeping the product illustrations. See the [GUIDE apply notes](pages/guide/APPLY.md#guide-ai-reference) for the application fallback.
+
 ### English LIVE
 
 - Page: [`digital-tour-guide-app/`](../../digital-tour-guide-app/). Reuses the product navigation, hero, logo grid, accordion and action styles. Keeps the guided-tour copy and original trial-kit form, calculator, media, and quote paths. See the [LIVE notes](pages/live/APPLY.md).

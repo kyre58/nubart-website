@@ -68,3 +68,7 @@ Apply separately to `audio-guides/digital-campus-tour.html`. Reuse the Zoo/Guide
 ## Panoramic Audio Guide reference
 
 Apply separately to `panoramic-guide/index.html`. Use the shared centered photo hero because the original does not have separate hero artwork. Reuse GUIDE's palette for the Nubart PANORAMA navigation, with the original multimedia, content production and custom-demo destinations. Preserve the four feature cards, both demos, visitor statistics checklist, Atenea Sky case study, and the existing HubSpot form (not the GUIDE sample form). `assets/img/guide/panorama/hero-640.webp` is a mobile derivative of the existing rooftop photo. No new page stylesheet or script is needed.
+
+## GUIDE AI reference
+
+Apply separately to `audio-guides/nubart-guide-ai.html`. Reuse the shared GUIDE split hero, scroll-aware header, product menu, cards and FAQ accordion. Keep the original `noindex`, metadata, page anchors, and the phone, catalogue, portal, collection and pronunciation illustrations. The static GUIDE AI styles now live in `assets/css/nubart-guide-ai.css`, separated from the legacy `custom.css` rules. The mobile hero derivative reuses the existing museum photo. The dedicated Zoho URL was a placeholder; leave the general Contact route in place until the real founding partner application URL is supplied.
