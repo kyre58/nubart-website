@@ -1,0 +1,90 @@
+NUBART TRANSLATE — RESEARCH DRAFT, NOT FOR PUBLICATION
+
+Selection: Boostlingo Events, Interprefy, KUDO, LiveVoice, Maestra Live, Snapsight and Wordly, plus Nubart TRANSLATE.
+Basis: recorded discovery counts plus official vendor pages. The shortlist is provisional until Kyre reviews the evidence. The vendor comparison, evidence and links have not been approved by Rosa.
+
+Evidence status (152 vendor-feature cells):
+- Draft — quote reproduced by HTTP check: 100
+- Hold — check scope or terms: 19
+- Review — quote not reproduced by HTTP check: 2
+- Unresolved — no supported value: 31
+
+Evidence.csv and Selection.csv can be imported into two Google Sheet tabs. The Checked by and Archive link fields are intentionally blank. A quote reproduced by an HTTP check is not human verification and does not necessarily prove the full wording or pricing conditions.
+
+Factual limitations to check before use:
+- Boostlingo Events: Requested event recordings are stored for up to one month after the event date under §2.3.4 (https://boostlingo.com/customer-terms-of-service/).
+- Interprefy: Unused hours in Interprefy’s 12-month plans do not roll over (https://www.interprefy.com/pricing).
+- KUDO: KUDO’s published in-person or hybrid setup calls for a laptop and a USB audio interface for each room or stage (https://kudo.ai/solutions/live-events-speech-translation/).
+- LiveVoice: AI translation is billed per minute per language in addition to the participant plan or screen package (https://livevoice.io/en/pricing/ai).
+- Maestra Live: The standard Maestra Events plan includes up to three rooms per event day, each with up to 100 concurrent viewers (https://live.maestra.ai/pricing).
+- Nubart TRANSLATE: The free trial does not include event-specific terminology preparation or the customer’s logo and colors (terms §3.1.3: https://www.nubart.eu/ai-simultaneous-interpretation/terms-and-conditions.html).
+- Snapsight: Free text translation supports up to ten active text languages per session (“up to 10 active text languages”, https://www.snapsight.com/en/pricing).
+- Wordly: Glossary entries must be added manually; bulk upload is not supported (https://help.wordly.ai/creating-glossaries).
+
+Reviewed exclusions and reserves:
+- Palabra.ai (Reserve): Advance on eligibility; assess recurring visibility separately. Draft counts: 6 logged-out AI answers, 0 signed-in answers, 2 search listings. Reserve: 11/19 first-pass rows, fewer than Snapsight; both appeared in six logged-out answers (Palabra.ai also appeared in search).
+- Snapsight (Draft shortlist): Live event fit, European availability, public evidence and recurring discovery visibility. See scoped evidence.
+- DeepL Voice (Not shortlisted): Hold unless official documentation establishes presenter-to-audience event use. Separately, draft counts: 3 logged-out AI answers, 6 signed-in answers (excluded from logged-out count), 3 search listings.
+- Link3rs (Reserve): Advance on eligibility; assess recurring visibility separately. Draft counts: 6 logged-out AI answers, 0 signed-in answers, 2 search listings. First-pass research supported 9/19 cells, fewer than other selected options.
+- OUI Speak (Not shortlisted): Repeatedly visible; hold pending stronger evidence of European availability. Do not rely on stale visibility text in source tally.
+- Flitto (Not shortlisted): Hold for European market evidence. Separately, draft counts are 0 logged-out AI answers, 0 signed-in answers, 0 search listings for Flitto; do not silently add any Vogl mentions to this row.
+- EventCAT (Not shortlisted): Passes product and Europe checks, but do not advance on current visibility. Draft counts: 0 logged-out AI answers, 0 signed-in answers, 0 search listings.
+- Zoom, Microsoft Teams and Google Meet: integrated meeting-platform features, not standalone event products.
+
+Vendor questions:
+- Boostlingo Events: Does pricing for AI-only events change with audience size or target-language count? Events services terms allow increases for changes to ordered languages, but do not establish the AI-only rule.
+- Boostlingo Events: What is the AI-only minimum term or spend, and is a self-service trial available?
+- Boostlingo Events: Can event organizers import a glossary, or only enter terms manually? The terms mention a glossary tool for Boostlingo AI but do not specify AI Events workflow.
+- Boostlingo Events: Where does AI processing for European Events customers run, and what AI transcript retention/deletion options apply?
+- Boostlingo Events: Is listener branding included or paid, and what access control prevents forwarded event links from working?
+- Boostlingo Events: Does one QR code actually cover parallel rooms? The Dansk IT example had separate session links and one QR in a single hall, which does not establish multiroom access.
+- Boostlingo Events: Complete the Step 1 buyer-discovery frequency check before final selection.
+- Interprefy: Is the Interprefy Now free trial currently offered, and is a trial available for event AI Speech Translation as distinct from Now?
+- Interprefy: Can organisers use one QR code for several simultaneous sessions, and can they brand the listener page with their own logo and colours?
+- Interprefy: Does EU residency cover all live AI inference and subprocessors? The privacy policy states EU personal-data storage and processing when the meeting location is set within the EU; the security page describes EU residency as an option.
+- Interprefy: What are the single-event minimum spend, setup charges and VAT treatment? Do audience and language counts affect standalone AI pricing in the same way as general event quotes?
+- Interprefy: How do organisers submit vocabulary, and what transcript-specific retention or deletion options apply?
+- Interprefy: How often does the vendor appear in the brief’s logged-out AI and search sampling? Not measured in this public-page check.
+- KUDO: Is the AI event price flat across audience sizes, and are there plan or capacity charges?
+- KUDO: What are the minimum credit purchase, setup fees and VAT for AI pay-as-you-go?
+- KUDO: Is there a free trial distinct from the demo? If so, how long and how is it activated?
+- KUDO: Where does AI speech processing run for an EU event, including AI subprocessors? Regional hosting alone does not establish this.
+- KUDO: What controls let organizers disable or delete recordings and transcripts, and what is the deletion schedule?
+- KUDO: Can organizers add a logo and colours to the listener page, rather than just style projected captions?
+- KUDO: Can the AI event listener link enforce a password, allowlist or individual access?
+- KUDO: Can multiple rooms share one attendee QR code? Concurrent meetings from one account are not the same thing.
+- KUDO: Which official page explicitly identifies the company headquarters? The terms identify the New York offices as controlling the service but do not call them headquarters.
+- LiveVoice: Where do the third-party AI providers process audio for EU customers? EU AWS audio servers do not establish AI processing location.
+- LiveVoice: What deletion controls and default retention apply specifically to AI transcripts?
+- LiveVoice: Does browser listener branding support the same logo/header options as the app, and are custom colours available?
+- LiveVoice: Does any minimum apply specifically to paid AI usage?
+- LiveVoice: Complete the Step 1 buyer-discovery frequency check before final selection.
+- Maestra Live: Can any cheaper plan or the free trial serve an in-person audience via a shareable browser link? The published audience room-link and QR feature starts with Organizations.
+- Maestra Live: Are advertised prices USD inclusive or exclusive of VAT for European buyers, and are any EUR options public?
+- Maestra Live: Could a named European customer or deployment be corroborated on an official page?
+- Maestra Live: Can the listener page itself carry a custom logo and colours, and at what price? General enterprise branding and caption styling do not establish this.
+- Maestra Live: Can the three Events rooms be entered through one shared QR code, or must attendees use separate room codes?
+- Maestra Live: Does Maestra directly offer bookable human interpreters? AI-only product descriptions do not prove that it does not.
+- Maestra Live: Where does Maestra explicitly identify its company headquarters?
+- Maestra Live: What are the AI subprocessor regions and backup retention periods for Maestra Live?
+- Maestra Live: Is buying a higher-capacity tier the only way to accommodate more listeners? The official pricing gives caps, not a per-viewer rate.
+- Nubart TRANSLATE: Does Nubart offer any native video-conference integrations beyond separate-tab use alongside Zoom, Google Meet and Teams (terms §2.1.4)?
+- Nubart TRANSLATE: Can customers book human interpreters through Nubart TRANSLATE, and is there an explicit public product source for the answer?
+- Nubart TRANSLATE: Can an organizer use the €39/hour off-booked-day rate for a standalone event of 45 minutes or less without first booking an event, or is it only available to existing customers as ancillary usage?
+- Nubart TRANSLATE: Can we use qualified cell values for mixed EU/non-EU processing and the event-day-plus-metered-overage model rather than forcing them into the brief’s narrower labels?
+- Snapsight: Can attendees select concurrent rooms from a single event QR?
+- Snapsight: How is terminology entered, and what logo and colour controls apply to the hosted listener page?
+- Snapsight: Does Snapsight offer bookable human interpreters?
+- Snapsight: Can event organizers require EU-only AI processing, rather than just Frankfurt hosting?
+- Wordly: Is the sales-arranged trial free, and how long is it? The FAQ confirms a trial via sales and a separate online demo (https://www.wordly.ai/faq).
+- Wordly: Can Wordly confirm whether the FAQ’s 10-hour minimum applies to new EU buyers despite the pricing FAQ saying hours can be purchased in any quantity? What is the EUR price and VAT treatment?
+- Wordly: Where does live AI speech processing run, and what audio retention and deletion options apply? DPF participation alone does not establish the AI processing region.
+- Wordly: Can attendees select between concurrent rooms under a single QR code? Do branded attendee feeds support custom colours, and can organisers block forwarded links?
+- Wordly: How often does the vendor appear in the brief’s logged-out AI and search sampling? Not measured in this public-page check.
+
+Before publishing:
+- Check every included fact in a private window. Save every cited source to Wayback and as an internal PDF; enter archive links and the actual checker and date.
+- Recheck the cheapest qualifying plan, including currency, VAT, audience limits, inclusions and minimum terms. Keep plan-specific exceptions visible.
+- Ask Rosa to confirm the Nubart column, pricing edge cases, and whether unsupported cells should use an unfootnoted “Not stated”.
+- Resolve any notes marked Hold or Review. Do not treat adjacent integrations, EU hosting, or a missing feature mention as proof.
+- Prepare the Bootstrap HTML fragment only from cleared rows after verification. Do not publish the research draft.
