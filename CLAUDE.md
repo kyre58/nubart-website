@@ -8,7 +8,9 @@ Some products/languages have a subdirectory for a specific product. Reference li
 ## Product Distinctions (Important — do not conflate)
 Write the brand as **Nubart** in all text, including navigation and product names (e.g. **Nubart GUIDE**, not **NUBART GUIDE**). Keep product suffixes uppercase; do not change logo artwork, URLs, or identifiers to enforce casing. Use the en dash in the shared footer’s city line: **Barcelona – Berlin**.
 
-## Page Titles
+## Page Titles and Punctuation
+Use a spaced en dash (` – `) instead of an em dash in page copy, headings, and metadata. Leave unspaced en dashes in numeric ranges and preserve hyphens in words and identifiers.
+
 Use Title Case for English page titles (`<title>`, the main `<h1>`, and corresponding social and structured-data titles). Capitalize principal words and the first and last words; otherwise lowercase short prepositions, articles and coordinating conjunctions. Preserve the spelling of names and acronyms. In other languages, follow the language’s own capitalization conventions rather than importing English Title Case.
 
 - **Nubart LIVE**: Tour guide system with optional AI translation for GUIDED tours

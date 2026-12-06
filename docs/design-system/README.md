@@ -48,6 +48,10 @@ Claude Code will not automatically read a ZIP or an `APPLY.md` outside its check
 
 - Page: [`audio-guides/compare-digital-guide-solutions.html`](../../audio-guides/compare-digital-guide-solutions.html). Uses the shared GUIDE shell and wide comparison table for five formats, with frozen row labels and a scroll hint when needed. See the [GUIDE apply notes](pages/guide/APPLY.md#format-comparison-reference).
 
+### English GUIDE Online Shop Integration
+
+- Page: [`audio-guides/selling-guide-access-online-api.html`](../../audio-guides/selling-guide-access-online-api.html). Reuses the GUIDE shell, article contents panel, and numbered workflow. The customer reference remains unindexed. See the [GUIDE apply notes](pages/guide/APPLY.md#online-shop-integration-reference).
+
 ### English LIVE
 
 - Page: [`digital-tour-guide-app/`](../../digital-tour-guide-app/). Reuses the product navigation, hero, logo grid, accordion and action styles. Keeps the guided-tour copy and original trial-kit form, calculator, media, and quote paths. See the [LIVE notes](pages/live/APPLY.md).

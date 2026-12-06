@@ -52,3 +52,7 @@ Apply separately to `audio-guides/content-production/customer-requirements.html`
 ## Format Comparison reference
 
 Apply separately to `audio-guides/compare-digital-guide-solutions.html`. Reuse the solid GUIDE shell, compact title band, and neutral comparison table. The shared `.nb-comparison--wide` variant replaces the legacy color-coded grid with a focusable, horizontally scrollable region and a narrow sticky label column, giving the five prose-heavy format columns room to wrap. Keep all eight criteria, values, citations, and the original GUIDE quote destination. The five column heading IDs match the existing schema fragments. No page-specific CSS or JavaScript is needed.
+
+## Online Shop Integration reference
+
+Apply separately to `audio-guides/selling-guide-access-online-api.html`. Preserve `noindex, nofollow` and do not add the page to the sitemap. Use the GUIDE shell and the shared article layout, with the original developer documentation link above the 11-section contents panel. The prerequisites reuse the tinted callout and the five-step ticket workflow reuses the numbered process pattern instead of the fixed-width diagram. Keep the three original screenshots and captions, the developer and contact destinations, and the GUIDE quote dialog.
