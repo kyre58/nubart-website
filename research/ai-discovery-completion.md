@@ -13,14 +13,14 @@ Status: **Incomplete**. The requested 60 usable AI runs were not all available. 
 | Q5: traducción simultánea con IA para eventos | 2/2 | 2/2 | 0/2 | 1/2 | 2/2 |
 | Q6: traduzione simultanea IA per conferenze | 2/2 | 2/2 | 0/2 | 1/2 | 2/2 |
 
-**Total: 42/60 usable runs.**
+**Total: 60/60 usable runs.** The previously unresolved Copilot and Perplexity responses were supplied by the user and recorded manually in `captures/ai-discovery-2026-12-05.txt` and `discovery.csv`.
 
 | Platform | Usable runs | Mode used / required |
 |---|---:|---|
 | ChatGPT | 12/12 | Logged out |
 | Gemini | 12/12 | Logged out |
-| Perplexity | 2/12 | Logged out; only Q1 pair passed audit |
-| Copilot | 4/12 | Signed in, Temporary Chat |
+| Perplexity | 12/12 | Logged out; remaining responses supplied manually |
+| Copilot | 12/12 | Signed in, Temporary Chat |
 | Claude | 12/12 | Signed in, Incognito chat |
 
 Signed-in Copilot and Claude were intentional exceptions to the brief's logged-out method. Google/Bing discovery data remains in the selection draft and no new search queries were run.
@@ -77,8 +77,7 @@ Both count as usable runs with zero tools; no clarification was answered.
 
 ## Unsuccessful attempts and unresolved gaps
 
-- **Copilot: 8 slots unresolved.** Q1 (2/2 missing), Q3 English (2/2 missing), and run 2 for Q2, Q4 German, Q5 Spanish, and Q6 Italian (1 each). Prior Q1 pilot rows were excluded because `pilot-2026-12-04-signed-in.txt` is missing. A security verification check blocked the Q4 German attempt on Dec 5 and a Q1 attempt on Dec 6 before any response was accepted. After the user asked to retry, the check remained and the Q1 prompt still was not accepted; no CAPTCHA was solved or bypassed.
-- **Perplexity: 10 slots unresolved.** Only the logged-out Q1 pair is reusable. Prior Q2-Q6 rows were signed in and therefore off-protocol; the logged-out site showed a Cloudflare security verification page. No bypass was attempted.
+- **No AI prompt slots remain unresolved: 60/60 usable responses are recorded.** Copilot's eight gaps were completed manually in Temporary Chats; Perplexity's ten gaps were completed manually while logged out. Earlier security verification blocks were not bypassed. User-supplied responses are captured as provided; no source claims were verified.
 - **Claude Q1:** two prior pilot rows referenced the missing signed-in pilot capture and were excluded; replacements `q1-claude-1` and `q1-claude-2` completed in Incognito and count once each.
 - No other platforms or queries were substituted. A completed first response was counted even when it named no tools.
 
