@@ -165,6 +165,13 @@
     text-wrap: pretty;
 }
 
+/* Keep adjacent prose paragraphs separated, even when a lead has no bottom margin. */
+@media screen {
+    .nb-theme :where(main, [role="main"]) p + p:where(:not(nav p, footer p, .fixed-sidebar p)) {
+        margin-block-start: var(--nb-space-4);
+    }
+}
+
 .nb-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--nb-grid-min, 20rem)), 1fr));

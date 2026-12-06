@@ -204,3 +204,208 @@ Mode: Signed in, Incognito chat enabled.
 Status: Completed first response. It recommended checking real content, glossaries, latency, language coverage and privacy, and ended with an unanswered offer to narrow the options.
 Visible named tools (unranked): Wordly; Maestra Live; KUDO; Interprefy; LiveVoice; Timekettle X1 Meeting hub; iFLYTEK AI Interpret Mic.
 Visible citations: Wordly -> https://indiehackers.com/post/the-10-best-online-simultaneous-interpretation-tools-in-2026-e061c51992; Maestra Live, KUDO and Interprefy -> https://menafn.com/1111822985/AI-Or-Human-A-Buyers-Guide-To-Live-Conference-Translation-In-2026; LiveVoice -> https://globenewswire.com/news-release/2026/08/24/3349965/0/en/livevoice-marks-ten-years-of-hardware-free-simultaneous-interpretation-for-international-events-supporting-70-languages-worldwide.html; Timekettle X1 -> https://prnewswire.com/news-releases/timekettle-introduces-x1-meeting-interpreter-hub-bringing-real-time-ai-translation-to-global-meetings-of-up-to-50-participants-302805394.html; iFLYTEK -> https://menafn.com/1110961619/Iflytek-Showcases-AI-Glasses-And-AI-Interpret-Mic-At-GITEX-ASIA-2026-Highlighting-Full-Scenario-AI-Translation-Solutions.
+
+
+q1-copilot-manual-1
+Platform: Microsoft Copilot
+Exact query: real-time AI translation tools for events
+Mode: Signed in, Temporary Chat (user-reported).
+Locale: Not provided.
+Status: User supplied the completed first response manually.
+Visible named tools in the response order:
+1 | Microsoft Teams + Microsoft Translator | Presented as one combined option.
+2 | Wordly
+3 | KUDO
+4 | Interprefy
+5 | DeepL Voice
+6 | Boostlingo Events
+Other content: The response also included event-type recommendations and asked for event details. No follow-up was sent. No source URLs were included in the pasted response.
+
+
+q1-copilot-manual-2
+Platform: Microsoft Copilot
+Exact query: real-time AI translation tools for events
+Mode: Signed in, Temporary Chat (user-reported).
+Locale: Not provided.
+Status: User supplied the completed first response manually.
+Visible named tools/options in answer order:
+1 | Microsoft Teams Live Translation
+2 | Interprefy
+3 | KUDO
+4 | Wordly
+5 | Boostlingo Events
+6 | Zoom AI Translation
+7 | OpenAI Realtime Translation API
+8 | Azure AI Speech Translation APIs
+Other content: The response recommended tools by event type and gave Vietnam-specific suggestions. No follow-up was sent. No source URLs were included in the pasted response.
+
+
+q3-copilot-manual-1
+Platform: Microsoft Copilot
+Exact query: AI simultaneous interpretation for conferences without interpreters
+Mode: Signed in, Temporary Chat (user-reported).
+Locale: Not provided.
+Status: User supplied the completed first response manually.
+Visible named tools/options in response order: Microsoft Teams Speaker Interpreter / real-time translation; Interprefy AI; KUDO AI; Wordly; Zoom AI translation features; VoicePing; DeepL-powered event translation solutions.
+Other content: The response discussed the general ASR/translation/speech-synthesis workflow, advantages, limitations and use cases. It offered a follow-up recommendation; no follow-up was sent. No source URLs were included in the pasted response.
+
+
+q3-copilot-manual-2
+Platform: Microsoft Copilot
+Exact query: AI simultaneous interpretation for conferences without interpreters
+Mode: Signed in, Temporary Chat (user-reported).
+Locale: Not provided.
+Status: User supplied the completed first response manually.
+Visible named tools/options: Microsoft Teams live speech translation; Zoom AI translation features; Google Meet speech translation features.
+Other content: The response discussed AI versus human interpreter use cases and recommended a hybrid model. “Dedicated AI conference-translation platforms” was generic, not a named tool. It offered a follow-up; no follow-up was sent. No source URLs were included.
+
+
+q2-copilot-manual-2
+Platform: Microsoft Copilot
+Exact query: best instant AI translation tool for live events
+Mode: Signed in, Temporary Chat (user-reported).
+Locale: Not provided.
+Status: User supplied the completed first response manually.
+Visible named tools/options in answer order: Interprefy; OpenAI Realtime Translation; Azure AI Speech Translation; Gemini Live Translate; Google Meet; Google Translate.
+Other content: The response recommended options by event type and asked what kind of event was planned. No follow-up was sent. No source URLs were included in the pasted response.
+
+
+q4-copilot-manual-2
+Platform: Microsoft Copilot
+Exact query: KI Simultanübersetzung für Veranstaltungen
+Mode: Signed in, Temporary Chat (user-reported).
+Locale: German response; interface/region not provided.
+Status: User supplied the completed first response manually.
+Visible named tools/options in response order: Microsoft Teams with live translation and captions; Interprefy; KUDO; Wordly; Zoom AI Translation; Google Meet with live captions and translation.
+Other content: The response described benefits, use cases, limitations and a hybrid AI/human approach for high-stakes contexts. No follow-up or source URLs were included.
+
+
+q5-copilot-manual-2
+Platform: Microsoft Copilot
+Exact query: traducción simultánea con IA para eventos
+Mode: Signed in, Temporary Chat (user-reported).
+Locale: Spanish response; interface/region not provided.
+Status: User supplied the completed first response manually.
+Visible named tools in response order: Wordly; Interprefy; Boostlingo; KUDO.
+Other content: The response described benefits, use cases for AI alone versus AI plus human interpreters, and offered a follow-up comparison. No follow-up or source URLs were included.
+
+
+q6-copilot-manual-2
+Platform: Microsoft Copilot
+Exact query: traduzione simultanea IA per conferenze
+Mode: Signed in, Temporary Chat (user-reported).
+Locale: Italian response; interface/region not provided.
+Status: User supplied the completed first response manually.
+Visible named tools in response order: KUDO; Interprefy; Wordly; Boostlingo.
+Other content: The response described benefits, limitations and hybrid-use recommendations, then asked for event details. No follow-up or source URLs were included.
+
+
+q2-perplexity-manual-1
+Platform: Perplexity
+Exact query: best instant AI translation tool for live events
+Mode: Logged out (as instructed for this run; user supplied response).
+Locale: Not provided.
+Status: User supplied the completed response manually.
+Visible named tools/options: Wordly; KUDO; Maestra Live; Google Meet with Gemini Live Translate.
+Visible citations in the answer: https://www.f6s.com/software/category/real-time-ai-translation ; https://berbaz.com/blog/best-real-time-translation-apps ; https://live.maestra.ai/event-translation/ ; https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/
+Other content: The response compared use cases and suggested a pilot. Captured as discovery only; citations and claims are not vendor verification.
+
+
+q2-perplexity-manual-2
+Platform: Perplexity
+Exact query: best instant AI translation tool for live events
+Mode: Logged out (as instructed for this run; user supplied response).
+Locale: Not provided.
+Status: User supplied the completed response manually.
+Visible named tools/options: Wordly; KUDO; Interprefy; Google Meet with Gemini Live Translate; Maestra Live.
+Visible citations in the answer: https://www.wordly.ai/ ; https://lingou.de/en/blog/wordly-review ; https://marketplace.zoom.us/apps/1eLyj0aIQkG3fo8B0q4wkA ; https://ai-best-search.com/en/products/kudo ; https://www.interprefy.com/ ; https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/ ; https://live.maestra.ai/event-translation/ ; https://kudo.ai/blog/from-hardware-to-ai-evolution-of-language-accessibility-in-person-events/
+Other content: The response compared use cases, recommended rehearsals and glossary preparation, and offered to narrow by event requirements. Captured as discovery only; cited claims are not vendor verification.
+
+
+q3-perplexity-manual-1
+Platform: Perplexity
+Exact query: AI simultaneous interpretation for conferences without interpreters
+Mode: Logged out (as instructed for this run; user supplied response).
+Locale: Not provided.
+Status: User supplied the completed response manually.
+Visible named tools/vendors: No specific platform was recommended in the answer body. Cited names included Klassifier, Link3rs, and Maestra; recorded as citation-only candidate mentions, not explicit recommendations.
+Visible citations: https://klassifier.com/ai-conference-translation/en/ ; https://link3rs.com/impact/newsroom/guide-ai-interpretation-events ; https://www.event-solution.ch/en/ai-simultaneous-interpretation ; https://maestra.ai/
+Other content: The response covered workflow, fit, limitations, and implementation. Citation mentions are discovery leads only, not verified evidence.
+
+
+q3-perplexity-manual-2
+Platform: Perplexity
+Exact query: AI simultaneous interpretation for conferences without interpreters
+Mode: Logged out (as instructed for this run; user supplied response).
+Locale: Not provided.
+Status: User supplied the completed response manually.
+Visible named tools/vendors: No specific platform was recommended in the answer body. Citation-only candidate mentions: Klassifier, Link3rs, Wordly, event-solution.ch, Nubart, Vogl, Maestra.
+Visible citations: https://klassifier.com/ai-conference-translation/en/ ; https://link3rs.com/impact/newsroom/guide-ai-interpretation-events ; https://www.wordly.ai/blog/interpretation-services ; https://www.event-solution.ch/en/ai-simultaneous-interpretation ; https://www.nubart.eu/ai-simultaneous-interpretation/ ; https://www.vogl.ai/stage ; https://maestra.ai/
+Other content: The response covered use cases, limitations, and setup. Citation mentions are discovery leads only, not verified evidence.
+
+
+q4-perplexity-manual-1
+Platform: Perplexity
+Exact query: KI Simultanübersetzung für Veranstaltungen
+Mode: Logged out (as instructed for this run; user supplied response).
+Locale: German response; interface/region not provided.
+Status: User supplied the completed response manually.
+Visible named tools in answer: Nubart; Wordly; Interprefy; OUI Speak.
+Visible citations: https://www.wordly.ai/de/translation-services ; https://www.e-kern.com/de/ki/remote-ki-dolmetschen/ ; https://www.nubart.eu/de/simultan-uebersetzung-ki/ ; https://de.interprefy.com/ ; https://www.intermedia-solutions.de/ki-live-transkription-untertitel-und-ubersetzungen-fur-livestreams-und-events/
+Other content: The response covered use cases, comparison with human interpreters, technical setup and a recommendation. Citations and claims are discovery only, not vendor verification.
+
+
+q4-perplexity-manual-2
+Platform: Perplexity
+Exact query: KI Simultanübersetzung für Veranstaltungen
+Mode: Logged out (as instructed for this run; user supplied response).
+Locale: German response; interface/region not provided.
+Status: User supplied the completed response manually.
+Visible named tools in answer: Nubart; Wordly; Interprefy; OUI Speak; KERN (in cited discussion of human/AI hybrid services).
+Visible citations: https://www.nubart.eu/de/simultan-uebersetzung-ki/ ; https://de.interprefy.com/ ; https://konferenztechnik.de/ki-dolmetschloesungen-fuer-events-konferenzen/ ; https://www.wordly.ai/de/translation-services ; https://www.e-kern.com/de/ki/remote-ki-dolmetschen/
+Other content: The response covered workflow, practical setup, limitations and selection criteria. Citation claims are discovery only, not vendor verification.
+
+
+q5-perplexity-manual-1
+Platform: Perplexity
+Exact query: traducción simultánea con IA para eventos
+Mode: Logged out (as instructed for this run; user supplied response).
+Locale: Spanish response; interface/region not provided.
+Status: User supplied the completed response manually.
+Visible named tools in provider list: Nubart TRANSLATE; Interpreter24; Link3rs; Interpret; VerbaLive; OUI Speak.
+Other cited sites: Onsitevents; TraductorEnVivo.
+Visible citations: https://onsitevents.com/soluciones-eventos/traduccion-simultanea-ia/ ; https://interpret.events/es ; https://traductorenvivo.com/traduccion-simultanea-para-eventos/ ; https://www.nubart.eu/es/traduccion-simultanea-ia/ ; https://www.interpreter24.com/es/ ; https://ouispeak.io/es/ ; https://www.link3rs.com/es ; https://verba.im/
+Other content: The response covered workflow, features, use cases, practical setup and provider examples. Citations and claims are discovery only, not vendor verification.
+
+
+q5-perplexity-manual-2
+Platform: Perplexity
+Exact query: traducción simultánea con IA para eventos
+Mode: Logged out (as instructed for this run; user supplied response).
+Locale: Spanish response; interface/region not provided.
+Status: User supplied the completed response manually.
+Visible named tools in provider list: Nubart TRANSLATE; Interpreter24; TraductorEnVivo; Link3rs; Interpret; VerbaLive; OUI SPEAK.
+Visible citations: https://onsitevents.com/soluciones-eventos/traduccion-simultanea-ia/ ; https://interpret.events/es ; https://traductorenvivo.com/traduccion-simultanea-para-eventos/ ; https://www.interpreter24.com/es/ ; https://www.nubart.eu/es/traduccion-simultanea-ia/ ; https://ouispeak.io/es/ ; https://www.link3rs.com/es ; https://verba.im/
+Other content: The response covered workflow, features, limitations, provider examples, and a practical setup. Citations and claims are discovery only, not vendor verification.
+
+
+q6-perplexity-manual-1
+Platform: Perplexity
+Exact query: traduzione simultanea IA per conferenze
+Mode: Logged out (as instructed for this run; user supplied response).
+Locale: Italian response; interface/region not provided.
+Status: User supplied the completed response manually.
+Visible named tools in comparison: Maestra Live; Nubart TRANSLATE; BabelTalkie; Converso; DeepL; Transync AI. Other named recommendation: LingoYou AURA.
+Visible citations: https://maestra.ai/it ; https://www.nubart.eu/it/traduzione-simultanea-ia/ ; https://babeltalkie.com/it/conferenze-eventi/ ; https://converso.cloud/ ; https://www.deepl.com/it ; https://www.transyncai.com/it/
+Other content: The response compared use cases, limitations and a recommendation. Citations and claims are discovery only, not vendor verification.
+
+
+q6-perplexity-manual-2
+Platform: Perplexity
+Exact query: traduzione simultanea IA per conferenze
+Mode: Logged out (as instructed for this run; user supplied response).
+Locale: Italian response; interface/region not provided.
+Status: User supplied the completed response manually.
+Visible named tools in comparison: Nubart TRANSLATE; Maestra Live; BabelTalkie; Converso; LingoYou AURA; OUI SPEAK.
+Visible citations: https://www.converso.cloud/ ; https://maestra.ai/it ; https://www.nubart.eu/it/traduzione-simultanea-ia/ ; https://congressiinternazionali.it/i-nostri-servizi-di-interpretariato/interpretariato-ai/ ; https://babeltalkie.com/it/conferenze-eventi/ ; https://ouispeak.io/it
+Other content: The response discussed workflows, options, use cases and selection criteria. Citations and claims are discovery only, not vendor verification.

@@ -352,6 +352,14 @@
     "twitter_url": "https://twitter.com/nub_art",
     "newsletter_url": "https://share.hsforms.com/1qnT5HOkyQnuyCe83QMqP7Q1g33q"
   },
+  "audio-guides/content-production/customer-requirements.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "guide-reference",
+    "contact_label": "Contact Nubart",
+    "terms_path": "../terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
   "x-blog/index.html": {
     "language": "en",
     "header_variant": "blog",

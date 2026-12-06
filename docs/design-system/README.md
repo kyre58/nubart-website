@@ -42,6 +42,7 @@ Claude Code will not automatically read a ZIP or an `APPLY.md` outside its check
 ### English GUIDE Content Production
 
 - Page: [`audio-guides/content-production/`](../../audio-guides/content-production/). Reuses the GUIDE reference layout for the production phases and four scrollable service comparisons. See the [GUIDE apply notes](pages/guide/APPLY.md#content-production-reference).
+- Page: [`audio-guides/content-production/customer-requirements.html`](../../audio-guides/content-production/customer-requirements.html). Uses the same reference layout with a five-section contents panel and 13 material checklists in shared accordions. See the [customer materials apply notes](pages/guide/APPLY.md#customer-materials-reference).
 
 ### English LIVE
 
