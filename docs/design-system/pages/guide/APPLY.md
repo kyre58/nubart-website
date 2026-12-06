@@ -48,3 +48,7 @@ Apply separately to `audio-guides/content-production/index.html` (upstream check
 ## Customer Materials reference
 
 Apply separately to `audio-guides/content-production/customer-requirements.html` (upstream checked at `06038f8e`). Reuse the solid GUIDE shell and reference layout. Keep the two intro paragraphs, the basic-materials callout, all five section IDs, and the original 13 questions, answers, images, and links. Use `accordion nb-accordion` and keep each answer inside its own accordion item; assign its `data-bs-parent` to the appropriate section so each group opens independently. Keep the existing customer-area upload route and printed-card warranty link. This page is a customer reference and has no quote form. The reference WebPage’s `dateModified` records the design change; preserve the other metadata and schema.
+
+## Format Comparison reference
+
+Apply separately to `audio-guides/compare-digital-guide-solutions.html`. Reuse the solid GUIDE shell, compact title band, and neutral comparison table. The shared `.nb-comparison--wide` variant replaces the legacy color-coded grid with a focusable, horizontally scrollable region and a narrow sticky label column, giving the five prose-heavy format columns room to wrap. Keep all eight criteria, values, citations, and the original GUIDE quote destination. The five column heading IDs match the existing schema fragments. No page-specific CSS or JavaScript is needed.

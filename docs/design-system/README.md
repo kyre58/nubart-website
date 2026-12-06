@@ -44,6 +44,10 @@ Claude Code will not automatically read a ZIP or an `APPLY.md` outside its check
 - Page: [`audio-guides/content-production/`](../../audio-guides/content-production/). Reuses the GUIDE reference layout for the production phases and four scrollable service comparisons. See the [GUIDE apply notes](pages/guide/APPLY.md#content-production-reference).
 - Page: [`audio-guides/content-production/customer-requirements.html`](../../audio-guides/content-production/customer-requirements.html). Uses the same reference layout with a five-section contents panel and 13 material checklists in shared accordions. See the [customer materials apply notes](pages/guide/APPLY.md#customer-materials-reference).
 
+### English GUIDE Format Comparison
+
+- Page: [`audio-guides/compare-digital-guide-solutions.html`](../../audio-guides/compare-digital-guide-solutions.html). Uses the shared GUIDE shell and wide comparison table for five formats, with frozen row labels and a scroll hint when needed. See the [GUIDE apply notes](pages/guide/APPLY.md#format-comparison-reference).
+
 ### English LIVE
 
 - Page: [`digital-tour-guide-app/`](../../digital-tour-guide-app/). Reuses the product navigation, hero, logo grid, accordion and action styles. Keeps the guided-tour copy and original trial-kit form, calculator, media, and quote paths. See the [LIVE notes](pages/live/APPLY.md).

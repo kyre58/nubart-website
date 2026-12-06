@@ -500,6 +500,18 @@ html:has(.nb-site-header--inner):not(:has(.nb-product-nav)) { scroll-padding-blo
 .nb-comparison .nb-positive { color: var(--nb-success); }
 .nb-comparison .nb-negative { color: var(--nb-danger); }
 .nb-comparison .nb-caution { color: var(--nb-caution); }
+/* Full-width matrices need readable comparison columns without a wider frozen label. */
+.nb-comparison--wide {
+    --nb-comparison-min: 70rem;
+    --nb-comparison-label: 8.25rem;
+    container: nb-wide-comparison / inline-size;
+}
+.nb-comparison--wide :is(th, td) { vertical-align: top; }
+.nb-comparison--wide tr > :first-child { inline-size: var(--nb-comparison-label); }
+.nb-comparison--wide .nb-comparison__scroll { scroll-padding-inline-start: var(--nb-comparison-label); }
+@container nb-wide-comparison (width < calc(70rem + 2px)) {
+    .nb-comparison__hint { display: block; }
+}
 @media (max-width: 47.99rem) {
     .nb-comparison__hint { display: block; }
     .nb-comparison tr > :first-child { inline-size: 8.25rem; }
