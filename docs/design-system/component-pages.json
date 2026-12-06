@@ -392,6 +392,14 @@
     "terms_path": "terms-conditions.html",
     "terms_label": "Terms and Conditions of Nubart GUIDE"
   },
+  "panoramic-guide/index.html": {
+    "language": "en",
+    "header_variant": "hero",
+    "product": "guide",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Nubart's terms and conditions"
+  },
   "x-blog/index.html": {
     "language": "en",
     "header_variant": "blog",

@@ -64,3 +64,7 @@ Apply separately to `audio-guides/zoo-guide.html`. Reuse the full-viewport GUIDE
 ## Digital Campus Tour reference
 
 Apply separately to `audio-guides/digital-campus-tour.html`. Reuse the Zoo/Guide split hero, the shared photo bands and feature layout, and GUIDE's media and form adapters. Keep all the existing section IDs, nine feature cards, two customer examples, and the intro, geo-scrolling and interactive-map videos. `assets/img/guide/campus/` holds a mobile hero derivative and a transparent crop of the existing product artwork. Keep the original sample and quote destinations and the existing page metadata.
+
+## Panoramic Audio Guide reference
+
+Apply separately to `panoramic-guide/index.html`. Use the shared centered photo hero because the original does not have separate hero artwork. Reuse GUIDE's palette for the Nubart PANORAMA navigation, with the original multimedia, content production and custom-demo destinations. Preserve the four feature cards, both demos, visitor statistics checklist, Atenea Sky case study, and the existing HubSpot form (not the GUIDE sample form). `assets/img/guide/panorama/hero-640.webp` is a mobile derivative of the existing rooftop photo. No new page stylesheet or script is needed.

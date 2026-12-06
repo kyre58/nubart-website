@@ -30,7 +30,9 @@ def render(page, settings, text):
     variant = settings['header_variant']
     if not re.fullmatch(r'[a-z]{2}(?:-[a-z]{2})?', language) or variant not in {'hero', 'inner', 'blog'}:
         raise ValueError('unsupported language or header variant')
-    _, content, end, _ = inside(text, 'header')
+    header_start, content, end, _ = inside(text, 'header')
+    if variant == 'hero' and '<span class="nb-scroll-marker" aria-hidden="true"></span>' not in text[:header_start]:
+        raise ValueError('hero headers require an nb-scroll-marker before the shared header')
     before, _, _, after = inside(text[content:end], 'mobile-items')
     source = text[content:end]
     # Keep page-specific mobile navigation verbatim within its nested slot.
