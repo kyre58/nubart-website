@@ -56,6 +56,10 @@ Claude Code will not automatically read a ZIP or an `APPLY.md` outside its check
 
 - Page: [`audio-guides/zoo-guide.html`](../../audio-guides/zoo-guide.html). Reuses the split GUIDE hero, illustrated cards, video lightbox, and sample form. See the [GUIDE apply notes](pages/guide/APPLY.md#zoo-guide-reference).
 
+### English GUIDE for Campus Tours
+
+- Page: [`audio-guides/digital-campus-tour.html`](../../audio-guides/digital-campus-tour.html). Reuses the GUIDE split hero and photo bands, with nine feature cards and the original campus demos. See the [GUIDE apply notes](pages/guide/APPLY.md#digital-campus-tour-reference).
+
 ### English LIVE
 
 - Page: [`digital-tour-guide-app/`](../../digital-tour-guide-app/). Reuses the product navigation, hero, logo grid, accordion and action styles. Keeps the guided-tour copy and original trial-kit form, calculator, media, and quote paths. See the [LIVE notes](pages/live/APPLY.md).

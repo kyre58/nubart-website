@@ -60,3 +60,7 @@ Apply separately to `audio-guides/selling-guide-access-online-api.html`. Preserv
 ## Zoo Guide reference
 
 Apply separately to `audio-guides/zoo-guide.html`. Reuse the full-viewport GUIDE split hero, product navigation, illustrated cards, and sample form styling. Keep the zoo photo, the original Vimeo video at both entry points, all eight feature cards, both business models, and the SEA LIFE customer link. `assets/img/guide/zoo/` contains a small hero derivative and a transparent crop of the existing phone-and-card artwork. Keep the existing HubSpot portal, region and form ID, and the original Zoho quote destination. No new page stylesheet or script is needed.
+
+## Digital Campus Tour reference
+
+Apply separately to `audio-guides/digital-campus-tour.html`. Reuse the Zoo/Guide split hero, the shared photo bands and feature layout, and GUIDE's media and form adapters. Keep all the existing section IDs, nine feature cards, two customer examples, and the intro, geo-scrolling and interactive-map videos. `assets/img/guide/campus/` holds a mobile hero derivative and a transparent crop of the existing product artwork. Keep the original sample and quote destinations and the existing page metadata.
