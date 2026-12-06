@@ -56,3 +56,7 @@ Apply separately to `audio-guides/compare-digital-guide-solutions.html`. Reuse t
 ## Online Shop Integration reference
 
 Apply separately to `audio-guides/selling-guide-access-online-api.html`. Preserve `noindex, nofollow` and do not add the page to the sitemap. Use the GUIDE shell and the shared article layout, with the original developer documentation link above the 11-section contents panel. The prerequisites reuse the tinted callout and the five-step ticket workflow reuses the numbered process pattern instead of the fixed-width diagram. Keep the three original screenshots and captions, the developer and contact destinations, and the GUIDE quote dialog.
+
+## Zoo Guide reference
+
+Apply separately to `audio-guides/zoo-guide.html`. Reuse the full-viewport GUIDE split hero, product navigation, illustrated cards, and sample form styling. Keep the zoo photo, the original Vimeo video at both entry points, all eight feature cards, both business models, and the SEA LIFE customer link. `assets/img/guide/zoo/` contains a small hero derivative and a transparent crop of the existing phone-and-card artwork. Keep the existing HubSpot portal, region and form ID, and the original Zoho quote destination. No new page stylesheet or script is needed.

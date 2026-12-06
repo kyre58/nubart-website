@@ -52,6 +52,10 @@ Claude Code will not automatically read a ZIP or an `APPLY.md` outside its check
 
 - Page: [`audio-guides/selling-guide-access-online-api.html`](../../audio-guides/selling-guide-access-online-api.html). Reuses the GUIDE shell, article contents panel, and numbered workflow. The customer reference remains unindexed. See the [GUIDE apply notes](pages/guide/APPLY.md#online-shop-integration-reference).
 
+### English GUIDE for Zoos
+
+- Page: [`audio-guides/zoo-guide.html`](../../audio-guides/zoo-guide.html). Reuses the split GUIDE hero, illustrated cards, video lightbox, and sample form. See the [GUIDE apply notes](pages/guide/APPLY.md#zoo-guide-reference).
+
 ### English LIVE
 
 - Page: [`digital-tour-guide-app/`](../../digital-tour-guide-app/). Reuses the product navigation, hero, logo grid, accordion and action styles. Keeps the guided-tour copy and original trial-kit form, calculator, media, and quote paths. See the [LIVE notes](pages/live/APPLY.md).
