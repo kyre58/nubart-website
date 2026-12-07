@@ -1,6 +1,6 @@
 # Shared HTML components
 
-The English homepage, Customers catalog, Contact, About, Blog hub, and GUIDE, LIVE, MOTION, TRANSLATE, GAME, and SYNC pages share a header, footer, and menu behavior. Other pages still use the legacy site chrome.
+The English homepage, Customers catalog, Contact, About, Legal Notice, Privacy Policy, Blog hub, and GUIDE, LIVE, MOTION, TRANSLATE, GAME, and SYNC pages share a header, footer, and menu behavior. Other pages still use the legacy site chrome.
 
 - **Foundation:** `assets/css/nubart.css` owns tokens and reusable `.nb-*` classes.
 - **Shared shell:** `assets/css/nubart-chrome.css` and `assets/js/nubart-chrome.js` own the header, footer, menu behavior, shared landing patterns, and adapters for the existing video and Zoho widgets. Load the foundation first, the shell second, and the page's stylesheet last. Opt in with `nb-theme nb-chrome` on the body.
