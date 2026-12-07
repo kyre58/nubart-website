@@ -16,9 +16,11 @@ All 152 cells were reviewed. Codex opened 49 cited draft pages and three additio
 - Wordly: 13/19 supported.
 
 Archive and browser limits
-Private browsing was unavailable in the in-app Browser. Public vendor pages were opened without signing in to vendor accounts. Wayback confirmed 7 captures across 39 cited pages. Evidence.csv records capture URLs that resolved. Further submissions hit the active-save limit or timed out. The other 32 cited pages have no confirmed capture from this pass. Two internal PDFs were saved and recorded by filename: maestra-live-session-sharing.pdf and snapsight-pricing.pdf. They are in Documents/Nubart TRANSLATE Comparison Evidence/2026-12-06 outside the fork. The other 37 sources lack validated PDFs. Browser print was intermittently unavailable on vendor tabs, some saves timed out, and two suspiciously short exports were omitted.
+The comparison table cites 39 distinct official vendor URLs. As of 7 December 2026, the in-app Browser opened a matching Wayback snapshot for all 39 URLs. The 32 sources missing from the prior archive manifest now have snapshot links in Evidence.csv and source-archive-checklist.csv. Canonical redirects are recorded at their archive URL. An Interprefy security URL outside the table source set had an archive link to the wrong page, so that link was cleared. The table-cited Snapsight how-it-works URL now points to its own capture.
+Private browsing was unavailable. The public vendor pages were opened without signing in to vendor accounts. No source was blocked by a vendor sign-in wall during this archive pass.
+Two retained PDFs were checked with Poppler and rendered visually. They contain Maestra session-sharing and Snapsight pricing content. They remain outside Git at C:\Users\Administrator\Documents\Nubart TRANSLATE Comparison Evidence\2026-12-06\maestra-live-session-sharing.pdf and C:\Users\Administrator\Documents\Nubart TRANSLATE Comparison Evidence\2026-12-06\snapsight-pricing.pdf. The other 37 table sources have no validated PDF. The in-app Browser did not expose a working print/export flow for those pages. The checklist records each affected URL and this limitation. PDFs were not added to Git.
+Google Drive opened a Google sign-in page in the available in-app Browser. No signed-in Drive session, clearly identifiable comparison folder, or existing Sheet was available. Nothing was uploaded or imported, and no sharing setting was changed. The local copies remain at C:\Users\Administrator\Documents\nubart-website\research\vendor-comparison\Evidence.csv, C:\Users\Administrator\Documents\nubart-website\research\vendor-comparison\Selection.csv, C:\Users\Administrator\Documents\nubart-website\research\vendor-comparison\translate-comparison-notes.txt and C:\Users\Administrator\Documents\nubart-website\research\vendor-comparison\source-archive-checklist.csv.
 Desktop and 375 px layouts were opened in the in-app Browser. The 375 px visual check shows the comparison confined to a horizontal scrolling region with readable row labels and vendor headings. The source link targets were checked. Full motion-state verification remains outstanding.
-
 One limitation per tool
 - Boostlingo Events: The cited event page directs buyers to request a quote and leaves entry price and minimum spend unstated.
 - Interprefy: Public pricing describes custom quotes, so the first payable AI event price is unknown.
@@ -33,9 +35,9 @@ Pricing questions for handoff
 - Boostlingo Events, Interprefy and KUDO: Confirm AI event quotes, billing currency, VAT, minimum, included usage, audience/language caps and required fees with the vendors before comparing amounts.
 - LiveVoice: Confirm the attendee threshold for the EUR 8 Light day option and any minimum for paid AI usage. Public terms exclude Austrian VAT. Compare total cost at a stated language-minute volume.
 - Maestra Live: Confirm regional currency and VAT. Organizations is the first documented paid audience QR/link plan. Confirm free-tier audience access and required extras at larger capacities.
-- Nubart TRANSLATE: Confirm whether the EUR 39/hour off-booked-day rate is available to a new buyer for a standalone event of 45 minutes or less. Confirm the wording for default EU processing and both contracting entities.
+- Nubart TRANSLATE: PENDING ROSA. Confirm whether the EUR 39/hour off-booked-day rate is available to a new buyer for a standalone event of 45 minutes or less. Confirm the wording for default EU processing and both contracting entities.
 - Snapsight: Confirm current free active text-language limits and tax treatment for the voice add-on. The verified offer is up to 100 free text sessions annually, up to two hours a session, plus optional USD 10 voice per language per session at published prices before tax.
-- Wordly: Reconcile the minimum-package statements and confirm VAT and regional pricing. The public USD 1,000 figure is an approximate price for ten hours.
+- Wordly: PENDING ROSA. Reconcile the minimum-package statements and confirm VAT and regional pricing. The public USD 1,000 figure is an approximate price for ten hours.
 
 Approval and release
 Rosa's confirmation of the Nubart column, pricing caveats and publication copy is pending. Rosa decides whether to seek legal review. Recheck public plans, availability and source dates before publishing, and every three months thereafter. The English preview is in the redesign fork, with noindex metadata and no entry in site navigation or the sitemap. Internal research files remain separate from any production handoff.
@@ -97,3 +99,6 @@ Vendor questions:
 - Wordly: Can Wordly confirm whether the FAQ’s 10-hour minimum applies to new EU buyers despite the pricing FAQ saying hours can be purchased in any quantity? What is the EUR price and VAT treatment?
 - Wordly: Where does live AI speech processing run, and what audio retention and deletion options apply? DPF participation alone does not establish the AI processing region.
 - Wordly: Can attendees select between concurrent rooms under a single QR code? Do branded attendee feeds support custom colours, and can organisers block forwarded links?
+
+Pricing decisions
+No explicit Rosa decision was present in the supplied brief, Evidence.csv, Selection.csv, notes or HTML. Existing pricing wording is unchanged. The Nubart short-event rate, Wordly minimum conflict, VAT and regional caveats, and other listed wording questions remain pending. Rosa approval is not recorded.
