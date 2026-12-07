@@ -90,6 +90,24 @@
     "terms_label": "Nubart's terms and conditions",
     "newsletter_url": "https://share.hsforms.com/1wMbMX3CMSdCDzitqTHmXiA1g33q"
   },
+  "data-policy-audioguides.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "article",
+    "contact_label": "Contact Nubart",
+    "terms_path": "terms-conditions.html",
+    "terms_label": "Nubart's terms and conditions",
+    "newsletter_url": "https://share.hsforms.com/1wMbMX3CMSdCDzitqTHmXiA1g33q"
+  },
+  "data-policy-nubart-products.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "article",
+    "contact_label": "Contact Nubart",
+    "terms_path": "terms-conditions.html",
+    "terms_label": "Nubart's terms and conditions",
+    "newsletter_url": "https://share.hsforms.com/1wMbMX3CMSdCDzitqTHmXiA1g33q"
+  },
   "audio-guides/qr-code-audio-guides-without-headphones.html": {
     "language": "en",
     "header_variant": "blog",
