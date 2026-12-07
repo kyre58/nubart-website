@@ -1,6 +1,7 @@
 Nubart TRANSLATE comparison | English preview for Rosa
 Check date: 6 December 2026. Checker: Codex.
-Preview path: /research/vendor-comparison/translate-comparison-preview.html
+Preview path: /ai-simultaneous-interpretation/ai-live-translation-tools-comparison.html
+The old research preview URL redirects to the TRANSLATE page. The site page uses the redesign's shared shell, product navigation, and neutral wide comparison component. Keep its table and source text in sync with the standalone translate-comparison-table.html fragment.
 
 Scope and audit record
 The comparison retains Boostlingo Events, Interprefy, KUDO, LiveVoice, Maestra Live, Snapsight and Wordly, plus Nubart TRANSLATE. Selection.csv preserves the recorded counts from 60 AI runs and 120 search listings. No discovery was rerun. Selection is for the preview. Eligibility gaps in the original shortlist, including Maestra's named European deployment, remain visible in Selection.csv.
