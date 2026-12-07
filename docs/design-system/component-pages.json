@@ -100,16 +100,6 @@
     "twitter_url": "https://twitter.com/nub_art",
     "newsletter_url": "https://share.hsforms.com/1IO1Es54OSVOrAJQh7gwFTw1g33q"
   },
-  "ai-simultaneous-interpretation/ai-interpretation-guest-notice.html": {
-    "language": "en",
-    "header_variant": "blog",
-    "product": "article",
-    "contact_label": "Contact",
-    "terms_path": "../terms-conditions.html",
-    "terms_label": "Terms and conditions of use",
-    "twitter_url": "https://twitter.com/nub_art",
-    "newsletter_url": "https://share.hsforms.com/1IO1Es54OSVOrAJQh7gwFTw1g33q"
-  },
   "audio-guides/revenue-share-for-audio-guides.html": {
     "language": "en",
     "header_variant": "blog",
@@ -423,5 +413,237 @@
     "contact_label": "Contact Nubart",
     "terms_path": "terms-conditions.html",
     "terms_label": "Nubart's terms and conditions"
+  },
+  "portfolio/albertina-audioguide.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/atenea-valencia-audioguide.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/sea-life-arizona-audioguide.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/alcazar-segovia-audioguide.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/antikenmuseum-basel-audioguide.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/audioguide-altenberg.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/audioguide-johan-cruyff-arena-amsterdam.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/bourscheid-castle-audioguide.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/british-cemetery-madrid-audioguide.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/caesarea-accessible-audioguide.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/casa-colorada-chile-audioguide.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/caves-campanet-audioguide.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/dornier-audioguide.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/fc-barcelona-immersive-exhibition-audioguide.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/imagine-royal-museums-belgium-audioguide.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/koge-museum-audioguide.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/ktm-motohall-audioguide.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/kunsthaus-kollitsch-audioguide.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/musme-audioguide.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/national-museum-slovenia-audioguide.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/ohio-state-reformatory-audioguide.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/polish-aviation-museum-krakow.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/state-hall-austrian-library-audioguide.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/straat-museum-audioguide.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/train-de-la-rhune-audioguide.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/tsuruga-port-of-humanity-audioguide.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/university-gloucestershire-audioguide.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/weegee-espoo-audioguide.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
+  },
+  "portfolio/weizmann-house-audioguide.html": {
+    "language": "en",
+    "header_variant": "inner",
+    "product": "customers",
+    "contact_label": "Contact",
+    "terms_path": "../audio-guides/terms-conditions.html",
+    "terms_label": "Terms and Conditions of Nubart GUIDE"
   }
 }

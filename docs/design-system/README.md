@@ -88,7 +88,7 @@ Claude Code will not automatically read a ZIP or an `APPLY.md` outside its check
 - Page: [`index.html`](../../index.html). Reuses the shared hero and illustrated cards for a six-product overview. The existing legacy card-code form is linked from the hero and remains separate from product navigation. See the [homepage notes](pages/home/APPLY.md).
 ### English Customers
 
-- Page: [`portfolio/`](../../portfolio/). Reuses the GUIDE product navigation and illustrated cards, with the solid inner-page header, native filters and shareable filter URLs. See the [Customers notes](pages/customers/APPLY.md).
+- Page: [`portfolio/`](../../portfolio/). Reuses the GUIDE product navigation and illustrated cards, with the solid inner-page header, native filters and shareable filter URLs. All 29 customer stories use the same inner shell and project-details layout, preserving their original content, metadata, links, and media. Gallery and lightbox exceptions are recorded in the [Customers notes](pages/customers/APPLY.md).
 ### English Contact
 
 - Page: [`contact.html`](../../contact.html). Reuses the solid inner header, compact intro, and product icons. It groups existing request routes by product and keeps direct contact details separate. See the [Contact notes](pages/contact/APPLY.md).
