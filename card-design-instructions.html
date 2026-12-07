@@ -62,6 +62,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
     <link href="assets/css/custom.css" rel="stylesheet">
+    <link href="assets/css/nubart.css" rel="stylesheet">
+    <link href="assets/css/nubart-article.css" rel="stylesheet">
 
     <!-- =======================================================
     * Template Name: Dewi - v4.6.0
@@ -71,7 +73,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     ======================================================== -->
 </head>
 
-<body>
+<body id="top" class="nb-theme nb-article-page">
 
 <!-- First Navbar -->
 <header id="header" class="fixed-top header-inner-pages">
@@ -224,19 +226,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </div>
 
 
-                <div class="col-md-8 nubart-blog">
+                <div class="col-md-8 nubart-blog nb-article nb-article__body">
 
 
 
-                    <h1>Design Instructions for Cards</h1>
+                    <h1 class="nb-title nb-title--display">Design Instructions for Cards</h1>
 
-                    <p>These instructions apply to printed cards for both <a href="audio-guides/">Nubart GUIDE</a> and <a href="digital-tour-guide-app/">Nubart LIVE</a>. The technical specifications, code generation, and production process are identical for both products.</p>
+                    <p class="nb-article__intro">These instructions apply to printed cards for both <a class="nb-link" href="audio-guides/">Nubart GUIDE</a> and <a class="nb-link" href="digital-tour-guide-app/">Nubart LIVE</a>. The technical specifications, code generation, and production process are identical for both products.</p>
 
                     <h2>Card design</h2>
 
                     <p>Our cards should have two blank fields: one for the QR code and one for the alphanumeric code. You will receive the cards with the codes printed in these fields.</p>
 
-                    <figure class="figure">
+                    <figure class="figure nb-article__figure">
                         <img src="assets/img/design-instructions/card-blank-fields.png"
                              class="figure-img img-fluid rounded" width="333" height="260" loading="lazy"
                              alt="Card mock-up with the two blank fields for the QR code and the alphanumeric code annotated">
@@ -276,7 +278,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                              alt="100% carbon neutral badge">
                     </div>
                     <p class="mt-3 text-center"><a href="assets/img/design-instructions/nubart-icons-for-cards.zip"
-                                                   class="btn btn-primary" role="button" download>Download all the
+                                                   class="btn nb-button" role="button" download>Download all the
                         icons</a></p>
 
                     <h2>Technical requirements</h2>
@@ -299,7 +301,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                     <h2>Examples</h2>
 
-                    <p>See many more examples in our <a href="portfolio/">full portfolio of customer projects</a>.</p>
+                    <p>See many more examples in our <a class="nb-link" href="portfolio/">full portfolio of customer projects</a>.</p>
 
                     <h3>Front</h3>
 
@@ -407,14 +409,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     </div>
 
                     <p class="mt-3 text-center"><a href="assets/img/design-instructions/backside-cards.zip"
-                                                   class="btn btn-primary" role="button" download>Download all the rear
+                                                   class="btn nb-button" role="button" download>Download all the rear
                         side templates</a></p>
                     <p class="text-center text-muted small">InDesign package (.indd and .idml), fonts and an 8-page PDF
                         with all layouts &middot; ZIP, 2.7&nbsp;MB</p>
 
                     <h2>Frequently asked questions</h2>
 
-                    <div class="accordion accordion-flush my-4" id="faqCardDesign">
+                    <div class="accordion accordion-flush nb-accordion my-4" id="faqCardDesign">
 
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="heading-domain-format">
@@ -445,7 +447,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                  aria-labelledby="heading-own-domain"
                                  data-bs-parent="#faqCardDesign">
                                 <div class="accordion-body">
-                                    Yes, but you have to redirect your URL to <a href="https://www.nub.art/#token" target="_blank" rel="nofollow">nub.art</a>, our splash page with integrated QR scanner. Please create a subdomain, as in <strong>guide.example.com</strong>. To ensure good usability, we do not accept URLs longer than 20 characters. If your domain is too long, we can purchase and maintain a short domain for you that matches your brand.
+                                    Yes, but you have to redirect your URL to <a class="nb-link" href="https://www.nub.art/#token" target="_blank" rel="nofollow">nub.art</a>, our splash page with integrated QR scanner. Please create a subdomain, as in <strong>guide.example.com</strong>. To ensure good usability, we do not accept URLs longer than 20 characters. If your domain is too long, we can purchase and maintain a short domain for you that matches your brand.
                                 </div>
                             </div>
                         </div>
@@ -479,7 +481,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                  aria-labelledby="heading-alphanumeric-purpose"
                                  data-bs-parent="#faqCardDesign">
                                 <div class="accordion-body">
-                                    <a href="audio-guides/qr-codes-in-museums-visitor-experience.html">About 2.1% of Nubart users are still not familiar with scanning QR codes</a>. Therefore, as an alternative, we offer an alphanumeric code that can be entered on our website.
+                                    <a class="nb-link" href="audio-guides/qr-codes-in-museums-visitor-experience.html">About 2.1% of Nubart users are still not familiar with scanning QR codes</a>. Therefore, as an alternative, we offer an alphanumeric code that can be entered on our website.
                                 </div>
                             </div>
                         </div>
