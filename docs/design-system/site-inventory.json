@@ -20,7 +20,7 @@
   "noindex_html_count": 187,
   "shared_shell_page_count": 84,
   "bootstrap_class_page_count": 485,
-  "bootstrap_data_hook_page_count": 43,
+  "bootstrap_data_hook_page_count": 42,
   "owner_review_page_count": 155,
   "family_counts": {
     "blog-hub": 9,
@@ -1466,26 +1466,13 @@
       "scripts": [
         "https://plausible.io/js/pa-_SS5raLBVT-tHypWms35n.js",
         "/js/cookieconsent-config.js",
-        "../assets/vendor/bootstrap/js/bootstrap.bundle.min.js",
         "../assets/vendor/glightbox/js/glightbox.min.js",
-        "../assets/js/nubart-chrome.js?v=14",
+        "../assets/js/nubart-chrome.js?v=18",
         "../assets/js/nubart-hubspot.js",
         "//js.hs-scripts.com/2430134.js"
       ],
-      "bootstrap_data_attributes": {
-        "data-bs-toggle": 5,
-        "data-bs-target": 5,
-        "data-bs-parent": 5
-      },
+      "bootstrap_data_attributes": {},
       "bootstrap_like_classes": [
-        "accordion",
-        "accordion-body",
-        "accordion-button",
-        "accordion-collapse",
-        "accordion-header",
-        "accordion-item",
-        "collapse",
-        "collapsed",
         "d-flex",
         "fw-semibold",
         "mb-0",

@@ -17,7 +17,7 @@
             "mainEntityOfPage": {
                 "@type": "WebPage",
                 "@id": "https://www.nubart.eu/audio-commentary-system/",
-                "dateModified": "2026-12-01"
+                "dateModified": "2026-12-08"
             },
             "image": "https://www.nubart.eu/assets/img/motion/motion-translate.webp",
             "provider": {
@@ -108,7 +108,7 @@
             "mainEntityOfPage": {
                 "@type": "WebPage",
                 "@id": "https://www.nubart.eu/audio-commentary-system/",
-                "dateModified": "2026-12-01"
+                "dateModified": "2026-12-08"
             },
             "image": "https://www.nubart.eu/assets/img/motion/audioguide-w-boat.webp",
             "provider": {
@@ -844,21 +844,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <section id="faq" class="nb-section nb-section--dark">
         <div class="nb-wrap nb-wrap--narrow">
             <div class="nb-section-intro"><h2 class="nb-title">Common questions from tour operators</h2><p class="nb-lede">Since launching Nubart MOTION, we've helped river cruise companies, sightseeing bus operators, and boat tour providers transition from traditional PA systems and hardware-based audio guides to our QR-based solution. Here are the questions operators most frequently ask us:</p></div>
-            <div class="accordion nb-accordion" id="nb-motion-faq">
-                    <div class="accordion-item">
-                        <h3 class="accordion-header" id="headingFreeDemo">
-                            <button class="accordion-button collapsed" type="button"
-                                    data-bs-toggle="collapse"
-                                    data-bs-target="#collapseFreeDemo" aria-expanded="false"
-                                    aria-controls="collapseFreeDemo">
+            <div class="nb-accordion nb-accordion--controlled" id="nb-motion-faq" data-nb-accordion="single">
+                    <div class="nb-accordion__item">
+                        <h3 class="nb-accordion__heading" id="headingFreeDemo">
+                            <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapseFreeDemo">
                                 <svg class="nb-icon nb-accordion__icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#gift"/></svg>
                                 <span class="nb-accordion__label">What does the free demo consist of?</span>
                             </button>
                         </h3>
-                        <div id="collapseFreeDemo" class="accordion-collapse collapse"
-                             aria-labelledby="headingFreeDemo"
-                             data-bs-parent="#nb-motion-faq">
-                            <div class="accordion-body">
+                        <div id="collapseFreeDemo" class="nb-accordion__panel" aria-labelledby="headingFreeDemo" hidden>
+                            <div class="nb-accordion__body">
                                 <div>
                                     <p class="lead">
                                         Shortly after filling out the form, you'll receive an email requesting
@@ -898,20 +893,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             </div>
                         </div>
                     </div>
-                    <div class="accordion-item">
-                        <h3 class="accordion-header" id="headingContentCreation">
-                            <button class="accordion-button collapsed" type="button"
-                                    data-bs-toggle="collapse"
-                                    data-bs-target="#collapseContentCreation" aria-expanded="false"
-                                    aria-controls="collapseContentCreation">
+                    <div class="nb-accordion__item">
+                        <h3 class="nb-accordion__heading" id="headingContentCreation">
+                            <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapseContentCreation">
                                 <svg class="nb-icon nb-accordion__icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#mic-fill"/></svg>
                                 <span class="nb-accordion__label">Who creates the audio content?</span>
                             </button>
                         </h3>
-                        <div id="collapseContentCreation" class="accordion-collapse collapse"
-                             aria-labelledby="headingContentCreation"
-                             data-bs-parent="#nb-motion-faq">
-                            <div class="accordion-body">
+                        <div id="collapseContentCreation" class="nb-accordion__panel" aria-labelledby="headingContentCreation" hidden>
+                            <div class="nb-accordion__body">
                                 <div>
                                     <p class="lead">
                                         Whoever you prefer! You have complete flexibility:
@@ -945,20 +935,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </div>
                     </div>
 
-                    <div class="accordion-item">
-                        <h3 class="accordion-header" id="headingTimeline">
-                            <button class="accordion-button collapsed" type="button"
-                                    data-bs-toggle="collapse"
-                                    data-bs-target="#collapseTimeline" aria-expanded="false"
-                                    aria-controls="collapseTimeline">
+                    <div class="nb-accordion__item">
+                        <h3 class="nb-accordion__heading" id="headingTimeline">
+                            <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapseTimeline">
                                 <svg class="nb-icon nb-accordion__icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#calendar3"/></svg>
                                 <span class="nb-accordion__label">How long until we can launch?</span>
                             </button>
                         </h3>
-                        <div id="collapseTimeline" class="accordion-collapse collapse"
-                             aria-labelledby="headingTimeline"
-                             data-bs-parent="#nb-motion-faq">
-                            <div class="accordion-body">
+                        <div id="collapseTimeline" class="nb-accordion__panel" aria-labelledby="headingTimeline" hidden>
+                            <div class="nb-accordion__body">
                                 <div>
                                     <p class="lead">
                                         Timeline depends on your chosen solution and content readiness:
@@ -983,20 +968,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </div>
                     </div>
 
-                    <div class="accordion-item">
-                        <h3 class="accordion-header" id="headingRouteChanges">
-                            <button class="accordion-button collapsed" type="button"
-                                    data-bs-toggle="collapse"
-                                    data-bs-target="#collapseRouteChanges" aria-expanded="false"
-                                    aria-controls="collapseRouteChanges">
+                    <div class="nb-accordion__item">
+                        <h3 class="nb-accordion__heading" id="headingRouteChanges">
+                            <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapseRouteChanges">
                                 <svg class="nb-icon nb-accordion__icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#journal-text"/></svg>
                                 <span class="nb-accordion__label">What if our route changes?</span>
                             </button>
                         </h3>
-                        <div id="collapseRouteChanges" class="accordion-collapse collapse"
-                             aria-labelledby="headingRouteChanges"
-                             data-bs-parent="#nb-motion-faq">
-                            <div class="accordion-body">
+                        <div id="collapseRouteChanges" class="nb-accordion__panel" aria-labelledby="headingRouteChanges" hidden>
+                            <div class="nb-accordion__body">
                                 <div>
                                     <p class="lead">
                                         No problem! We offer a "Custom Geolocation for Nubart MOTION" package that
@@ -1012,20 +992,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </div>
                     </div>
 
-                    <div class="accordion-item">
-                        <h3 class="accordion-header" id="headingDataWifi">
-                            <button class="accordion-button collapsed" type="button"
-                                    data-bs-toggle="collapse"
-                                    data-bs-target="#collapseDataWifi" aria-expanded="false"
-                                    aria-controls="collapseDataWifi">
+                    <div class="nb-accordion__item">
+                        <h3 class="nb-accordion__heading" id="headingDataWifi">
+                            <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapseDataWifi">
                                 <svg class="nb-icon nb-accordion__icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#wifi-off"/></svg>
                                 <span class="nb-accordion__label">Do passengers need data/WiFi?</span>
                             </button>
                         </h3>
-                        <div id="collapseDataWifi" class="accordion-collapse collapse"
-                             aria-labelledby="headingDataWifi"
-                             data-bs-parent="#nb-motion-faq">
-                            <div class="accordion-body">
+                        <div id="collapseDataWifi" class="nb-accordion__panel" aria-labelledby="headingDataWifi" hidden>
+                            <div class="nb-accordion__body">
                                 <div>
                                     <p class="lead">
                                         Internet requirements vary by solution:
@@ -1179,10 +1154,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <a href="#top" class="nb-back-top" aria-label="Back to top" hidden><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#arrow-up-short"/></svg></a>
 </footer>
 <!-- nubart:footer:end -->
-
-<script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
 <script src="../assets/vendor/glightbox/js/glightbox.min.js" defer></script>
-<script src="../assets/js/nubart-chrome.js?v=14" defer></script>
+<script src="../assets/js/nubart-chrome.js?v=18" defer></script>
 <script src="../assets/js/nubart-hubspot.js" defer></script>
 <script type="text/plain" data-category="analytics" id="hs-script-loader" async
         src="//js.hs-scripts.com/2430134.js"></script>
