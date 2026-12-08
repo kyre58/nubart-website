@@ -98,6 +98,19 @@
 }
 
 .nb-translate #clients { border-block: 1px solid var(--nb-line); background: var(--nb-tint); }
+.nb-translate-testimonial {
+    max-inline-size: 60rem;
+    margin: var(--nb-space-6) auto 0;
+}
+.nb-translate-testimonial blockquote { margin: 0; }
+.nb-translate-testimonial figcaption {
+    display: grid;
+    gap: var(--nb-space-1);
+    margin-block-start: var(--nb-space-3);
+    color: var(--nb-muted);
+    font-size: var(--nb-text-small);
+}
+.nb-translate-testimonial figcaption strong { color: var(--nb-ink); }
 /* The calculator retains Bootstrap's state and print hooks; its composition is Nubart-owned. */
 @media screen {
     .nb-price-summary {

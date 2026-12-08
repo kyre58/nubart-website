@@ -15,7 +15,7 @@
             "name": "Nubart TRANSLATE – Real-time AI Voice Interpretation for Events",
             "provider": { "@id": "https://www.nubart.eu/#organization" },
             "inLanguage": "en",
-            "description": "Nubart TRANSLATE delivers real-time AI voice interpretation for inclusive, multilingual events and conferences. Attendees scan a QR code on site to listen to seamless live translations and access text transcripts on their smartphones. No apps or hardware. GDPR compliant and unlimited users.",
+            "description": "Nubart TRANSLATE is an AI interpretation service for in-person and hybrid events. Attendees scan one QR code and follow the talk in their own language on their phones, as spoken audio and live text, in 35+ languages. Before each event, Nubart prepares the AI with the organizer's own documents. Main languages are processed in the European Union.",
             "image": [
                 "https://www.nubart.eu/assets/img/nubart-translate.webp",
                 "https://www.nubart.eu/assets/img/nubart-translate.png"
@@ -33,7 +33,21 @@
             },
             "areaServed": "Worldwide",
             "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.nubart.eu/ai-simultaneous-interpretation/",
-            "dateModified": "2026-11-27" },
+            "dateModified": "2026-12-07" },
+
+            "review": [
+                {
+                    "@type": "Review",
+                    "author": {
+                        "@type": "Person",
+                        "name": "Baiba Žiga",
+                        "jobTitle": "Founder & CEO",
+                        "worksFor": { "@type": "Organization", "name": "Impulsum" }
+                    },
+                    "reviewBody": "Nubart transformed our 'Future of Education' forum in Latvia. We needed to deliver high-level global insights to an audience where 60% did not speak English, and Nubart bridged that gap perfectly. Their live translation service was effortless, professional and entirely stress-free for both our in-person and remote attendees. They proved that you don’t have to sacrifice the quality of an experience to overcome language barriers. A truly essential tool for modern international events.",
+                    "itemReviewed": { "@id": "https://www.nubart.eu/ai-simultaneous-interpretation/#service" }
+                }
+            ],
 
 
 
@@ -61,7 +75,7 @@
                     "@type": "PropertyValue",
                     "propertyID": "audienceSetting",
                     "name": "Audience setting",
-                    "value": "A seated audience listening to a speaker at an event – conferences, congresses, keynotes, university lectures, AGMs, board and investor meetings, multi-room programmes."
+                    "value": "A seated audience listening to a speaker at an event: conferences, congresses, keynotes, university lectures, AGMs, board and investor meetings, multi-room programmes."
                 },
                 {
                     "@type": "PropertyValue",
@@ -73,12 +87,12 @@
                     "@type": "PropertyValue",
                     "propertyID": "eventPreparation",
                     "name": "Event preparation",
-                    "value": "Once an order is in place or a prepared test is booked, Nubart prepares the AI from the organizer's own documents (programme, slides, press kit, speaker biographies), as one would brief a human interpreter. Speech recognition, translation and the synthetic voice are prepared separately for each speaker language: a context text for the translation engine, a custom vocabulary of names, acronyms and coined terms for the speech recognition, and, where needed, hand-set lists of terms that must not be translated, fixed term translations per listener language, and pronunciation for the spoken translation. AI produces the first draft and the Nubart team reviews and refines it. Preparation improves the handling of names and terminology but does not guarantee correct output and does not replace good audio. It is not part of the free trial. A prepared test with prepared AI and the customer's logo and colors can be booked for 150 EUR (excl. VAT); once the preparation is ready, 30 minutes of use are available, and any unused free trial minutes are included in these 30 minutes, not added to them. One review round is included: after testing, the customer can send a list of terms that should be recognized or translated better, and Nubart updates the preparation."
+                    "value": "Once an order is in place, Nubart prepares the AI from the organizer's own documents (programme, slides, press kit, speaker biographies), as one would brief a human interpreter. Speech recognition, translation and the synthetic voice are prepared separately for each speaker language: a context text for the translation engine, a custom vocabulary of names, acronyms and coined terms for the speech recognition, and, where needed, hand-set lists of terms that must not be translated, fixed term translations per listener language, and pronunciation for the spoken translation. AI produces the first draft and the Nubart team reviews and refines it. Preparation improves the handling of names and terminology but does not guarantee correct output and does not replace good audio. It is not part of the free trial. A prepared test is available for prospects who are still comparing providers. Customers who have ordered an event can test the prepared AI before the event; test time is billed at 39 EUR per hour or part of an hour (excl. VAT)."
                 },
                 {
                     "@type": "PropertyValue",
                     "name": "GDPR Compliance",
-                    "value": "All data is processed in real time and handled in accordance with GDPR. Clients can request deletion."
+                    "value": "Designed for GDPR compliance. Main languages are processed on cloud servers in the European Union. Some services, such as the synthetic voice for certain less common languages and the preparation of uploaded documents, use specialized AI providers outside the EU, under Standard Contractual Clauses. By contract, Nubart and its technology partners do not use event content to train AI models. Customers choose whether event text is deleted immediately after processing, after 30 days, or kept until they ask for deletion. Recordings of the speakers' voices are not stored. A Data Processing Addendum is part of every order."
                 },
                 {
                     "@type": "PropertyValue",
@@ -88,7 +102,7 @@
                 {
                     "@type": "PropertyValue",
                     "name": "Real-time Processing",
-                    "value": "Audio and translations are delivered instantly (1-2 second lag)."
+                    "value": "The translation itself usually takes less than a second. Most of the delay is linguistic, because the system waits for a meaningful part of the sentence: a fragment is often enough in English or Spanish, while German, Japanese or Korean often need a full sentence. The synthetic voice adds a short extra delay."
                 },
                 {
                     "@type": "PropertyValue",
@@ -103,7 +117,7 @@
                 {
                     "@type": "PropertyValue",
                     "name": "Listener Access Security",
-                    "value": "Nubart TRANSLATE uses a browser-based Progressive Web App (PWA) framework. Standard listener access is via a generic QR code (open link), suitable for public or non-sensitive events. For confidential events – such as board meetings, investor presentations, or internal strategy sessions – Nubart offers LWAC-protected access cards, a technology internationally protected with granted patents. LWAC binds the QR token to the first device that activates it, designed to stop unauthorized sharing without requiring any registration or personal data from attendees."
+                    "value": "Nubart TRANSLATE uses a browser-based Progressive Web App (PWA) framework. Standard listener access is via a generic QR code (open link), suitable for public or non-sensitive events. For confidential events, such as board meetings, investor presentations or internal strategy sessions, Nubart offers LWAC-protected access cards, a technology internationally protected with granted patents. LWAC binds the QR token to the first device that activates it, designed to stop unauthorized sharing without requiring any registration or personal data from attendees."
                 }
             ]
         }
@@ -120,148 +134,186 @@
             "mainEntity": [
                 {
                     "@type": "Question",
-                    "name": "Do I need to download an app for live event translation?",
+                    "name": "How much does AI interpretation cost for an event?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "No. Nubart TRANSLATE works entirely in web browsers. Attendees scan a QR code to access real-time translation. No downloads or installations required."
+                        "text": "With Nubart TRANSLATE, an event day costs €349 (excl. VAT) and includes 2 hours of active translation. Each additional hour costs €39. Billing is by the minute and only while a speaker's microphone is open. The price does not depend on the number of listeners or languages. Rooms that run at the same time are billed per room. The calculator on this page gives an estimate in a few seconds. Organizations with recurring events can ask for a monthly plan."
                     }
                 },
                 {
                     "@type": "Question",
-                    "name": "How many people can use live translation simultaneously?",
+                    "name": "Can we test Nubart TRANSLATE before we order?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Unlimited. Hundreds or thousands of attendees can access translation simultaneously using the same standard QR code, with no additional per-user charges."
+                        "text": "Yes. You can request a free 30-minute trial: Nubart checks the request, and your contact person sends you a link that explains how the system works. You test on your own, with your own speakers and equipment, without a demo. The trial uses the standard system without event preparation. If you are still comparing providers and want to hear the system with your own terminology before you decide, ask Nubart about a paid prepared test."
                     }
                 },
                 {
                     "@type": "Question",
-                    "name": "How many languages does Nubart TRANSLATE support?",
+                    "name": "Can we test the prepared AI before our event?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Nubart TRANSLATE supports 35+ languages including English, Spanish, French, German, Chinese, Japanese, Arabic, and many more. Your audience selects their preferred language when joining."
+                        "text": "Yes. After you order, ask Nubart to tell you when the preparation for your event is ready. You can then test it with your own speakers before the event. Test time is billed at €39 per hour or part of an hour (excl. VAT)."
                     }
                 },
                 {
                     "@type": "Question",
-                    "name": "How much delay should I expect?",
+                    "name": "Do we need a demo or a sales call to buy Nubart TRANSLATE?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "The translation itself typically takes less than a second. Any noticeable delay is usually linguistic rather than technical: the system waits until the speaker completes a meaningful unit of speech. In verb-final languages such as German, Japanese, or Korean, a full sentence is often required; in languages like English or Spanish, a sentence fragment often suffices. A small additional delay comes from text-to-speech, which is barely noticeable in most languages but may be slightly longer for less common ones."
+                        "text": "No. After the free trial, organizers can order events directly in their Nubart customer area. To talk to someone, they can use the name and phone number of their contact person in the trial link, or write to info@nubart.eu."
                     }
                 },
                 {
                     "@type": "Question",
-                    "name": "How accurate is the AI translation in Nubart TRANSLATE?",
+                    "name": "Do attendees need an app, receivers or interpreter booths?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Nubart TRANSLATE delivers fast, high-quality real-time translation. The best results come from clear audio, a speaker who talks naturally at a steady pace, and well-prepared content. For specialized topics, Nubart prepares the AI with your event materials, such as agendas, presentations, technical documents or speaker biographies. This helps it recognize the names and terminology of your event. You do not need to create a glossary: just send the documents and the Nubart team takes care of the rest. Like human interpreters, AI interpretation can make mistakes. Want to hear the results yourself? Try Nubart TRANSLATE free for 30 minutes."
+                        "text": "No. Nubart TRANSLATE runs in the browser. Attendees scan a QR code with their own phone and listen or read. The translation starts in the language of their phone's browser, and they can change it at any time. Only the speaker device needs a login. No receivers, booths or special hardware are needed."
                     }
                 },
                 {
                     "@type": "Question",
-                    "name": "How do you prepare the AI for my event?",
+                    "name": "Where is the data processed, and is Nubart TRANSLATE GDPR compliant?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Speech recognition, translation and the synthetic voice are separate systems, and each one needs a different kind of preparation. Working from the organizer's own material, the Nubart team prepares them for every language the speakers will use on stage. For the translation engine, Nubart creates a context text in the speaker's language, following the engine's own guidelines. For the speech recognition, Nubart builds a custom vocabulary of the names, acronyms and coined terms it would otherwise mishear. Where needed, the team also sets by hand what only a human can decide: terms that must never be translated, fixed translations for specific terms in each listener language, and pronunciation for the spoken translation. AI produces the first draft, and the Nubart team reviews and refines it. Choosing what to leave out matters as much as choosing what to include, because an overloaded preparation makes results worse."
+                        "text": "Nubart TRANSLATE is designed for GDPR compliance. Main languages are processed on cloud servers in the European Union. Some services, such as the synthetic voice for certain less common languages and the preparation of uploaded documents, use specialized AI providers outside the EU, under Standard Contractual Clauses. Attendees do not register and give no name or email address. The Data Processing Addendum is part of every order, and a Transfer Impact Assessment is available on request."
                     }
                 },
                 {
                     "@type": "Question",
-                    "name": "What material should I send, and how?",
+                    "name": "Is our event content used to train AI?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Nubart asks for whatever material the organizer would give a human interpreter to prepare for a session: a programme, slides, a press kit, product sheets, speaker biographies, term lists. Files are uploaded in the Assets section of the password-protected customer area, which keeps the documents private, with a descriptive name. Uploaded files stay in the customer account and can be reused for later events. Short lists of names or terms can also be sent by email. Files must contain text (PDF, Word, PowerPoint, plain text). Scanned brochures, photos, audio and video cannot be read. Organizers should also state which languages the speakers will use on stage. Preparation starts once the order is in place or a prepared test is booked. If the material changes, the updated material can be sent and the preparation is adjusted. Material should be sent as early as possible. Nubart cannot guarantee that material received less than 12 hours before the start of the event is included. For events that start on a weekend or a public holiday, or on the morning after one, the limit is 36 hours (local time of the event)."
+                        "text": "No. Nubart and its technology partners do not use event content to train AI models. This is agreed by contract. Customers also choose how long the event text is kept: deleted immediately after processing, after 30 days, or until they ask Nubart to delete it."
                     }
                 },
                 {
                     "@type": "Question",
-                    "name": "Does preparation guarantee that every name and term will be correct?",
+                    "name": "How accurate is AI interpretation compared to human interpreters?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "No. Preparation makes correct results more likely, but it does not replace good audio. Background noise, speaker pace and accents affect what the speech recognition hears, and a name spoken differently from how it is written can still be misunderstood. Preparation is also selective by design: putting everything from the documents into the system would make results worse, so Nubart chooses what each system really needs, such as names, acronyms, coined terms, unusual spellings and ambiguous words. The system can only work with what the supplied material contains. If a term went wrong at an event, Nubart can add it to the preparation for the next one."
+                        "text": "Accuracy depends mainly on three things: clean audio, a clear speaker and good preparation. Nubart TRANSLATE works on all three: the Nubart team prepares the AI with the organizer's own documents, the spoken language is set rather than guessed, and a short test at the venue checks the audio before the event starts. Because the result depends on these conditions, Nubart does not publish one accuracy figure for all events. The free trial is the best way to judge the quality with your own speakers. For legal, medical or diplomatic settings, professional interpreters remain the right choice."
                     }
                 },
                 {
                     "@type": "Question",
-                    "name": "Is the AI prepared for my event during the free trial?",
+                    "name": "Can AI interpretation and human interpreters work at the same event?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "No. The free trial uses the standard system, without event-specific preparation. Nubart prepares the AI for an event once the order is in place. Anyone who wants to test the system with a prepared AI before ordering can book a prepared test with prepared AI and their own logo and colors for €150 (excl. VAT), after uploading their material as they would for a real event. Once the preparation is ready, 30 minutes of use are available; any unused free trial minutes are included in these 30 minutes, not added to them. One review round is included: after testing, they can send a list of terms that should be recognized or translated better, and Nubart updates the preparation."
+                        "text": "Yes. Interpreters in the booth can cover the main languages while Nubart TRANSLATE covers the other languages on attendees' phones. Nubart TRANSLATE can also serve as a backup when no interpreter is available for a language or a session."
                     }
                 },
                 {
                     "@type": "Question",
-                    "name": "Is Nubart TRANSLATE GDPR compliant?",
+                    "name": "How do you prepare the AI for our event?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Yes. Nubart TRANSLATE is designed for GDPR compliance. It runs mainly on secure cloud infrastructure in the European Union, and no audio recordings are stored. Nubart and its technology partners do not use your event content to train AI models; this is agreed by contract. Some services, such as speech output for certain languages or the preparation of your event from uploaded documents, may involve specialized AI providers outside the EU. These transfers are protected by Standard Contractual Clauses, and the providers are listed in Nubart's Data Processing Addendum. You stay in control of your data: you choose whether transcriptions and translations are deleted immediately, deleted after 30 days, or kept until you ask Nubart to delete them. You can also delete your uploaded preparation documents yourself at any time."
+                        "text": "Speech recognition, translation and the synthetic voice are separate systems, and each needs its own preparation. Working from the organizer's documents, the Nubart team prepares them for every language spoken on stage: a context text for the translation engine, a custom vocabulary of names, acronyms and coined terms for the speech recognition, and, where needed, terms that must not be translated, fixed translations and pronunciation. AI drafts the preparation and the team reviews it. Organizers do not need to build a glossary."
                     }
                 },
-
+                {
+                    "@type": "Question",
+                    "name": "What material should we send, and when?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Organizers send whatever they would give a human interpreter: the programme, presentations, a press kit, product sheets, speaker biographies. The files are uploaded in the Assets section of the password-protected customer area. Files must contain text (PDF, Word, PowerPoint, plain text); scanned images, audio and video cannot be read. Organizers also tell Nubart which languages the speakers will use on stage. Material should arrive at least 12 hours before the event, or 36 hours before an event on a weekend, a public holiday or the morning after one."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "What does event preparation improve?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Preparation makes it more likely that names, acronyms and technical terms come out right, in speech recognition, translation and pronunciation. It works best with good audio: a name spoken very differently from how it is written can still be misheard. If a term goes wrong at an event, Nubart adds it to the preparation for the next one."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How does Nubart TRANSLATE work with several rooms or parallel sessions?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "All rooms share the customer's single permanent QR code. After scanning, attendees choose their room; the language follows their browser setting and can be changed at any time. Each room has its own speaker account. Rooms that run at the same time are billed per room: one hour in three rooms counts as three hours."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How do panels with speakers of different languages work?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "In most panels, one person at the speaker device, often the AV technician, selects the language of whoever speaks next. In round tables where panelists speak different languages, each panelist can have their own speaker account with their language already selected, and opens the microphone when it is their turn. Nubart TRANSLATE does not detect languages automatically. This avoids detection errors and the delay they cause, but the language must be set correctly for whoever is speaking."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "What audio setup do we need?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "The best input is a line from the venue's mixing desk into the speaker device, through a USB audio adapter. A good headset or lavalier microphone also works. The built-in microphone of a laptop is only suitable for quiet rooms. Attendees who listen to the audio should use headphones, so that the microphone does not pick up the translated voice from phones in the room."
+                    }
+                },
                 {
                     "@type": "Question",
                     "name": "Can the audience ask questions?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Yes. Attendees can submit written questions at any time. Questions are instantly sent to the speaker’s smartphone or laptop–translated into their language–together with a visual notification. All questions remain stored until the speaker chooses to answer them."
-                    }
-                },
-
-                {
-                    "@type": "Question",
-                    "name": "Does it work without an internet connection?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "No. A stable internet connection is required for both the speaker and participants, since the system operates in real time and is cloud-based."
+                        "text": "Yes. Attendees type a question in their own language, and the speaker receives it translated into the speaker's language. Written questions do not count as translation time and can be switched off when ordering. Depending on the data option chosen, admins can read them after the event in the Nubart customer area. Spoken questions from the floor can also be translated, for example with a second phone and microphone; the setup depends on the venue."
                     }
                 },
                 {
                     "@type": "Question",
-                    "name": "What internet bandwidth is required for Nubart TRANSLATE?",
+                    "name": "What if attendees have no headphones?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "The required bandwidth depends on the number of simultaneous participants. As a guideline: up to 50 participants: approx. 25 Mbps, 50–200 participants: approx. 100 Mbps, more than 200 participants: approx. 500 Mbps download bandwidth. Each listener typically requires about 40 kbit/s to receive the audio translation (for some languages up to 128 kbit/s). The speaker's device requires approximately 256 kbit/s upload bandwidth. For stable operation, we recommend adding a safety margin of about 20%."
+                        "text": "Attendees who listen to the translated voice should use headphones. Otherwise the voice from their phones can disturb people nearby and reach the speaker's microphone. Attendees without headphones can read the live text instead. Nubart TRANSLATE can also switch off the audio for the whole event, so that everyone reads the text. The organizer chooses this when ordering."
                     }
                 },
                 {
                     "@type": "Question",
-                    "name": "Is a separate Wi-Fi network required for participants?",
+                    "name": "What internet connection is needed?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "No. Nubart TRANSLATE works over any internet connection (Wi-Fi or mobile data) and does not require a separate network or local infrastructure. Participants do not need access to internal company networks. For very large events, a dedicated Wi-Fi network can be beneficial to optimize available bandwidth, but it is not a requirement."
+                        "text": "Each listener needs about 40 to 128 kbit/s, and each speaker device about 256 kbit/s upload. As a guide: 25 Mbps for up to 50 listeners, 100 Mbps for 50 to 200, and 500 Mbps for more than 200. Wi-Fi or mobile data both work, and no separate network is required. Corporate networks must allow secure WebSocket (WSS) connections on port 443. The Nubart TRANSLATE instructions list the domains to allow."
                     }
                 },
                 {
                     "@type": "Question",
-                    "name": "What exactly do I get with the free trial?",
+                    "name": "How much delay should we expect?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "You get a total of 30 minutes of AI-powered real-time translation in your browser–no credit card required. These minutes are cumulative and can be used over multiple days to test the system in real event scenarios. The trial uses the standard system, without event-specific preparation."
+                        "text": "The translation itself usually takes less than a second. Most of the delay is linguistic: the system waits for a meaningful part of the sentence. In English or Spanish a fragment is often enough; in German, Japanese or Korean, where the verb often comes at the end, a full sentence is often needed. The synthetic voice adds a short extra delay."
                     }
                 },
                 {
                     "@type": "Question",
-                    "name": "Will the audio cut out if I lock my smartphone or switch to another app?",
+                    "name": "Can we show the translation on a screen in the room?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "No. Nubart TRANSLATE uses the Screen Wake Lock web standard, which prevents the screen from locking automatically during a session. As with all web apps, the operating system could theoretically intervene – but the same applies to native apps."
+                        "text": "Yes. The event link is opened on the computer connected to the projector, where the language is chosen and the browser is switched to full screen. For several languages, one browser window per language is used."
                     }
                 },
                 {
                     "@type": "Question",
-                    "name": "How can event organizers prevent unauthorized access to live AI interpretation streams?",
+                    "name": "Can a remote speaker be interpreted for an audience in the room?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Most AI interpretation platforms rely on a generic QR code or shared link for listener access – which functions as an open URL that can be forwarded to anyone. To protect proprietary event content, Nubart TRANSLATE offers an alternative: LWAC-protected access cards, a technology internationally protected with granted patents. LWAC binds the QR token to the first device that activates it. If a listener attempts to share their active access link with a third party, the system detects the device mismatch and denies access. No registration or personal data is required from attendees. For public events, a standard QR code remains the simplest and most practical option."
+                        "text": "Yes. The audio of the video call is sent to the device running Nubart TRANSLATE by cable, ideally through a USB audio adapter. The audience in the room then follows the remote speaker on their phones. Organizers should test this setup with the actual devices a few days before the event."
                     }
                 },
                 {
                     "@type": "Question",
-                    "name": "Do I need to generate a new QR code for every event when using AI interpretation?",
+                    "name": "How can we keep a confidential event private?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "With Nubart TRANSLATE, no. Each account is assigned a single permanent QR code that never changes and can be reused across all events – printed once on banners, table cards, or slide decks. Many AI interpretation platforms require generating a new code per session or per room, which increases logistical complexity and the risk of errors on the day of the event. The only exception is the optional non-transferable access cards (LWAC) for confidential events: a new series of codes is generated for each event, while the permanent QR code stays unchanged."
+                        "text": "For confidential events, Nubart TRANSLATE offers non-transferable access cards instead of the standard QR code. Each card works on the first phone that activates it and on no other device. Attendees do not register and give no personal data. A new series of cards is made for each event. The technology, LWAC, is internationally protected with granted patents."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which languages are supported?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Nubart TRANSLATE supports 35+ languages, including English, Spanish, French, German, Italian, Portuguese, Chinese, Japanese, Korean, Arabic, Hebrew, Polish, Dutch, Turkish and Ukrainian."
                     }
                 }
             ]
@@ -318,14 +370,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 
-    <title>Real-Time AI Interpretation for Events | Nubart TRANSLATE</title>
-    <meta name="description" content="Instant live AI translation for multilingual events. No interpreters needed. 35+ languages, unlimited listeners, real-time AI translation via QR code. Free trial available.">
+    <title>AI Interpretation &amp; Live Translation for Events | Nubart TRANSLATE</title>
+    <meta name="description" content="AI interpretation for conferences and corporate events. Attendees listen and read on their own phones in 35+ languages. Main languages processed in the EU.">
 
     <meta name="author" content="Nubart">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:description"
-          content="Real-time AI interpretation for multilingual events. Attendees scan a QR code and hear instant translation in 35+ languages – no app, no interpreters, no cutoffs.">
+          content="AI interpretation for conferences and corporate events. Attendees listen and read on their own phones in 35+ languages. Main languages processed in the EU.">
     <meta name="twitter:site" content="@NubartEN">
     <meta name="twitter:creator" content="@NubartEN">
     <meta name="twitter:image" content="https://www.nubart.eu/assets/img/nubart-translate.webp">
@@ -352,11 +404,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     <!-- OpenGraph for LinkedIn -->
 
-    <meta property="og:title" content="Real-Time AI Interpretation for Events | Nubart TRANSLATE"/>
+    <meta property="og:title" content="AI Interpretation &amp; Live Translation for Events | Nubart TRANSLATE"/>
     <meta property="og:image" content="https://www.nubart.eu/assets/img/nubart-translate.webp"/>
     <meta property="og:author" content="Nubart International"/>
     <meta property="og:description"
-          content="Real-time AI interpretation for multilingual events. Attendees scan a QR code and hear instant translation in 35+ languages – no app, no interpreters, no cutoffs.">
+          content="AI interpretation for conferences and corporate events. Attendees listen and read on their own phones in 35+ languages. Main languages processed in the EU.">
     <meta property="og:type" content="website"/>
     <meta property="og:url" content="https://www.nubart.eu/ai-simultaneous-interpretation/">
 
@@ -376,7 +428,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <link href="../assets/css/translate-calculator.css" rel="stylesheet">
     <link href="../assets/css/nubart.css?v=17" rel="stylesheet">
     <link href="../assets/css/nubart-chrome.css?v=27" rel="stylesheet">
-    <link href="../assets/css/nubart-translate-pilot.css?v=12" rel="stylesheet">
+    <link href="../assets/css/nubart-translate-pilot.css?v=13" rel="stylesheet">
 
 </head>
 
@@ -457,11 +509,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </picture>
         <div class="nb-wrap nb-hero__content">
             <img class="nb-hero__logo" src="../assets/img/logos/logo-nubart-translate-teal.svg?v=original-1" width="549" height="48" alt="Nubart TRANSLATE">
-            <h1 class="nb-title nb-title--display" id="nb-hero-title">Instant Live Translation for Your Events</h1>
-            <p class="nb-hero__tagline">No Apps. No Interpreters. No Cutoffs.</p>
-            <p class="nb-lede">Your audience scans a QR code. Your speaker talks. Your audience understands instantly.</p>
+            <h1 class="nb-title nb-title--display" id="nb-hero-title">AI simultaneous interpretation for conferences and corporate events</h1>
+            <p class="nb-hero__tagline">Speakers talk as usual. Attendees listen and read in 35+ languages on their own phones, with no app and no receivers.</p>
+            <p class="nb-lede">One QR code lets attendees follow the talk on their own phones as spoken audio and live text.</p>
             <div class="nb-actions">
-                <a class="nb-button" href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4" data-nb-trial onclick="ZohoLightbox.open(); return false;">Start Your Free Trial</a>
+                <a class="nb-button" href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4" data-nb-trial onclick="ZohoLightbox.open(); return false;">Request a free 30-minute trial</a>
                 <a class="nb-button nb-button--outline glightbox" href="https://vimeo.com/1100323501"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#play-circle"/></svg>Watch Video</a>
             </div>
         </div>
@@ -475,7 +527,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <a href="#faq">FAQ</a>
                 <a href="#pricing">Pricing</a>
                 <a class="nb-product-nav__extra" href="terms-and-conditions.html">Terms</a>
-                <a class="nb-button nb-button--outline" href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4" data-nb-trial onclick="ZohoLightbox.open(); return false;">Start Your Free Trial</a>
+                <a class="nb-button nb-button--outline" href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4" data-nb-trial onclick="ZohoLightbox.open(); return false;">Request a free 30-minute trial</a>
             </div>
         </div>
     </nav>
@@ -603,7 +655,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     </tr>
                     <tr>
                         <th scope="row">Real GDPR safety (no AI training)</th>
-                        <td><svg class="nb-icon nb-positive" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check-circle-fill"/></svg> 100% GDPR-compliant. No AI training, strict deletion protocol.</td>
+                        <td><svg class="nb-icon nb-positive" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check-circle-fill"/></svg> Designed for GDPR compliance. Main languages are processed in the EU; some services use providers outside the EU under Standard Contractual Clauses. Event content is not used to train AI models.</td>
                         <td><svg class="nb-icon nb-positive" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check-circle-fill"/></svg> Mostly Yes</td>
                         <td><svg class="nb-icon nb-negative" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#x-circle-fill"/></svg> No <small>(often use data for training)</small></td>
                     </tr>
@@ -633,6 +685,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <li><img src="../assets/img/translate/pilot/logos/trumpf.webp" width="288" height="144" loading="lazy" decoding="async" alt="TRUMPF"></li>
                 <li><img src="../assets/img/translate/pilot/logos/upf.webp" width="288" height="144" loading="lazy" decoding="async" alt="UPF Barcelona School of Management"></li>
             </ul>
+            <figure class="nb-card nb-translate-testimonial">
+                <blockquote><p>Nubart transformed our 'Future of Education' forum in Latvia. We needed to deliver high-level global insights to an audience where 60% did not speak English, and Nubart bridged that gap perfectly. Their live translation service was effortless, professional and entirely stress-free for both our in-person and remote attendees. They proved that you don’t have to sacrifice the quality of an experience to overcome language barriers. A truly essential tool for modern international events.</p></blockquote>
+                <figcaption><strong>Baiba Žiga</strong><span>Founder &amp; CEO, Impulsum</span></figcaption>
+            </figure>
         </div>
     </section>
 
@@ -683,7 +739,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                             <div class="mt-auto">
                                 <a href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4"
-                                   class="nb-button nb-button--stack w-100" data-nb-trial onclick="ZohoLightbox.open(); return false;"><span>Start 30-Min Free Trial</span>
+                                   class="nb-button nb-button--stack w-100" data-nb-trial onclick="ZohoLightbox.open(); return false;"><span>Request a free 30-minute trial</span>
                                     <small>No credit card required</small></a>
 
                                 <p class="text-muted small mt-2 mb-0">
@@ -836,7 +892,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                 <div class="d-flex flex-wrap gap-2 align-items-center">
                                     <button class="btn btn-outline-secondary" onclick="calcGoToStep(1)">← Start Over</button>
                                     <a href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4"
-                                       class="btn btn-primary px-4" data-nb-trial onclick="ZohoLightbox.open(); return false;">Start Your Free Trial →</a>
+                                       class="btn btn-primary px-4" data-nb-trial onclick="ZohoLightbox.open(); return false;">Request a free 30-minute trial →</a>
                                     <button class="btn btn-outline-secondary" onclick="window.print()" id="calc-print-btn">
                                         <svg class="nb-icon me-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#printer"/></svg>Print Estimate
                                     </button>
@@ -1211,314 +1267,243 @@ Thank you`,
         <div class="nb-wrap nb-wrap--narrow">
             <div class="row justify-content-center">
                 <div class="col-12">
-                    <div class="nb-section-intro"><h2 class="nb-title" id="nb-faq-title">FAQ</h2></div>
+                    <div class="nb-section-intro"><h2 class="nb-title" id="nb-faq-title">Frequently asked questions</h2></div>
                     <div class="accordion nb-accordion" id="faqAccordion">
                         <div class="accordion-item">
-                            <h3 class="accordion-header" id="headingOne">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="false" aria-controls="faq1">
-                                    <span class="nb-accordion__label">What exactly do I get with the free trial?</span>
+                            <h3 class="accordion-header" id="nbTranslateFaq1Heading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nbTranslateFaq1" aria-expanded="false" aria-controls="nbTranslateFaq1">
+                                    <span class="nb-accordion__label">How much does AI interpretation cost for an event?</span>
                                 </button>
                             </h3>
-                            <div id="faq1" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    <p>You receive a total of 30 minutes of real-time AI-powered translation to use in your browser–no credit card required. These minutes are cumulative, so you can test the system over several days: for example, try it a week before your event with colleagues, another day with your supervisors, and again on the event day for a final technical check. This way, you have the flexibility to evaluate our solution thoroughly in various real-world scenarios.</p>
-                                    <p>The trial uses the standard system, without event-specific preparation. <a class="nb-link" href="#preparation">See how we prepare the AI for your event</a>.</p>
-                                </div>
+                            <div id="nbTranslateFaq1" class="accordion-collapse collapse" aria-labelledby="nbTranslateFaq1Heading" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body"><p>With Nubart TRANSLATE, an event day costs €349 (excl. VAT) and includes 2 hours of active translation. Each additional hour costs €39. Billing is by the minute and only while a speaker's microphone is open. The price does not depend on the number of listeners or languages. Rooms that run at the same time are billed per room. <a class="nb-link" href="#pricing">The calculator on this page</a> gives an estimate in a few seconds. Organizations with recurring events can ask for a monthly plan.</p></div>
                             </div>
                         </div>
                         <div class="accordion-item">
-                            <h3 class="accordion-header" id="headingEleven">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq11" aria-expanded="false" aria-controls="faq11">
-                                    <span class="nb-accordion__label">What happens when my 30 free minutes are used up?</span>
+                            <h3 class="accordion-header" id="nbTranslateFaq2Heading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nbTranslateFaq2" aria-expanded="false" aria-controls="nbTranslateFaq2">
+                                    <span class="nb-accordion__label">Can we test Nubart TRANSLATE before we order?</span>
                                 </button>
                             </h3>
-                            <div id="faq11" class="accordion-collapse collapse" aria-labelledby="headingEleven" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    The system stops working, but nothing is charged. You can contact us to upgrade and continue using the tool under one of our paid plans.
-                                </div>
+                            <div id="nbTranslateFaq2" class="accordion-collapse collapse" aria-labelledby="nbTranslateFaq2Heading" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body"><p>Yes. You can request a free 30-minute trial: Nubart checks the request, and your contact person sends you a link that explains how the system works. You test on your own, with your own speakers and equipment, without a demo. The trial uses the standard system without event preparation. <a class="nb-link" href="#preparation">See how we prepare the AI for your event</a>. If you are still comparing providers and want to hear the system with your own terminology before you decide, ask Nubart about a paid prepared test.</p></div>
                             </div>
                         </div>
                         <div class="accordion-item">
-                            <h3 class="accordion-header" id="headingThree">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
-                                    <span class="nb-accordion__label">Do I need to download or install anything?</span>
+                            <h3 class="accordion-header" id="nbTranslateFaq3Heading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nbTranslateFaq3" aria-expanded="false" aria-controls="nbTranslateFaq3">
+                                    <span class="nb-accordion__label">Can we test the prepared AI before our event?</span>
                                 </button>
                             </h3>
-                            <div id="faq3" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    No. Nubart TRANSLATE runs entirely in the browser and works on all common smartphones, operating systems, and modern browsers (e.g. iOS, Android, Chrome, Safari).
-                                    Only the speaker needs to log in. Participants simply open a link via a generic QR code
-                                    (with the standard QR code, the same code for everyone in the room). No app, no hardware, no installation.
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="accordion-item">
-                            <h3 class="accordion-header" id="headingFour">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
-                                    <span class="nb-accordion__label">Does it work without an internet connection?</span>
-                                </button>
-                            </h3>
-                            <div id="faq4" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    No. A stable internet connection is required for both the guide (speaker) and participants (listeners), since the system operates in real time and is cloud-based.
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="accordion-item">
-                            <h3 class="accordion-header" id="headingBandwidthEN">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqBandwidthEN" aria-expanded="false" aria-controls="faqBandwidthEN">
-                                    <span class="nb-accordion__label">What internet bandwidth is required for Nubart TRANSLATE?</span>
-                                </button>
-                            </h3>
-                            <div id="faqBandwidthEN" class="accordion-collapse collapse" aria-labelledby="headingBandwidthEN" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    The required bandwidth depends on the number of simultaneous participants. As a guideline: up to 50 participants: approx. 25 Mbps, 50–200 participants: approx. 100 Mbps, more than 200 participants: approx. 500 Mbps download bandwidth. Each listener typically requires about 40 kbit/s to receive the audio translation (for some languages up to 128 kbit/s). The speaker's device requires approximately 256 kbit/s upload bandwidth. For stable operation, we recommend adding a safety margin of about 20%.
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="accordion-item">
-                            <h3 class="accordion-header" id="headingWifiEN">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqWifiEN" aria-expanded="false" aria-controls="faqWifiEN">
-                                    <span class="nb-accordion__label">Is a separate Wi-Fi network required for participants?</span>
-                                </button>
-                            </h3>
-                            <div id="faqWifiEN" class="accordion-collapse collapse" aria-labelledby="headingWifiEN" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    No. Nubart TRANSLATE works over any internet connection (Wi-Fi or mobile data) and does not require a separate network or local infrastructure. Participants do not need access to internal company networks. For very large events, a dedicated Wi-Fi network can be beneficial to optimize available bandwidth, but it is not a requirement.
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="accordion-item">
-                            <h3 class="accordion-header" id="headingFive">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
-                                    <span class="nb-accordion__label">How many participants can listen at once?</span>
-                                </button>
-                            </h3>
-                            <div id="faq5" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    <p>There is no technical limit. Hundreds, or even thousands, of listeners can join a session simultaneously using the same standard access QR-code.</p>
-                                    <p>What's best: Nubart TRANSLATE will not charge you based on the number of users!</p>
-                                </div>
+                            <div id="nbTranslateFaq3" class="accordion-collapse collapse" aria-labelledby="nbTranslateFaq3Heading" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body"><p>Yes. After you order, ask Nubart to tell you when the preparation for your event is ready. You can then test it with your own speakers before the event. Test time is billed at €39 per hour or part of an hour (excl. VAT).</p></div>
                             </div>
                         </div>
                         <div class="accordion-item">
-                            <h3 class="accordion-header" id="headingTwo">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                            <h3 class="accordion-header" id="nbTranslateFaq4Heading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nbTranslateFaq4" aria-expanded="false" aria-controls="nbTranslateFaq4">
+                                    <span class="nb-accordion__label">Do we need a demo or a sales call to buy Nubart TRANSLATE?</span>
+                                </button>
+                            </h3>
+                            <div id="nbTranslateFaq4" class="accordion-collapse collapse" aria-labelledby="nbTranslateFaq4Heading" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body"><p>No. After the free trial, organizers can order events directly in their Nubart customer area. To talk to someone, they can use the name and phone number of their contact person in the trial link, or write to <a class="nb-link" href="mailto:info@nubart.eu">info@nubart.eu</a>.</p></div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="nbTranslateFaq5Heading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nbTranslateFaq5" aria-expanded="false" aria-controls="nbTranslateFaq5">
+                                    <span class="nb-accordion__label">Do attendees need an app, receivers or interpreter booths?</span>
+                                </button>
+                            </h3>
+                            <div id="nbTranslateFaq5" class="accordion-collapse collapse" aria-labelledby="nbTranslateFaq5Heading" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body"><p>No. Nubart TRANSLATE runs in the browser. Attendees scan a QR code with their own phone and listen or read. The translation starts in the language of their phone's browser, and they can change it at any time. Only the speaker device needs a login. No receivers, booths or special hardware are needed.</p></div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="nbTranslateFaq6Heading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nbTranslateFaq6" aria-expanded="false" aria-controls="nbTranslateFaq6">
+                                    <span class="nb-accordion__label">Where is the data processed, and is Nubart TRANSLATE GDPR compliant?</span>
+                                </button>
+                            </h3>
+                            <div id="nbTranslateFaq6" class="accordion-collapse collapse" aria-labelledby="nbTranslateFaq6Heading" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body"><p>Nubart TRANSLATE is designed for GDPR compliance. Main languages are processed on cloud servers in the European Union. Some services, such as the synthetic voice for certain less common languages and the preparation of uploaded documents, use specialized AI providers outside the EU, under Standard Contractual Clauses. Attendees do not register and give no name or email address. The Data Processing Addendum is part of every order, and a Transfer Impact Assessment is available on request.</p></div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="nbTranslateFaq7Heading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nbTranslateFaq7" aria-expanded="false" aria-controls="nbTranslateFaq7">
+                                    <span class="nb-accordion__label">Is our event content used to train AI?</span>
+                                </button>
+                            </h3>
+                            <div id="nbTranslateFaq7" class="accordion-collapse collapse" aria-labelledby="nbTranslateFaq7Heading" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body"><p>No. Nubart and its technology partners do not use event content to train AI models. This is agreed by contract. Customers also choose how long the event text is kept: deleted immediately after processing, after 30 days, or until they ask Nubart to delete it.</p></div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="nbTranslateFaq8Heading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nbTranslateFaq8" aria-expanded="false" aria-controls="nbTranslateFaq8">
+                                    <span class="nb-accordion__label">How accurate is AI interpretation compared to human interpreters?</span>
+                                </button>
+                            </h3>
+                            <div id="nbTranslateFaq8" class="accordion-collapse collapse" aria-labelledby="nbTranslateFaq8Heading" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body"><p>Accuracy depends mainly on three things: clean audio, a clear speaker and good preparation. Nubart TRANSLATE works on all three: the Nubart team prepares the AI with the organizer's own documents, the spoken language is set rather than guessed, and a short test at the venue checks the audio before the event starts. Because the result depends on these conditions, Nubart does not publish one accuracy figure for all events. The free trial is the best way to judge the quality with your own speakers. For legal, medical or diplomatic settings, professional interpreters remain the right choice. <a class="nb-link" href="ai-interpretation-guest-notice.html">Read what to tell guests about AI interpretation</a>.</p></div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="nbTranslateFaq9Heading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nbTranslateFaq9" aria-expanded="false" aria-controls="nbTranslateFaq9">
+                                    <span class="nb-accordion__label">Can AI interpretation and human interpreters work at the same event?</span>
+                                </button>
+                            </h3>
+                            <div id="nbTranslateFaq9" class="accordion-collapse collapse" aria-labelledby="nbTranslateFaq9Heading" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body"><p>Yes. Interpreters in the booth can cover the main languages while Nubart TRANSLATE covers the other languages on attendees' phones. Nubart TRANSLATE can also serve as a backup when no interpreter is available for a language or a session.</p></div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="nbTranslateFaq10Heading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nbTranslateFaq10" aria-expanded="false" aria-controls="nbTranslateFaq10">
+                                    <span class="nb-accordion__label">How do you prepare the AI for our event?</span>
+                                </button>
+                            </h3>
+                            <div id="nbTranslateFaq10" class="accordion-collapse collapse" aria-labelledby="nbTranslateFaq10Heading" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body"><p>Speech recognition, translation and the synthetic voice are separate systems, and each needs its own preparation. Working from the organizer's documents, the Nubart team prepares them for every language spoken on stage: a context text for the translation engine, a custom vocabulary of names, acronyms and coined terms for the speech recognition, and, where needed, terms that must not be translated, fixed translations and pronunciation. AI drafts the preparation and the team reviews it. Organizers do not need to build a glossary.</p></div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="nbTranslateFaq11Heading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nbTranslateFaq11" aria-expanded="false" aria-controls="nbTranslateFaq11">
+                                    <span class="nb-accordion__label">What material should we send, and when?</span>
+                                </button>
+                            </h3>
+                            <div id="nbTranslateFaq11" class="accordion-collapse collapse" aria-labelledby="nbTranslateFaq11Heading" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body"><p>Organizers send whatever they would give a human interpreter: the programme, presentations, a press kit, product sheets, speaker biographies. The files are uploaded in the Assets section of the password-protected customer area. Files must contain text (PDF, Word, PowerPoint, plain text); scanned images, audio and video cannot be read. Organizers also tell Nubart which languages the speakers will use on stage. Material should arrive at least 12 hours before the event, or 36 hours before an event on a weekend, a public holiday or the morning after one.</p></div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="nbTranslateFaq12Heading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nbTranslateFaq12" aria-expanded="false" aria-controls="nbTranslateFaq12">
+                                    <span class="nb-accordion__label">What does event preparation improve?</span>
+                                </button>
+                            </h3>
+                            <div id="nbTranslateFaq12" class="accordion-collapse collapse" aria-labelledby="nbTranslateFaq12Heading" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body"><p>Preparation makes it more likely that names, acronyms and technical terms come out right, in speech recognition, translation and pronunciation. It works best with good audio: a name spoken very differently from how it is written can still be misheard. If a term goes wrong at an event, Nubart adds it to the preparation for the next one.</p></div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="nbTranslateFaq13Heading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nbTranslateFaq13" aria-expanded="false" aria-controls="nbTranslateFaq13">
+                                    <span class="nb-accordion__label">How does Nubart TRANSLATE work with several rooms or parallel sessions?</span>
+                                </button>
+                            </h3>
+                            <div id="nbTranslateFaq13" class="accordion-collapse collapse" aria-labelledby="nbTranslateFaq13Heading" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body"><p>All rooms share the customer's single permanent QR code. After scanning, attendees choose their room; the language follows their browser setting and can be changed at any time. Each room has its own speaker account. Rooms that run at the same time are billed per room: one hour in three rooms counts as three hours.</p></div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="nbTranslateFaq14Heading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nbTranslateFaq14" aria-expanded="false" aria-controls="nbTranslateFaq14">
+                                    <span class="nb-accordion__label">How do panels with speakers of different languages work?</span>
+                                </button>
+                            </h3>
+                            <div id="nbTranslateFaq14" class="accordion-collapse collapse" aria-labelledby="nbTranslateFaq14Heading" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body"><p>In most panels, one person at the speaker device, often the AV technician, selects the language of whoever speaks next. In round tables where panelists speak different languages, each panelist can have their own speaker account with their language already selected, and opens the microphone when it is their turn. Nubart TRANSLATE does not detect languages automatically. This avoids detection errors and the delay they cause, but the language must be set correctly for whoever is speaking.</p></div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="nbTranslateFaq15Heading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nbTranslateFaq15" aria-expanded="false" aria-controls="nbTranslateFaq15">
+                                    <span class="nb-accordion__label">What audio setup do we need?</span>
+                                </button>
+                            </h3>
+                            <div id="nbTranslateFaq15" class="accordion-collapse collapse" aria-labelledby="nbTranslateFaq15Heading" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body"><p>The best input is a line from the venue's mixing desk into the speaker device, through a USB audio adapter. A good headset or lavalier microphone also works. The built-in microphone of a laptop is only suitable for quiet rooms. Attendees who listen to the audio should use headphones, so that the microphone does not pick up the translated voice from phones in the room.</p></div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="nbTranslateFaq16Heading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nbTranslateFaq16" aria-expanded="false" aria-controls="nbTranslateFaq16">
                                     <span class="nb-accordion__label">Can the audience ask questions?</span>
                                 </button>
                             </h3>
-                            <div id="faq2" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    Yes, they can submit questions in writing. These are immediately sent to the speaker's smartphone or laptop and translated into their language. The speaker receives a visual notification each time a question arrives. Questions are stored until the speaker decides to answer them.
-                                </div>
+                            <div id="nbTranslateFaq16" class="accordion-collapse collapse" aria-labelledby="nbTranslateFaq16Heading" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body"><p>Yes. Attendees type a question in their own language, and the speaker receives it translated into the speaker's language. Written questions do not count as translation time and can be switched off when ordering. Depending on the data option chosen, admins can read them after the event in the Nubart customer area. Spoken questions from the floor can also be translated, for example with a second phone and microphone; the setup depends on the venue.</p></div>
                             </div>
                         </div>
                         <div class="accordion-item">
-                            <h3 class="accordion-header" id="headingSix">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6" aria-expanded="false" aria-controls="faq6">
-                                    <span class="nb-accordion__label">What languages are supported?</span>
+                            <h3 class="accordion-header" id="nbTranslateFaq17Heading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nbTranslateFaq17" aria-expanded="false" aria-controls="nbTranslateFaq17">
+                                    <span class="nb-accordion__label">What if attendees have no headphones?</span>
                                 </button>
                             </h3>
-                            <div id="faq6" class="accordion-collapse collapse" aria-labelledby="headingSix" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    Nubart TRANSLATE currently supports Arabic, Bulgarian, Catalan, Chinese (Cantonese and Simplified Mandarin), Croatian, Czech, Danish, Dutch, English, Estonian, Filipino/Tagalog, Finnish, French, German (Germany and Switzerland), Greek, Hebrew, Hungarian, Indonesian, Italian, Japanese, Korean, Latvian, Lithuanian, Norwegian, Persian, Polish, Portuguese (European and Brazilian), Romanian, Russian, Serbian, Slovak, Slovenian, Spanish, Swedish, Thai, Turkish, Ukrainian, and Vietnamese.
-                                </div>
-                            </div>
-                        </div>
-
-
-
-
-
-                        <div class="accordion-item">
-                            <h3 class="accordion-header" id="headingNine">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq9" aria-expanded="false" aria-controls="faq9">
-                                    <span class="nb-accordion__label">Can the audience choose their preferred language?</span>
-                                </button>
-                            </h3>
-                            <div id="faq9" class="accordion-collapse collapse" aria-labelledby="headingNine" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    Yes. Each participant selects their preferred language at the beginning of the session and can change it at any time.
-                                </div>
+                            <div id="nbTranslateFaq17" class="accordion-collapse collapse" aria-labelledby="nbTranslateFaq17Heading" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body"><p>Attendees who listen to the translated voice should use headphones. Otherwise the voice from their phones can disturb people nearby and reach the speaker's microphone. Attendees without headphones can read the live text instead. Nubart TRANSLATE can also switch off the audio for the whole event, so that everyone reads the text. The organizer chooses this when ordering.</p></div>
                             </div>
                         </div>
                         <div class="accordion-item">
-                            <h3 class="accordion-header" id="heading-accuracy">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-accuracy" aria-expanded="false" aria-controls="collapse-accuracy">
-                                    <span class="nb-accordion__label">How accurate is the AI translation?</span>
+                            <h3 class="accordion-header" id="nbTranslateFaq18Heading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nbTranslateFaq18" aria-expanded="false" aria-controls="nbTranslateFaq18">
+                                    <span class="nb-accordion__label">What internet connection is needed?</span>
                                 </button>
                             </h3>
-                            <div id="collapse-accuracy" class="accordion-collapse collapse" aria-labelledby="heading-accuracy" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    Nubart TRANSLATE delivers fast, high-quality real-time translation. The best results come from clear audio, a speaker who talks naturally at a steady pace, and well-prepared content. For specialized topics, Nubart prepares the AI with your event materials, such as agendas, presentations, technical documents or speaker biographies. This helps it recognize the names and terminology of your event. You do not need to create a glossary: just send the documents and the Nubart team takes care of the rest. Like human interpreters, AI interpretation can make mistakes. Read <a class="nb-link" href="ai-interpretation-guest-notice.html">where they come from and what to tell your guests and your client</a>. Want to hear the results yourself? Try Nubart TRANSLATE free for 30 minutes.
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="accordion-item">
-                            <h3 class="accordion-header" id="headingPrepEN">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqPrepEN" aria-expanded="false" aria-controls="faqPrepEN">
-                                    <span class="nb-accordion__label">How do you prepare the AI for my event?</span>
-                                </button>
-                            </h3>
-                            <div id="faqPrepEN" class="accordion-collapse collapse" aria-labelledby="headingPrepEN" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    <p>Speech recognition, translation and the synthetic voice are separate systems, and each one needs a different kind of preparation. Working from your own material, our team prepares them for every language your speakers will use on stage.</p>
-                                    <p>For the translation engine, we create a context text in the speaker's language, following the engine's own guidelines. For the speech recognition, we build a custom vocabulary of the names, acronyms and coined terms it would otherwise mishear. Where needed, we also set by hand what only a human can decide: terms that must never be translated, fixed translations for specific terms in each listener language, and pronunciation for the spoken translation.</p>
-                                    <p>AI produces the first draft, and our team reviews and refines it. Choosing what to leave out matters as much as choosing what to include, because an overloaded preparation makes results worse. This is the work of a professional briefing, not an automatic upload of your documents.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="accordion-item">
-                            <h3 class="accordion-header" id="headingPrepMaterialEN">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqPrepMaterialEN" aria-expanded="false" aria-controls="faqPrepMaterialEN">
-                                    <span class="nb-accordion__label">What material should I send, and how?</span>
-                                </button>
-                            </h3>
-                            <div id="faqPrepMaterialEN" class="accordion-collapse collapse" aria-labelledby="headingPrepMaterialEN" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    <p>Send us whatever material you would give a human interpreter to prepare for a session: a programme, slides, a press kit, product sheets, speaker biographies, term lists. Anything that names the people, places, products and topics that will be mentioned is useful.</p>
-                                    <p>Upload your files in the Assets section of your password-protected customer area, which keeps your documents private. Give each file a descriptive name, for example "Presentation for event on 5 June, Room 2". Uploaded files stay in your account and can be reused for later events. Short lists of names or terms can also be sent by email.</p>
-                                    <p>Files must contain text (PDF, Word, PowerPoint, plain text). Scanned brochures, photos, audio and video cannot be read. Please also tell us which languages your speakers will use on stage. The languages your listeners choose do not matter for this step.</p>
-                                    <p>Preparation starts once your order is in place, or once you book a prepared test. If your material changes, send us the update and we adjust the preparation.</p>
-                                    <p>Please send everything as early as possible. We cannot guarantee that material received less than 12 hours before the start of the event is included. For events that start on a weekend or a public holiday, or on the morning after one, the limit is 36 hours (local time of the event).</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="accordion-item">
-                            <h3 class="accordion-header" id="headingPrepLimitsEN">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqPrepLimitsEN" aria-expanded="false" aria-controls="faqPrepLimitsEN">
-                                    <span class="nb-accordion__label">Does preparation guarantee that every name and term will be correct?</span>
-                                </button>
-                            </h3>
-                            <div id="faqPrepLimitsEN" class="accordion-collapse collapse" aria-labelledby="headingPrepLimitsEN" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    <p>No. Preparation makes correct results more likely, but it does not replace good audio. Background noise, speaker pace and accents affect what the speech recognition hears, and a name spoken differently from how it is written can still be misunderstood.</p>
-                                    <p>Preparation is also selective by design. Putting everything from your documents into the system would make results worse, so we choose what each system really needs: names, acronyms, coined terms, unusual spellings and ambiguous words. And the system can only work with what your material contains.</p>
-                                    <p>If a term went wrong at your event, tell us. We can add it to the preparation for the next one.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="accordion-item">
-                            <h3 class="accordion-header" id="headingPrepTrialEN">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqPrepTrialEN" aria-expanded="false" aria-controls="faqPrepTrialEN">
-                                    <span class="nb-accordion__label">Is the AI prepared for my event during the free trial?</span>
-                                </button>
-                            </h3>
-                            <div id="faqPrepTrialEN" class="accordion-collapse collapse" aria-labelledby="headingPrepTrialEN" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    <p>No. The free trial uses the standard system, without event-specific preparation. We prepare the AI for your event once your order is in place.</p>
-                                    <p>If you want to test the system with a prepared AI before ordering, we offer a prepared test with prepared AI and your logo and colors for €150 (excl. VAT). Upload your material, as you would for a real event, and we prepare the system for your test. Once it is ready, you have 30 minutes of use; any free trial minutes you have not used yet are included in these 30 minutes, not added to them. One review round is included: after your test, send us a list of terms that should be recognized or translated better, and we update the preparation.</p>
-                                </div>
-                            </div>
-                        </div>
-
-
-                        <div class="accordion-item">
-                            <h3 class="accordion-header" id="headingDelayEN">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#faqDelayEN" aria-expanded="false" aria-controls="faqDelayEN">
-                                    <span class="nb-accordion__label">How much delay should I expect?</span>
-                                </button>
-                            </h3>
-                            <div id="faqDelayEN" class="accordion-collapse collapse"
-                                 aria-labelledby="headingDelayEN" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    <p>The translation itself typically takes less than a second.</p>
-                                    <p>Any noticeable delay is usually linguistic rather than technical:
-                                    the system waits until the speaker completes a meaningful unit of speech.
-                                    In languages like English or Spanish, this can be a sentence fragment,
-                                    while in verb-final languages such as German, Japanese, or Korean,
-                                    a full sentence is often required.</p>
-                                    <p>A small additional delay comes from text-to-speech.
-                                    In most languages this is barely noticeable, but for less common languages
-                                    it may take slightly longer.</p>
-                                    <p>If the speaker talks faster than the generated voice,
-                                    the translated audio may lag behind simply because speech takes time to deliver.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="accordion-item">
-                            <h3 class="accordion-header" id="headingTen">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq10" aria-expanded="false" aria-controls="faq10">
-                                    <span class="nb-accordion__label">Is it secure and GDPR-compliant?</span>
-                                </button>
-                            </h3>
-                            <div id="faq10" class="accordion-collapse collapse" aria-labelledby="headingTen" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    Yes. Nubart TRANSLATE is designed for GDPR compliance. It runs mainly on secure cloud infrastructure in the European Union, and no audio recordings are stored. Nubart and its technology partners do not use your event content to train AI models; this is agreed by contract. Some services, such as speech output for certain languages or the preparation of your event from uploaded documents, may involve specialized AI providers outside the EU. These transfers are protected by Standard Contractual Clauses, and the providers are listed in Nubart's Data Processing Addendum. You stay in control of your data: you choose whether transcriptions and translations are deleted immediately, deleted after 30 days, or kept until you ask Nubart to delete them. You can also delete your uploaded preparation documents yourself at any time.
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="accordion-item">
-                            <h3 class="accordion-header" id="headingTwelve">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq12" aria-expanded="false" aria-controls="faq12">
-                                    <span class="nb-accordion__label">Am I charged for muted or unused minutes?</span>
-                                </button>
-                            </h3>
-                            <div id="faq12" class="accordion-collapse collapse" aria-labelledby="headingTwelve" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    No. Our pricing is based only on the time you actually use. When the speaker mutes the microphone or closes the tab, the usage timer stops immediately (the counter will turn black so you know it’s not counting). Minutes when you are not actively speaking are never billed. And if the speaker accidentally leaves the tab open and forgets to mute it, our system will automatically stop counting after one hour of silence. This ensures you pay only for the true translation time you use–never for gaps, silences, or technical oversights.
-                                </div>
+                            <div id="nbTranslateFaq18" class="accordion-collapse collapse" aria-labelledby="nbTranslateFaq18Heading" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body"><p>Each listener needs about 40 to 128 kbit/s, and each speaker device about 256 kbit/s upload. As a guide: 25 Mbps for up to 50 listeners, 100 Mbps for 50 to 200, and 500 Mbps for more than 200. Wi-Fi or mobile data both work, and no separate network is required. Corporate networks must allow secure WebSocket (WSS) connections on port 443. The <a class="nb-link" href="nubart-translate-instructions.html">Nubart TRANSLATE instructions</a> list the domains to allow.</p></div>
                             </div>
                         </div>
                         <div class="accordion-item">
-                            <h3 class="accordion-header" id="headingActiveStream">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqActiveStream" aria-expanded="false" aria-controls="faqActiveStream">
-                                    <span class="nb-accordion__label">What does "active translation stream" mean?</span>
+                            <h3 class="accordion-header" id="nbTranslateFaq19Heading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nbTranslateFaq19" aria-expanded="false" aria-controls="nbTranslateFaq19">
+                                    <span class="nb-accordion__label">How much delay should we expect?</span>
                                 </button>
                             </h3>
-                            <div id="faqActiveStream" class="accordion-collapse collapse" aria-labelledby="headingActiveStream" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    Each speaker or room using live translation at the same time counts as one active stream. For example, if 3 speakers are talking in 3 different rooms for 1 hour, that's 3 hours in total.
-                                </div>
+                            <div id="nbTranslateFaq19" class="accordion-collapse collapse" aria-labelledby="nbTranslateFaq19Heading" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body"><p>The translation itself usually takes less than a second. Most of the delay is linguistic: the system waits for a meaningful part of the sentence. In English or Spanish a fragment is often enough; in German, Japanese or Korean, where the verb often comes at the end, a full sentence is often needed. The synthetic voice adds a short extra delay.</p></div>
                             </div>
                         </div>
                         <div class="accordion-item">
-                            <h3 class="accordion-header" id="headingThirteen">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq13" aria-expanded="false" aria-controls="faq13">
-                                    <span class="nb-accordion__label">Can Nubart TRANSLATE be used in online meetings?</span>
+                            <h3 class="accordion-header" id="nbTranslateFaq20Heading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nbTranslateFaq20" aria-expanded="false" aria-controls="nbTranslateFaq20">
+                                    <span class="nb-accordion__label">Can we show the translation on a screen in the room?</span>
                                 </button>
                             </h3>
-                            <div id="faq13" class="accordion-collapse collapse" aria-labelledby="headingThirteen" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    <p>Yes. Although Nubart TRANSLATE was designed for face-to-face events, it can also be used online. The speaker logs into Nubart in one browser tab and joins Zoom, Google Meet, or a similar platform in another. The meeting platform allows participants to see who is speaking and to share screens, while Nubart provides the translation. The audience receives a QR code or link beforehand, so they can follow the meeting video in one tab (or device) and listen to the translation in another.</p>
-                                    <p>For hybrid events where a remote speaker addresses an in-person audience, we recommend sending the videoconference audio directly into a device running Nubart TRANSLATE by cable, ideally through a USB audio adapter with a line input. If USB is not possible, use a "line-in to TRRS" adapter in the headset jack, which sends the signal to the microphone contact. A plain audio cable between two headphone jacks does not work. This ensures clean audio input without room interference. We strongly recommend testing this setup with the actual devices several days before your event.</p>
-                                    <p>Participants can still ask written questions. These are automatically translated into the speaker's language and appear directly in the Nubart interface–either on the browser tab or on a separate mobile device, depending on how the speaker chooses to connect.</p>
-                                    <p>For multilingual discussions, organizers can give all participants "speaker" access in Nubart TRANSLATE. The QR code will then reproduce what each participant says, while the muted meeting platform shows who is speaking.</p>
-                                    <p>While some meeting platforms now offer automatic translation features, Nubart TRANSLATE stands out for organizations requiring higher confidentiality and broader language coverage. Because microphones in Zoom, Meet, or similar platforms remain muted, all speech is processed exclusively through secure, GDPR-compliant providers selected by Nubart. Meeting content is never used for external AI training or advertising and can be permanently deleted upon request after the event. With this approach, 35+ languages can be translated securely, giving you flexibility and peace of mind.</p>
-                                </div>
+                            <div id="nbTranslateFaq20" class="accordion-collapse collapse" aria-labelledby="nbTranslateFaq20Heading" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body"><p>Yes. The event link is opened on the computer connected to the projector, where the language is chosen and the browser is switched to full screen. For several languages, one browser window per language is used.</p></div>
                             </div>
                         </div>
                         <div class="accordion-item">
-                            <h3 class="accordion-header" id="headingSecurity">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqSecurity" aria-expanded="false" aria-controls="faqSecurity">
-                                    <span class="nb-accordion__label">How can I prevent unauthorized people from accessing my event's live translation?</span>
+                            <h3 class="accordion-header" id="nbTranslateFaq21Heading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nbTranslateFaq21" aria-expanded="false" aria-controls="nbTranslateFaq21">
+                                    <span class="nb-accordion__label">Can a remote speaker be interpreted for an audience in the room?</span>
                                 </button>
                             </h3>
-                            <div id="faqSecurity" class="accordion-collapse collapse" aria-labelledby="headingSecurity" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    <p>Most AI interpretation platforms rely on a generic QR code or shared link for listener access – which functions as an open URL that can be forwarded to anyone. A passcode adds little protection, since it can be shared just as easily.</p>
-                                    <p>For confidential events – board meetings, investor presentations, internal strategy sessions – Nubart TRANSLATE offers <strong>LWAC-protected access cards</strong>, a technology internationally protected with granted patents. LWAC binds the QR token to the first device that activates it. If a listener attempts to share their active access link, the system detects the device mismatch and denies access. No registration or personal data is required from attendees.</p>
-                                    <p>For public or non-sensitive events, a standard QR code remains the simplest and most practical option. <a class="nb-link" href="qr-code-security-gap-ai-interpretation.html">Read more about listener access security in AI interpretation →</a></p>
-                                    <p>Curious how Nubart TRANSLATE compares to other providers beyond security? <a class="nb-link" href="nubart-translate-comparison.html">See the full comparison →</a></p>
-                                </div>
+                            <div id="nbTranslateFaq21" class="accordion-collapse collapse" aria-labelledby="nbTranslateFaq21Heading" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body"><p>Yes. The audio of the video call is sent to the device running Nubart TRANSLATE by cable, ideally through a USB audio adapter. The audience in the room then follows the remote speaker on their phones. Organizers should test this setup with the actual devices a few days before the event.</p></div>
                             </div>
                         </div>
-
-
-
-
-                    </div> </div> </div> </div> </section>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="nbTranslateFaq22Heading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nbTranslateFaq22" aria-expanded="false" aria-controls="nbTranslateFaq22">
+                                    <span class="nb-accordion__label">How can we keep a confidential event private?</span>
+                                </button>
+                            </h3>
+                            <div id="nbTranslateFaq22" class="accordion-collapse collapse" aria-labelledby="nbTranslateFaq22Heading" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body"><p>For confidential events, Nubart TRANSLATE offers non-transferable access cards instead of the standard QR code. Each card works on the first phone that activates it and on no other device. Attendees do not register and give no personal data. A new series of cards is made for each event. The technology, LWAC, is internationally protected with granted patents. <a class="nb-link" href="qr-code-security-gap-ai-interpretation.html">Learn more about listener access security</a>, or see the <a class="nb-link" href="nubart-translate-comparison.html">full provider comparison</a>.</p></div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="nbTranslateFaq23Heading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nbTranslateFaq23" aria-expanded="false" aria-controls="nbTranslateFaq23">
+                                    <span class="nb-accordion__label">Which languages are supported?</span>
+                                </button>
+                            </h3>
+                            <div id="nbTranslateFaq23" class="accordion-collapse collapse" aria-labelledby="nbTranslateFaq23Heading" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body"><p>Nubart TRANSLATE supports 35+ languages, including English, Spanish, French, German, Italian, Portuguese, Chinese, Japanese, Korean, Arabic, Hebrew, Polish, Dutch, Turkish and Ukrainian.</p></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <!-- Closing trial invitation -->
     <section class="nb-section nb-section--dark nb-dark-panel nb-final" aria-labelledby="nb-final-title">
@@ -1528,11 +1513,11 @@ Thank you`,
                     <p class="nb-final__eyebrow">P.S.</p>
                     <h2 class="nb-title" id="nb-final-title">Let your message travel further – starting now.</h2>
                     <p>With Nubart TRANSLATE, you're not just getting translation. You're making your event truly inclusive, scalable, and stress-free.</p>
-                    <p>No interpreters. No app downloads. No surprises.</p>
+                    <p>No receivers. No interpreter booths. No app downloads.</p>
                 </div>
                 <div class="nb-final__action">
                     <a href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4"
-                       class="nb-button nb-button--stack" data-nb-trial onclick="ZohoLightbox.open(); return false;"><span>Start Your 30-Minute Free Trial</span>
+                       class="nb-button nb-button--stack" data-nb-trial onclick="ZohoLightbox.open(); return false;"><span>Request a free 30-minute trial</span>
                         <small>No credit card required</small></a>
                     <p class="nb-final__note">By starting a trial, you agree to our <a class="nb-link" href="terms-and-conditions.html">Terms and Conditions</a></p>
                 </div>
