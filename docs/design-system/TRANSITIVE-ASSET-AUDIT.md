@@ -17,8 +17,8 @@ python3 .claude/scripts/audit-asset-graph.py --check
 
 | Asset | Routes | Notes |
 | --- | ---: | --- |
-| `assets/vendor/bootstrap/css/bootstrap.min.css` | 454 | Additional Bootstrap CSS variants account for the 457-page grouped count. |
-| `assets/vendor/bootstrap/js/bootstrap.bundle.min.js` | 384 | 51 of these routes contain static `data-bs-*` hooks; the other 333 have no detected HTML hooks. This is a cleanup lead, not proof against runtime-generated use. |
+| `assets/vendor/bootstrap/css/bootstrap.min.css` | 454 | Additional Bootstrap CSS variants account for the 456-page grouped count. |
+| `assets/vendor/bootstrap/js/bootstrap.bundle.min.js` | 383 | 50 of these routes contain static `data-bs-*` hooks; the other 333 have no detected HTML hooks. This is a cleanup lead, not proof against runtime-generated use. |
 | `assets/vendor/bootstrap-icons/bootstrap-icons.min.css` | 410 | Another 9 routes reference the unminified stylesheet. |
 | `assets/css/style.css` | 426 | Legacy Dewi theme; contains shared URL errors. |
 | `assets/css/custom.css` | 418 | Site-specific rules remain; do not remove before rule-by-rule migration. |
@@ -35,7 +35,7 @@ python3 .claude/scripts/audit-asset-graph.py --check
 - `../assets/img/about-boxes-bg1.jpg` → missing image; the rule is used by **34 pages** with `.about-boxes`.
 - `../assets/img/testimonials-bg2.webp` → wrong relative path; the image exists at `assets/img/testimonials-bg2.webp`, and the rule is used by **43 pages** with `.testimonials`.
 
-A browser smoke check confirmed 404s on `de/index.html` and `fr/index.html` for the first path, and `de/audioguides/index.html` for the second. No replacement image was guessed and no CSS was changed; handle these with the legacy-theme/page-family visual migration.
+A browser smoke check confirmed 404s on `de/index.html` and `fr/index.html` for the first path, and `de/audioguides/index.html` for the second. No replacement image was guessed and `style.css` was not changed; handle these with the legacy-theme/page-family visual migration.
 
 ### External services discovered in source
 
@@ -65,6 +65,7 @@ A headless Chromium smoke pass loaded 15 representative pages at **390, 780 and 
 - At 390px and 1440px the sample had no horizontal overflow. At **780px**, three article routes overflow because the legacy `.secondary-menu-list` remains a single long row: German `de/audioguides/als-postkarte-im-museumsshop.html` by 564px, Spanish `es/audioguias/audioguia-codigo-qr-sin-auriculares.html` by 338px, and Hebrew `he/ai-simultaneous-interpretation/nubart-translate-comparison.html` by 184px. `de/audioguides/index.html` has the same 564px menu overflow. Record these as baseline header issues for the locale-shell pilot; no navigation CSS was changed here.
 - With external scripts deliberately blocked, `de/audioguides/index.html` throws `ReferenceError: hbspt is not defined` from its inline `hbspt.forms.create()` call. This documents an integration failure path when the HubSpot embed does not load, not a reproduced failure with the vendor available. Do not treat blocked-vendor console errors as local asset failures.
 - The blocked outbound request sample included jsDelivr, Plausible, Google Tag Manager, Vimeo and HubSpot Forms. This test was intentionally non-submitting and privacy-isolated.
+- A follow-up public English accordion pilot converted the 13 customer-requirements questions to shared heading/button/panel controls, removed that page's Bootstrap bundle, and removed its 13 `data-bs-*` hooks. Headless Chromium checks at 390, 780 and 1440px found no overflow or local request failures; Space/Enter, focus, touch, group exclusivity, the accessibility tree, full-height open/close fades and reduced motion passed. The RTL and forced-colors smoke also passed. Side-by-side screenshots of this component and GUIDE AI's legacy accordion are stored outside the checkout; this is one English interaction pilot, not a locale rollout or production audit.
 
 ## Limits and next actions
 
@@ -73,5 +74,5 @@ This is a static graph plus a **representative**, not exhaustive, runtime crawl.
 1. Keep the external hosts above in an explicit integration allowlist with an owner and purpose; review the analytics/consent behavior before changing it.
 2. Audit `.about-boxes` and `.testimonials` layouts while replacing Dewi; decide the intended image treatment rather than restoring old appearance by guesswork.
 3. Replace the legacy secondary-menu layout in the localized shell and re-test intermediate tablet widths, especially RTL.
-4. Replace Bootstrap-backed interactions on a public English reference page, then migrate matched locale families. Leave contract/private/internal routes and their content untouched until owner decisions are recorded.
+4. Ask before propagating the accordion controller to translated pages, then test a matched localized component at phone/tablet/desktop widths, including Hebrew RTL. Leave contract/private/internal routes and their content untouched until owner decisions are recorded.
 5. Retain `custom.css`, Dewi JS and vendor files until route-level/runtime consumers are migrated and the final production-output crawl proves them unused.

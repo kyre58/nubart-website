@@ -19,8 +19,8 @@
   ],
   "noindex_html_count": 187,
   "shared_shell_page_count": 84,
-  "bootstrap_class_page_count": 486,
-  "bootstrap_data_hook_page_count": 51,
+  "bootstrap_class_page_count": 485,
+  "bootstrap_data_hook_page_count": 50,
   "owner_review_page_count": 155,
   "family_counts": {
     "blog-hub": 9,
@@ -70,7 +70,7 @@
     },
     "en": {
       "files": 120,
-      "legacy": 46,
+      "legacy": 45,
       "noindex": 39,
       "shell": 84,
       "sitemap": 77
@@ -133,7 +133,7 @@
     }
   },
   "legacy_dependency_page_counts": {
-    "bootstrap": 457,
+    "bootstrap": 456,
     "bootstrap-icons": 419,
     "dewi-css": 426,
     "dewi-js": 385,
@@ -2330,37 +2330,21 @@
       "hreflang_count": 14,
       "shared_header": true,
       "shared_footer": true,
-      "legacy_dependencies": [
-        "bootstrap"
-      ],
+      "legacy_dependencies": [],
       "stylesheets": [
         "https://cdn.jsdelivr.net/gh/orestbida/cookieconsent@3.0.1/dist/cookieconsent.css",
-        "../../assets/css/nubart.css?v=17",
+        "../../assets/css/nubart.css?v=18",
         "../../assets/css/nubart-chrome.css?v=31",
         "../../assets/css/nubart-article.css?v=6"
       ],
       "scripts": [
         "https://plausible.io/js/pa-_SS5raLBVT-tHypWms35n.js",
         "/js/cookieconsent-config.js",
-        "../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js",
-        "../../assets/js/nubart-chrome.js?v=17",
+        "../../assets/js/nubart-chrome.js?v=18",
         "//js.hs-scripts.com/2430134.js"
       ],
-      "bootstrap_data_attributes": {
-        "data-bs-toggle": 13,
-        "data-bs-target": 13,
-        "data-bs-parent": 13
-      },
-      "bootstrap_like_classes": [
-        "accordion",
-        "accordion-body",
-        "accordion-button",
-        "accordion-collapse",
-        "accordion-header",
-        "accordion-item",
-        "collapse",
-        "collapsed"
-      ],
+      "bootstrap_data_attributes": {},
+      "bootstrap_like_classes": [],
       "bootstrap_icon_classes": {},
       "forms": [],
       "form_ctas": [
