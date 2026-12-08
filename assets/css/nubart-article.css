@@ -64,9 +64,17 @@ html:has(> .nb-article-page) { scroll-behavior: auto; }
 .nb-article__cover { margin: 0 0 var(--nb-article-gap); }
 .nb-article__figure figcaption { margin-block-start: var(--nb-space-2); color: var(--nb-muted); font-size: var(--nb-text-small); }
 .nb-article__callout { background-color: var(--nb-tint); }
-.nb-article__callout :is(ul, p):last-child { margin-block-end: 0; }
-.nb-article__callout ul { padding-inline-start: 1.35em; }
+.nb-article__callout :is(ul, ol) { margin-block-start: 0; padding-inline-start: 1.35em; }
+.nb-article__callout :is(ul, ol, p):last-child { margin-block-end: 0; }
+.nb-article__callout .nb-article__callout-lead { margin-block-end: var(--nb-space-1); }
 .nb-article__callout li + li { margin-block-start: var(--nb-space-2); }
+.nb-article__video {
+    aspect-ratio: 16 / 9;
+    margin-block-end: var(--nb-space-4);
+    overflow: hidden;
+    border-radius: var(--nb-radius);
+}
+.nb-article__video iframe { display: block; inline-size: 100%; block-size: 100%; border: 0; }
 .nb-article__intro { max-inline-size: var(--nb-measure); }
 
 .nb-article__toc { padding: var(--nb-space-4); }
