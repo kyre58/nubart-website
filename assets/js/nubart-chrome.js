@@ -1,5 +1,26 @@
-/* Nubart page chrome: native navigation and adapters for the existing media/form vendors. */
+/* Nubart shared chrome: native navigation, controlled accordions, and existing media/form adapters. */
 (() => {
+  // Accessible exclusive accordion groups use real heading/button controls and linked panels.
+  document.addEventListener('click', (event) => {
+    const target = event.target instanceof Element ? event.target : null;
+    const trigger = target?.closest('[data-nb-accordion] .nb-accordion__trigger');
+    if (!trigger) return;
+    const group = trigger.closest('[data-nb-accordion]');
+    const panelId = trigger.getAttribute('aria-controls');
+    const panel = panelId ? document.getElementById(panelId) : null;
+    if (!group || !panel || !group.contains(panel)) return;
+    const opening = trigger.getAttribute('aria-expanded') !== 'true';
+    group.querySelectorAll(':scope > .nb-accordion__item').forEach((item) => {
+      const itemTrigger = item.querySelector(':scope > .nb-accordion__heading > .nb-accordion__trigger');
+      const itemPanelId = itemTrigger?.getAttribute('aria-controls');
+      const itemPanel = itemPanelId ? document.getElementById(itemPanelId) : null;
+      if (!itemTrigger || !itemPanel || !group.contains(itemPanel)) return;
+      const expanded = opening && itemTrigger === trigger;
+      itemTrigger.setAttribute('aria-expanded', String(expanded));
+      itemPanel.hidden = !expanded;
+    });
+  });
+
   const root = document.querySelector('.nb-chrome');
   const header = root?.querySelector('.nb-site-header');
   if (!header) return;

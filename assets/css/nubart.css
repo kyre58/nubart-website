@@ -86,7 +86,7 @@
 .nb-theme [hidden] { display: none; }
 
 /* Draw the underline as a line on each wrapped fragment; animate its length, not text decoration. */
-.nb-theme :is(a.nb-link, .nb-accordion .accordion-body a, .nb-footer__links :is(a, .nb-cookie)) {
+.nb-theme :is(a.nb-link, .nb-accordion .accordion-body a, .nb-accordion--controlled .nb-accordion__body a, .nb-footer__links :is(a, .nb-cookie)) {
     --nb-link-line: 0%;
     text-decoration: none;
     background-image: linear-gradient(currentColor, currentColor),
@@ -98,19 +98,19 @@
     box-decoration-break: clone;
     transition: color var(--nb-feedback), background-size var(--nb-feedback);
 }
-.nb-theme :is(a.nb-link, .nb-accordion .accordion-body a) { color: var(--nb-accent); }
-.nb-theme :is(a.nb-link, .nb-accordion .accordion-body a, .nb-footer__links :is(a, .nb-cookie)):is(:focus-visible, :active) {
+.nb-theme :is(a.nb-link, .nb-accordion .accordion-body a, .nb-accordion--controlled .nb-accordion__body a) { color: var(--nb-accent); }
+.nb-theme :is(a.nb-link, .nb-accordion .accordion-body a, .nb-accordion--controlled .nb-accordion__body a, .nb-footer__links :is(a, .nb-cookie)):is(:focus-visible, :active) {
     --nb-link-line: 100%;
     color: var(--nb-link-hover);
 }
 @media (hover: hover) {
-    .nb-theme :is(a.nb-link, .nb-accordion .accordion-body a, .nb-footer__links :is(a, .nb-cookie)):hover {
+    .nb-theme :is(a.nb-link, .nb-accordion .accordion-body a, .nb-accordion--controlled .nb-accordion__body a, .nb-footer__links :is(a, .nb-cookie)):hover {
         --nb-link-line: 100%;
         color: var(--nb-link-hover);
     }
 }
 @media (forced-colors: active) {
-    .nb-theme :is(a.nb-link, .nb-accordion .accordion-body a, .nb-footer__links :is(a, .nb-cookie)) {
+    .nb-theme :is(a.nb-link, .nb-accordion .accordion-body a, .nb-accordion--controlled .nb-accordion__body a, .nb-footer__links :is(a, .nb-cookie)) {
         background-image: none;
         text-decoration: underline;
     }
@@ -287,7 +287,7 @@
     vertical-align: -.125em;
 }
 
-/* Shared accordion styling; the opted-in pages currently use Bootstrap for collapse state. */
+/* Shared accordion spacing and state styling. Legacy Bootstrap consumers remain supported during migration. */
 .nb-theme .nb-accordion {
     --nb-accordion-highlight: color-mix(in srgb, var(--nb-accent) 14%, var(--nb-surface));
     display: grid;
@@ -365,6 +365,78 @@
 .nb-theme .nb-accordion .accordion-body { padding: var(--nb-space-4); text-align: start; }
 .nb-theme .nb-accordion .accordion-body .lead { font: inherit; }
 .nb-theme .nb-accordion .accordion-body :last-child { margin-block-end: 0; }
+
+/* Controlled accordion variant preserves question headings and native button keyboard behavior. */
+.nb-theme .nb-accordion--controlled > .nb-accordion__item {
+    display: block;
+    overflow: clip;
+    border: 1px solid var(--nb-line);
+    border-radius: var(--nb-radius-small);
+    background-color: var(--nb-accordion-answer);
+    transition: border-color var(--nb-feedback);
+}
+.nb-theme .nb-accordion--controlled .nb-accordion__heading { margin: 0; }
+.nb-theme .nb-accordion--controlled .nb-accordion__trigger {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 1rem;
+    align-items: center;
+    gap: var(--nb-space-3);
+    inline-size: 100%;
+    min-block-size: var(--nb-hit);
+    padding: var(--nb-space-4);
+    border: 0;
+    border-radius: 0;
+    appearance: none;
+    background-color: var(--nb-surface);
+    color: var(--nb-ink);
+    font: 600 var(--nb-text)/1.45 var(--nb-font);
+    text-align: start;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    transition: background-color var(--nb-feedback), color var(--nb-feedback);
+}
+.nb-theme .nb-accordion--controlled .nb-accordion__trigger:has(> .nb-accordion__icon) { grid-template-columns: 1rem minmax(0, 1fr) 1rem; }
+.nb-theme .nb-accordion--controlled .nb-accordion__trigger:is(:active, :focus-visible, [aria-expanded="true"]) { background-color: var(--nb-accordion-highlight); }
+.nb-theme .nb-accordion--controlled .nb-accordion__trigger:focus-visible { outline-offset: -4px; }
+.nb-theme .nb-accordion--controlled .nb-accordion__trigger::after {
+    justify-self: center;
+    inline-size: .55rem;
+    block-size: .55rem;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    content: "";
+    transform: rotate(45deg);
+    transition: transform var(--nb-disclosure);
+}
+.nb-theme .nb-accordion--controlled .nb-accordion__trigger[aria-expanded="true"]::after { transform: rotate(225deg); }
+@media (hover: hover) {
+    .nb-theme .nb-accordion--controlled > .nb-accordion__item:has(.nb-accordion__trigger:hover) { border-color: var(--nb-accent); }
+    .nb-theme .nb-accordion--controlled .nb-accordion__trigger:hover { background-color: var(--nb-accordion-highlight); }
+}
+@media (forced-colors: active) {
+    .nb-theme .nb-accordion--controlled > .nb-accordion__item { border-color: CanvasText; }
+    .nb-theme .nb-accordion--controlled .nb-accordion__trigger:focus-visible { outline-color: Highlight; }
+}
+.nb-theme .nb-accordion--controlled .nb-accordion__panel { background-color: var(--nb-accordion-answer); color: var(--nb-muted); }
+.nb-theme .nb-accordion--controlled .nb-accordion__body { padding: var(--nb-space-4); text-align: start; }
+.nb-theme .nb-accordion--controlled .nb-accordion__body .lead { font: inherit; }
+.nb-theme .nb-accordion--controlled .nb-accordion__body > :last-child { margin-block-end: 0; }
+@supports (transition-behavior: allow-discrete) {
+    .nb-theme .nb-accordion--controlled .nb-accordion__panel {
+        opacity: 1;
+        transition: opacity var(--nb-fade), display var(--nb-fade) allow-discrete;
+    }
+    .nb-theme .nb-accordion--controlled .nb-accordion__panel[hidden] { opacity: 0; }
+    @starting-style {
+        .nb-theme .nb-accordion--controlled .nb-accordion__panel:not([hidden]) { opacity: 0; }
+    }
+}
+@keyframes nb-accordion-fade-in { from { opacity: 0; } to { opacity: 1; } }
+@supports not (transition-behavior: allow-discrete) {
+    .nb-theme .nb-accordion--controlled .nb-accordion__panel:not([hidden]) {
+        animation: nb-accordion-fade-in var(--nb-fade) both;
+    }
+}
 .nb-photo { position: relative; isolation: isolate; }
 .nb-photo__media, .nb-photo::before {
     position: absolute;

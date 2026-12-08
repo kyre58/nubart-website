@@ -47,7 +47,7 @@ Apply separately to `audio-guides/content-production/index.html` (upstream check
 
 ## Customer Materials reference
 
-Apply separately to `audio-guides/content-production/customer-requirements.html` (upstream checked at `06038f8e`). Reuse the solid GUIDE shell and reference layout. Keep the two intro paragraphs, the basic-materials callout, all five section IDs, and the original 13 questions, answers, images, and links. Use `accordion nb-accordion` and keep each answer inside its own accordion item; assign its `data-bs-parent` to the appropriate section so each group opens independently. Keep the existing customer-area upload route and printed-card warranty link. This page is a customer reference and has no quote form. The reference WebPage’s `dateModified` records the design change; preserve the other metadata and schema.
+Apply separately to `audio-guides/content-production/customer-requirements.html` (upstream checked at `06038f8e`). Reuse the solid GUIDE shell and reference layout. Keep the two intro paragraphs, the basic-materials callout, all five section IDs, and the original 13 questions, answers, images, and links. Use the shared heading-preserving `.nb-accordion--controlled` variant with a single-open `data-nb-accordion` group per section, native button triggers, and linked hidden panels; do not add Bootstrap collapse hooks or its JavaScript bundle. Keep the existing customer-area upload route and printed-card warranty link. This page is a customer reference and has no quote form. The reference WebPage’s `dateModified` records the design change; preserve the other metadata and schema.
 
 ## Format Comparison reference
 

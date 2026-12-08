@@ -48,7 +48,7 @@
             "@id": "https://www.nubart.eu/audio-guides/content-production/customer-requirements.html#webpage",
             "url": "https://www.nubart.eu/audio-guides/content-production/customer-requirements.html",
             "name": "What We Need to Produce Your Nubart Audio Guide",
-            "dateModified": "2026-12-06",
+            "dateModified": "2026-12-08",
             "description": "The production of an audio guide should be fast and easy for you. Here you can find out what do you have to send to us to get your multimedia guide.",
             "inLanguage": "en",
             "breadcrumb": {
@@ -130,9 +130,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <!-- ./Icons -->
 
 
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="../../assets/css/nubart.css?v=17" rel="stylesheet">
-    <link href="../../assets/css/nubart-chrome.css?v=28" rel="stylesheet">
+    <link href="../../assets/css/nubart.css?v=18" rel="stylesheet">
+    <link href="../../assets/css/nubart-chrome.css?v=31" rel="stylesheet">
     <link href="../../assets/css/nubart-article.css?v=6" rel="stylesheet">
 </head>
 
@@ -189,7 +188,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     </details>
                 </li>
                 <!-- nubart:mobile-items:start -->
-                <li class="nb-site-nav__mobile px-3 pt-2 fw-semibold">Nubart GUIDE</li>
+                <li class="nb-site-nav__mobile nb-site-nav__product-label">Nubart GUIDE</li>
                 <li class="nb-site-nav__mobile">
                     <details name="nb-site-navigation">
                         <summary>Content Production <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
@@ -206,7 +205,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </header>
 <!-- nubart:header:end -->
 <main id="main" class="nb-article" tabindex="-1">
-    <nav id="secondary-navbar" class="nb-product-nav nb-product-nav--dense d-none d-md-block" aria-label="Nubart GUIDE">
+    <nav id="secondary-navbar" class="nb-product-nav nb-product-nav--dense nb-product-nav--desktop" aria-label="Nubart GUIDE">
         <div class="nb-wrap nb-product-nav__inner">
             <a class="nb-product-nav__brand" href="../"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#headphones"/></svg>Nubart GUIDE</a>
             <div class="nb-product-nav__links" id="secondary-menu-items">
@@ -241,8 +240,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <a class="nb-link" href="../">Nubart GUIDE</a>
                 <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
                 <a class="nb-link" href="./">Content Production</a>
-                <svg class="nb-icon d-none d-md-block" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
-                <span class="nb-breadcrumb__context ms-0" aria-current="page">What We Need for Your Audio Guide</span>
+                <svg class="nb-icon nb-breadcrumb__separator--context" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                <span class="nb-breadcrumb__context nb-breadcrumb__context--inline" aria-current="page">What We Need for Your Audio Guide</span>
             </nav>
             <h1 class="nb-title nb-title--display" id="nb-requirements-title">What We Need to Produce Your Audio Guide</h1>
             <p class="nb-lede nb-article__intro">This page serves as a reference throughout your production process. Not every section on this page applies to every project. Your production manager will guide you through the relevant parts.</p>
@@ -275,16 +274,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <section>
                 <h2 class="nb-title" id="cards">The cards</h2>
                 <p>Once we have your order, we will contact you with our designer to conceive the design of the card. You can make suggestions and choose from several options.</p>
-                <div class="accordion nb-accordion" id="nb-requirements-cards">
-                    <div class="accordion-item">
-                        <h3 class="accordion-header" id="flush-headingOne">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                <div class="nb-accordion nb-accordion--controlled" id="nb-requirements-cards" data-nb-accordion="single">
+                    <div class="nb-accordion__item">
+                        <h3 class="nb-accordion__heading" id="flush-headingOne">
+                            <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="flush-collapseOne">
                                 <svg class="nb-icon nb-accordion__icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#qr-code-scan"/></svg>
                                 <span class="nb-accordion__label">Images for the design of the card</span>
                             </button>
                         </h3>
-                        <div id="flush-collapseOne" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#nb-requirements-cards">
-                            <div class="accordion-body">
+                        <div class="nb-accordion__panel" id="flush-collapseOne" aria-labelledby="flush-headingOne" hidden>
+                            <div class="nb-accordion__body">
                                 <figure class="nb-article__figure">
                                     <img alt="Nubart audio guide card" decoding="async" height="187" loading="lazy" src="../../assets/img/examples-cards-nubart.webp" width="400"/>
                                 </figure>
@@ -294,7 +293,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                 <p>For the <strong>rear side</strong> of the card, we offer 8 standard layout templates — will help you choose between the available layouts.</p>
                                 <p>Of course, we will ask for your approval before moving forward with the print.</p>
                                 <p>Need inspiration? <a class="nb-link" href="../../portfolio/">Browse our customer gallery</a> to see cards we have designed for other museums and institutions.</p>
-                                <div class="nb-card nb-article__callout mt-4">
+                                <div class="nb-card nb-article__callout">
                                     <p><strong><svg aria-hidden="true" class="nb-icon" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#exclamation-triangle-fill"></use></svg> Print considerations before approval:</strong></p>
                                     <ul>
                                         <li> <strong>Dark colors:</strong> Dark backgrounds and saturated colors usually appear darker in print than on screen. If your design is very dark, please ask our designer for advice before approving. </li>
@@ -308,29 +307,29 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             </div>
                         </div>
                     </div>
-                    <div class="accordion-item">
-                        <h3 class="accordion-header" id="flush-heading2">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapse2" aria-expanded="false" aria-controls="flush-collapse2">
+                    <div class="nb-accordion__item">
+                        <h3 class="nb-accordion__heading" id="flush-heading2">
+                            <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="flush-collapse2">
                                 <svg class="nb-icon nb-accordion__icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#box"/></svg>
                                 <span class="nb-accordion__label">Logo of your museum or company</span>
                             </button>
                         </h3>
-                        <div id="flush-collapse2" class="accordion-collapse collapse" aria-labelledby="flush-heading2" data-bs-parent="#nb-requirements-cards">
-                            <div class="accordion-body">
+                        <div class="nb-accordion__panel" id="flush-collapse2" aria-labelledby="flush-heading2" hidden>
+                            <div class="nb-accordion__body">
                                 <p>Your museum&#x27;s logo will appear in the design of the card, in the digital content and in the PDF with the audio guide&#x27;s credits.</p>
                                 <p>Please send it as SVG or as PNG with transparent background.</p>
                             </div>
                         </div>
                     </div>
-                    <div class="accordion-item">
-                        <h3 class="accordion-header" id="flush-heading15">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapse15" aria-expanded="false" aria-controls="flush-collapse15">
+                    <div class="nb-accordion__item">
+                        <h3 class="nb-accordion__heading" id="flush-heading15">
+                            <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="flush-collapse15">
                                 <svg class="nb-icon nb-accordion__icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#globe"/></svg>
                                 <span class="nb-accordion__label">URL to scan the QR or to enter the code</span>
                             </button>
                         </h3>
-                        <div id="flush-collapse15" class="accordion-collapse collapse" aria-labelledby="flush-heading15" data-bs-parent="#nb-requirements-cards">
-                            <div class="accordion-body">
+                        <div class="nb-accordion__panel" id="flush-collapse15" aria-labelledby="flush-heading15" hidden>
+                            <div class="nb-accordion__body">
                                 <p>Despite its democratization since the COVID-19 epidemic, about 5 % of users still do not know how to scan a QR code. To help them, we have integrated our own QR reader under <a class="nb-link" href="https://www.nub.art/" rel="nofollow noopener" target="_blank"><b>nub.art</b></a>. This page also allows you to enter the alphanumeric code printed on the card.</p>
                                 <p>We always recommend using our <a class="nb-link" href="https://www.nub.art/" rel="nofollow noopener" target="_blank"><b>nub.art</b></a> domain. If you prefer it for branding reasons, you can also print the URL of a subpage with your domain and redirect it to <a class="nb-link" href="https://www.nub.art/" rel="nofollow noopener" target="_blank"><b>nub.art</b></a>. To do this, ask your webmaster to create a subpage, e.g. <b>www.mydomain.com/guide</b> and to redirect it to <a class="nb-link" href="https://www.nub.art/" rel="nofollow noopener" target="_blank"><b>nub.art</b></a>.</p>
                                 <p>If your domain is very long, we recommend that you buy a short domain and then redirect it. We can help you with this. Keep in mind that your visitor will have to type this URL in full on the small keyboard of a smartphone. To ensure a reasonable usability, <b>we do not accept subpages longer than 20 characters</b>.</p>
@@ -346,29 +345,29 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <section>
                 <h2 class="nb-title" id="audioguides">The content</h2>
                 <p>You will receive an invitation to register in your customer area. There you can upload the content that you want us to integrate into your audio guide. We will also assign you a project manager with whom you can clarify all your questions.</p>
-                <div class="accordion nb-accordion" id="nb-requirements-audioguides">
-                    <div class="accordion-item">
-                        <h3 class="accordion-header" id="flush-headingTen">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTen" aria-expanded="false" aria-controls="flush-collapseTen">
+                <div class="nb-accordion nb-accordion--controlled" id="nb-requirements-audioguides" data-nb-accordion="single">
+                    <div class="nb-accordion__item">
+                        <h3 class="nb-accordion__heading" id="flush-headingTen">
+                            <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="flush-collapseTen">
                                 <svg class="nb-icon nb-accordion__icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#headphones"/></svg>
                                 <span class="nb-accordion__label">Audio tracks</span>
                             </button>
                         </h3>
-                        <div id="flush-collapseTen" class="accordion-collapse collapse" aria-labelledby="flush-headingTen" data-bs-parent="#nb-requirements-audioguides">
-                            <div class="accordion-body">
+                        <div class="nb-accordion__panel" id="flush-collapseTen" aria-labelledby="flush-headingTen" hidden>
+                            <div class="nb-accordion__body">
                                 <p>Audio tracks, if available, in any format. We will adapt them to the parameters we need.</p>
                             </div>
                         </div>
                     </div>
-                    <div class="accordion-item">
-                        <h3 class="accordion-header" id="flush-heading11">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapse11" aria-expanded="false" aria-controls="flush-collapse11">
+                    <div class="nb-accordion__item">
+                        <h3 class="nb-accordion__heading" id="flush-heading11">
+                            <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="flush-collapse11">
                                 <svg class="nb-icon nb-accordion__icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#info-circle-fill"/></svg>
                                 <span class="nb-accordion__label">Images of the exhibits or points of interest</span>
                             </button>
                         </h3>
-                        <div id="flush-collapse11" class="accordion-collapse collapse" aria-labelledby="flush-heading11" data-bs-parent="#nb-requirements-audioguides">
-                            <div class="accordion-body">
+                        <div class="nb-accordion__panel" id="flush-collapse11" aria-labelledby="flush-heading11" hidden>
+                            <div class="nb-accordion__body">
                                 <p>The pictures help the visitor to quickly identify the exhibits or POIs represented in the audio guide.</p>
                                 <p>We only need pictures of the audio guided exhibits. Please send us the pictures as JPG or PNG and with a minimum width of 700 px, that&#x27;s all! We will take care of cropping, resizing and adapting them for your audio guide.</p>
                                 <p>You can decide if you prefer the pictures as thumbnails, in large format or as an image slider (up to 15 images).</p>
@@ -376,43 +375,43 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             </div>
                         </div>
                     </div>
-                    <div class="accordion-item">
-                        <h3 class="accordion-header" id="flush-heading12">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapse12" aria-expanded="false" aria-controls="flush-collapse12">
+                    <div class="nb-accordion__item">
+                        <h3 class="nb-accordion__heading" id="flush-heading12">
+                            <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="flush-collapse12">
                                 <svg class="nb-icon nb-accordion__icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#globe"/></svg>
                                 <span class="nb-accordion__label">Panoramic images in 360 degrees</span>
                             </button>
                         </h3>
-                        <div id="flush-collapse12" class="accordion-collapse collapse" aria-labelledby="flush-heading12" data-bs-parent="#nb-requirements-audioguides">
-                            <div class="accordion-body">
+                        <div class="nb-accordion__panel" id="flush-collapse12" aria-labelledby="flush-heading12" hidden>
+                            <div class="nb-accordion__body">
                                 <p>These images look fancy and are especially suitable for &quot;showing&quot; spaces normally inaccessible to the visitor.</p>
                                 <p>We use a light-weight equirectangular format (one single image-file). To ensure support among all devices, the image size should be max. 4096 px wide.</p>
                             </div>
                         </div>
                     </div>
-                    <div class="accordion-item">
-                        <h3 class="accordion-header" id="flush-heading13">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapse13" aria-expanded="false" aria-controls="flush-collapse13">
+                    <div class="nb-accordion__item">
+                        <h3 class="nb-accordion__heading" id="flush-heading13">
+                            <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="flush-collapse13">
                                 <svg class="nb-icon nb-accordion__icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#person-video3"/></svg>
                                 <span class="nb-accordion__label">Videos</span>
                             </button>
                         </h3>
-                        <div id="flush-collapse13" class="accordion-collapse collapse" aria-labelledby="flush-heading13" data-bs-parent="#nb-requirements-audioguides">
-                            <div class="accordion-body">
+                        <div class="nb-accordion__panel" id="flush-collapse13" aria-labelledby="flush-heading13" hidden>
+                            <div class="nb-accordion__body">
                                 <p>If you would like to include one or more videos in the audio guide, please upload the files to your customer area in the format of your choice.</p>
                                 <p>Keep in mind: our total offline mode is not compatible with videos!</p>
                             </div>
                         </div>
                     </div>
-                    <div class="accordion-item">
-                        <h3 class="accordion-header" id="flush-heading14">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapse14" aria-expanded="false" aria-controls="flush-collapse14">
+                    <div class="nb-accordion__item">
+                        <h3 class="nb-accordion__heading" id="flush-heading14">
+                            <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="flush-collapse14">
                                 <svg class="nb-icon nb-accordion__icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#file-text"/></svg>
                                 <span class="nb-accordion__label">PDFs</span>
                             </button>
                         </h3>
-                        <div id="flush-collapse14" class="accordion-collapse collapse" aria-labelledby="flush-heading14" data-bs-parent="#nb-requirements-audioguides">
-                            <div class="accordion-body">
+                        <div class="nb-accordion__panel" id="flush-collapse14" aria-labelledby="flush-heading14" hidden>
+                            <div class="nb-accordion__body">
                                 <p>We recommend optimizing the PDF-files to reduce its size.</p>
                             </div>
                         </div>
@@ -421,16 +420,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             </section>
             <section>
                 <h2 class="nb-title" id="script">If Nubart is to produce the script</h2>
-                <div class="accordion nb-accordion" id="nb-requirements-script">
-                    <div class="accordion-item">
-                        <h3 class="accordion-header" id="flush-heading27">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapse27" aria-expanded="false" aria-controls="flush-collapse27">
+                <div class="nb-accordion nb-accordion--controlled" id="nb-requirements-script" data-nb-accordion="single">
+                    <div class="nb-accordion__item">
+                        <h3 class="nb-accordion__heading" id="flush-heading27">
+                            <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="flush-collapse27">
                                 <svg class="nb-icon nb-accordion__icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#list"/></svg>
                                 <span class="nb-accordion__label">List of POIs to be audio guided</span>
                             </button>
                         </h3>
-                        <div id="flush-collapse27" class="accordion-collapse collapse" aria-labelledby="flush-heading27" data-bs-parent="#nb-requirements-script">
-                            <div class="accordion-body">
+                        <div class="nb-accordion__panel" id="flush-collapse27" aria-labelledby="flush-heading27" hidden>
+                            <div class="nb-accordion__body">
                                 <p>To write your audio guide script, we need the following:</p>
                                 <ul>
                                     <li><b>General guidance on the tone and style</b> you want for your audio guide: purely informative, informal or more academic, for a sophisticated audience or an unknowing one.... </li>
@@ -446,16 +445,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             </section>
             <section>
                 <h2 class="nb-title" id="voices">If Nubart produces the audio tracks</h2>
-                <div class="accordion nb-accordion" id="nb-requirements-voices">
-                    <div class="accordion-item">
-                        <h3 class="accordion-header" id="flush-heading26">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapse26" aria-expanded="false" aria-controls="flush-collapse26">
+                <div class="nb-accordion nb-accordion--controlled" id="nb-requirements-voices" data-nb-accordion="single">
+                    <div class="nb-accordion__item">
+                        <h3 class="nb-accordion__heading" id="flush-heading26">
+                            <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="flush-collapse26">
                                 <svg class="nb-icon nb-accordion__icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#journal-text"/></svg>
                                 <span class="nb-accordion__label">Script</span>
                             </button>
                         </h3>
-                        <div id="flush-collapse26" class="accordion-collapse collapse" aria-labelledby="flush-heading26" data-bs-parent="#nb-requirements-voices">
-                            <div class="accordion-body">
+                        <div class="nb-accordion__panel" id="flush-collapse26" aria-labelledby="flush-heading26" hidden>
+                            <div class="nb-accordion__body">
                                 <p>Send us the script you propose. We will review it, adapt it and use it for our translations and recordings.</p>
                                 <p>If Nubart is also to create the script, a member of our team will contact you.</p>
                             </div>
@@ -465,16 +464,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             </section>
             <section>
                 <h2 class="nb-title" id="info">Additional information required</h2>
-                <div class="accordion nb-accordion" id="nb-requirements-info">
-                    <div class="accordion-item">
-                        <h3 class="accordion-header" id="flush-heading20">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapse20" aria-expanded="false" aria-controls="flush-collapse20">
+                <div class="nb-accordion nb-accordion--controlled" id="nb-requirements-info" data-nb-accordion="single">
+                    <div class="nb-accordion__item">
+                        <h3 class="nb-accordion__heading" id="flush-heading20">
+                            <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="flush-collapse20">
                                 <svg class="nb-icon nb-accordion__icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chat-heart"/></svg>
                                 <span class="nb-accordion__label">Questions for the feedback form</span>
                             </button>
                         </h3>
-                        <div id="flush-collapse20" class="accordion-collapse collapse" aria-labelledby="flush-heading20" data-bs-parent="#nb-requirements-info">
-                            <div class="accordion-body">
+                        <div class="nb-accordion__panel" id="flush-collapse20" aria-labelledby="flush-heading20" hidden>
+                            <div class="nb-accordion__body">
                                 <p>At the end of the audio guide, Nubart integrates a short feedback form to collect the opinion and comments of your visitors.</p>
                                 <p>Two of the questions are included by default: the rating of the show from 1 to 5 and a free comment field.</p>
                                 <p>You can choose the remaining three questions from this list:</p>
@@ -492,29 +491,29 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             </div>
                         </div>
                     </div>
-                    <div class="accordion-item">
-                        <h3 class="accordion-header" id="flush-heading24">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapse24" aria-expanded="false" aria-controls="flush-collapse24">
+                    <div class="nb-accordion__item">
+                        <h3 class="nb-accordion__heading" id="flush-heading24">
+                            <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="flush-collapse24">
                                 <svg class="nb-icon nb-accordion__icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#envelope"/></svg>
                                 <span class="nb-accordion__label">E-mail address for real-time feedback</span>
                             </button>
                         </h3>
-                        <div id="flush-collapse24" class="accordion-collapse collapse" aria-labelledby="flush-heading24" data-bs-parent="#nb-requirements-info">
-                            <div class="accordion-body">
+                        <div class="nb-accordion__panel" id="flush-collapse24" aria-labelledby="flush-heading24" hidden>
+                            <div class="nb-accordion__body">
                                 <p>Optionally we can send your visitors&#x27; comments in real time to a provided e-mail address.</p>
                                 <p>We can unsubscribe from this service at any time if you wish (for example, if you should receive too many feedback emails): The comments of your visitors are available for you in your customer area as well.</p>
                             </div>
                         </div>
                     </div>
-                    <div class="accordion-item">
-                        <h3 class="accordion-header" id="flush-heading25">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapse25" aria-expanded="false" aria-controls="flush-collapse25">
+                    <div class="nb-accordion__item">
+                        <h3 class="nb-accordion__heading" id="flush-heading25">
+                            <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="flush-collapse25">
                                 <svg class="nb-icon nb-accordion__icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#clipboard"/></svg>
                                 <span class="nb-accordion__label">Information for the credits</span>
                             </button>
                         </h3>
-                        <div id="flush-collapse25" class="accordion-collapse collapse" aria-labelledby="flush-heading25" data-bs-parent="#nb-requirements-info">
-                            <div class="accordion-body">
+                        <div class="nb-accordion__panel" id="flush-collapse25" aria-labelledby="flush-heading25" hidden>
+                            <div class="nb-accordion__body">
                                 <p>At the end of the audio guide we will insert a downloadable PDF file with all the credits, including the names of the voice over artists and translators. Please provide us with the data we should include (e.g. copyright for images).</p>
                             </div>
                         </div>
@@ -556,8 +555,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </footer>
 <!-- nubart:footer:end -->
 
-<script src="../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
-<script src="../../assets/js/nubart-chrome.js?v=17" defer></script>
+<script src="../../assets/js/nubart-chrome.js?v=18" defer></script>
 
 <!-- HubSpot analytics -->
 <script type="text/plain" data-category="analytics" id="hs-script-loader" async
