@@ -20,7 +20,7 @@
   "noindex_html_count": 187,
   "shared_shell_page_count": 84,
   "bootstrap_class_page_count": 485,
-  "bootstrap_data_hook_page_count": 41,
+  "bootstrap_data_hook_page_count": 40,
   "owner_review_page_count": 155,
   "family_counts": {
     "blog-hub": 9,
@@ -17446,25 +17446,14 @@
       "scripts": [
         "https://plausible.io/js/pa-_SS5raLBVT-tHypWms35n.js",
         "/js/cookieconsent-config.js",
-        "../assets/vendor/bootstrap/js/bootstrap.bundle.min.js",
         "../assets/vendor/glightbox/js/glightbox.min.js",
-        "../assets/js/nubart-chrome.js?v=14",
+        "../assets/js/nubart-chrome.js?v=19",
         "../assets/js/live-calculator.js?v=16",
         "//js.hs-scripts.com/2430134.js",
         "../assets/js/zoho-lightbox.js"
       ],
-      "bootstrap_data_attributes": {
-        "data-bs-toggle": 29,
-        "data-bs-target": 28,
-        "data-bs-parent": 28
-      },
+      "bootstrap_data_attributes": {},
       "bootstrap_like_classes": [
-        "accordion",
-        "accordion-body",
-        "accordion-button",
-        "accordion-collapse",
-        "accordion-header",
-        "accordion-item",
         "btn",
         "btn-close",
         "btn-outline-secondary",
@@ -17485,8 +17474,6 @@
         "col-sm-5",
         "col-sm-6",
         "col-sm-7",
-        "collapse",
-        "collapsed",
         "d-block",
         "d-flex",
         "d-none",

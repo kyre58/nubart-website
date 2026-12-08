@@ -1,24 +1,43 @@
 /* Nubart shared chrome: native navigation, controlled accordions, and existing media/form adapters. */
 (() => {
   // Accessible exclusive accordion groups use real heading/button controls and linked panels.
-  document.addEventListener('click', (event) => {
-    const target = event.target instanceof Element ? event.target : null;
-    const trigger = target?.closest('[data-nb-accordion] .nb-accordion__trigger');
-    if (!trigger) return;
-    const group = trigger.closest('[data-nb-accordion]');
-    const panelId = trigger.getAttribute('aria-controls');
-    const panel = panelId ? document.getElementById(panelId) : null;
-    if (!group || !panel || !group.contains(panel)) return;
-    const opening = trigger.getAttribute('aria-expanded') !== 'true';
+  const setAccordionItem = (group, selectedTrigger, open) => {
     group.querySelectorAll(':scope > .nb-accordion__item').forEach((item) => {
       const itemTrigger = item.querySelector(':scope > .nb-accordion__heading > .nb-accordion__trigger');
       const itemPanelId = itemTrigger?.getAttribute('aria-controls');
       const itemPanel = itemPanelId ? document.getElementById(itemPanelId) : null;
       if (!itemTrigger || !itemPanel || !group.contains(itemPanel)) return;
-      const expanded = opening && itemTrigger === trigger;
+      const expanded = open && itemTrigger === selectedTrigger;
       itemTrigger.setAttribute('aria-expanded', String(expanded));
       itemPanel.hidden = !expanded;
     });
+  };
+  document.addEventListener('click', (event) => {
+    const target = event.target instanceof Element ? event.target : null;
+    if (!target) return;
+    // In-page links to controlled answers open first and restore trigger focus after fragment navigation.
+    const link = target.closest('a[href^="#"]');
+    if (link) {
+      const panelId = link.hash.slice(1);
+      const panel = panelId ? document.getElementById(panelId) : null;
+      const group = panel?.closest('[data-nb-accordion]');
+      if (group) {
+        const linkedTrigger = [...group.querySelectorAll('.nb-accordion__trigger')]
+          .find((item) => item.getAttribute('aria-controls') === panelId);
+        if (linkedTrigger) {
+          setAccordionItem(group, linkedTrigger, true);
+          setTimeout(() => linkedTrigger.focus({ preventScroll: true }), 0);
+          return;
+        }
+      }
+    }
+    const trigger = target.closest('[data-nb-accordion] .nb-accordion__trigger');
+    if (!trigger) return;
+    const group = trigger.closest('[data-nb-accordion]');
+    const panelId = trigger.getAttribute('aria-controls');
+    const panel = panelId ? document.getElementById(panelId) : null;
+    if (!group || !panel || !group.contains(panel)) return;
+    setAccordionItem(group, trigger, trigger.getAttribute('aria-expanded') !== 'true');
   });
 
   const root = document.querySelector('.nb-chrome');

@@ -1,7 +1,7 @@
 {
   "generated_by": ".claude/scripts/audit-asset-graph.py",
   "site_inventory_upstream_master": "e194a818b5ad5a3b4101d692f64dcb3039b79665",
-  "site_inventory_sha256": "cd48c6c616d1eb8ab9fc0d715b95c7c7aff42eec251da4db06957a8bf4781eff",
+  "site_inventory_sha256": "c73dea6faccd97758af4cc51eae2fc22d5adcffe859cb3e49aedf33a8ea3d9a9",
   "tracked_html_count": 571,
   "direct_local_asset_count": 72,
   "direct_stylesheet_count": 40,
@@ -1664,7 +1664,7 @@
       "bytes": 56222
     },
     "assets/vendor/bootstrap/js/bootstrap.bundle.min.js": {
-      "direct_route_count": 374,
+      "direct_route_count": 373,
       "modules": [],
       "literal_loaders": [],
       "bytes": 78129
@@ -1727,7 +1727,7 @@
       "direct_route_count": 92,
       "modules": [],
       "literal_loaders": [],
-      "bytes": 9322
+      "bytes": 10163
     },
     "assets/js/mdb.min.js": {
       "direct_route_count": 14,
@@ -3492,7 +3492,7 @@
       "direct_reference_kinds": [
         "script"
       ],
-      "bytes": 9322
+      "bytes": 10163
     },
     {
       "path": "assets/js/nubart-customers.js",
@@ -3627,8 +3627,8 @@
     },
     {
       "path": "assets/vendor/bootstrap/js/bootstrap.bundle.min.js",
-      "direct_route_count": 374,
-      "reachable_route_count": 374,
+      "direct_route_count": 373,
+      "reachable_route_count": 373,
       "direct_reference_kinds": [
         "script"
       ],

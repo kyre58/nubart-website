@@ -213,7 +213,7 @@
         {
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "dateModified": "2026-12-01",
+            "dateModified": "2026-12-08",
             "mainEntity": [
                 {
                     "@type": "Question",
@@ -1346,36 +1346,29 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                     <!-- Getting Started -->
                     <h3 class="nb-card__title mb-3">Getting Started</h3>
-                    <div class="accordion nb-accordion" id="faqGettingStarted">
+                    <div class="nb-accordion nb-accordion--controlled" id="faqGettingStarted" data-nb-accordion="single">
 
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-app">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-app" aria-expanded="false"
-                                        aria-controls="collapse-app">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-app">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-app">
                                     <span class="nb-accordion__label">Do participants need to download an app?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-app" class="accordion-collapse collapse" aria-labelledby="heading-app"
-                                 data-bs-parent="#faqGettingStarted">
-                                <div class="accordion-body">
+                            <div id="collapse-app" class="nb-accordion__panel" aria-labelledby="heading-app" hidden>
+                                <div class="nb-accordion__body">
                                     No. Nubart LIVE works entirely in the mobile browser. Just scan and listen.
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-suitable">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-suitable" aria-expanded="false"
-                                        aria-controls="collapse-suitable">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-suitable">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-suitable">
                                     <span class="nb-accordion__label">How do I know if my factory/venue is suitable for Nubart LIVE?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-suitable" class="accordion-collapse collapse"
-                                 aria-labelledby="heading-suitable"
-                                 data-bs-parent="#faqGettingStarted">
-                                <div class="accordion-body">
+                            <div id="collapse-suitable" class="nb-accordion__panel" aria-labelledby="heading-suitable" hidden>
+                                <div class="nb-accordion__body">
                                     Nubart LIVE works in any environment with internet connectivity. For noisy
                                     environments like factories, we recommend using a unidirectional microphone. Request
                                     a free trial kit to test in your specific setting.
@@ -1383,18 +1376,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             </div>
                         </div>
 
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-indoors-outdoors">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-indoors-outdoors" aria-expanded="false"
-                                        aria-controls="collapse-indoors-outdoors">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-indoors-outdoors">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-indoors-outdoors">
                                     <span class="nb-accordion__label">Can I use Nubart LIVE indoors and outdoors?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-indoors-outdoors" class="accordion-collapse collapse"
-                                 aria-labelledby="heading-indoors-outdoors"
-                                 data-bs-parent="#faqGettingStarted">
-                                <div class="accordion-body">
+                            <div id="collapse-indoors-outdoors" class="nb-accordion__panel" aria-labelledby="heading-indoors-outdoors" hidden>
+                                <div class="nb-accordion__body">
                                     Yes. It works in any location with internet connectivity: via Wi-Fi indoors or mobile
                                     data outdoors.
                                 </div>
@@ -1405,20 +1394,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                     <!-- During the Tour -->
                     <h3 class="nb-card__title mb-3 mt-5">During the Tour</h3>
-                    <div class="accordion nb-accordion" id="faqDuringTour">
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="flush-headingLate">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#flush-collapseLate" aria-expanded="false"
-                                        aria-controls="flush-collapseLate">
+                    <div class="nb-accordion nb-accordion--controlled" id="faqDuringTour" data-nb-accordion="single">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="flush-headingLate">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="flush-collapseLate">
                                     <span class="nb-accordion__label">What if someone arrives late to the group?</span>
                                 </button>
                             </h4>
-                        </div>
 
-                        <div id="flush-collapseLate" class="accordion-collapse collapse"
-                             aria-labelledby="flush-headingLate" data-bs-parent="#faqDuringTour">
-                            <div class="accordion-body">
+                        <div id="flush-collapseLate" class="nb-accordion__panel" aria-labelledby="flush-headingLate" hidden>
+                            <div class="nb-accordion__body">
                                     <p>This is not a problem at all.</p>
                                     <p>When opening a group as a guide, we recommend scanning a few extra cards in case someone
                                 arrives late.</p>
@@ -1431,19 +1416,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                 <hr class="bg-danger border-2 border-top border-danger"/></p>
                                 </div>
                         </div>
+                        </div>
 
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-latency">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-latency" aria-expanded="false"
-                                        aria-controls="collapse-latency">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-latency">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-latency">
                                     <span class="nb-accordion__label">Does Nubart LIVE have latency?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-latency" class="accordion-collapse collapse"
-                                 aria-labelledby="heading-latency"
-                                 data-bs-parent="#faqDuringTour">
-                                <div class="accordion-body">
+                            <div id="collapse-latency" class="nb-accordion__panel" aria-labelledby="heading-latency" hidden>
+                                <div class="nb-accordion__body">
                                     <p>A small delay of up to one second between the guide and participants (latency) is
                                     unavoidable with internet-based systems.</p>
                                     <p>Latency is affected by smartphone performance, connection quality, and whether
@@ -1455,17 +1437,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             </div>
                         </div>
 
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-call">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-call" aria-expanded="false"
-                                        aria-controls="collapse-call">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-call">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-call">
                                     <span class="nb-accordion__label">What happens if I get a call while I am a guide?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-call" class="accordion-collapse collapse" aria-labelledby="heading-call"
-                                 data-bs-parent="#faqDuringTour">
-                                <div class="accordion-body">
+                            <div id="collapse-call" class="nb-accordion__panel" aria-labelledby="heading-call" hidden>
+                                <div class="nb-accordion__body">
                                     <p>If you want to take the call, just tap "mute" and answer your phone.</p>
                                     <p>The group will remain connected but on hold while you talk. When you're done with
                                     the call, return to the browser. If some participants show a red light instead of
@@ -1477,54 +1456,42 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             </div>
                         </div>
 
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-connection-drops">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-connection-drops" aria-expanded="false"
-                                        aria-controls="collapse-connection-drops">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-connection-drops">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-connection-drops">
                                     <span class="nb-accordion__label">What if the internet connection drops during a tour?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-connection-drops" class="accordion-collapse collapse"
-                                 aria-labelledby="heading-connection-drops"
-                                 data-bs-parent="#faqDuringTour">
-                                <div class="accordion-body">
+                            <div id="collapse-connection-drops" class="nb-accordion__panel" aria-labelledby="heading-connection-drops" hidden>
+                                <div class="nb-accordion__body">
                                     The system will automatically reconnect when the connection is restored.
                                     Participants do not need to rescan their cards.
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-headphones">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-headphones" aria-expanded="false"
-                                        aria-controls="collapse-headphones">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-headphones">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-headphones">
                                     <span class="nb-accordion__label">What if someone doesn't have headphones?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-headphones" class="accordion-collapse collapse"
-                                 aria-labelledby="heading-headphones"
-                                 data-bs-parent="#faqDuringTour">
-                                <div class="accordion-body">
+                            <div id="collapse-headphones" class="nb-accordion__panel" aria-labelledby="heading-headphones" hidden>
+                                <div class="nb-accordion__body">
                                     Participants can use their phone's speaker. However, headphones provide better audio
                                     quality and prevent the guide's amplified voice from creating an echo effect.
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-multiday">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-multiday" aria-expanded="false"
-                                        aria-controls="collapse-multiday">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-multiday">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-multiday">
                                     <span class="nb-accordion__label">I am planning a route that will last several days, do I have to give a new card each day?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-multiday" class="accordion-collapse collapse"
-                                 aria-labelledby="heading-multiday"
-                                 data-bs-parent="#faqDuringTour">
-                                <div class="accordion-body">
+                            <div id="collapse-multiday" class="nb-accordion__panel" aria-labelledby="heading-multiday" hidden>
+                                <div class="nb-accordion__body">
                                     No. Cards are reusable but non-transferable. Each participant keeps their own card
                                     for the entire trip.
                                     <br>
@@ -1538,20 +1505,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                     <!-- AI Translation -->
                     <h3 class="nb-card__title mb-3 mt-5">AI Translation Add-on</h3>
-                    <div class="accordion nb-accordion" id="faqTranslation">
+                    <div class="nb-accordion nb-accordion--controlled" id="faqTranslation" data-nb-accordion="single">
 
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-how-translation">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-how-translation" aria-expanded="false"
-                                        aria-controls="collapse-how-translation">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-how-translation">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-how-translation">
                                     <span class="nb-accordion__label">How does the AI translation work?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-how-translation" class="accordion-collapse collapse"
-                                 aria-labelledby="heading-how-translation"
-                                 data-bs-parent="#faqTranslation">
-                                <div class="accordion-body">
+                            <div id="collapse-how-translation" class="nb-accordion__panel" aria-labelledby="heading-how-translation" hidden>
+                                <div class="nb-accordion__body">
                                     <p>The guide selects the language they will speak and activates the translator.
                                     Participants scan the QR code and choose their preferred language from 35+ options.
                                     They can either listen to the guide's original voice or receive real-time AI
@@ -1562,18 +1525,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             </div>
                         </div>
 
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-languages">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-languages" aria-expanded="false"
-                                        aria-controls="collapse-languages">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-languages">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-languages">
                                     <span class="nb-accordion__label">What languages does the AI translation support?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-languages" class="accordion-collapse collapse"
-                                 aria-labelledby="heading-languages"
-                                 data-bs-parent="#faqTranslation">
-                                <div class="accordion-body">
+                            <div id="collapse-languages" class="nb-accordion__panel" aria-labelledby="heading-languages" hidden>
+                                <div class="nb-accordion__body">
                                     The Nubart LIVE AI-powered translation add-on currently supports Arabic, Bulgarian,
                                     Catalan, Chinese (Cantonese and Simplified Mandarin), Croatian, Czech, Danish, Dutch, English, Estonian, Filipino/Tagalog,
                                     Finnish, French, German (Germany and Switzerland), Greek, Hebrew, Hungarian, Indonesian, Italian, Japanese,
@@ -1582,18 +1541,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                 </div>
                             </div>
                         </div>
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-nubart-vs-translate">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-nubart-vs-translate" aria-expanded="false"
-                                        aria-controls="collapse-nubart-vs-translate">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-nubart-vs-translate">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-nubart-vs-translate">
                                     <span class="nb-accordion__label">Can't I just use Google Translate or an AI voice assistant for my guided tours?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-nubart-vs-translate" class="accordion-collapse collapse"
-                                 aria-labelledby="heading-nubart-vs-translate"
-                                 data-bs-parent="#faqTranslation">
-                                <div class="accordion-body">
+                            <div id="collapse-nubart-vs-translate" class="nb-accordion__panel" aria-labelledby="heading-nubart-vs-translate" hidden>
+                                <div class="nb-accordion__body">
                                     <p>No – and companies that try usually come back to us. Translation apps and AI voice
                                     assistants (Google Translate, ChatGPT, Copilot and similar tools) are personal tools.
                                     They translate one conversation, for one person, in one language at a time. A guided
@@ -1625,20 +1580,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                     <!-- Technical Details -->
                     <h3 class="nb-card__title mb-3 mt-5">Technical Details</h3>
-                    <div class="accordion nb-accordion" id="faqTechnical">
+                    <div class="nb-accordion nb-accordion--controlled" id="faqTechnical" data-nb-accordion="single">
 
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-battery">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-battery" aria-expanded="false"
-                                        aria-controls="collapse-battery">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-battery">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-battery">
                                     <span class="nb-accordion__label">How much battery power does Nubart LIVE use?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-battery" class="accordion-collapse collapse"
-                                 aria-labelledby="heading-battery"
-                                 data-bs-parent="#faqTechnical">
-                                <div class="accordion-body">
+                            <div id="collapse-battery" class="nb-accordion__panel" aria-labelledby="heading-battery" hidden>
+                                <div class="nb-accordion__body">
                                     <p>All the "background work" of our technology takes place on the guide's smartphone.
                                     It is therefore desirable that your guides have a modern smartphone with a good
                                     processor and a reasonably new battery.</p>
@@ -1650,17 +1601,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             </div>
                         </div>
 
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-data">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-data" aria-expanded="false"
-                                        aria-controls="collapse-data">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-data">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-data">
                                     <span class="nb-accordion__label">How much data does Nubart LIVE use?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-data" class="accordion-collapse collapse" aria-labelledby="heading-data"
-                                 data-bs-parent="#faqTechnical">
-                                <div class="accordion-body">
+                            <div id="collapse-data" class="nb-accordion__panel" aria-labelledby="heading-data" hidden>
+                                <div class="nb-accordion__body">
                                     Nubart LIVE, without the AI translation add-on, uses about 20 MB per hour. Since our
                                     system is unidirectional (only the guide speaks) and we do not broadcast video, our
                                     system uses much less data than a video call in Zoom or Skype. Even less than a
@@ -1669,17 +1617,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             </div>
                         </div>
 
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-hotspot">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-hotspot" aria-expanded="false"
-                                        aria-controls="collapse-hotspot">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-hotspot">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-hotspot">
                                     <span class="nb-accordion__label">Can Nubart LIVE work without relying on participants' own mobile data?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-hotspot" class="accordion-collapse collapse"
-                                 aria-labelledby="heading-hotspot" data-bs-parent="#faqTechnical">
-                                <div class="accordion-body">
+                            <div id="collapse-hotspot" class="nb-accordion__panel" aria-labelledby="heading-hotspot" hidden>
+                                <div class="nb-accordion__body">
                                     <p>Yes – and for many tour operators, this is actually the recommended setup. A portable
                                     WiFi hotspot with a local prepaid SIM card is all you need. The guide carries the
                                     hotspot, participants connect to it as they would any WiFi network, and turn off data
@@ -1694,17 +1639,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             </div>
                         </div>
 
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-data-translation">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-data-translation" aria-expanded="false"
-                                        aria-controls="collapse-data-translation">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-data-translation">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-data-translation">
                                     <span class="nb-accordion__label">Does data consumption change if I use the AI translation add-on?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-data-translation" class="accordion-collapse collapse"
-                                 aria-labelledby="heading-data-translation" data-bs-parent="#faqTechnical">
-                                <div class="accordion-body">
+                            <div id="collapse-data-translation" class="nb-accordion__panel" aria-labelledby="heading-data-translation" hidden>
+                                <div class="nb-accordion__body">
                                     <p>Yes. Each listener downloads their own individually translated audio stream, and the
                                     amount depends on the chosen language. Most of our 35+ languages use about 40 kbit/s,
                                     roughly 18 MB per hour: comfortably within what a typical prepaid tourist SIM allows
@@ -1718,25 +1660,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                     hour, mostly outgoing.</p>
                                     <p>In short, a standard prepaid data plan is more than enough per traveler for a full
                                     day of guided touring with translation active. If you'd rather remove the question
-                                    entirely for your group, <a class="nb-link collapsed" data-bs-toggle="collapse"
-                                    href="#collapse-hotspot" role="button" aria-expanded="false"
-                                    aria-controls="collapse-hotspot">a portable WiFi hotspot with a local SIM</a> lets
+                                    entirely for your group, <a class="nb-link" href="#collapse-hotspot">a portable WiFi hotspot with a local SIM</a> lets
                                     everyone connect through a single data source instead.</p>
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-wifi">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-wifi" aria-expanded="false"
-                                        aria-controls="collapse-wifi">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-wifi">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-wifi">
                                     <span class="nb-accordion__label">If Nubart LIVE is to be used with Wi-Fi only: What are the Wi-Fi requirements?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-wifi" class="accordion-collapse collapse" aria-labelledby="heading-wifi"
-                                 data-bs-parent="#faqTechnical">
-                                <div class="accordion-body">
+                            <div id="collapse-wifi" class="nb-accordion__panel" aria-labelledby="heading-wifi" hidden>
+                                <div class="nb-accordion__body">
                                     For WiFi-only use, your network should support the number of concurrent users
                                     expected and allow peer-to-peer connections (WebRTC). Contact us for specific
                                     technical requirements.
@@ -1748,38 +1685,30 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                     <!-- Cards -->
                     <h3 class="nb-card__title mb-3 mt-5">Cards</h3>
-                    <div class="accordion nb-accordion" id="faqCards">
+                    <div class="nb-accordion nb-accordion--controlled" id="faqCards" data-nb-accordion="single">
 
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-expire">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-expire" aria-expanded="false"
-                                        aria-controls="collapse-expire">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-expire">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-expire">
                                     <span class="nb-accordion__label">Do the cards have an expiration date?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-expire" class="accordion-collapse collapse"
-                                 aria-labelledby="heading-expire"
-                                 data-bs-parent="#faqCards">
-                                <div class="accordion-body">
+                            <div id="collapse-expire" class="nb-accordion__panel" aria-labelledby="heading-expire" hidden>
+                                <div class="nb-accordion__body">
                                     No. Regardless of the package you choose, you just have to buy the cards once and
                                     keep them until you need them. Just order a refill when you run out.
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-custom-design">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-custom-design" aria-expanded="false"
-                                        aria-controls="collapse-custom-design">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-custom-design">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-custom-design">
                                     <span class="nb-accordion__label">Can I choose a custom design for my cards?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-custom-design" class="accordion-collapse collapse"
-                                 aria-labelledby="heading-custom-design"
-                                 data-bs-parent="#faqCards">
-                                <div class="accordion-body">
+                            <div id="collapse-custom-design" class="nb-accordion__panel" aria-labelledby="heading-custom-design" hidden>
+                                <div class="nb-accordion__body">
                                     <p>Design customization is included in our Custom Package.
                                     <br> You send us the images, logos and other elements you want on your card and our
                                     designer will create several design proposals for you to choose from.</p>
@@ -1788,18 +1717,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             </div>
                         </div>
 
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-minimum-order">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-minimum-order" aria-expanded="false"
-                                        aria-controls="collapse-minimum-order">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-minimum-order">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-minimum-order">
                                     <span class="nb-accordion__label">What is the minimum order quantity for cards?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-minimum-order" class="accordion-collapse collapse"
-                                 aria-labelledby="heading-minimum-order"
-                                 data-bs-parent="#faqCards">
-                                <div class="accordion-body">
+                            <div id="collapse-minimum-order" class="nb-accordion__panel" aria-labelledby="heading-minimum-order" hidden>
+                                <div class="nb-accordion__body">
                                     <p>If you like the Nubart-branded design, printed on eco-friendly extra strong
                                     cardboard, our minimum order for Nubart LIVE is our Basic Package with 500 units.</p>
                                     <p>If you prefer to have your cards individually designed, the minimum order is
@@ -1809,17 +1734,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             </div>
                         </div>
 
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-eco">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-eco" aria-expanded="false"
-                                        aria-controls="collapse-eco">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-eco">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-eco">
                                     <span class="nb-accordion__label">Are your cards environmentally friendly?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-eco" class="accordion-collapse collapse" aria-labelledby="heading-eco"
-                                 data-bs-parent="#faqCards">
-                                <div class="accordion-body">
+                            <div id="collapse-eco" class="nb-accordion__panel" aria-labelledby="heading-eco" hidden>
+                                <div class="nb-accordion__body">
                                     Yes. Cards are printed on FSC-certified cardboard, and <a class="nb-link"
                                         href="https://fpm.climatepartner.com/tracking/15485-2107-1002/en"
                                         target="_blank" rel="noopener">we fully offset all CO2 emissions from production and
@@ -1828,18 +1750,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             </div>
                         </div>
 
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-digital">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-digital" aria-expanded="false"
-                                        aria-controls="collapse-digital">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-digital">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-digital">
                                     <span class="nb-accordion__label">Why does each participant get their own card instead of scanning a shared QR code?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-digital" class="accordion-collapse collapse"
-                                 aria-labelledby="heading-digital"
-                                 data-bs-parent="#faqCards">
-                                <div class="accordion-body">
+                            <div id="collapse-digital" class="nb-accordion__panel" aria-labelledby="heading-digital" hidden>
+                                <div class="nb-accordion__body">
                                     <p>Each Nubart LIVE card contains a unique, non-transferable code. This is a
                                     deliberate design choice that solves real problems other systems ignore.</p>
                                     <p><strong>No bottleneck at tour start:</strong> Instead of 25 people queuing to scan
@@ -1863,99 +1781,81 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     </div>
 
                     <h3 class="nb-card__title mb-3 mt-5">Pricing</h3>
-                    <div class="accordion nb-accordion" id="faqPricing">
+                    <div class="nb-accordion nb-accordion--controlled" id="faqPricing" data-nb-accordion="single">
 
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-cards-expire">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-cards-expire" aria-expanded="false"
-                                        aria-controls="collapse-cards-expire">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-cards-expire">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-cards-expire">
                                     <span class="nb-accordion__label">Do the cards have an expiration date?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-cards-expire" class="accordion-collapse collapse" aria-labelledby="heading-cards-expire"
-                                 data-bs-parent="#faqPricing">
-                                <div class="accordion-body">
+                            <div id="collapse-cards-expire" class="nb-accordion__panel" aria-labelledby="heading-cards-expire" hidden>
+                                <div class="nb-accordion__body">
                                     No. Regardless of the package you choose, you buy the cards once and keep them until you need them. Just order a refill when you run out.
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-add-translation">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-add-translation" aria-expanded="false"
-                                        aria-controls="collapse-add-translation">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-add-translation">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-add-translation">
                                     <span class="nb-accordion__label">Can I add the AI translation to any card package?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-add-translation" class="accordion-collapse collapse" aria-labelledby="heading-add-translation"
-                                 data-bs-parent="#faqPricing">
-                                <div class="accordion-body">
+                            <div id="collapse-add-translation" class="nb-accordion__panel" aria-labelledby="heading-add-translation" hidden>
+                                <div class="nb-accordion__body">
                                     Yes. The AI translation add-on works with any card package – Print-Your-Own, Basic, or Custom. You are free to combine them as needed.
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-stream-hour">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-stream-hour" aria-expanded="false"
-                                        aria-controls="collapse-stream-hour">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-stream-hour">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-stream-hour">
                                     <span class="nb-accordion__label">How is translation time measured? What counts as a "stream-hour"?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-stream-hour" class="accordion-collapse collapse" aria-labelledby="heading-stream-hour"
-                                 data-bs-parent="#faqPricing">
-                                <div class="accordion-body">
+                            <div id="collapse-stream-hour" class="nb-accordion__panel" aria-labelledby="heading-stream-hour" hidden>
+                                <div class="nb-accordion__body">
                                     One stream-hour = one guide with translation active for one hour. If two guides run translated tours at the same time, that's two stream-hours per clock hour. The price is per stream, not per language – if your group listens in Japanese, French, and Arabic simultaneously, it's still one stream-hour at €39.
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-muted-minutes">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-muted-minutes" aria-expanded="false"
-                                        aria-controls="collapse-muted-minutes">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-muted-minutes">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-muted-minutes">
                                     <span class="nb-accordion__label">Am I charged for muted or unused minutes?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-muted-minutes" class="accordion-collapse collapse" aria-labelledby="heading-muted-minutes"
-                                 data-bs-parent="#faqPricing">
-                                <div class="accordion-body">
+                            <div id="collapse-muted-minutes" class="nb-accordion__panel" aria-labelledby="heading-muted-minutes" hidden>
+                                <div class="nb-accordion__body">
                                     No. The translation counter only runs while the guide is actively speaking with the translation add-on switched on. If the guide mutes the microphone, both the live audio stream and the translation stop – and so does the counter (it turns black so you know it's not billing). If the guide is speaking without the translation add-on activated, there is no translation charge at all. And if the guide accidentally leaves the translation on but stays silent, the system will automatically stop counting after one hour of silence. You only pay for actual translated speaking time.
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-try-translation">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-try-translation" aria-expanded="false"
-                                        aria-controls="collapse-try-translation">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-try-translation">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-try-translation">
                                     <span class="nb-accordion__label">Can I try the AI translation before committing?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-try-translation" class="accordion-collapse collapse" aria-labelledby="heading-try-translation"
-                                 data-bs-parent="#faqPricing">
-                                <div class="accordion-body">
+                            <div id="collapse-try-translation" class="nb-accordion__panel" aria-labelledby="heading-try-translation" hidden>
+                                <div class="nb-accordion__body">
                                     Absolutely. Use any of the "Request a Free Trial Kit" buttons on this page and you will receive 6 QR codes for a test group. The first 30 minutes of translation use are free. The trial also includes a demo media library so you can try our remote control feature.
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item">
-                            <h4 class="accordion-header" id="heading-hours-used">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapse-hours-used" aria-expanded="false"
-                                        aria-controls="collapse-hours-used">
+                        <div class="nb-accordion__item">
+                            <h4 class="nb-accordion__heading" id="heading-hours-used">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapse-hours-used">
                                     <span class="nb-accordion__label">How can I track how many translation hours I’ve used?</span>
                                 </button>
                             </h4>
-                            <div id="collapse-hours-used" class="accordion-collapse collapse" aria-labelledby="heading-hours-used"
-                                 data-bs-parent="#faqPricing">
-                                <div class="accordion-body">
+                            <div id="collapse-hours-used" class="nb-accordion__panel" aria-labelledby="heading-hours-used" hidden>
+                                <div class="nb-accordion__body">
                                     Each guide will see a timer on their mobile screen showing their usage time. You can also view detailed usage statistics in your customer area, including total hours used and any outstanding amounts for your company.
                                 </div>
                             </div>
@@ -2018,10 +1918,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <a href="#top" class="nb-back-top" aria-label="Back to top" hidden><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#arrow-up-short"/></svg></a>
 </footer>
 <!-- nubart:footer:end -->
-
-<script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
 <script src="../assets/vendor/glightbox/js/glightbox.min.js" defer></script>
-<script src="../assets/js/nubart-chrome.js?v=14" defer></script>
+<script src="../assets/js/nubart-chrome.js?v=19" defer></script>
 <script src="../assets/js/live-calculator.js?v=16" defer></script>
 <script type="text/plain" data-category="analytics" id="hs-script-loader" async
         src="//js.hs-scripts.com/2430134.js"></script>
