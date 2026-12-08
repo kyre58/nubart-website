@@ -20,7 +20,7 @@
   "noindex_html_count": 187,
   "shared_shell_page_count": 84,
   "bootstrap_class_page_count": 485,
-  "bootstrap_data_hook_page_count": 50,
+  "bootstrap_data_hook_page_count": 44,
   "owner_review_page_count": 155,
   "family_counts": {
     "blog-hub": 9,
@@ -519,7 +519,7 @@
         "../assets/css/custom.css",
         "../assets/css/zoho-lightbox.css",
         "../assets/css/translate-calculator.css",
-        "../assets/css/nubart.css?v=17",
+        "../assets/css/nubart.css?v=19",
         "../assets/css/nubart-chrome.css?v=27",
         "../assets/css/nubart-translate-pilot.css?v=13"
       ],
@@ -1459,7 +1459,7 @@
         "../assets/vendor/glightbox/css/glightbox.min.css",
         "../assets/css/style.css",
         "../assets/css/custom.css",
-        "../assets/css/nubart.css?v=17",
+        "../assets/css/nubart.css?v=19",
         "../assets/css/nubart-chrome.css?v=28",
         "../assets/css/nubart-motion.css?v=1"
       ],
@@ -2333,7 +2333,7 @@
       "legacy_dependencies": [],
       "stylesheets": [
         "https://cdn.jsdelivr.net/gh/orestbida/cookieconsent@3.0.1/dist/cookieconsent.css",
-        "../../assets/css/nubart.css?v=18",
+        "../../assets/css/nubart.css?v=19",
         "../../assets/css/nubart-chrome.css?v=31",
         "../../assets/css/nubart-article.css?v=6"
       ],
@@ -3024,7 +3024,7 @@
         "../assets/css/style.css",
         "../assets/css/custom.css",
         "../assets/css/zoho-lightbox.css",
-        "../assets/css/nubart.css?v=17",
+        "../assets/css/nubart.css?v=19",
         "../assets/css/nubart-chrome.css?v=27",
         "../assets/css/nubart-guide.css?v=18"
       ],
@@ -3352,7 +3352,7 @@
         "https://cdn.jsdelivr.net/gh/orestbida/cookieconsent@3.0.1/dist/cookieconsent.css",
         "../assets/vendor/bootstrap/css/bootstrap.min.css",
         "../assets/vendor/bootstrap-icons/bootstrap-icons.min.css",
-        "../assets/css/nubart.css?v=17",
+        "../assets/css/nubart.css?v=19",
         "../assets/css/nubart-chrome.css?v=29",
         "../assets/css/nubart-guide.css?v=18",
         "../assets/css/nubart-guide-ai.css"
@@ -8773,35 +8773,25 @@
         "../../../assets/vendor/swiper/swiper-bundle.min.css",
         "../../../assets/css/style.css",
         "../../../assets/css/custom.css",
-        "../../../assets/css/zoho-lightbox.css"
+        "../../../assets/css/zoho-lightbox.css",
+        "../../../assets/css/nubart.css?v=19"
       ],
       "scripts": [
         "https://plausible.io/js/pa-_SS5raLBVT-tHypWms35n.js",
         "/js/cookieconsent-config.js",
         "../../../assets/vendor/lazysizes/lazysizes.min.js",
         "../../../assets/vendor/aos/aos.js",
-        "../../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js",
         "../../../assets/vendor/glightbox/js/glightbox.min.js",
         "../../../assets/vendor/isotope-layout/isotope.pkgd.min.js",
         "../../../assets/vendor/swiper/swiper-bundle.min.js",
         "../../../assets/js/main-min.js",
         "//js.hs-scripts.com/2430134.js",
         "/js/cookieconsent-config.js",
-        "../../../assets/js/zoho-lightbox.js"
+        "../../../assets/js/zoho-lightbox.js",
+        "../../../assets/js/nubart-chrome.js?v=18"
       ],
-      "bootstrap_data_attributes": {
-        "data-bs-toggle": 13,
-        "data-bs-target": 13,
-        "data-bs-parent": 13
-      },
+      "bootstrap_data_attributes": {},
       "bootstrap_like_classes": [
-        "accordion",
-        "accordion-body",
-        "accordion-button",
-        "accordion-collapse",
-        "accordion-flush",
-        "accordion-header",
-        "accordion-item",
         "bi",
         "bi-arrow-up-short",
         "bi-at",
@@ -8839,8 +8829,6 @@
         "col-lg-8",
         "col-md-12",
         "col-md-6",
-        "collapse",
-        "collapsed",
         "container",
         "d-flex",
         "d-none",
@@ -17477,7 +17465,7 @@
         "../assets/css/custom.css",
         "../assets/css/zoho-lightbox.css",
         "../assets/css/live-calculator.css",
-        "../assets/css/nubart.css?v=17",
+        "../assets/css/nubart.css?v=19",
         "../assets/css/nubart-chrome.css?v=27",
         "../assets/css/nubart-live.css?v=17"
       ],
@@ -22477,13 +22465,13 @@
         "../assets/vendor/swiper/swiper-bundle.min.css",
         "../assets/css/style.css",
         "../assets/css/custom.css",
-        "../assets/css/zoho-lightbox.css"
+        "../assets/css/zoho-lightbox.css",
+        "../assets/css/nubart.css?v=19"
       ],
       "scripts": [
         "https://plausible.io/js/pa-_SS5raLBVT-tHypWms35n.js",
         "/js/cookieconsent-config.js",
         "../assets/vendor/lazysizes/lazysizes.min.js",
-        "../assets/vendor/bootstrap/js/bootstrap.bundle.min.js",
         "../assets/vendor/swiper/swiper-bundle.min.js",
         "../assets/vendor/glightbox/js/glightbox.min.js",
         "../assets/vendor/aos/aos.js",
@@ -22491,21 +22479,11 @@
         "../assets/js/main-min.js",
         "//js.hs-scripts.com/2430134.js",
         "/js/cookieconsent-config.js",
-        "../assets/js/zoho-lightbox.js"
+        "../assets/js/zoho-lightbox.js",
+        "../assets/js/nubart-chrome.js?v=18"
       ],
-      "bootstrap_data_attributes": {
-        "data-bs-toggle": 13,
-        "data-bs-target": 13,
-        "data-bs-parent": 13
-      },
+      "bootstrap_data_attributes": {},
       "bootstrap_like_classes": [
-        "accordion",
-        "accordion-body",
-        "accordion-button",
-        "accordion-collapse",
-        "accordion-flush",
-        "accordion-header",
-        "accordion-item",
         "bi",
         "bi-arrow-up-short",
         "bi-at",
@@ -22543,8 +22521,6 @@
         "col-lg-8",
         "col-md-12",
         "col-md-6",
-        "collapse",
-        "collapsed",
         "container",
         "d-flex",
         "d-none",
@@ -32306,34 +32282,24 @@
         "../assets/vendor/glightbox/css/glightbox.min.css",
         "../assets/vendor/swiper/swiper-bundle.min.css",
         "../assets/css/style.css",
-        "../assets/css/custom.css"
+        "../assets/css/custom.css",
+        "../assets/css/nubart.css?v=19"
       ],
       "scripts": [
         "https://plausible.io/js/pa-_SS5raLBVT-tHypWms35n.js",
         "/js/cookieconsent-config.js",
         "../assets/vendor/lazysizes/lazysizes.min.js",
-        "../assets/vendor/bootstrap/js/bootstrap.bundle.min.js",
         "../assets/vendor/swiper/swiper-bundle.min.js",
         "../assets/vendor/glightbox/js/glightbox.min.js",
         "../assets/vendor/aos/aos.js",
         "../assets/vendor/isotope-layout/isotope.pkgd.min.js",
         "../assets/js/main-min.js",
         "//js.hs-scripts.com/2430134.js",
-        "/js/cookieconsent-config.js"
+        "/js/cookieconsent-config.js",
+        "../assets/js/nubart-chrome.js?v=18"
       ],
-      "bootstrap_data_attributes": {
-        "data-bs-toggle": 13,
-        "data-bs-target": 13,
-        "data-bs-parent": 13
-      },
+      "bootstrap_data_attributes": {},
       "bootstrap_like_classes": [
-        "accordion",
-        "accordion-body",
-        "accordion-button",
-        "accordion-collapse",
-        "accordion-flush",
-        "accordion-header",
-        "accordion-item",
         "bi",
         "bi-arrow-up-short",
         "bi-at",
@@ -32371,8 +32337,6 @@
         "col-lg-8",
         "col-md-12",
         "col-md-6",
-        "collapse",
-        "collapsed",
         "container",
         "d-flex",
         "d-none",
@@ -37899,7 +37863,8 @@
         "../../assets/css/style.css",
         "../../assets/css/custom.css",
         "../../assets/css/zoho-lightbox.css",
-        "../../assets/css/translate-calculator.css"
+        "../../assets/css/translate-calculator.css",
+        "../../assets/css/nubart.css?v=19"
       ],
       "scripts": [
         "/js/cookieconsent-config.js",
@@ -37913,24 +37878,17 @@
         "../../assets/js/main-min.js",
         "//js.hs-scripts.com/2430134.js",
         "../../assets/js/zoho-lightbox.js",
-        "/js/cookieconsent-config.js"
+        "/js/cookieconsent-config.js",
+        "../../assets/js/nubart-chrome.js?v=18"
       ],
       "bootstrap_data_attributes": {
         "data-bs-ride": 1,
         "data-bs-interval": 1,
         "data-bs-pause": 1,
-        "data-bs-target": 23,
-        "data-bs-slide-to": 3,
-        "data-bs-toggle": 20,
-        "data-bs-parent": 20
+        "data-bs-target": 3,
+        "data-bs-slide-to": 3
       },
       "bootstrap_like_classes": [
-        "accordion",
-        "accordion-body",
-        "accordion-button",
-        "accordion-collapse",
-        "accordion-header",
-        "accordion-item",
         "bi",
         "bi-arrow-up-short",
         "bi-box-arrow-down",
@@ -37992,8 +37950,6 @@
         "col-sm-5",
         "col-sm-6",
         "col-sm-7",
-        "collapse",
-        "collapsed",
         "container",
         "d-block",
         "d-flex",
@@ -42286,34 +42242,24 @@
         "../assets/vendor/glightbox/css/glightbox.min.css",
         "../assets/vendor/swiper/swiper-bundle.min.css",
         "../assets/css/style.css",
-        "../assets/css/custom.css"
+        "../assets/css/custom.css",
+        "../assets/css/nubart.css?v=19"
       ],
       "scripts": [
         "https://plausible.io/js/pa-_SS5raLBVT-tHypWms35n.js",
         "/js/cookieconsent-config.js",
         "../assets/vendor/lazysizes/lazysizes.min.js",
-        "../assets/vendor/bootstrap/js/bootstrap.bundle.min.js",
         "../assets/vendor/swiper/swiper-bundle.min.js",
         "../assets/vendor/glightbox/js/glightbox.min.js",
         "../assets/vendor/aos/aos.js",
         "../assets/vendor/isotope-layout/isotope.pkgd.min.js",
         "../assets/js/main-min.js",
         "//js.hs-scripts.com/2430134.js",
-        "/js/cookieconsent-config.js"
+        "/js/cookieconsent-config.js",
+        "../assets/js/nubart-chrome.js?v=18"
       ],
-      "bootstrap_data_attributes": {
-        "data-bs-toggle": 13,
-        "data-bs-target": 13,
-        "data-bs-parent": 13
-      },
+      "bootstrap_data_attributes": {},
       "bootstrap_like_classes": [
-        "accordion",
-        "accordion-body",
-        "accordion-button",
-        "accordion-collapse",
-        "accordion-flush",
-        "accordion-header",
-        "accordion-item",
         "bi",
         "bi-arrow-up-short",
         "bi-at",
@@ -42351,8 +42297,6 @@
         "col-lg-8",
         "col-md-12",
         "col-md-6",
-        "collapse",
-        "collapsed",
         "container",
         "d-flex",
         "d-none",
@@ -51404,34 +51348,24 @@
         "../../assets/vendor/glightbox/css/glightbox.min.css",
         "../../assets/vendor/swiper/swiper-bundle.min.css",
         "../../assets/css/style.css",
-        "../../assets/css/custom.css"
+        "../../assets/css/custom.css",
+        "../../assets/css/nubart.css?v=19"
       ],
       "scripts": [
         "https://plausible.io/js/pa-_SS5raLBVT-tHypWms35n.js",
         "/js/cookieconsent-config.js",
         "../../assets/vendor/lazysizes/lazysizes.min.js",
-        "../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js",
         "../../assets/vendor/swiper/swiper-bundle.min.js",
         "../../assets/vendor/glightbox/js/glightbox.min.js",
         "../../assets/vendor/aos/aos.js",
         "../../assets/vendor/isotope-layout/isotope.pkgd.min.js",
         "../../assets/js/main-min.js",
         "//js.hs-scripts.com/2430134.js",
-        "/js/cookieconsent-config.js"
+        "/js/cookieconsent-config.js",
+        "../../assets/js/nubart-chrome.js?v=18"
       ],
-      "bootstrap_data_attributes": {
-        "data-bs-toggle": 13,
-        "data-bs-target": 13,
-        "data-bs-parent": 13
-      },
+      "bootstrap_data_attributes": {},
       "bootstrap_like_classes": [
-        "accordion",
-        "accordion-body",
-        "accordion-button",
-        "accordion-collapse",
-        "accordion-flush",
-        "accordion-header",
-        "accordion-item",
         "bi",
         "bi-arrow-up-short",
         "bi-at",
@@ -51467,8 +51401,6 @@
         "col-lg-8",
         "col-md-12",
         "col-md-6",
-        "collapse",
-        "collapsed",
         "container",
         "d-flex",
         "d-none",
@@ -54746,34 +54678,24 @@
         "../../../assets/vendor/swiper/swiper-bundle.min.css",
         "../../../assets/css/style.css",
         "https://cdn.jsdelivr.net/gh/orestbida/cookieconsent@3.0.1/dist/cookieconsent.css",
-        "../../../assets/css/custom.css"
+        "../../../assets/css/custom.css",
+        "../../../assets/css/nubart.css?v=19"
       ],
       "scripts": [
         "https://plausible.io/js/pa-_SS5raLBVT-tHypWms35n.js",
         "/js/cookieconsent-config.js",
         "../../../assets/vendor/lazysizes/lazysizes.min.js",
         "../../../assets/vendor/aos/aos.js",
-        "../../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js",
         "../../../assets/vendor/glightbox/js/glightbox.min.js",
         "../../../assets/vendor/isotope-layout/isotope.pkgd.min.js",
         "../../../assets/vendor/swiper/swiper-bundle.min.js",
         "../../../assets/js/main-min.js",
         "//js.hs-scripts.com/2430134.js",
-        "/js/cookieconsent-config.js"
+        "/js/cookieconsent-config.js",
+        "../../../assets/js/nubart-chrome.js?v=18"
       ],
-      "bootstrap_data_attributes": {
-        "data-bs-toggle": 13,
-        "data-bs-target": 13,
-        "data-bs-parent": 13
-      },
+      "bootstrap_data_attributes": {},
       "bootstrap_like_classes": [
-        "accordion",
-        "accordion-body",
-        "accordion-button",
-        "accordion-collapse",
-        "accordion-flush",
-        "accordion-header",
-        "accordion-item",
         "bi",
         "bi-arrow-up-short",
         "bi-at",
@@ -54808,8 +54730,6 @@
         "col-lg-8",
         "col-md-12",
         "col-md-6",
-        "collapse",
-        "collapsed",
         "container",
         "d-flex",
         "d-none",
@@ -63034,7 +62954,7 @@
         "../assets/css/custom.css",
         "../assets/css/zoho-lightbox.css",
         "../assets/css/sync-calculator.css",
-        "../assets/css/nubart.css?v=17",
+        "../assets/css/nubart.css?v=19",
         "../assets/css/nubart-chrome.css?v=27",
         "../assets/css/nubart-sync.css?v=5"
       ],

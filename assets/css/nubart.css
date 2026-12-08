@@ -291,7 +291,9 @@
 .nb-theme .nb-accordion {
     --nb-accordion-highlight: color-mix(in srgb, var(--nb-accent) 14%, var(--nb-surface));
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: var(--nb-space-2);
+    min-inline-size: 0;
 }
 .nb-theme .nb-accordion .accordion-item {
     overflow: clip;
@@ -369,6 +371,7 @@
 /* Controlled accordion variant preserves question headings and native button keyboard behavior. */
 .nb-theme .nb-accordion--controlled > .nb-accordion__item {
     display: block;
+    min-inline-size: 0;
     overflow: clip;
     border: 1px solid var(--nb-line);
     border-radius: var(--nb-radius-small);
@@ -417,8 +420,9 @@
     .nb-theme .nb-accordion--controlled > .nb-accordion__item { border-color: CanvasText; }
     .nb-theme .nb-accordion--controlled .nb-accordion__trigger:focus-visible { outline-color: Highlight; }
 }
-.nb-theme .nb-accordion--controlled .nb-accordion__panel { background-color: var(--nb-accordion-answer); color: var(--nb-muted); }
-.nb-theme .nb-accordion--controlled .nb-accordion__body { padding: var(--nb-space-4); text-align: start; }
+.nb-theme .nb-accordion--controlled .nb-accordion__panel { min-inline-size: 0; background-color: var(--nb-accordion-answer); color: var(--nb-muted); }
+.nb-theme .nb-accordion--controlled .nb-accordion__body { min-inline-size: 0; padding: var(--nb-space-4); text-align: start; }
+.nb-theme .nb-accordion :is(.accordion-body, .nb-accordion__body) img { max-inline-size: 100%; block-size: auto; }
 .nb-theme .nb-accordion--controlled .nb-accordion__body .lead { font: inherit; }
 .nb-theme .nb-accordion--controlled .nb-accordion__body > :last-child { margin-block-end: 0; }
 @supports (transition-behavior: allow-discrete) {
