@@ -1,7 +1,7 @@
 {
   "generated_by": ".claude/scripts/audit-asset-graph.py",
   "site_inventory_upstream_master": "e194a818b5ad5a3b4101d692f64dcb3039b79665",
-  "site_inventory_sha256": "89a1db681b66b910ae9f3f7ae49e02baf7e55a8c62bef370bb2b16b77afdf47c",
+  "site_inventory_sha256": "dd9c81ede1789920ad863c8d6c8cb173b6b5b833ca5b2c694ed8e83d8ffe7a2c",
   "tracked_html_count": 571,
   "direct_local_asset_count": 72,
   "direct_stylesheet_count": 40,
@@ -1664,7 +1664,7 @@
       "bytes": 56222
     },
     "assets/vendor/bootstrap/js/bootstrap.bundle.min.js": {
-      "direct_route_count": 377,
+      "direct_route_count": 376,
       "modules": [],
       "literal_loaders": [],
       "bytes": 78129
@@ -3627,8 +3627,8 @@
     },
     {
       "path": "assets/vendor/bootstrap/js/bootstrap.bundle.min.js",
-      "direct_route_count": 377,
-      "reachable_route_count": 377,
+      "direct_route_count": 376,
+      "reachable_route_count": 376,
       "direct_reference_kinds": [
         "script"
       ],

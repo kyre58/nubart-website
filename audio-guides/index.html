@@ -80,7 +80,7 @@
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.nubart.eu/audio-guides/",
-        "dateModified": "2026-12-01"
+        "dateModified": "2026-12-08"
       },
       "additionalProperty": [
         {
@@ -557,20 +557,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </article>
             </div>
 
-            <div class="accordion nb-accordion mt-4" id="nonTransferableAccordion">
-                <div class="accordion-item">
-                    <h3 class="accordion-header" id="headingNonTransf">
-                        <button class="accordion-button collapsed" type="button"
-                                data-bs-toggle="collapse"
-                                data-bs-target="#collapseNonTransf" aria-expanded="false"
-                                aria-controls="collapseNonTransf">
+            <div class="nb-accordion mt-4 nb-accordion--controlled" id="nonTransferableAccordion" data-nb-accordion="single">
+                <div class="nb-accordion__item">
+                    <h3 class="nb-accordion__heading" id="headingNonTransf">
+                        <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapseNonTransf">
                             <svg class="nb-icon nb-accordion__icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#lock-fill"/></svg>
                             <span class="nb-accordion__label">How are Nubart's QR codes non-transferable?</span>
                         </button>
                     </h3>
-                    <div id="collapseNonTransf" class="accordion-collapse collapse" aria-labelledby="headingNonTransf"
-                         data-bs-parent="#nonTransferableAccordion">
-                        <div class="accordion-body">
+                    <div id="collapseNonTransf" class="nb-accordion__panel" aria-labelledby="headingNonTransf" hidden>
+                        <div class="nb-accordion__body">
                             <div class="row">
                                 <div class="col-lg-5 pt-3 pt-lg-0 order-2 order-lg-1">
                                     <p class="lead">An audio guide is an important additional service offered by your
@@ -660,20 +656,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </div>
                     </div>
                 </div>
-                <div class="accordion-item" id="EnvironmentAccordion">
-                    <h3 class="accordion-header" id="headingEnvironment">
-                        <button class="accordion-button collapsed" type="button"
-                                data-bs-toggle="collapse"
-                                data-bs-target="#collapseEnvironment" aria-expanded="false"
-                                aria-controls="collapseEnvironment">
+                <div class="nb-accordion__item" id="EnvironmentAccordion">
+                    <h3 class="nb-accordion__heading" id="headingEnvironment">
+                        <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapseEnvironment">
                             <svg class="nb-icon nb-accordion__icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#box"/></svg>
                             <span class="nb-accordion__label">Are Nubart's physical cards environmentally friendly?</span>
                         </button>
                     </h3>
-                    <div id="collapseEnvironment" class="accordion-collapse collapse"
-                         aria-labelledby="headingEnvironment"
-                         data-bs-parent="#nonTransferableAccordion">
-                        <div class="accordion-body">
+                    <div id="collapseEnvironment" class="nb-accordion__panel" aria-labelledby="headingEnvironment" hidden>
+                        <div class="nb-accordion__body">
                             <div>
                                 <p class="lead"> At Nubart we care about the environment! You can choose the ecological
                                     material on which you want to print your cards:</p>
@@ -816,21 +807,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <p class="nb-lede text-center mb-4">At Nubart, we are specialists in PWAs (QR audio guides) since 2016. The trend of moving away from traditional devices and native apps in
                     favour of PWAs is growing. Nevertheless, we often receive queries related to this paradigm shift:</p>
                 <div class="col-12">
-                    <div class="accordion nb-accordion" id="guide-concerns-accordion">
-                        <div class="accordion-item" id="no-WifiAccordion">
-                            <h3 class="accordion-header" id="headingno-Wifi">
-                                <button class="accordion-button collapsed" type="button"
-                                        data-bs-toggle="collapse"
-                                        data-bs-target="#collapseno-Wifi" aria-expanded="false"
-                                        aria-controls="collapseno-Wifi">
+                    <div class="nb-accordion nb-accordion--controlled" id="guide-concerns-accordion" data-nb-accordion="single">
+                        <div class="nb-accordion__item" id="no-WifiAccordion">
+                            <h3 class="nb-accordion__heading" id="headingno-Wifi">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapseno-Wifi">
                                     <svg class="nb-icon nb-accordion__icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#wifi-off"/></svg>
                                     <span class="nb-accordion__label">Does this work reliably in older buildings with poor internet connection?</span>
                                 </button>
                             </h3>
-                            <div id="collapseno-Wifi" class="accordion-collapse collapse"
-                                 aria-labelledby="headingno-Wifi"
-                                 data-bs-parent="#guide-concerns-accordion">
-                                <div class="accordion-body text-start">
+                            <div id="collapseno-Wifi" class="nb-accordion__panel" aria-labelledby="headingno-Wifi" hidden>
+                                <div class="nb-accordion__body text-start">
 
                                     <div>
                                         <p class="lead">
@@ -848,20 +834,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                 </div>
                             </div>
                         </div>
-                        <div class="accordion-item" id="QR-codeAccordion">
-                            <h3 class="accordion-header" id="headingQR-code">
-                                <button class="accordion-button collapsed" type="button"
-                                        data-bs-toggle="collapse"
-                                        data-bs-target="#collapseQR-code" aria-expanded="false"
-                                        aria-controls="collapseQR-code">
+                        <div class="nb-accordion__item" id="QR-codeAccordion">
+                            <h3 class="nb-accordion__heading" id="headingQR-code">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapseQR-code">
                                     <svg class="nb-icon nb-accordion__icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#qr-code-scan"/></svg>
                                     <span class="nb-accordion__label">What about visitors who don't know how to scan QR codes?</span>
                                 </button>
                             </h3>
-                            <div id="collapseQR-code" class="accordion-collapse collapse"
-                                 aria-labelledby="headingQR-code"
-                                 data-bs-parent="#guide-concerns-accordion">
-                                <div class="accordion-body text-start">
+                            <div id="collapseQR-code" class="nb-accordion__panel" aria-labelledby="headingQR-code" hidden>
+                                <div class="nb-accordion__body text-start">
 
                                     <div>
                                         <p class="lead">
@@ -883,20 +864,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                 </div>
                             </div>
                         </div>
-                        <div class="accordion-item" id="no-phoneAccordion">
-                            <h3 class="accordion-header" id="headingno-phone">
-                                <button class="accordion-button collapsed" type="button"
-                                        data-bs-toggle="collapse"
-                                        data-bs-target="#collapseno-phone" aria-expanded="false"
-                                        aria-controls="collapseno-phone">
+                        <div class="nb-accordion__item" id="no-phoneAccordion">
+                            <h3 class="nb-accordion__heading" id="headingno-phone">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapseno-phone">
                                     <svg class="nb-icon nb-accordion__icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#phone"/></svg>
                                     <span class="nb-accordion__label">How do we handle the small percentage of visitors without smartphones?</span>
                                 </button>
                             </h3>
-                            <div id="collapseno-phone" class="accordion-collapse collapse"
-                                 aria-labelledby="headingno-phone"
-                                 data-bs-parent="#guide-concerns-accordion">
-                                <div class="accordion-body text-start">
+                            <div id="collapseno-phone" class="nb-accordion__panel" aria-labelledby="headingno-phone" hidden>
+                                <div class="nb-accordion__body text-start">
 
                                     <div>
                                         <p class="lead">
@@ -915,20 +891,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                 </div>
                             </div>
                         </div>
-                        <div class="accordion-item" id="no-headphoneAccordion">
-                            <h3 class="accordion-header" id="headingno-headphone">
-                                <button class="accordion-button collapsed" type="button"
-                                        data-bs-toggle="collapse"
-                                        data-bs-target="#collapseno-headphone" aria-expanded="false"
-                                        aria-controls="collapseno-headphone">
+                        <div class="nb-accordion__item" id="no-headphoneAccordion">
+                            <h3 class="nb-accordion__heading" id="headingno-headphone">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapseno-headphone">
                                     <svg class="nb-icon nb-accordion__icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#earbuds"/></svg>
                                     <span class="nb-accordion__label">Will visitors disturb others if they listen without headphones?</span>
                                 </button>
                             </h3>
-                            <div id="collapseno-headphone" class="accordion-collapse collapse"
-                                 aria-labelledby="headingno-headphone"
-                                 data-bs-parent="#guide-concerns-accordion">
-                                <div class="accordion-body text-start">
+                            <div id="collapseno-headphone" class="nb-accordion__panel" aria-labelledby="headingno-headphone" hidden>
+                                <div class="nb-accordion__body text-start">
 
                                     <div>
                                         <p class="lead">
@@ -1234,11 +1205,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- nubart:footer:end -->
 
 <!-- Critical JS Files -->
-<script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
 <script src="../assets/vendor/glightbox/js/glightbox.min.js" defer></script>
 
 <!-- Non-Critical JS Files - Still deferred but loaded directly -->
-<script src="../assets/js/nubart-chrome.js?v=14" defer></script>
+<script src="../assets/js/nubart-chrome.js?v=18" defer></script>
 <script src="../assets/js/nubart-hubspot.js" defer></script>
 
 <!-- Hubspot Analytics scripts with proper async loading -->
