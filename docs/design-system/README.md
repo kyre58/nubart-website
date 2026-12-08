@@ -2,6 +2,8 @@
 
 This fork is where we develop and test design changes. Nubart applies the approved changes to the original repository. Do not send pull requests or deploy to the original site. No handoff has been sent yet.
 
+For the proposed rollout across all languages and the retirement of Bootstrap and Dewi, see the [sitewide migration plan](MIGRATION-PLAN.md).
+
 ## Work in small batches
 
 1. Sync with `upstream/master` and record the upstream commit used for the batch. `upstream` is `nubart/nubart.github.io`; `origin` is `kyre58/nubart-website`.

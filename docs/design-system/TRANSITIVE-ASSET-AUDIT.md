@@ -1,0 +1,77 @@
+# Transitive asset and runtime audit
+
+**Snapshot:** 2026-12-08 · Branch `redesign` · Upstream baseline `e194a818`
+
+See the tracked-route baseline in [`SITE-INVENTORY.md`](SITE-INVENTORY.md). The generated static graph is [`asset-dependency-audit.json`](asset-dependency-audit.json), produced from [`site-inventory.json`](site-inventory.json) by [`.claude/scripts/audit-asset-graph.py`](../../.claude/scripts/audit-asset-graph.py).
+
+```sh
+python3 .claude/scripts/audit-site-dependencies.py
+python3 .claude/scripts/audit-asset-graph.py
+python3 .claude/scripts/audit-asset-graph.py --check
+```
+
+## Findings
+
+- The graph follows direct HTML stylesheet/script tags into **40 local CSS and 31 local JS sources**. It scans CSS `@import`/`url()`, static JS module/worker/literal `script.src`/`fetch` references, inline `<style>` blocks/attributes, and inline script URL literals. The scan found **no missing local HTML stylesheet/script references** (excluding Cloudflare-injected `/cdn-cgi/`), but did find two broken legacy theme background URLs, below.
+- High-use direct assets remain widespread. Counts are unique routes, not occurrences; consumers overlap.
+
+| Asset | Routes | Notes |
+| --- | ---: | --- |
+| `assets/vendor/bootstrap/css/bootstrap.min.css` | 454 | Additional Bootstrap CSS variants account for the 457-page grouped count. |
+| `assets/vendor/bootstrap/js/bootstrap.bundle.min.js` | 384 | 51 of these routes contain static `data-bs-*` hooks; the other 333 have no detected HTML hooks. This is a cleanup lead, not proof against runtime-generated use. |
+| `assets/vendor/bootstrap-icons/bootstrap-icons.min.css` | 410 | Another 9 routes reference the unminified stylesheet. |
+| `assets/css/style.css` | 426 | Legacy Dewi theme; contains shared URL errors. |
+| `assets/css/custom.css` | 418 | Site-specific rules remain; do not remove before rule-by-rule migration. |
+| `assets/js/main-min.js` / `main.js` | 356 / 29 | Dewi initialization remains; scripts call AOS, GLightbox, Swiper and Isotope. |
+| `assets/css/mdb.min.css` / `assets/js/mdb.min.js` | 0 / 14 | The JS bundle remains on a small group; the CSS file has no direct HTML references in this snapshot. |
+| `assets/js/nubart-chrome.js` | 85 | Existing Nubart-owned shell behavior. |
+| `assets/js/zoho-lightbox.js` | 153 | Zoho form adapter. |
+| `assets/js/nubart-hubspot.js` | 6 | Lazy HubSpot form adapter. |
+
+### Broken CSS URL references
+
+`assets/css/style.css` has two legacy references resolved from its actual directory to nonexistent `assets/assets/img/...` paths:
+
+- `../assets/img/about-boxes-bg1.jpg` → missing image; the rule is used by **34 pages** with `.about-boxes`.
+- `../assets/img/testimonials-bg2.webp` → wrong relative path; the image exists at `assets/img/testimonials-bg2.webp`, and the rule is used by **43 pages** with `.testimonials`.
+
+A browser smoke check confirmed 404s on `de/index.html` and `fr/index.html` for the first path, and `de/audioguides/index.html` for the second. No replacement image was guessed and no CSS was changed; handle these with the legacy-theme/page-family visual migration.
+
+### External services discovered in source
+
+These figures count source references by route, not successful runtime requests. CTA links are not equivalent to loading an integration.
+
+| Service/host | Referencing routes | Source/role |
+| --- | ---: | --- |
+| `cdn.jsdelivr.net` | 488 | Cookie-consent CSS/ES module plus QR-code library on a few trial pages. |
+| `plausible.io` | 437 | Direct analytics script. |
+| `www.googletagmanager.com` | 437 | Inline GTM loader; the cookie config updates consent-mode/data-layer state. |
+| `js.hs-scripts.com` | 419 | HubSpot tracking script. |
+| `js.hsforms.net` | 31 | HubSpot embed script: direct and lazy-loaded adapter paths. |
+| `share.hsforms.com` | 412 | HubSpot form CTA destinations, not necessarily network loads. |
+| `forms.zohopublic.eu` | 288 | Zoho form CTA/config destinations. |
+| `player.vimeo.com` | 86 | Video links/frames. |
+| `play.gumlet.io` | 7 | Video frames. |
+| `fonts.googleapis.com` | 1 | External font stylesheet. |
+| `www.nubart.eu`, `www.nub.art`, `nubart-sync.com` | 14 / 4 / 1 | Other referenced domains; classify/retain links deliberately. |
+
+`js/cookieconsent-config.js` imports CookieConsent 3.0.1 as an ES module from jsDelivr on 459 routes; the hosted CookieConsent stylesheet appears on 440. The static scan also identified HubSpot's lazy `https://js.hsforms.net/forms/embed/v2.js` loader in the Nubart adapter. Preserve these as explicit, owner-approved vendor integrations or replace them deliberately; they are not Bootstrap/Dewi assets.
+
+## Runtime sample
+
+A headless Chromium smoke pass loaded 15 representative pages at **390, 780 and 1440 CSS pixels** (45 page/viewport loads). It covered the English home/contact, TRANSLATE, accordion, trial, customer-story and GPS pages, plus German, Spanish, Hebrew, Japanese and localized home/article pages. Third-party requests were intercepted and blocked before leaving the local preview; no forms were submitted and no tracking/video/form service received a request.
+
+- Every page reached `readyState=complete`; first-party requests returned successfully except the three confirmed CSS background 404s. No first-party network failures were recorded.
+- At 390px and 1440px the sample had no horizontal overflow. At **780px**, three article routes overflow because the legacy `.secondary-menu-list` remains a single long row: German `de/audioguides/als-postkarte-im-museumsshop.html` by 564px, Spanish `es/audioguias/audioguia-codigo-qr-sin-auriculares.html` by 338px, and Hebrew `he/ai-simultaneous-interpretation/nubart-translate-comparison.html` by 184px. `de/audioguides/index.html` has the same 564px menu overflow. Record these as baseline header issues for the locale-shell pilot; no navigation CSS was changed here.
+- With external scripts deliberately blocked, `de/audioguides/index.html` throws `ReferenceError: hbspt is not defined` from its inline `hbspt.forms.create()` call. This documents an integration failure path when the HubSpot embed does not load, not a reproduced failure with the vendor available. Do not treat blocked-vendor console errors as local asset failures.
+- The blocked outbound request sample included jsDelivr, Plausible, Google Tag Manager, Vimeo and HubSpot Forms. This test was intentionally non-submitting and privacy-isolated.
+
+## Limits and next actions
+
+This is a static graph plus a **representative**, not exhaustive, runtime crawl. Literal scans cannot discover constructed URLs, every browser-injected import, requests made inside third-party code, consent-gated requests after user choice, or all page-specific interactions. The headless run blocks external services, so it does not verify successful form/video/consent operation. It must not be described as a production network audit.
+
+1. Keep the external hosts above in an explicit integration allowlist with an owner and purpose; review the analytics/consent behavior before changing it.
+2. Audit `.about-boxes` and `.testimonials` layouts while replacing Dewi; decide the intended image treatment rather than restoring old appearance by guesswork.
+3. Replace the legacy secondary-menu layout in the localized shell and re-test intermediate tablet widths, especially RTL.
+4. Replace Bootstrap-backed interactions on a public English reference page, then migrate matched locale families. Leave contract/private/internal routes and their content untouched until owner decisions are recorded.
+5. Retain `custom.css`, Dewi JS and vendor files until route-level/runtime consumers are migrated and the final production-output crawl proves them unused.
