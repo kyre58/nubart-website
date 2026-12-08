@@ -1,6 +1,40 @@
+/* The feature row replaces the former Bootstrap 8/4 grid while keeping its 24px gutters. */
+.nb-features__row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+    margin-block-start: calc(-1 * var(--nb-space-5));
+    margin-inline: calc(-1 * var(--nb-space-3));
+}
+.nb-features__copy,
+.nb-features__visual {
+    min-inline-size: 0;
+    margin-block-start: var(--nb-space-5);
+    padding-inline: var(--nb-space-3);
+}
+@media (min-width: 36rem) {
+    .nb-features__row { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+}
+
+/* Scoped status pills distinguish included modules from features with a fee. */
+.nb-features__badge {
+    display: inline-block;
+    padding: .35em .65em;
+    border-radius: 50rem;
+    font-size: .75em;
+    font-weight: 700;
+    line-height: 1;
+    text-align: center;
+    vertical-align: baseline;
+    white-space: nowrap;
+}
+.nb-features__badge--included { background: #198754; color: #fff; }
+.nb-features__badge--fee { background: #ffc107; color: #212529; }
+
 /* Media composition within illustrated GUIDE feature cards. */
 .nb-features__media {
     display: grid;
+    margin: 0;
     justify-items: center;
     gap: var(--nb-space-2);
     text-align: center;

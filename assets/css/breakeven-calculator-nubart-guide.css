@@ -85,8 +85,10 @@
 
 .breakeven-calc .bc-inp input {
     width: 100%;
+    appearance: none;
     font-family: inherit;
     font-size: 15px;
+    line-height: 1.5;
     font-weight: 600;
     color: #0f2e2e;
     padding: 10px 12px;
@@ -160,6 +162,9 @@
     color: rgba(255, 255, 255, .7);
     margin-top: 10px;
 }
+
+/* Preserve the Bootstrap Reboot size for the calculator source note. */
+.nb-article__muted small { font-size: .875em; }
 
 /* The redesigned article opts into the shared flat pricing panels. */
 .nb-theme .breakeven-calc {

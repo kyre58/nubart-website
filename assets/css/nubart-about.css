@@ -2,8 +2,16 @@
 .nb-about-page .nb-inner-intro .nb-lede + p { margin-block-start: var(--nb-space-3); }
 .nb-about-page .nb-inner-intro .nb-actions,
 .nb-about-page__grid { margin-block-start: var(--nb-space-5); }
-.nb-about-page__grid .nb-card > p { color: var(--nb-muted); }
+.nb-about-page__grid .nb-card > p { margin-block-start: 0; color: var(--nb-muted); }
 .nb-about-page__grid .nb-card > p:last-child { margin-block-end: 0; }
+.nb-about-page__card-heading {
+    display: flex;
+    align-items: center;
+    gap: var(--nb-space-4);
+    margin-block-end: var(--nb-space-4);
+}
+.nb-about-page__card-heading .nb-card__title { margin: 0; }
+.nb-about-page__team-links { display: flex; flex-wrap: wrap; gap: var(--nb-space-4); }
 
 .nb-about-page__timeline {
     max-inline-size: 54rem;

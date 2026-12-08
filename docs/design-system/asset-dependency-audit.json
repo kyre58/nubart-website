@@ -1,7 +1,7 @@
 {
   "generated_by": ".claude/scripts/audit-asset-graph.py",
   "site_inventory_upstream_master": "e194a818b5ad5a3b4101d692f64dcb3039b79665",
-  "site_inventory_sha256": "c73dea6faccd97758af4cc51eae2fc22d5adcffe859cb3e49aedf33a8ea3d9a9",
+  "site_inventory_sha256": "cf3dc33751d3e7994c85781d817b075d07b719bfb86db111b679160f85a7c93b",
   "tracked_html_count": 571,
   "direct_local_asset_count": 72,
   "direct_stylesheet_count": 40,
@@ -273,7 +273,7 @@
       "bytes": 163996
     },
     "assets/vendor/bootstrap/css/bootstrap.min.css": {
-      "direct_route_count": 454,
+      "direct_route_count": 441,
       "imports": [],
       "urls": [],
       "bytes": 163891
@@ -1464,10 +1464,10 @@
       "bytes": 3463
     },
     "assets/css/nubart.css": {
-      "direct_route_count": 110,
+      "direct_route_count": 114,
       "imports": [],
       "urls": [],
-      "bytes": 17996
+      "bytes": 18060
     },
     "assets/css/nubart-translate-pilot.css": {
       "direct_route_count": 1,
@@ -1515,13 +1515,13 @@
       "direct_route_count": 5,
       "imports": [],
       "urls": [],
-      "bytes": 4513
+      "bytes": 5421
     },
     "assets/css/nubart-guide-features.css": {
       "direct_route_count": 1,
       "imports": [],
       "urls": [],
-      "bytes": 376
+      "bytes": 1420
     },
     "assets/css/nubart-guide-ai.css": {
       "direct_route_count": 1,
@@ -1557,31 +1557,31 @@
       "direct_route_count": 1,
       "imports": [],
       "urls": [],
-      "bytes": 636
+      "bytes": 794
     },
     "assets/css/nubart-chrome.css": {
       "direct_route_count": 85,
       "imports": [],
       "urls": [],
-      "bytes": 33748
+      "bytes": 34143
     },
     "assets/css/nubart-blog.css": {
       "direct_route_count": 1,
       "imports": [],
       "urls": [],
-      "bytes": 2288
+      "bytes": 2599
     },
     "assets/css/nubart-article.css": {
       "direct_route_count": 76,
       "imports": [],
       "urls": [],
-      "bytes": 6780
+      "bytes": 8125
     },
     "assets/css/nubart-about.css": {
       "direct_route_count": 1,
       "imports": [],
       "urls": [],
-      "bytes": 2430
+      "bytes": 2746
     },
     "assets/css/live-calculator.css": {
       "direct_route_count": 7,
@@ -1611,7 +1611,7 @@
       "direct_route_count": 3,
       "imports": [],
       "urls": [],
-      "bytes": 5935
+      "bytes": 6101
     },
     "assets/css/blog-filter.css": {
       "direct_route_count": 8,
@@ -1664,7 +1664,7 @@
       "bytes": 56222
     },
     "assets/vendor/bootstrap/js/bootstrap.bundle.min.js": {
-      "direct_route_count": 373,
+      "direct_route_count": 368,
       "modules": [],
       "literal_loaders": [],
       "bytes": 78129
@@ -1724,7 +1724,7 @@
       "bytes": 1603
     },
     "assets/js/nubart-chrome.js": {
-      "direct_route_count": 92,
+      "direct_route_count": 96,
       "modules": [],
       "literal_loaders": [],
       "bytes": 10163
@@ -1817,7 +1817,7 @@
       "direct_route_count": 6,
       "modules": [],
       "literal_loaders": [],
-      "bytes": 2141
+      "bytes": 2266
     }
   },
   "assets": [
@@ -1851,7 +1851,7 @@
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 5935
+      "bytes": 6101
     },
     {
       "path": "assets/css/crew-sheet-a5.css",
@@ -1896,7 +1896,7 @@
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 2430
+      "bytes": 2746
     },
     {
       "path": "assets/css/nubart-article.css",
@@ -1905,7 +1905,7 @@
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 6780
+      "bytes": 8125
     },
     {
       "path": "assets/css/nubart-blog.css",
@@ -1914,7 +1914,7 @@
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 2288
+      "bytes": 2599
     },
     {
       "path": "assets/css/nubart-chrome.css",
@@ -1923,7 +1923,7 @@
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 33748
+      "bytes": 34143
     },
     {
       "path": "assets/css/nubart-contact.css",
@@ -1932,7 +1932,7 @@
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 636
+      "bytes": 794
     },
     {
       "path": "assets/css/nubart-customer-detail.css",
@@ -1986,7 +1986,7 @@
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 376
+      "bytes": 1420
     },
     {
       "path": "assets/css/nubart-guide.css",
@@ -1995,7 +1995,7 @@
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 4513
+      "bytes": 5421
     },
     {
       "path": "assets/css/nubart-home.css",
@@ -2062,12 +2062,12 @@
     },
     {
       "path": "assets/css/nubart.css",
-      "direct_route_count": 110,
-      "reachable_route_count": 110,
+      "direct_route_count": 114,
+      "reachable_route_count": 114,
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 17996
+      "bytes": 18060
     },
     {
       "path": "assets/css/portfolio-customers.css",
@@ -3357,7 +3357,7 @@
       "direct_reference_kinds": [
         "script"
       ],
-      "bytes": 2141
+      "bytes": 2266
     },
     {
       "path": "assets/js/breakeven-calculator-nubart-guide-de.js",
@@ -3487,8 +3487,8 @@
     },
     {
       "path": "assets/js/nubart-chrome.js",
-      "direct_route_count": 92,
-      "reachable_route_count": 92,
+      "direct_route_count": 96,
+      "reachable_route_count": 96,
       "direct_reference_kinds": [
         "script"
       ],
@@ -3609,8 +3609,8 @@
     },
     {
       "path": "assets/vendor/bootstrap/css/bootstrap.min.css",
-      "direct_route_count": 454,
-      "reachable_route_count": 454,
+      "direct_route_count": 441,
+      "reachable_route_count": 441,
       "direct_reference_kinds": [
         "stylesheet"
       ],
@@ -3627,8 +3627,8 @@
     },
     {
       "path": "assets/vendor/bootstrap/js/bootstrap.bundle.min.js",
-      "direct_route_count": 373,
-      "reachable_route_count": 373,
+      "direct_route_count": 368,
+      "reachable_route_count": 368,
       "direct_reference_kinds": [
         "script"
       ],

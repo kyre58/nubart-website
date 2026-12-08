@@ -1,6 +1,6 @@
 # Nubart design system workflow
 
-This fork is where we develop and test design changes. Nubart applies the approved changes to the original repository. Do not send pull requests or deploy to the original site. No handoff has been sent yet.
+This repository is the full static-site redesign worktree prepared for Rosa’s review; it is not a production release. The current checkout includes uncommitted and untracked changes that are not present on `origin/redesign`. See the [whole-repository handoff](HANDOFF.md) before transferring or integrating it. Rosa owns decisions about integration, commits, pushes, and deployment.
 
 For the proposed rollout across all languages and the retirement of Bootstrap and Dewi, see the [sitewide migration plan](MIGRATION-PLAN.md).
 
@@ -10,13 +10,13 @@ For the proposed rollout across all languages and the retirement of Bootstrap an
 2. Pick a few English reference pages. Make scoped layout and markup changes, keeping editorial copy, existing destinations, meta tags, JSON-LD (including dates), canonical and hreflang out of the handoff diff. Flag proposed copy or metadata changes for the maintainer rather than bundling them. Don't edit translations as part of a design batch.
 3. Before editing a new page, inventory its sections and controls against the reference pages. Start from the closest matching shared component: full-viewport hero and logo sizing, main and product nav, buttons and link lines, feature badges and sprite icons, flat cards, comparison tables, customer grids, accordions, and pricing where applicable. Reuse the existing markup and states rather than recreating them in page CSS. Introduce a variant only for a different purpose, a distinct layout need, or an integration constraint; document why. Put reusable tokens and primitives in [`nubart.css`](../../assets/css/nubart.css) and shared landing patterns in [`nubart-chrome.css`](../../assets/css/nubart-chrome.css) and [`nubart-chrome.js`](../../assets/js/nubart-chrome.js). Keep page-specific composition and compatibility rules scoped. Leave legacy styles alone outside opted-in pages.
 4. Test desktop, tablet and mobile. Every interactive element must use the shared motion tokens and the same easing and timing for equivalent interactions across pages. Compare the new page side by side with the references at identical viewport sizes. Verify visible hover feedback in both directions, press/open behavior, pointer and touch menus, keyboard focus, reduced motion, and that static cards do not move, tint, or gain a shadow. Exercise menus, forms (without submitting test leads), calculators, and page links. Store visual checks outside the repo. Record useful performance results with the test setup, separately from the handoff instructions.
-5. When ready to hand off, compare against the latest upstream again. Bundle only explicitly listed files. The maintainer should apply the design to her current HTML, not replace a page that may have changed since the reference was made.
+5. Before integrating or releasing, compare against the latest upstream again. For a page-only handoff, bundle explicitly listed files and apply the design to the current HTML rather than replacing a page that may have changed since the reference was made. For the complete redesign worktree, follow [`HANDOFF.md`](HANDOFF.md).
 
 See the [shared component contract](SHARED-COMPONENTS.md) for header/footer ownership, variants, and how to sync marked blocks without changing deployment. For approved marks, favicon provenance, and platform fallbacks, see [Brand Assets](BRAND-ASSETS.md).
 
-## Handing a batch to the maintainer and Claude Code
+## Preparing a page-batch handoff (optional)
 
-Build the ZIP outside the checkout. Put the filled-in [`APPLY.md`](APPLY.md) at the root so the recipient can read it without the fork. Use `files/` for installable files at their intended repo-relative paths, and `reference/` for example HTML only. The instructions must not depend on the preview URL or a script on this fork.
+This ZIP workflow is for a separately reviewed page batch, not for transferring the entire redesign repository. Build the ZIP outside the checkout. Put the filled-in [`APPLY.md`](APPLY.md) at the root so the recipient can read it without the fork. Use `files/` for installable files at their intended repo-relative paths, and `reference/` for example HTML only. The instructions must not depend on the preview URL or a script on this fork.
 
 Ask the maintainer to extract the ZIP and start Claude Code in **her current Nubart repo**. She can paste this prompt with the actual extracted path:
 
@@ -28,7 +28,7 @@ Claude Code will not automatically read a ZIP or an `APPLY.md` outside its check
 
 ### English TRANSLATE
 
-- [Page-specific `APPLY.md`](pages/translate/APPLY.md) is filled in for the first handoff. Keep full reference HTML and component extracts in the delivery, not in the public site tree. The header and footer extracts are reference markup for this page, not a site-wide template yet.
+- [Page-specific `APPLY.md`](pages/translate/APPLY.md) documents the earlier standalone TRANSLATE pilot. It predates the shared shell and is not a current delivery package; regenerate any page-only instructions from the current source before use. The current shared header and footer live in `partials/en/` and are described in [`SHARED-COMPONENTS.md`](SHARED-COMPONENTS.md).
 - Page: [`ai-simultaneous-interpretation/`](../../ai-simultaneous-interpretation/). Reusable pieces include `.nb-wrap` (page gutters), `.nb-section` and `.nb-section-intro` (rhythm and headings), `.nb-grid` and `.nb-card` (layout and surfaces), and `.nb-button` and `.nb-link` (actions and states).
 - In addition to the shared foundation and shell, the page uses `assets/css/nubart-translate-pilot.css`, `assets/js/translate-pilot.js`, `assets/img/icons/nubart-icons.svg`, and derivatives in `assets/img/translate/pilot/`. Keep existing Bootstrap, calculator, and lightbox resources that the pilot still uses.
 - Before sending this page, retain upstream copy and schema rather than copying the pilot head or all its text. Omit the optional local quote-panel scroll tweak to `assets/js/translate-calculator.js` and its `data-calc-instant-scroll` hook unless approved. Retest with the upstream calculator script.
@@ -52,7 +52,7 @@ Claude Code will not automatically read a ZIP or an `APPLY.md` outside its check
 
 ### English GUIDE Online Shop Integration
 
-- Page: [`audio-guides/selling-guide-access-online-api.html`](../../audio-guides/selling-guide-access-online-api.html). Reuses the GUIDE shell, article contents panel, and numbered workflow. The customer reference remains unindexed. See the [GUIDE apply notes](pages/guide/APPLY.md#online-shop-integration-reference).
+- Page: [`audio-guides/selling-guide-access-online-api.html`](../../audio-guides/selling-guide-access-online-api.html). Reuses the GUIDE shell, article contents panel, and numbered workflow. The existing `noindex` directive remains; it is not an access control. See the [GUIDE apply notes](pages/guide/APPLY.md#online-shop-integration-reference).
 
 ### English GUIDE for Zoos
 
@@ -120,10 +120,10 @@ Claude Code will not automatically read a ZIP or an `APPLY.md` outside its check
 - Page: [`audio-guides/content-structure-digital-guides.html`](../../audio-guides/content-structure-digital-guides.html). Uses the GUIDE article layout with nested contents, two navigation diagrams, and a summary callout. See the [article apply notes](pages/article/APPLY.md).
 - Use English title case for the current-page breadcrumb label, even when the label is shorter than the article’s H1.
 - The remaining eleven English hub articles and the unlisted [GPS trigger lines article](../../audio-commentary-system/gps-trigger-lines-vs-radius-circles.html) also use the shared layout. See the [English article rollout notes](pages/article/APPLY.md#remaining-english-articles).
-- The shared component check covers the homepage, all six opted-in product pages, Customers, Contact, About, Legal Notice, Privacy Policy, the Nubart product data policies, the Thank You page, the English Blog hub, and all thirty English article references. It does not modify any unlisted page. The standalone Post-Event Transcript Authorization uses the shared foundation with a dedicated print stylesheet and intentionally has no site chrome. Keep the page notes current, but wait until the whole site is ready to package the final handoff.
+- The shared component check covers the homepage, all six opted-in product pages, Customers, Contact, About, Legal Notice, Privacy Policy, the Nubart product data policies, the Thank You page, the English Blog hub, and all thirty English article references. It does not modify any unlisted page. The standalone Post-Event Transcript Authorization uses the shared foundation with a dedicated print stylesheet and intentionally has no site chrome. Keep these notes as design references; the whole-repository transfer and open review gates are summarized in [`HANDOFF.md`](HANDOFF.md).
 
 ## Cloudflare Git preview (fork only)
 
 Create a separate Git-integrated Pages project connected to `kyre58/nubart-website`. If the existing demo project was created using Direct Upload, it cannot be converted to Git integration. Use no framework preset, leave the build command empty, and use `.` as the output directory. Deploy the fork branch that contains the review changes, not Nubart's repo or production domain.
 
-The root `_headers` file adds `X-Robots-Tag: noindex, nofollow` to this preview. Do not include it in a handoff or deploy it to Nubart production. Noindex does not make a public URL private or disable analytics. A direct build of the fork keeps production analytics and live third-party forms in the page code; for a shared demo where production metrics must stay untouched, use an isolated preview configuration before sharing. The old Direct Upload demo folder is not the source for handoff files.
+The root `_headers` file adds `X-Robots-Tag: noindex, nofollow` to this fork's preview. It remains part of a complete repository transfer but must not be copied into a page-batch ZIP or deployed to Nubart production. Noindex does not make a public URL private or disable analytics. A direct build of the fork keeps production analytics and live third-party forms in the page code; for a shared demo where production metrics must stay untouched, use an isolated preview configuration before sharing. The old Direct Upload demo folder is not the source for handoff files.

@@ -1,6 +1,6 @@
 # Design handoff — [batch and date]
 
-<!-- Template: fill in the brackets and put this file at the root of each handoff ZIP. -->
+<!-- Blank page-batch template only. This is not the whole-repository handoff; use HANDOFF.md for that. Fill every bracket and put this file at the root of a reviewed batch ZIP. -->
 
 - **Nubart revision used for this batch:** `[hash]`
 - **Live files in scope:** `[exact repo-relative paths]`

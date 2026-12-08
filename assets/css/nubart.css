@@ -84,6 +84,7 @@
 }
 
 .nb-theme [hidden] { display: none; }
+.nb-theme.nb-theme--embedded { background-color: transparent; }
 
 /* Draw the underline as a line on each wrapped fragment; animate its length, not text decoration. */
 .nb-theme :is(a.nb-link, .nb-accordion .accordion-body a, .nb-accordion--controlled .nb-accordion__body a, .nb-footer__links :is(a, .nb-cookie)) {

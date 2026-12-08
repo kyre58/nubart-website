@@ -361,6 +361,8 @@ html:has(.nb-site-header--inner):not(:has(.nb-product-nav)) { scroll-padding-blo
     font-size: var(--nb-text-small);
 }
 .nb-breadcrumb .nb-icon { font-size: .7em; }
+.nb-breadcrumb__separator { display: none; }
+@media (min-width: 48rem) { .nb-breadcrumb__separator { display: block; } }
 .nb-breadcrumb__context { margin-inline-start: auto; text-align: end; }
 .nb-breadcrumb__context--inline { margin-inline-start: 0; }
 .nb-breadcrumb__separator--context { display: none; }
@@ -476,6 +478,7 @@ html:has(.nb-site-header--inner):not(:has(.nb-product-nav)) { scroll-padding-blo
 .nb-card__media-body { padding: var(--nb-card-padding); }
 .nb-card__media-body p { color: var(--nb-muted); }
 .nb-card__media-body p:last-child { margin-block-end: 0; }
+.nb-card--media .stretched-link::after { position: absolute; z-index: 1; inset: 0; content: ""; }
 .nb-card--media:has(.stretched-link) {
     --nb-media-card-highlight: color-mix(in srgb, var(--nb-accent) 12%, var(--nb-surface));
     transition: background-color var(--nb-feedback), border-color var(--nb-feedback);
@@ -512,6 +515,8 @@ html:has(.nb-site-header--inner):not(:has(.nb-product-nav)) { scroll-padding-blo
 .nb-comparison thead small { color: inherit; }
 .nb-comparison tbody tr:last-child > * { border-block-end: 0; }
 .nb-comparison small { color: var(--nb-muted); }
+.nb-comparison__heading { display: inline-flex; align-items: center; gap: var(--nb-space-2); }
+.nb-comparison__subtext { display: block; font-size: .875em; font-weight: 400; }
 .nb-comparison .nb-icon { margin-inline-end: .2em; }
 .nb-comparison .nb-positive { color: var(--nb-success); }
 .nb-comparison .nb-negative { color: var(--nb-danger); }

@@ -9,7 +9,8 @@ html:has(> .nb-article-page) { scroll-behavior: auto; }
     --nb-text-display: clamp(2rem, 1.3rem + 2.3vw, 3.55rem);
 }
 .nb-article .nb-title--display { max-inline-size: 30ch; text-wrap: balance; }
-.nb-article .nb-breadcrumb__context { text-align: start; }
+.nb-article :where(p:not(.nb-lede)) { margin-block-start: 0; }
+.nb-article .nb-breadcrumb__context { margin-inline-start: 0; text-align: start; }
 .nb-article__byline {
     display: flex;
     align-items: center;
@@ -32,6 +33,10 @@ html:has(> .nb-article-page) { scroll-behavior: auto; }
 /* Reference pages share the contents rail without reserving an article opening row. */
 .nb-article__layout--reference { grid-template-areas: 'toc' 'prose'; }
 .nb-article__section-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--nb-space-5); }
+.nb-article__service-title { display: flex; align-items: center; gap: var(--nb-space-4); }
+.nb-article__service-level { color: var(--nb-muted); font-size: .875em; font-weight: 400; }
+.nb-article__followup-heading { display: flex; align-items: center; gap: var(--nb-space-2); margin-block-start: var(--nb-space-5); }
+.nb-article__body > .nb-article__process-title { margin: 0; }
 @media (max-width: 61.99rem) {
     .nb-article__layout--reference .nb-article__toc > ul {
         display: grid;
@@ -76,6 +81,20 @@ html:has(> .nb-article-page) { scroll-behavior: auto; }
 }
 .nb-article__video iframe { display: block; inline-size: 100%; block-size: 100%; border: 0; }
 .nb-article__intro { max-inline-size: var(--nb-measure); }
+.nb-article__badge {
+    display: inline-block;
+    padding: .35em .65em;
+    border-radius: .375rem;
+    background-color: var(--nb-success);
+    color: #fff;
+    font-size: var(--nb-text);
+    font-weight: 700;
+    line-height: 1;
+    white-space: normal;
+}
+.nb-article__notes { margin-block-start: var(--nb-space-4); }
+.nb-article__notes > p { margin-block-end: var(--nb-space-4); font-size: var(--nb-text-small); }
+.nb-article__muted { color: var(--nb-muted); }
 
 .nb-article__toc { padding: var(--nb-space-4); }
 .nb-article__toc ul { list-style: none; margin: 0; padding: 0; }
@@ -98,7 +117,14 @@ html:has(> .nb-article-page) { scroll-behavior: auto; }
 .nb-article__body > h2 { margin: var(--nb-space-7) 0 var(--nb-space-4); font-size: var(--nb-text-section); line-height: 1.2; }
 .nb-article__body > h2:first-child { margin-block-start: 0; }
 .nb-article__body > h3 { margin: var(--nb-space-6) 0 var(--nb-space-3); font-size: var(--nb-text-card); line-height: 1.25; }
+.nb-article__body > h4 {
+    margin: 0 0 var(--nb-space-2);
+    color: var(--nb-ink);
+    font: 500 calc(1.275rem + .3vw)/1.2 var(--nb-font);
+}
+@media (min-width: 75rem) { .nb-article__body > h4 { font-size: 1.5rem; } }
 .nb-article__body > :is(p, ul, ol) { max-inline-size: 72ch; }
+.nb-article__section-list :is(ul, ol) { margin-block: 0 1rem; padding-inline-start: 2rem; }
 .nb-article__body > :is(ul, ol) { padding-inline-start: 1.4em; }
 .nb-article__body > :is(ul, ol) li + li { margin-block-start: var(--nb-space-2); }
 .nb-article__body code { color: var(--nb-action-hover); overflow-wrap: anywhere; }
@@ -108,7 +134,7 @@ html:has(> .nb-article-page) { scroll-behavior: auto; }
 .nb-article__figure--detail img { max-inline-size: 25.625rem; margin-inline: auto; }
 .nb-article__body .rs-fig :is(.rs-who, .rs-role b) { text-transform: none; }
 .nb-article__body .rs-sale-bar span { overflow-wrap: anywhere; }
-.nb-article__body .nb-comparison--neutral .table-light > * { background-color: var(--nb-tint); }
+.nb-article__body .nb-comparison--neutral :is(.table-light, .nb-article__row--tint) > * { background-color: var(--nb-tint); }
 .nb-article__sources { color: var(--nb-muted); font-size: var(--nb-text-small); }
 .nb-article__sources li:target { background-color: var(--nb-accent-soft); }
 .nb-article__body .nb-article__callout { margin-block-start: var(--nb-article-gap); }
@@ -138,3 +164,4 @@ html:has(> .nb-article-page) { scroll-behavior: auto; }
 .nb-article__return { margin-block: var(--nb-space-6) 0; }
 .nb-article__related { margin-block-start: var(--nb-space-5); }
 .nb-article__related .nb-card--media > img { aspect-ratio: 2 / 1; }
+.nb-article__related .nb-card__media-body > p { margin-block-start: 0; }

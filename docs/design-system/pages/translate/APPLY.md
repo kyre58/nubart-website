@@ -1,4 +1,6 @@
-# Apply the English Nubart TRANSLATE design
+# Historical page-batch notes: English Nubart TRANSLATE
+
+> This instruction set targets the older `8dfb6967` baseline and predates the current shared-shell integration. It is not a ready-to-apply package; its referenced `files/` and `reference/` delivery folders are not part of this repository. For this full working-tree transfer, start with [`../../HANDOFF.md`](../../HANDOFF.md). Rebuild page-only instructions from the current source and latest upstream before using them.
 
 - **Nubart baseline used for this reference:** `8dfb6967` (`nubart/nubart.github.io`, `master`).
 - **Only page in scope:** `ai-simultaneous-interpretation/index.html`.

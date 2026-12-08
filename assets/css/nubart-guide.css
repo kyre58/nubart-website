@@ -5,6 +5,12 @@
     --nb-guide-card-radius: var(--nb-radius-large);
 }
 
+/* Replace Bootstrap Reboot only on English landings that no longer load Bootstrap. */
+.nb-guide--bootstrap-free main :where(p:not(.nb-lede)) { margin-block-start: 0; margin-block-end: 1rem; }
+.nb-guide--bootstrap-free main :where(ul, ol) { margin-block: 0 1rem; padding-inline-start: 2rem; }
+.nb-guide--bootstrap-free main :where(sup, sub) { position: relative; font-size: .75em; line-height: 0; vertical-align: baseline; }
+.nb-guide--bootstrap-free main sup { top: -.5em; }
+.nb-guide--bootstrap-free main sub { bottom: -.25em; }
 .nb-guide .nb-about p:not(.nb-lede) { margin-block: var(--nb-space-4); }
 .nb-guide .nb-about .nb-link { color: var(--nb-accent); }
 .nb-guide .nb-about .nb-button:not(.nb-about__play) { margin-block-start: var(--nb-space-2); }
@@ -43,6 +49,11 @@
 .nb-guide-media-card__body { padding: var(--nb-card-padding); }
 .nb-guide-media-card__body p:last-child { margin-block-end: 0; }
 .nb-guide .nb-card__title { font-weight: 700; }
+.nb-guide__video-note { text-align: center; font-size: var(--nb-text-small); }
+.nb-guide__form-note { margin-block-end: var(--nb-space-4); }
+.nb-guide__single-customer { inline-size: 100%; margin-inline: auto; }
+@media (min-width: 48rem) { .nb-guide__single-customer { inline-size: 50%; } }
+@media (min-width: 62rem) { .nb-guide__single-customer { inline-size: 33.333333%; } }
 .nb-guide-card-badge {
     position: absolute;
     inset: var(--nb-space-3) auto auto var(--nb-space-3);

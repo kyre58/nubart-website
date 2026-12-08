@@ -218,13 +218,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="theme-color" content="#ffffff">
     <!-- ./Icons -->
 
-    <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
     <link href="../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
     <link href="../assets/css/zoho-lightbox.css" rel="stylesheet">
     <link href="../assets/css/nubart.css?v=17" rel="stylesheet">
     <link href="../assets/css/nubart-chrome.css?v=28" rel="stylesheet">
     <link href="../assets/css/nubart-article.css?v=6" rel="stylesheet">
-    <link href="../assets/css/nubart-guide-features.css?v=2" rel="stylesheet">
+    <link href="../assets/css/nubart-guide-features.css?v=3" rel="stylesheet">
 </head>
 
 <body class="nb-theme nb-chrome nb-article-page" id="top">
@@ -280,7 +279,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     </details>
                 </li>
                 <!-- nubart:mobile-items:start -->
-                <li class="nb-site-nav__mobile px-3 pt-2 fw-semibold">Nubart GUIDE</li>
+                <li class="nb-site-nav__mobile nb-site-nav__product-label">Nubart GUIDE</li>
                 <li class="nb-site-nav__mobile">
                     <details name="nb-site-navigation">
                         <summary>Content Production <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
@@ -332,8 +331,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <a class="nb-link" href="../">Home</a>
                 <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
                 <a class="nb-link" href="./">Nubart GUIDE</a>
-                <svg class="nb-icon d-none d-md-block" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
-                <span class="nb-breadcrumb__context ms-0" aria-current="page">Multimedia Elements</span>
+                <svg class="nb-icon nb-breadcrumb__separator" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                <span class="nb-breadcrumb__context nb-breadcrumb__context--inline" aria-current="page">Multimedia Elements</span>
             </nav>
             <h1 class="nb-title nb-title--display" id="nb-features-title">Multimedia Elements for Nubart GUIDE</h1>
         </div>
@@ -371,31 +370,31 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </div>
         <div class="nb-article__body nb-article__section-list">
             <section class="nb-card">
-                <div class="row g-4 align-items-center">
-                    <div class="col-sm-8">
+                <div class="nb-features__row">
+                    <div class="nb-features__copy">
                         <h2 class="nb-card__title" id="modules">Modular System</h2>
                         <p>Your venue may have more than one exhibition taking place at the same time and your audio guide should be able to display audio content for each of them.</p>
                         <p>To make this possible, we offer a modular system so that the same Nubart card can contain several guides. You can also integrate our <a class="nb-link" href="../digital-tour-guide-app/"> tour guide system Nubart LIVE</a> as a separate module.</p>
                         <p>Within each module you can include any of the elements listed below:</p>
-                        <span class="badge rounded-pill bg-success">No extra charge</span>
+                        <span class="nb-features__badge nb-features__badge--included">No extra charge</span>
                     </div>
-                    <div class="col-sm-4">
-                        <figure class="nb-features__media m-0">
+                    <div class="nb-features__visual">
+                        <figure class="nb-features__media">
                             <img src="../assets/img/tivfl/tivfl-modules.webp" width="450" height="700" alt="Nubart&#x27;s modular system" loading="lazy" decoding="async">
                         </figure>
                     </div>
                 </div>
             </section>
             <section class="nb-card">
-                <div class="row g-4 align-items-center">
-                    <div class="col-sm-8">
+                <div class="nb-features__row">
+                    <div class="nb-features__copy">
                         <h2 class="nb-card__title" id="audio-player">Audio player with speed control</h2>
                         <p>Your audio tracks will be played in a specially designed audio player that is compatible with all browsers.</p>
                         <p>In addition, clicking on "play" will display speed controls that allow visitors to skip backward or forward, as well as slow down or speed up the playback.</p>
-                        <span class="badge rounded-pill bg-success">No extra charge</span>
+                        <span class="nb-features__badge nb-features__badge--included">No extra charge</span>
                     </div>
-                    <div class="col-sm-4">
-                        <figure class="nb-features__media m-0">
+                    <div class="nb-features__visual">
+                        <figure class="nb-features__media">
                             <img src="../assets/img/tivfl/previews/tivfl-audio-tracks.webp" width="400" height="622" alt="Nubart&#x27;s special audio player with speed control" loading="lazy" decoding="async">
                             <figcaption><a class="nb-link glightbox" href="../assets/img/tivfl/tivfl-audio-tracks.gif" data-type="image" data-gallery="feature-preview-audio-player" data-alt="Nubart&#x27;s special audio player with speed control" aria-label="View animated preview: Audio player with speed control" aria-haspopup="dialog">View Animated Preview</a></figcaption>
                         </figure>
@@ -403,19 +402,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </div>
             </section>
             <section class="nb-card">
-                <div class="row g-4 align-items-center">
-                    <div class="col-sm-8">
+                <div class="nb-features__row">
+                    <div class="nb-features__copy">
                         <h2 class="nb-card__title" id="offline">Offline mode</h2>
                         <p>We offer an optional offline mode so that the audio guide can be used in areas with no or poor network connectivity. Our offline mode only requires an internet connection at the start of the tour when the QR code on the card is first scanned. Tracks, images and maps are preloaded into the smartphone's storage, allowing visitors to use the audio guide in dead spots.</p>
                         <p>Our offline mode does not just use caching! It would be too unreliable. And thanks to our service worker, our users can even re-scan the QR code in an area with no internet coverage at all and access the full audio guide as if they were using a native app.</p>
                         <p><a class="nb-link" href="offline-mode-best-practices.html">Not sure which offline approach fits your venue? Read our practical decision guide.</a></p>
-                        <span class="badge rounded-pill bg-warning text-dark">One time fee required</span>
+                        <span class="nb-features__badge nb-features__badge--fee">One time fee required</span>
                         <div class="nb-actions">
                             <a class="nb-button nb-button--outline glightbox" href="https://vimeo.com/815325930" data-gallery="feature-video-offline" aria-haspopup="dialog"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#play-circle"/></svg>See Our Offline Mode in Action</a>
                         </div>
                     </div>
-                    <div class="col-sm-4">
-                        <figure class="nb-features__media m-0">
+                    <div class="nb-features__visual">
+                        <figure class="nb-features__media">
                             <img src="../assets/img/tivfl/previews/tivfl-offline.webp" width="400" height="622" alt="Nubart&#x27;s audio guides can also work without internet (offline mode)" loading="lazy" decoding="async">
                             <figcaption><a class="nb-link glightbox" href="../assets/img/tivfl/tivfl-offline.gif" data-type="image" data-gallery="feature-preview-offline" data-alt="Nubart&#x27;s audio guides can also work without internet (offline mode)" aria-label="View animated preview: Offline mode" aria-haspopup="dialog">View Animated Preview</a></figcaption>
                         </figure>
@@ -423,18 +422,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </div>
             </section>
             <section class="nb-card">
-                <div class="row g-4 align-items-center">
-                    <div class="col-sm-8">
+                <div class="nb-features__row">
+                    <div class="nb-features__copy">
                         <h2 class="nb-card__title" id="more-info">Collapsible more-information-button</h2>
                         <p>Holders of a Nubart card can consult the audio guide at home at any time. It is worth taking advantage of this and providing a second level of insight into each of your exhibits without distracting from the tour during the on-site visit. Our collapsible "more information" button makes this possible.</p>
                         <p>You can place any kind of multimedia information behind this button: more audios, videos, images, PDFs..</p>
-                        <span class="badge rounded-pill bg-success">No extra charge</span>
+                        <span class="nb-features__badge nb-features__badge--included">No extra charge</span>
                         <div class="nb-actions">
                             <a class="nb-button nb-button--outline glightbox" href="https://vimeo.com/526540926" data-gallery="feature-video-more-info" aria-haspopup="dialog"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#play-circle"/></svg>See Nubart&#x27;s More Information Button in Action</a>
                         </div>
                     </div>
-                    <div class="col-sm-4">
-                        <figure class="nb-features__media m-0">
+                    <div class="nb-features__visual">
+                        <figure class="nb-features__media">
                             <img src="../assets/img/tivfl/previews/tivfl-more-info.webp" width="400" height="622" alt="Nubart&#x27;s collapsible more-information-button" loading="lazy" decoding="async">
                             <figcaption><a class="nb-link glightbox" href="../assets/img/tivfl/tivfl-more-info.gif" data-type="image" data-gallery="feature-preview-more-info" data-alt="Nubart&#x27;s collapsible more-information-button" aria-label="View animated preview: Collapsible more-information-button" aria-haspopup="dialog">View Animated Preview</a></figcaption>
                         </figure>
@@ -442,17 +441,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </div>
             </section>
             <section class="nb-card">
-                <div class="row g-4 align-items-center">
-                    <div class="col-sm-8">
+                <div class="nb-features__row">
+                    <div class="nb-features__copy">
                         <h2 class="nb-card__title" id="tags">Tagged audio guide</h2>
                         <p>Let your visitors choose what really interests them!</p>
                         <p>Our tagging system allows you to limit the content of the audio guide that is displayed to the wishes of the user.</p>
                         <p>This is very useful for trade fairs, but also for very rich audio guides with lots of content.</p>
                         <p>If they change their mind, they can always select a new list of interests. The number of tags is unlimited.</p>
-                        <span class="badge rounded-pill bg-success">No extra charge</span>
+                        <span class="nb-features__badge nb-features__badge--included">No extra charge</span>
                     </div>
-                    <div class="col-sm-4">
-                        <figure class="nb-features__media m-0">
+                    <div class="nb-features__visual">
+                        <figure class="nb-features__media">
                             <img src="../assets/img/tivfl/previews/tivfl-tags.webp" width="400" height="622" alt="Nubart&#x27;s tagging system" loading="lazy" decoding="async">
                             <figcaption><a class="nb-link glightbox" href="../assets/img/tivfl/tivfl-tags.gif" data-type="image" data-gallery="feature-preview-tags" data-alt="Nubart&#x27;s tagging system" aria-label="View animated preview: Tagged audio guide" aria-haspopup="dialog">View Animated Preview</a></figcaption>
                         </figure>
@@ -460,34 +459,34 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </div>
             </section>
             <section class="nb-card">
-                <div class="row g-4 align-items-center">
-                    <div class="col-sm-8">
+                <div class="nb-features__row">
+                    <div class="nb-features__copy">
                         <h2 class="nb-card__title" id="images">Images</h2>
                         <p>You can choose small thumbnails or larger images associated with the point of interest.</p>
                         <p>You can send your images in any size and format as our CMS will automatically adjust them.</p>
-                        <span class="badge rounded-pill bg-success">No extra charge</span>
+                        <span class="nb-features__badge nb-features__badge--included">No extra charge</span>
                     </div>
-                    <div class="col-sm-4">
-                        <figure class="nb-features__media m-0">
+                    <div class="nb-features__visual">
+                        <figure class="nb-features__media">
                             <img src="../assets/img/tivfl/tivfl-images.webp" width="450" height="700" alt="Nubart&#x27;s images" loading="lazy" decoding="async">
                         </figure>
                     </div>
                 </div>
             </section>
             <section class="nb-card">
-                <div class="row g-4 align-items-center">
-                    <div class="col-sm-8">
+                <div class="nb-features__row">
+                    <div class="nb-features__copy">
                         <h2 class="nb-card__title" id="image-slider">Image slider</h2>
                         <p>You can put up to 15 images in this image slider!</p>
                         <p>The slider is controlled by the user.</p>
                         <p>By using the image subtitles, you can show a chronological development.</p>
-                        <span class="badge rounded-pill bg-success">No extra charge</span>
+                        <span class="nb-features__badge nb-features__badge--included">No extra charge</span>
                         <div class="nb-actions">
                             <a class="nb-button nb-button--outline glightbox" href="https://vimeo.com/557482941" data-gallery="feature-video-image-slider" aria-haspopup="dialog"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#play-circle"/></svg>See Nubart&#x27;s Image-Slider in Action</a>
                         </div>
                     </div>
-                    <div class="col-sm-4">
-                        <figure class="nb-features__media m-0">
+                    <div class="nb-features__visual">
+                        <figure class="nb-features__media">
                             <img src="../assets/img/tivfl/previews/tivfl-slider.webp" width="400" height="622" alt="Nubart&#x27;s image slider feature" loading="lazy" decoding="async">
                             <figcaption><a class="nb-link glightbox" href="../assets/img/tivfl/tivfl-slider.gif" data-type="image" data-gallery="feature-preview-image-slider" data-alt="Nubart&#x27;s image slider feature" aria-label="View animated preview: Image slider" aria-haspopup="dialog">View Animated Preview</a></figcaption>
                         </figure>
@@ -495,19 +494,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </div>
             </section>
             <section class="nb-card">
-                <div class="row g-4 align-items-center">
-                    <div class="col-sm-8">
+                <div class="nb-features__row">
+                    <div class="nb-features__copy">
                         <h2 class="nb-card__title" id="audio-slider">Audio-slider</h2>
                         <p>Our audio slider is a timed slideshow. It allows you to automatically slide images at the exact moment the audio track references them.</p>
                         <p>Ideal for illustrating historical contexts, highlighting a detail of the exhibit...</p>
                         <p>Unlike videos, the Nubart Audio Slider is fully compatible with our total offline mode.</p>
-                        <span class="badge rounded-pill bg-warning text-dark">One time fee required</span>
+                        <span class="nb-features__badge nb-features__badge--fee">One time fee required</span>
                         <div class="nb-actions">
                             <a class="nb-button nb-button--outline glightbox" href="https://vimeo.com/654894932" data-gallery="feature-video-audio-slider" aria-haspopup="dialog"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#play-circle"/></svg>See Nubart&#x27;s Audio-Slider in Action</a>
                         </div>
                     </div>
-                    <div class="col-sm-4">
-                        <figure class="nb-features__media m-0">
+                    <div class="nb-features__visual">
+                        <figure class="nb-features__media">
                             <img src="../assets/img/tivfl/previews/tivfl-audio-slider.webp" width="400" height="622" alt="Nubart&#x27;s image slider feature" loading="lazy" decoding="async">
                             <figcaption><a class="nb-link glightbox" href="../assets/img/tivfl/tivfl-audio-slider.gif" data-type="image" data-gallery="feature-preview-audio-slider" data-alt="Nubart&#x27;s image slider feature" aria-label="View animated preview: Audio-slider" aria-haspopup="dialog">View Animated Preview</a></figcaption>
                         </figure>
@@ -515,18 +514,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </div>
             </section>
             <section class="nb-card">
-                <div class="row g-4 align-items-center">
-                    <div class="col-sm-8">
+                <div class="nb-features__row">
+                    <div class="nb-features__copy">
                         <h2 class="nb-card__title" id="ba-images">Before / after images</h2>
                         <p>Has your location changed over time? Do you want to show the progress of an archaeological dig? Would you like to show a painting before and after restoration?</p>
                         <p>With our before and after feature, which has great educational value, visitors can move a central bar with their finger to see the change.</p>
-                        <span class="badge rounded-pill bg-success">No extra charge</span>
+                        <span class="nb-features__badge nb-features__badge--included">No extra charge</span>
                         <div class="nb-actions">
                             <a class="nb-button nb-button--outline glightbox" href="https://vimeo.com/709119538" data-gallery="feature-video-ba-images" aria-haspopup="dialog"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#play-circle"/></svg>See the Before and After Images in Action</a>
                         </div>
                     </div>
-                    <div class="col-sm-4">
-                        <figure class="nb-features__media m-0">
+                    <div class="nb-features__visual">
+                        <figure class="nb-features__media">
                             <img src="../assets/img/tivfl/previews/tivfl-before-after.webp" width="400" height="622" alt="Nubart&#x27;s before/after tool" loading="lazy" decoding="async">
                             <figcaption><a class="nb-link glightbox" href="../assets/img/tivfl/tivfl-before-after.gif" data-type="image" data-gallery="feature-preview-ba-images" data-alt="Nubart&#x27;s before/after tool" aria-label="View animated preview: Before / after images" aria-haspopup="dialog">View Animated Preview</a></figcaption>
                         </figure>
@@ -534,19 +533,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </div>
             </section>
             <section class="nb-card">
-                <div class="row g-4 align-items-center">
-                    <div class="col-sm-8">
+                <div class="nb-features__row">
+                    <div class="nb-features__copy">
                         <h2 class="nb-card__title" id="interactive-panorama">Interactive 360° panorama view</h2>
                         <p>Do you have a facility with a viewpoint? Help your visitors recognize everything they see.</p>
                         <p>The interactive 3D panoramic image allows you to easily identify buildings and geographical features. By clicking on the elements, the visitor automatically accesses the desired information. This can be an audio track, a video, a more detailed image or a simple text.</p>
                         <p>With switch for day or night view.</p>
-                        <span class="badge rounded-pill bg-warning text-dark">One time fee required</span>
+                        <span class="nb-features__badge nb-features__badge--fee">One time fee required</span>
                         <div class="nb-actions">
                             <a class="nb-button nb-button--outline glightbox" href="https://vimeo.com/913051741" data-gallery="feature-video-interactive-panorama" aria-haspopup="dialog"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#play-circle"/></svg>See Nubart&#x27;s Interactive Panorama View in Action</a>
                         </div>
                     </div>
-                    <div class="col-sm-4">
-                        <figure class="nb-features__media m-0">
+                    <div class="nb-features__visual">
+                        <figure class="nb-features__media">
                             <img src="../assets/img/tivfl/previews/tivfl-panoramic-interactive.webp" width="400" height="622" alt="Nubart&#x27;s interactive panorama" loading="lazy" decoding="async">
                             <figcaption><a class="nb-link glightbox" href="../assets/img/tivfl/tivfl-panoramic-interactive.gif" data-type="image" data-gallery="feature-preview-interactive-panorama" data-alt="Nubart&#x27;s interactive panorama" aria-label="View animated preview: Interactive 360° panorama view" aria-haspopup="dialog">View Animated Preview</a></figcaption>
                         </figure>
@@ -554,15 +553,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </div>
             </section>
             <section class="nb-card">
-                <div class="row g-4 align-items-center">
-                    <div class="col-sm-8">
+                <div class="nb-features__row">
+                    <div class="nb-features__copy">
                         <h2 class="nb-card__title" id="360-images">Simple panoramic 360° images</h2>
                         <p>These images are immersive and allow the visitor to 'move inside' a 360° panoramic representation of your venue.</p>
                         <p>On many smartphones, the image moves automatically, creating a nice wow effect. On others, the user can move the image using the touch screen.</p>
-                        <span class="badge rounded-pill bg-success">No extra charge</span>
+                        <span class="nb-features__badge nb-features__badge--included">No extra charge</span>
                     </div>
-                    <div class="col-sm-4">
-                        <figure class="nb-features__media m-0">
+                    <div class="nb-features__visual">
+                        <figure class="nb-features__media">
                             <img src="../assets/img/tivfl/previews/tivfl-panoramic.webp" width="400" height="622" alt="Nubart&#x27;s panoramic images feature" loading="lazy" decoding="async">
                             <figcaption><a class="nb-link glightbox" href="../assets/img/tivfl/tivfl-panoramic.gif" data-type="image" data-gallery="feature-preview-360-images" data-alt="Nubart&#x27;s panoramic images feature" aria-label="View animated preview: Simple panoramic 360° images" aria-haspopup="dialog">View Animated Preview</a></figcaption>
                         </figure>
@@ -570,15 +569,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </div>
             </section>
             <section class="nb-card">
-                <div class="row g-4 align-items-center">
-                    <div class="col-sm-8">
+                <div class="nb-features__row">
+                    <div class="nb-features__copy">
                         <h2 class="nb-card__title" id="3D">Dynamic 3D objects</h2>
                         <p>We can add your 3D images to your audio guide.</p>
                         <p>By default, they move automatically. As soon as the user moves them with their finger, they can see the object from all angles and even zoom in and out.</p>
-                        <span class="badge rounded-pill bg-success">No extra charge</span>
+                        <span class="nb-features__badge nb-features__badge--included">No extra charge</span>
                     </div>
-                    <div class="col-sm-4">
-                        <figure class="nb-features__media m-0">
+                    <div class="nb-features__visual">
+                        <figure class="nb-features__media">
                             <img src="../assets/img/tivfl/previews/tivfl-3d.webp" width="400" height="622" alt="Nubart&#x27;s 3D objects feature" loading="lazy" decoding="async">
                             <figcaption><a class="nb-link glightbox" href="../assets/img/tivfl/tivfl-3d.gif" data-type="image" data-gallery="feature-preview-3D" data-alt="Nubart&#x27;s 3D objects feature" aria-label="View animated preview: Dynamic 3D objects" aria-haspopup="dialog">View Animated Preview</a></figcaption>
                         </figure>
@@ -586,30 +585,30 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </div>
             </section>
             <section class="nb-card">
-                <div class="row g-4 align-items-center">
-                    <div class="col-sm-8">
+                <div class="nb-features__row">
+                    <div class="nb-features__copy">
                         <h2 class="nb-card__title" id="videos">Videos</h2>
                         <p>You can send us exclusive video files to be uploaded to our private server. These will only be available in the audio guide. They will not be available to the public and cannot be shared.</p>
                         <p>Our videos can be viewed in landscape, portrait or square format.</p>
-                        <span class="badge rounded-pill bg-success">No extra charge</span>
+                        <span class="nb-features__badge nb-features__badge--included">No extra charge</span>
                     </div>
-                    <div class="col-sm-4">
-                        <figure class="nb-features__media m-0">
+                    <div class="nb-features__visual">
+                        <figure class="nb-features__media">
                             <img src="../assets/img/tivfl/tivfl-videos.webp" width="450" height="700" alt="Nubart&#x27;s videos" loading="lazy" decoding="async">
                         </figure>
                     </div>
                 </div>
             </section>
             <section class="nb-card">
-                <div class="row g-4 align-items-center">
-                    <div class="col-sm-8">
+                <div class="nb-features__row">
+                    <div class="nb-features__copy">
                         <h2 class="nb-card__title" id="info">Info button</h2>
                         <p>Sometimes a little extra information can be very helpful. That's why we've created our information button. You can add opening hours or contact details. Phone numbers or email addresses are clickable.</p>
                         <p>Touching the screen will automatically close the popup window.</p>
-                        <span class="badge rounded-pill bg-success">No extra charge</span>
+                        <span class="nb-features__badge nb-features__badge--included">No extra charge</span>
                     </div>
-                    <div class="col-sm-4">
-                        <figure class="nb-features__media m-0">
+                    <div class="nb-features__visual">
+                        <figure class="nb-features__media">
                             <img src="../assets/img/tivfl/previews/tivfl-info-button.webp" width="400" height="622" alt="Nubart&#x27;s videos" loading="lazy" decoding="async">
                             <figcaption><a class="nb-link glightbox" href="../assets/img/tivfl/tivfl-info-button.gif" data-type="image" data-gallery="feature-preview-info" data-alt="Nubart&#x27;s videos" aria-label="View animated preview: Info button" aria-haspopup="dialog">View Animated Preview</a></figcaption>
                         </figure>
@@ -617,19 +616,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </div>
             </section>
             <section class="nb-card">
-                <div class="row g-4 align-items-center">
-                    <div class="col-sm-8">
+                <div class="nb-features__row">
+                    <div class="nb-features__copy">
                         <h2 class="nb-card__title" id="deaf">Transcriptions for the deaf</h2>
                         <p>An icon will give you access to the full transcript of the audio track in the corresponding language.</p>
                         <p>A scrollable window opens. Closing the window will take you back to the audio guide.</p>
                         <p>The icon can also be replaced with an "i", which provides full text information as an alternative to our Info button.</p>
-                        <span class="badge rounded-pill bg-success">No extra charge</span>
+                        <span class="nb-features__badge nb-features__badge--included">No extra charge</span>
                         <div class="nb-actions">
                             <a class="nb-button nb-button--outline glightbox" href="https://vimeo.com/559591694" data-gallery="feature-video-deaf" aria-haspopup="dialog"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#play-circle"/></svg>See Nubart&#x27;s Accessibility Features in Action</a>
                         </div>
                     </div>
-                    <div class="col-sm-4">
-                        <figure class="nb-features__media m-0">
+                    <div class="nb-features__visual">
+                        <figure class="nb-features__media">
                             <img src="../assets/img/tivfl/previews/tivfl-deaf.webp" width="400" height="622" alt="Nubart&#x27;s transcription-button for hearing impaired" loading="lazy" decoding="async">
                             <figcaption><a class="nb-link glightbox" href="../assets/img/tivfl/tivfl-deaf.gif" data-type="image" data-gallery="feature-preview-deaf" data-alt="Nubart&#x27;s transcription-button for hearing impaired" aria-label="View animated preview: Transcriptions for the deaf" aria-haspopup="dialog">View Animated Preview</a></figcaption>
                         </figure>
@@ -637,18 +636,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </div>
             </section>
             <section class="nb-card">
-                <div class="row g-4 align-items-center">
-                    <div class="col-sm-8">
+                <div class="nb-features__row">
+                    <div class="nb-features__copy">
                         <h2 class="nb-card__title" id="maps">Maps</h2>
                         <p>Maps are a must for city tours. In a museum, they are also useful for directing visitors to landmarks or buildings outside the exhibition.</p>
                         <p>We integrate interactive maps with the visitor's location.</p>
-                        <span class="badge rounded-pill bg-warning text-dark">One time fee required</span>
+                        <span class="nb-features__badge nb-features__badge--fee">One time fee required</span>
                         <div class="nb-actions">
                             <a class="nb-button nb-button--outline glightbox" href="https://vimeo.com/1005537071" data-gallery="feature-video-maps" aria-haspopup="dialog"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#play-circle"/></svg>See Nubart&#x27;s Interactive Maps in Action</a>
                         </div>
                     </div>
-                    <div class="col-sm-4">
-                        <figure class="nb-features__media m-0">
+                    <div class="nb-features__visual">
+                        <figure class="nb-features__media">
                             <img src="../assets/img/tivfl/previews/tivfl-maps.webp" width="400" height="622" alt="Nubart&#x27;s maps feature" loading="lazy" decoding="async">
                             <figcaption><a class="nb-link glightbox" href="../assets/img/tivfl/tivfl-maps.gif" data-type="image" data-gallery="feature-preview-maps" data-alt="Nubart&#x27;s maps feature" aria-label="View animated preview: Maps" aria-haspopup="dialog">View Animated Preview</a></figcaption>
                         </figure>
@@ -656,18 +655,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </div>
             </section>
             <section class="nb-card">
-                <div class="row g-4 align-items-center">
-                    <div class="col-sm-8">
+                <div class="nb-features__row">
+                    <div class="nb-features__copy">
                         <h2 class="nb-card__title" id="geolocation">Geo-scrolling</h2>
                         <p>Our geolocated audio tracks light up in red and automatically scroll to the top of your phone's screen as you approach the exhibit or location. On Android, this process is enhanced by a slight vibration of the phone.</p>
                         <p>This way your visitor always knows which track to listen to next. They can be clicked proactively to enable a non-intrusive functionality, or they can start in autoplay.</p>
-                        <span class="badge rounded-pill bg-warning text-dark">One time fee required</span>
+                        <span class="nb-features__badge nb-features__badge--fee">One time fee required</span>
                         <div class="nb-actions">
                             <a class="nb-button nb-button--outline glightbox" href="https://vimeo.com/290047782" data-gallery="feature-video-geolocation" aria-haspopup="dialog"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#play-circle"/></svg>See Nubart&#x27;s Geo-Scrolling in Action</a>
                         </div>
                     </div>
-                    <div class="col-sm-4">
-                        <figure class="nb-features__media m-0">
+                    <div class="nb-features__visual">
+                        <figure class="nb-features__media">
                             <img src="../assets/img/tivfl/previews/tivfl-geo.webp" width="400" height="622" alt="Nubart&#x27;s geotracking feature" loading="lazy" decoding="async">
                             <figcaption><a class="nb-link glightbox" href="../assets/img/tivfl/tivfl-geo.gif" data-type="image" data-gallery="feature-preview-geolocation" data-alt="Nubart&#x27;s geotracking feature" aria-label="View animated preview: Geo-scrolling" aria-haspopup="dialog">View Animated Preview</a></figcaption>
                         </figure>
@@ -675,37 +674,37 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </div>
             </section>
             <section class="nb-card">
-                <div class="row g-4 align-items-center">
-                    <div class="col-sm-8">
+                <div class="nb-features__row">
+                    <div class="nb-features__copy">
                         <h2 class="nb-card__title" id="geotracking">Geo-tracking</h2>
                         <p>On request, we can track audio guide users' positions and movements within your facility. This information can be of great strategic value, particularly for routes, large areas and city marketing. The data is anonymised and GDPR-compliant.</p>
                         <p>You can view the resulting data and heat maps at any time in your password-protected customer area.</p>
-                        <span class="badge rounded-pill bg-warning text-dark">Monthly fee required</span>
+                        <span class="nb-features__badge nb-features__badge--fee">Monthly fee required</span>
                         <div class="nb-actions">
                             <a class="nb-button nb-button--outline glightbox" href="https://vimeo.com/728570242" data-gallery="feature-video-geotracking" aria-haspopup="dialog"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#play-circle"/></svg>See Nubart&#x27;s Geotracking in Action</a>
                         </div>
                     </div>
-                    <div class="col-sm-4">
-                        <figure class="nb-features__media m-0">
+                    <div class="nb-features__visual">
+                        <figure class="nb-features__media">
                             <img src="../assets/img/tivfl/tivfl-geotracking.webp" width="900" height="1050" alt="Nubart&#x27;s geotracking feature" loading="lazy" decoding="async">
                         </figure>
                     </div>
                 </div>
             </section>
             <section class="nb-card">
-                <div class="row g-4 align-items-center">
-                    <div class="col-sm-8">
+                <div class="nb-features__row">
+                    <div class="nb-features__copy">
                         <h2 class="nb-card__title" id="remote-control">Audio guides per remote control</h2>
                         <p>Nubart customers can control their audio guides remotely from their own smartphone.</p>
                         <p>By clicking on a track, the guide sends it in real time to the members of a group, in any language they choose. Tracks can be set to play automatically in autoplay mode.</p>
                         <p>This solution is ideal for boat or bus tours, or for places that can only be visited with a human guide, but not all members of the group speak the guide's language.</p>
-                        <span class="badge rounded-pill bg-warning text-dark">One time fee required</span>
+                        <span class="nb-features__badge nb-features__badge--fee">One time fee required</span>
                         <div class="nb-actions">
                             <a class="nb-button nb-button--outline glightbox" href="https://vimeo.com/669095438" data-gallery="feature-video-remote-control" aria-haspopup="dialog"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#play-circle"/></svg>See Nubart&#x27;s Remote-Control in Action</a>
                         </div>
                     </div>
-                    <div class="col-sm-4">
-                        <figure class="nb-features__media m-0">
+                    <div class="nb-features__visual">
+                        <figure class="nb-features__media">
                             <img src="../assets/img/tivfl/previews/tivfl-remote-control.webp" width="400" height="622" alt="Nubart&#x27;s audiguides per remote control" loading="lazy" decoding="async">
                             <figcaption><a class="nb-link glightbox" href="../assets/img/tivfl/tivfl-remote-control.gif" data-type="image" data-gallery="feature-preview-remote-control" data-alt="Nubart&#x27;s audiguides per remote control" aria-label="View animated preview: Audio guides per remote control" aria-haspopup="dialog">View Animated Preview</a></figcaption>
                         </figure>
@@ -713,18 +712,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </div>
             </section>
             <section class="nb-card">
-                <div class="row g-4 align-items-center">
-                    <div class="col-sm-8">
+                <div class="nb-features__row">
+                    <div class="nb-features__copy">
                         <h2 class="nb-card__title" id="file-upload">File upload button</h2>
                         <p>Your visitors can share files with your museum. For example, they can upload historical documents or family photos to add to your archive. Or they can upload photos to enter a competition your museum is running.</p>
                         <p>You receive a notification each time someone uploads a file. The files are scanned and stored in your Customer Area for your review.</p>
-                        <span class="badge rounded-pill bg-warning text-dark">One time fee required</span>
+                        <span class="nb-features__badge nb-features__badge--fee">One time fee required</span>
                         <div class="nb-actions">
                             <a class="nb-button nb-button--outline glightbox" href="https://vimeo.com/607523139" data-gallery="feature-video-file-upload" aria-haspopup="dialog"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#play-circle"/></svg>See Nubart&#x27;s Upload-Button in Action</a>
                         </div>
                     </div>
-                    <div class="col-sm-4">
-                        <figure class="nb-features__media m-0">
+                    <div class="nb-features__visual">
+                        <figure class="nb-features__media">
                             <img src="../assets/img/tivfl/previews/tivfl-upload-button.webp" width="400" height="622" alt="Button for uploading files to Nubart audioguides" loading="lazy" decoding="async">
                             <figcaption><a class="nb-link glightbox" href="../assets/img/tivfl/tivfl-upload-button.gif" data-type="image" data-gallery="feature-preview-file-upload" data-alt="Button for uploading files to Nubart audioguides" aria-label="View animated preview: File upload button" aria-haspopup="dialog">View Animated Preview</a></figcaption>
                         </figure>
@@ -732,18 +731,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </div>
             </section>
             <section class="nb-card">
-                <div class="row g-4 align-items-center">
-                    <div class="col-sm-8">
+                <div class="nb-features__row">
+                    <div class="nb-features__copy">
                         <h2 class="nb-card__title" id="voice-messages">Voice message button</h2>
                         <p>Your visitors can spontaneously record a voice message for your museum. For example, they can give their testimony about a historical event.</p>
                         <p>You will receive a notification each time someone has left a voice message. The recordings are virus checked and stored in your customer area for your review.</p>
-                        <span class="badge rounded-pill bg-warning text-dark">One time fee required</span>
+                        <span class="nb-features__badge nb-features__badge--fee">One time fee required</span>
                         <div class="nb-actions">
                             <a class="nb-button nb-button--outline glightbox" href="https://vimeo.com/607523139" data-gallery="feature-video-voice-messages" aria-haspopup="dialog"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#play-circle"/></svg>See Nubart&#x27;s Recording Button in Action</a>
                         </div>
                     </div>
-                    <div class="col-sm-4">
-                        <figure class="nb-features__media m-0">
+                    <div class="nb-features__visual">
+                        <figure class="nb-features__media">
                             <img src="../assets/img/tivfl/previews/tivfl-record-button.webp" width="400" height="622" alt="Button for uploading voice messages to Nubart audioguides" loading="lazy" decoding="async">
                             <figcaption><a class="nb-link glightbox" href="../assets/img/tivfl/tivfl-record-button.gif" data-type="image" data-gallery="feature-preview-voice-messages" data-alt="Button for uploading voice messages to Nubart audioguides" aria-label="View animated preview: Voice message button" aria-haspopup="dialog">View Animated Preview</a></figcaption>
                         </figure>
@@ -751,31 +750,31 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </div>
             </section>
             <section class="nb-card">
-                <div class="row g-4 align-items-center">
-                    <div class="col-sm-8">
+                <div class="nb-features__row">
+                    <div class="nb-features__copy">
                         <h2 class="nb-card__title" id="donation">Donation button</h2>
                         <p>Our audioguides can help our customers generate revenue through the resale of the non-transferable cards, but also through a donation button integrated into their digital content.</p>
                         <p>Simply create a donation button from your own PayPal account or other similar service and send us the generated code.</p>
-                        <span class="badge rounded-pill bg-success">No extra charge</span>
+                        <span class="nb-features__badge nb-features__badge--included">No extra charge</span>
                     </div>
-                    <div class="col-sm-4">
-                        <figure class="nb-features__media m-0">
+                    <div class="nb-features__visual">
+                        <figure class="nb-features__media">
                             <img src="../assets/img/tivfl/tivfl-donation-button.webp" width="450" height="700" alt="Nubart&#x27;s donation button" loading="lazy" decoding="async">
                         </figure>
                     </div>
                 </div>
             </section>
             <section class="nb-card">
-                <div class="row g-4 align-items-center">
-                    <div class="col-sm-8">
+                <div class="nb-features__row">
+                    <div class="nb-features__copy">
                         <h2 class="nb-card__title" id="embeddings">Subscription forms</h2>
                         <p>Would you like to ask visitors to subscribe to your newsletter or include any other form that asks for personal information in your guide?</p>
                         <p>At Nubart we have a strict policy regarding personal data, but we can embed your own subscription form, as long as it's GDPR-compliant. This way, the private data of your potential customers stays with you!</p>
                         <p>Of course, we can also embed any other material you have: 3D images of your venue, interactive screens...</p>
-                        <span class="badge rounded-pill bg-success">No extra charge</span>
+                        <span class="nb-features__badge nb-features__badge--included">No extra charge</span>
                     </div>
-                    <div class="col-sm-4">
-                        <figure class="nb-features__media m-0">
+                    <div class="nb-features__visual">
+                        <figure class="nb-features__media">
                             <img src="../assets/img/tivfl/tivfl-embeddings.webp" width="600" height="700" alt="Nubart&#x27;s donation button" loading="lazy" decoding="async">
                         </figure>
                     </div>

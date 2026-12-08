@@ -5,6 +5,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var buttons = document.querySelectorAll('.blog-filter-btn');
     var items = document.querySelectorAll('.blog-item');
     var status = document.getElementById('blog-filter-status');
+    var nativeHidden = document.body.classList.contains('nb-blog');
     if (!buttons.length || !items.length) return;
     var filters = new Set(Array.from(buttons, function (button) { return button.dataset.filter; }));
 
@@ -12,7 +13,8 @@ document.addEventListener('DOMContentLoaded', function () {
         var shown = 0;
         items.forEach(function (item) {
             var match = filter === 'all' || item.dataset.product.split(/\s+/).indexOf(filter) !== -1;
-            item.classList.toggle('d-none', !match);
+            if (nativeHidden) item.hidden = !match;
+            else item.classList.toggle('d-none', !match);
             if (match) shown++;
         });
         buttons.forEach(function (btn) {

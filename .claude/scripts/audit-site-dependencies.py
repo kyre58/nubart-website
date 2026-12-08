@@ -15,6 +15,7 @@ from urllib.parse import unquote, urlparse
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "docs/design-system/site-inventory.json"
+LEGACY_ALLOWLIST = ROOT / "docs/design-system/legacy-dependency-allowlist.json"
 LOCALES = {"bg", "ca", "de", "el", "es", "fr", "he", "it", "ja", "nl", "pl", "pt-br"}
 SPECIAL_TOP = {"assets", "docs", "research", "plugins", "img", "js", "less", "sass"}
 LEGACY_PATTERNS = {
@@ -240,9 +241,29 @@ def legacy_names(refs: list[str]) -> list[str]:
     return sorted(names)
 
 
+def legacy_allowlist(records: list[dict]) -> dict:
+    return {
+        "generated_by": ".claude/scripts/audit-site-dependencies.py",
+        "scope": "Direct legacy stylesheet/script references in tracked HTML. Dynamic/runtime references are audited separately.",
+        "routes": {
+            record["file"]: record["legacy_dependencies"]
+            for record in records
+            if record["legacy_dependencies"]
+        },
+    }
+
+
+def allowlist_changes(current: dict, baseline: dict) -> tuple[list[tuple[str, str]], list[tuple[str, str]]]:
+    current_pairs = {(route, dep) for route, deps in current.get("routes", {}).items() for dep in deps}
+    baseline_pairs = {(route, dep) for route, deps in baseline.get("routes", {}).items() for dep in deps}
+    return sorted(current_pairs - baseline_pairs), sorted(baseline_pairs - current_pairs)
+
+
 def main() -> int:
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--check", action="store_true", help="fail if the checked-in inventory is stale")
+    mode = cli.add_mutually_exclusive_group()
+    mode.add_argument("--check", action="store_true", help="fail if inventory or legacy allowlist is stale")
+    mode.add_argument("--update-legacy-allowlist", action="store_true", help="regenerate the inventory and explicitly approve the current direct legacy-reference set")
     args = cli.parse_args()
     files = git_paths()
     sitemap = sitemap_routes()
@@ -344,11 +365,39 @@ def main() -> int:
         "routes": records,
     }
     generated = json.dumps(manifest, ensure_ascii=False, indent=2) + "\n"
+    allowlist = json.dumps(legacy_allowlist(records), ensure_ascii=False, indent=2) + "\n"
     if args.check:
+        failures = False
         if not OUT.exists() or OUT.read_text(encoding="utf-8") != generated:
             print(f"Stale inventory: regenerate with python3 {Path(__file__).relative_to(ROOT)}")
+            failures = True
+        else:
+            print(f"Inventory is current: {len(records)} HTML files, {len(sitemap)} sitemap routes.")
+        if not LEGACY_ALLOWLIST.exists():
+            print(f"Missing legacy allowlist: approve the reviewed current set with python3 {Path(__file__).relative_to(ROOT)} --update-legacy-allowlist")
+            failures = True
+        else:
+            try:
+                baseline = json.loads(LEGACY_ALLOWLIST.read_text(encoding="utf-8"))
+                additions, removals = allowlist_changes(json.loads(allowlist), baseline)
+            except (json.JSONDecodeError, AttributeError, TypeError) as error:
+                print(f"Invalid legacy allowlist {LEGACY_ALLOWLIST.relative_to(ROOT)}: {error}")
+                failures = True
+            else:
+                if additions:
+                    print("Unapproved legacy dependency additions:", json.dumps(additions, ensure_ascii=False))
+                    failures = True
+                if removals:
+                    print("Unrecorded legacy dependency removals:", json.dumps(removals, ensure_ascii=False))
+                    failures = True
+                if not additions and not removals:
+                    print(f"Legacy dependency allowlist is current: {sum(len(deps) for deps in json.loads(allowlist)['routes'].values())} route/dependency pairs.")
+        if failures:
             return 1
-        print(f"Inventory is current: {len(records)} HTML files, {len(sitemap)} sitemap routes.")
+    elif args.update_legacy_allowlist:
+        OUT.write_text(generated, encoding="utf-8")
+        LEGACY_ALLOWLIST.write_text(allowlist, encoding="utf-8")
+        print(f"Updated {OUT.relative_to(ROOT)} and explicitly approved {LEGACY_ALLOWLIST.relative_to(ROOT)}.")
     else:
         OUT.write_text(generated, encoding="utf-8")
         print(f"Wrote {OUT.relative_to(ROOT)}: {len(records)} HTML files, {len(sitemap)} sitemap routes, {len(sitemap_untracked)} sitemap routes without tracked HTML.")

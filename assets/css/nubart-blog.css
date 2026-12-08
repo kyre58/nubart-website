@@ -42,6 +42,7 @@
 }
 /* The editorial covers are composed at 2:1; don't crop their subjects to 3:2. */
 .nb-blog__grid .nb-card--media > img { aspect-ratio: 2 / 1; }
+.nb-blog__grid .nb-card__media-body > p { margin-block-start: 0; }
 .nb-blog__tags {
     display: flex;
     flex-wrap: wrap;
@@ -50,7 +51,19 @@
     padding: 0;
     list-style: none;
 }
-.nb-blog__tag { background-color: var(--nb-tag-color, var(--nb-action)); }
+.nb-blog__tag {
+    display: inline-block;
+    padding: .35em .65em;
+    border-radius: .25rem;
+    background-color: var(--nb-tag-color, var(--nb-action));
+    color: #fff;
+    font-size: .75em;
+    font-weight: 700;
+    line-height: 1;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: baseline;
+}
 .nb-blog__tag--guide { --nb-tag-color: #026e6d; }
 .nb-blog__tag--translate { --nb-tag-color: #5b2a86; }
 .nb-blog__tag--live { --nb-tag-color: #b02a17; }

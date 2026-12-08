@@ -43,7 +43,8 @@ Use Title Case for English page titles (`<title>`, the main `<h1>`, and correspo
 ## Design pilot and handoffs (fork only)
 - Before design work on an opted-in reference page, read `docs/design-system/README.md` and `docs/design-system/SHARED-COMPONENTS.md`. Compare existing reference pages and reuse their components, layouts, and icon styles. Introduce a new pattern only when it serves a different purpose or the existing pattern cannot meet a real requirement. Use opted-in styles instead of changing legacy styles for unrelated pages.
 - Do not add hover styling to static cards or other non-interactive surfaces. Compare matching components side by side before calling a new page ready.
-- For a handoff, fill out `docs/design-system/APPLY.md` and put it at the root of the delivery. The maintainer applies its listed changes to her current pages; reference HTML is not a replacement. Do not transfer this fork's `CLAUDE.md` or preview settings as part of a batch.
+- For a **page-batch** handoff, fill out `docs/design-system/APPLY.md` and put it at the root of that delivery. The maintainer applies its listed changes to her current pages; reference HTML is not a replacement. Do not transfer this fork's `CLAUDE.md` or preview settings as part of a page batch.
+- For a **whole-repository** transfer, use `docs/design-system/HANDOFF.md`; include the full intended working-tree state, including uncommitted and untracked changes. Keep this repository's project guidance with the repository, but never treat the fork's `_headers` or preview configuration as production settings.
 
 ## Images & Media
 - For Nubart logos and favicons, use the approved SVG-derived artwork documented in `docs/design-system/BRAND-ASSETS.md`. Match the variant to the background: white on dark navigation, black on light surfaces, and mint only where it remains clear. Do not substitute a customer, product, or favicon mark for the Nubart wordmark.
