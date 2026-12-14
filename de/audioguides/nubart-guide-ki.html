@@ -107,7 +107,7 @@
       "name": "Funktioniert ein KI-Audioguide für Museen ohne Internet?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Teilweise. Nubart GUIDE AI erkennt Exponate auf dem Smartphone des Besuchers. Um die Erzählung zu laden, braucht der Guide jedoch Mobilfunk oder WLAN in den Ausstellungsräumen. Die klassischen Tracks eines bestehenden Nubart GUIDE funktionieren auch offline."
+        "text": "Ja. Nubart GUIDE AI erkennt Exponate direkt auf dem Smartphone der Besucher, die Erkennung braucht also nie eine Verbindung. Gibt es in den Ausstellungsräumen Mobilfunk- oder WLAN-Empfang, werden die Erzählungen während des Rundgangs geladen. Gibt es keinen, laden Besucher den Guide einmalig am Eingang über das kostenlose WLAN des Museums herunter: die Erkennung, die wichtigsten Audio-Tracks in ihrer Sprache und Texte zu allen übrigen Exponaten. Danach funktioniert der gesamte Rundgang ohne Verbindung, und jedes Exponat liefert weiterhin Informationen, als Audio bei den wichtigsten Exponaten und als Text bei allen anderen."
       }
     }
   ]
@@ -306,8 +306,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div class="gai-phone-body">
                         <span class="gai-badge">KI-Erzählung</span>
                         <div>
-                            <p class="gai-phone-title">[Name des Exponats]</p>
-                            <p class="gai-phone-meta">[Künstler] &middot; [Datum] &middot; [Saal]</p>
+                            <p class="gai-phone-title">Marmorkopf einer Göttin</p>
+                            <p class="gai-phone-meta">Römisch &middot; 2. Jh. n. Chr. &middot; Saal 4</p>
                         </div>
                         <div class="gai-player">
                             <span class="gai-play"><i class="bi bi-play-fill"></i></span>
@@ -362,7 +362,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <!-- ======= Key points ======= -->
     <section class="nb-section nb-section--tint" aria-label="Die wichtigsten Vorteile">
         <div class="nb-wrap">
-            <h2 class="nb-title mb-3 text-center">Nubart GUIDE AI</h2>
+            <h2 class="nb-visually-hidden">Was Nubart GUIDE AI leistet</h2>
+            <p class="nb-lede nb-guide-business__intro mb-3">Mit Nubart GUIDE AI richten Besucher ihr Smartphone auf ein beliebiges Exponat in Ihrem Museum und hören eine Erzählung dazu. Nicht nur bei den Highlights: Jedes Exponat hat etwas zu erzählen, denn die KI schreibt die Erzählung ausschließlich aus den von Ihnen freigegebenen Quellen, nie aus dem Internet. Gibt es in Ihrem Audioguide bereits einen Track zu einem Exponat, wird dieser abgespielt. Ihr Kuratorenteam kann jeden Text jederzeit lesen, korrigieren oder entfernen.</p>
             <p class="nb-guide-business__intro mb-4">Nubart GUIDE AI ist eine Erweiterung von Nubart GUIDE, dem QR-Code-Audioguide, den <a class="nb-link" href="../kunden/">rund 200 Institutionen in 27 Ländern</a> nutzen, darunter die Albertina in Wien und der Alcázar von Segovia.</p>
             <div class="nb-grid nb-guide-cards">
                 <article class="nb-card">
@@ -383,7 +384,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <article class="nb-card">
                     <span class="nb-card__badge"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#phone"/></svg></span>
                     <h2 class="nb-card__title">Keine App, kein Benutzerkonto</h2>
-                    <p>Der Guide wird mit einer Nubart-Karte direkt im Browser geöffnet. Besucher müssen ihren Standort nie freigeben, und Kamerabilder verlassen das Smartphone nicht.</p>
+                    <p>Der Guide öffnet sich im Browser mit einer Nubart-Karte: einem persönlichen QR-Code, gedruckt auf einer Karte oder mit dem Online-Ticket verschickt. Kein Standort nötig, und Kamerabilder verlassen nie das Smartphone.</p>
                 </article>
             </div>
         </div>
@@ -413,7 +414,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <div class="nb-wrap">
             <div class="gai-center-head">
                 <h2 class="nb-title mb-4">So erleben Besucher einen Rundgang mit Nubart GUIDE AI</h2>
-                <p>Besucher öffnen den Guide mit ihrer Nubart-Karte auf dem eigenen Smartphone. Eine App oder ein Benutzerkonto ist nicht erforderlich. Auch ihren Standort müssen Besucher niemals freigeben.</p>
+                <p>Jeder Besucher erhält eine Nubart-Karte: eine kleine gedruckte Karte mit einem persönlichen QR-Code, die im Museum ausgegeben wird, oder einen digitalen Code, der mit dem Online-Ticket verschickt wird. Mit dem Scan öffnet sich der Guide im Browser des eigenen Smartphones, ganz ohne App und Benutzerkonto. Die Karte gehört nur diesem Besucher. Sie kann nicht an andere weitergegeben werden, lässt sich aber beliebig oft wiederverwenden, während des Besuchs und später zu Hause. Ihren Standort müssen Besucher nie freigeben.</p>
             </div>
             <ol class="nb-grid nb-grid--three list-unstyled mb-4" role="list">
                 <li class="nb-card">
@@ -475,7 +476,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <div class="gai-mock">
                     <div class="gai-mock-head">
                         <span class="gai-label">Katalogauszug</span>
-                        <span>[Katalogtitel], S. [00]</span>
+                        <span>Sammlungskatalog, S. 112</span>
                     </div>
                     <div class="gai-lines gai-lines-lg">
                         <span></span><span class="gai-w95"></span><span class="gai-hl gai-w78"></span><span class="gai-hl gai-w88"></span><span class="gai-w64"></span>
@@ -485,12 +486,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <div class="gai-mock gai-mock-strong">
                     <div class="gai-mock-head">
                         <span class="gai-badge">KI-Erzählung</span>
-                        <span>[Name des Exponats] &middot; DE</span>
+                        <span>Marmorkopf einer Göttin &middot; DE</span>
                     </div>
                     <div class="gai-lines gai-lines-lg">
                         <span></span><span class="gai-w88"></span><span class="gai-w78"></span>
                     </div>
-                    <p class="gai-mock-ref"><i class="bi bi-book"></i>Quellenverweis gespeichert: [Katalogtitel], S. [00]</p>
+                    <p class="gai-mock-ref"><i class="bi bi-book"></i>Quellenverweis gespeichert: Sammlungskatalog, S. 112</p>
                 </div>
             </figure>
         </div>
@@ -504,8 +505,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <div class="gai-portal-body">
                     <div class="gai-portal-row">
                         <div>
-                            <p class="gai-phone-title" style="font-size: 18px;">[Name des Exponats]</p>
-                            <p class="gai-phone-meta" style="font-size: 13px;">[Inventarnummer] &middot; [Saal]</p>
+                            <p class="gai-phone-title" style="font-size: 18px;">Marmorkopf einer Göttin</p>
+                            <p class="gai-phone-meta" style="font-size: 13px;">Inv.-Nr. S 214 &middot; Saal 4</p>
                         </div>
                         <div class="gai-tags"><span class="gai-tag">DE</span><span class="gai-tag">Kurzfassung</span></div>
                     </div>
@@ -585,15 +586,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <p>Eine automatische Prüfung der fertigen Audiodateien markiert mögliche Aussprachefehler, bevor Besucher sie hören. Wird ein Eintrag korrigiert, werden alle Aufnahmen mit diesem Namen neu erstellt.</p>
             </div>
             <figure class="gai-table-card" aria-label="Beispiel einer Ausspracheliste">
-                <figcaption class="gai-table-title">Ausspracheliste &middot; [Museumsname]</figcaption>
+                <figcaption class="gai-table-title">Ausspracheliste &middot; Ihr Museum</figcaption>
                 <table class="gai-table">
                     <thead>
                     <tr><th scope="col">Name</th><th scope="col">Sprache</th><th scope="col">Status</th></tr>
                     </thead>
                     <tbody>
-                    <tr><td>[Name des Künstlers]</td><td>DE</td><td class="gai-ok">Freigegeben</td></tr>
-                    <tr><td>[Ortsname]</td><td>EN</td><td class="gai-ok">Freigegeben</td></tr>
-                    <tr><td>[Fremdsprachiger Begriff]</td><td>FR</td><td class="gai-flag">Bei der Prüfung markiert</td></tr>
+                    <tr><td>Polykleitos</td><td>DE</td><td class="gai-ok">Freigegeben</td></tr>
+                    <tr><td>Paestum</td><td>EN</td><td class="gai-ok">Freigegeben</td></tr>
+                    <tr><td>kylix</td><td>FR</td><td class="gai-flag">Bei der Prüfung markiert</td></tr>
                     </tbody>
                 </table>
             </figure>
@@ -641,9 +642,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <li><span class="gai-tick"><i class="bi bi-check-lg" aria-hidden="true"></i></span><span>Ihr Quellenmaterial, für das die erforderlichen Rechte geklärt sind</span></li>
                     <li><span class="gai-tick"><i class="bi bi-check-lg" aria-hidden="true"></i></span><span>Eine Ansprechperson aus Ihrem Kuratorenteam oder Ihrer Vermittlungsabteilung, die Fragen zu den Quellen und zur Ausspracheliste beantworten kann</span></li>
                     <li><span class="gai-tick"><i class="bi bi-check-lg" aria-hidden="true"></i></span><span>Zugang zu Ihren Ausstellungsräumen für in der Regel ein bis zwei Tage, damit unser Team jedes ausgestellte Objekt erfassen kann</span></li>
-                    <li><span class="gai-tick"><i class="bi bi-check-lg" aria-hidden="true"></i></span><span>Eine gute Mobilfunk- oder WLAN-Abdeckung in den Ausstellungsräumen</span></li>
+                    <li><span class="gai-tick"><i class="bi bi-check-lg" aria-hidden="true"></i></span><span>Gute Mobilfunk- oder WLAN-Abdeckung in den Ausstellungsräumen oder, wenn der Guide offline funktionieren soll, kostenloses WLAN am Eingang</span></li>
                 </ul>
-                <p class="gai-box-note">Die Objekterkennung läuft auf dem Smartphone. Um die Erzählung zu laden, braucht der Guide Mobilfunk oder WLAN. Die klassischen Tracks eines bestehenden Nubart GUIDE können weiterhin offline genutzt werden.</p>
+                <p class="gai-box-note">Die Objekterkennung läuft auf dem Smartphone und braucht keine Verbindung. Gibt es in den Räumen Empfang, werden die Erzählungen während des Rundgangs geladen. Gibt es keinen, laden Besucher den Guide einmalig am Eingang über Ihr WLAN herunter und nutzen ihn danach vollständig offline.</p>
             </div>
         </div>
     </section>
@@ -652,8 +653,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <div class="nb-wrap">
             <div class="gai-center-head" style="margin-bottom: 44px;">
                 <h2 class="nb-title mb-4">So funktioniert das Geschäftsmodell</h2>
-                <p>Nubart GUIDE AI wird den Besuchern über Nubart-Karten zur Verfügung gestellt. Jede Karte ermöglicht einer Person den Zugang zum digitalen Guide auf dem eigenen Smartphone. Das Museum erhält die Karten und gibt sie entsprechend dem gewählten Geschäftsmodell an die Besucher aus.</p>
-                <p>Es gibt keine jährliche Lizenzgebühr: Nubart verdient ausschließlich an den Karten. Das kartenbasierte Modell umfasst Hosting, Wartung und die Werkzeuge zur Inhaltsverwaltung. Darüber hinaus bietet Nubart laufenden Support. Jede Karte ist personengebunden, sodass eine verkaufte Karte nicht weitergegeben werden kann. Während der Pilotphase gibt es Nubart GUIDE AI in zwei Umsatzbeteiligungsmodellen. Beide beruhen auf einem Vertrag.</p>
+                <p>Nubart GUIDE AI nutzt dasselbe Geschäftsmodell wie Nubart GUIDE, auf Basis von Nubart-Karten. Da eine Karte nicht an andere weitergegeben werden kann, hat sie einen echten kommerziellen Wert: Sie können sie als Zusatzangebot verkaufen oder in den Eintrittspreis einschließen. Außerdem wird die Nutzung jeder Karte eindeutig und anonym erfasst. So ist die Abrechnung genau, und Ihre Statistiken zeigen echte Besucher, ohne personenbezogene Daten. Es gibt keine jährliche Lizenzgebühr. Nubart verdient ausschließlich an den Karten. Damit sind Hosting, Wartung, das Kundenportal und unser Support abgedeckt. In der Pilotphase gibt es Nubart GUIDE AI in zwei Modellen mit Umsatzbeteiligung, die beide vertraglich vereinbart werden.</p>
             </div>
             <div class="nb-grid nb-grid--two mb-4">
                 <!-- Voluntary revenue share -->
@@ -663,14 +663,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <h3 class="nb-card__title">Als optionales Zusatzangebot verkauft</h3>
                     </div>
                     <ul class="gai-checks">
-                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Karten in Kommission: keine Vorauszahlung</span></li>
-                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Sie legen den Verkaufspreis für Besucher fest, bis zu einer vereinbarten Obergrenze</span></li>
-                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Fester Betrag pro Karte statt prozentualer Beteiligung</span></li>
-                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Die Differenz zwischen Ihrem Verkaufspreis und unserer vereinbarten Gebühr bleibt bei Ihnen</span></li>
-                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Wir berechnen nur Karten, die von Besuchern genutzt werden</span></li>
-                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Automatische Nachlieferung, keine Nachbestellungen erforderlich</span></li>
-                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Monatliche Abrechnung</span></li>
-                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Vertragliche Vereinbarung erforderlich</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Wir senden Ihnen die Karten. Sie zahlen nichts im Voraus.</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Sie legen den Preis für Besucher fest, bis zu einer vereinbarten Obergrenze.</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Sie zahlen uns einen festen Betrag pro Karte, keinen Prozentsatz.</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Alles darüber hinaus bleibt bei Ihnen.</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Sie zahlen nur für Karten, die Besucher tatsächlich nutzen.</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Wir schicken rechtzeitig neue Karten, ohne dass Sie bestellen müssen.</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Eine Rechnung pro Monat.</span></li>
                     </ul>
                     <div class="gai-plan-fit">
                         <p>Ideal für</p>
@@ -685,13 +684,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <h3 class="nb-card__title">Im Eintrittspreis enthalten</h3>
                     </div>
                     <ul class="gai-checks">
-                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Jeder Besucher erhält mit seiner Eintrittskarte eine Nubart-Karte</span></li>
-                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Kosten werden über den Eintrittspreis gedeckt</span></li>
-                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Reduzierter Preis pro Karte</span></li>
-                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Karten in Kommission</span></li>
-                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Automatische Nachlieferung, keine Nachbestellungen erforderlich</span></li>
-                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Abrechnung der genutzten und ausgegebenen Karten</span></li>
-                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Vertragliche Vereinbarung erforderlich</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Jeder Besucher erhält mit seiner Eintrittskarte eine Nubart-Karte.</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Die Kosten werden über den Eintrittspreis gedeckt.</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Ein niedrigerer Preis pro Karte.</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Wir senden Ihnen die Karten. Sie zahlen nichts im Voraus.</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Wir schicken rechtzeitig neue Karten, ohne dass Sie bestellen müssen.</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Sie zahlen für jede genutzte Karte und einen gesonderten Betrag für ausgegebene, aber nie genutzte Karten.</span></li>
                     </ul>
                     <div class="gai-plan-fit">
                         <p>Ideal für</p>
@@ -769,7 +767,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     </h3>
                     <div id="gaiFaq5" class="accordion-collapse collapse" aria-labelledby="gaiFaqHead5" data-bs-parent="#gaiFaq">
                         <div class="accordion-body">
-                            <p>Teilweise. Nubart GUIDE AI erkennt Exponate auf dem Smartphone des Besuchers. Um die Erzählung zu laden, braucht der Guide jedoch Mobilfunk oder WLAN in den Ausstellungsräumen. Die klassischen Tracks eines bestehenden Nubart GUIDE funktionieren auch offline.</p>
+                            <p>Ja. Nubart GUIDE AI erkennt Exponate direkt auf dem Smartphone der Besucher, die Erkennung braucht also nie eine Verbindung. Gibt es in den Ausstellungsräumen Mobilfunk- oder WLAN-Empfang, werden die Erzählungen während des Rundgangs geladen. Gibt es keinen, laden Besucher den Guide einmalig am Eingang über das kostenlose WLAN des Museums herunter: die Erkennung, die wichtigsten Audio-Tracks in ihrer Sprache und Texte zu allen übrigen Exponaten. Danach funktioniert der gesamte Rundgang ohne Verbindung, und jedes Exponat liefert weiterhin Informationen, als Audio bei den wichtigsten Exponaten und als Text bei allen anderen.</p>
                         </div>
                     </div>
                 </div>
