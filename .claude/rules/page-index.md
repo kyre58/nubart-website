@@ -360,6 +360,17 @@
 - PT-BR: (still pending)
 - JA: (still pending)
 
+### Loudspeakers on Sightseeing Boats and Buses: How to Solve the Noise Problem in Historic Cities
+- EN: audio-commentary-system/loudspeaker-noise-sightseeing-boats-buses.html (2026-12-15)
+- DE: (still pending)
+- ES: (still pending)
+- IT: (still pending)
+- FR: (still pending)
+- PL: (still pending)
+- NL: (still pending)
+- PT-BR: (still pending)
+- JA: (still pending)
+
 ### Best tips for using Nubart LIVE to guide groups on travel and field trips
 - EN: digital-tour-guide-app/tips-usage-field-trips.html
 - DE: de/personenfuehrungsanlage-app/hinweise-verwendung-gruppenreisen.html
