@@ -629,7 +629,7 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 600;
   color: rgba(255, 255, 255, 0.9);
   white-space: nowrap;
-  transition: 0.3s;
+  transition: color var(--nb-feedback), background-color var(--nb-feedback), border-color var(--nb-feedback);
 }
 .navbar a i, .navbar a:focus i {
   font-size: 12px;
@@ -646,7 +646,7 @@ h1, h2, h3, h4, h5, h6 {
   background-color: #53D3C5;
   visibility: hidden;
   width: 0px;
-  transition: all 0.3s ease-in-out 0s;
+  transition: width var(--nb-feedback), visibility var(--nb-feedback);
 }
 .navbar a:hover:before, .navbar li:hover > a:before, .navbar .active:before {
   visibility: visible;
@@ -689,7 +689,7 @@ h1, h2, h3, h4, h5, h6 {
   visibility: hidden;
   background: #fff;
   box-shadow: 0px 0px 30px rgba(127, 137, 161, 0.25);
-  transition: 0.3s;
+  transition: opacity var(--nb-feedback), top var(--nb-feedback), visibility var(--nb-feedback);
   border-radius: 4px;
 }
 .navbar .dropdown ul li {
