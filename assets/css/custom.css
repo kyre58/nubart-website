@@ -76,19 +76,37 @@ a.index-item:hover {
 }
 
 /*--------------------------------------------------------------
-# button in dark turquoise for video
+# Shared Nubart action states for legacy primary buttons
 --------------------------------------------------------------*/
 
-.btn-primary, .btn-primary:hover, .btn-primary:active, .btn-primary:visited {
-    background-color: #028A8C !important;
-    border-color: #53D3C5 !important;
+.btn-primary,
+.btn-primary:visited {
+    color: var(--nb-action-ink) !important;
+    background-color: var(--nb-action) !important;
+    border-color: var(--nb-action) !important;
 }
 
-.btn-primary:hover, .btn-primary:focus, .btn-primary:active, .btn-primary.active, .open > .dropdown-toggle.btn-primary {
-    color: #fff;
-    background-color: #84EFD8 !important;
-    border-color: #53D3C5 !important;
+.btn-primary:hover,
+.btn-primary:focus-visible {
+    color: var(--nb-action-ink) !important;
+    background-color: var(--nb-action-hover) !important;
+    border-color: var(--nb-action-hover) !important;
 }
+
+.btn-primary:active,
+.btn-primary.active,
+.open > .dropdown-toggle.btn-primary {
+    color: var(--nb-action-ink) !important;
+    background-color: var(--nb-action-pressed) !important;
+    border-color: var(--nb-action-pressed) !important;
+}
+
+.btn {
+    transition: color var(--nb-feedback), background-color var(--nb-feedback),
+        border-color var(--nb-feedback), box-shadow var(--nb-feedback);
+}
+.btn:focus { box-shadow: none; }
+.btn:focus-visible { outline: 2px solid var(--nb-focus); outline-offset: 2px; }
 
 
 a.index-item2 {
@@ -335,7 +353,7 @@ a.index-item2:hover {
 }
 
 /*--------------------------------------------------------------
-# Use Nubart's dark turquoise as primary
+# Legacy link and Bootstrap primary tokens
 --------------------------------------------------------------*/
 
 a {
@@ -344,21 +362,11 @@ a {
 }
 
 :root {
-    --bs-primary: #028a8c;
+    --bs-primary: var(--nb-action);
+    --bs-primary-rgb: 8, 119, 122;
 }
 
-/* Optional: Adjust hover and active colors for buttons and links */
-.btn-primary {
-    background-color: #028a8c;
-    border-color: #028a8c;
-}
-
-.btn-primary:hover,
-.btn-primary:focus,
-.btn-primary:active {
-    background-color: #026e6d;
-    border-color: #026e6d;
-}
+/* Primary button states use the shared Nubart action tokens above. */
 
 a {
     color: var(--nb-accent);

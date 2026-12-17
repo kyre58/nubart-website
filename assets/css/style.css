@@ -438,7 +438,11 @@ body {
 /* Shared link and feedback tokens for legacy pages that do not load the Nubart foundation. */
 :root {
   --nb-accent: #076e72;
+  --nb-action: #08777a;
   --nb-action-hover: #065f63;
+  --nb-action-pressed: #054d50;
+  --nb-action-ink: #fff;
+  --nb-focus: #076e72;
   --nb-on-dark-accent: #7de2d8;
   --nb-dark: #121f27;
   --nb-link-hover: var(--nb-action-hover);
