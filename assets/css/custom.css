@@ -86,11 +86,18 @@ a.index-item:hover {
     border-color: var(--nb-action) !important;
 }
 
-.btn-primary:hover,
-.btn-primary:focus-visible {
+.btn-primary:focus-visible:where(:not(:disabled, .disabled)) {
     color: var(--nb-action-ink) !important;
     background-color: var(--nb-action-hover) !important;
     border-color: var(--nb-action-hover) !important;
+}
+
+@media (hover: hover) {
+    .btn-primary:where(:not(:disabled, .disabled)):hover {
+        color: var(--nb-action-ink) !important;
+        background-color: var(--nb-action-hover) !important;
+        border-color: var(--nb-action-hover) !important;
+    }
 }
 
 .btn-primary:active,
