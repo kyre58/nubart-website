@@ -435,6 +435,22 @@ body {
   color: #444444;
 }
 
+/* Shared link and feedback tokens for legacy pages that do not load the Nubart foundation. */
+:root {
+  --nb-accent: #076e72;
+  --nb-action-hover: #065f63;
+  --nb-on-dark-accent: #7de2d8;
+  --nb-dark: #121f27;
+  --nb-link-hover: var(--nb-action-hover);
+  --nb-motion-fade: 220ms;
+  --nb-ease: cubic-bezier(.4, 0, .2, 1);
+  --nb-feedback: var(--nb-motion-fade) var(--nb-ease);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --nb-motion-fade: 0ms; }
+}
+
 /* Legacy equivalent of the adjacent paragraph spacing in nubart.css. */
 @media screen {
   :where(main, [role="main"]) p + p:where(:not(nav p, footer p, .fixed-sidebar p)) {
@@ -443,12 +459,16 @@ body {
 }
 
 a {
-  color: #53D3C5;
+  color: var(--nb-accent);
   text-decoration: none;
+  transition: color var(--nb-feedback);
 }
 
-a:hover {
-  color: #ff724a;
+a:visited { color: var(--nb-accent); }
+
+a:hover,
+a:focus {
+  color: var(--nb-link-hover);
   text-decoration: none;
 }
 
@@ -671,7 +691,7 @@ h1, h2, h3, h4, h5, h6 {
   font-size: 12px;
 }
 .navbar .dropdown ul a:hover, .navbar .dropdown ul .active:hover, .navbar .dropdown ul li:hover > a {
-  color: #53D3C5;
+  color: var(--nb-accent);
 }
 .navbar .dropdown:hover > ul {
   opacity: 1;
@@ -754,7 +774,7 @@ h1, h2, h3, h4, h5, h6 {
   color: #15222b;
 }
 .navbar-mobile a:hover, .navbar-mobile .active, .navbar-mobile li:hover > a {
-  color: #53D3C5;
+  color: var(--nb-accent);
 }
 .navbar-mobile .getstarted, .navbar-mobile .getstarted:focus {
   margin: 15px;
@@ -780,7 +800,7 @@ h1, h2, h3, h4, h5, h6 {
   font-size: 12px;
 }
 .navbar-mobile .dropdown ul a:hover, .navbar-mobile .dropdown ul .active:hover, .navbar-mobile .dropdown ul li:hover > a {
-  color: #53D3C5;
+  color: var(--nb-accent);
 }
 .navbar-mobile .dropdown > .dropdown-active {
   display: block;
@@ -969,13 +989,13 @@ section {
   font-weight: 600;
   display: block;
   margin-top: 20px;
-  color: #2e4b5e;
   font-size: 15px;
   font-family: "Poppins", sans-serif;
-  transition: ease-in-out 0.3s;
+  color: var(--nb-accent);
+  transition: color var(--nb-feedback);
 }
 .about .count-box a:hover {
-  color: #477392;
+  color: var(--nb-link-hover);
 }
 .about .content {
   font-size: 15px;
@@ -1149,10 +1169,10 @@ section {
   text-align: center;
 }
 .about-boxes .card-title a {
-  color: #15222b;
+  color: var(--nb-accent);
 }
 .about-boxes .card-title a:hover {
-  color: #53D3C5;
+  color: var(--nb-link-hover);
 }
 .about-boxes .card-text {
   color: #5e5e5e;
@@ -1636,11 +1656,11 @@ html.rtl .logo-row {
   bottom: 15px;
 }
 .team .member .social a {
-  transition: color 0.3s;
-  color: #477392;
+  transition: color var(--nb-feedback);
+  color: var(--nb-accent);
 }
 .team .member .social a:hover {
-  color: #53D3C5;
+  color: var(--nb-link-hover);
 }
 .team .member .social i {
   font-size: 16px;
@@ -1850,11 +1870,11 @@ html.rtl .logo-row {
   text-align: center;
   width: 36px;
   height: 36px;
-  transition: 0.3s;
+  transition: background-color var(--nb-feedback), color var(--nb-feedback);
 }
 #footer .footer-top .social-links a:hover {
-  background: #53D3C5;
-  color: #fff;
+  background: var(--nb-on-dark-accent);
+  color: var(--nb-dark);
   text-decoration: none;
 }
 #footer .footer-top h4 {
@@ -1888,12 +1908,12 @@ html.rtl .logo-row {
 }
 #footer .footer-top .footer-links ul a {
   color: #fff;
-  transition: 0.3s;
+  transition: color var(--nb-feedback);
   display: inline-block;
   line-height: 1;
 }
 #footer .footer-top .footer-links ul a:hover {
-  color: #53D3C5;
+  color: var(--nb-on-dark-accent);
 }
 #footer .footer-top .footer-newsletter form {
   margin-top: 30px;

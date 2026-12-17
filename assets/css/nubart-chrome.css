@@ -453,6 +453,8 @@ html:has(.nb-site-header--inner):not(:has(.nb-product-nav)) { scroll-padding-blo
 
 .nb-grid--two { --nb-grid-min: min(100%, 23rem); }
 .nb-grid--three { --nb-grid-min: min(100%, 17rem); }
+.nb-flow-title { display: grid; align-content: center; min-block-size: 4.25rem; }
+@media (max-width: 47.99rem) { .nb-flow-title { display: block; min-block-size: 0; } }
 .nb-steps { display: grid; gap: var(--nb-space-3); margin: var(--nb-space-4) 0 0; padding: 0; list-style: none; counter-reset: nb-step; }
 .nb-steps li { display: flex; align-items: baseline; gap: var(--nb-space-3); counter-increment: nb-step; }
 .nb-steps li::before {

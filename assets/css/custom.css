@@ -127,7 +127,7 @@ a.index-item2:hover {
 }
 
 .fixed-sidebar h3 {
-    color: #028a8c;
+    color: var(--nb-accent);
     font-size: 0.85rem;
     font-weight: 700;
     text-transform: uppercase;
@@ -143,15 +143,15 @@ a.index-item2:hover {
     display: block;
     padding: 0.35em 0.6em;
     border-radius: 5px;
-    color: #028a8c;
+    color: var(--nb-accent);
     font-size: 0.97rem;
     font-weight: 500;
     text-decoration: none;
-    transition: background 0.15s, color 0.15s;
+    transition: background-color var(--nb-feedback), color var(--nb-feedback);
 }
 
-.fixed-sidebar a.index-item2:hover {
-    background: #028a8c;
+.fixed-sidebar a.index-item2:is(:hover, :focus-visible) {
+    background: var(--nb-accent);
     color: #fff;
 }
 
@@ -339,7 +339,7 @@ a.index-item2:hover {
 --------------------------------------------------------------*/
 
 a {
-    color: #028A8C;
+    color: var(--nb-accent);
     text-decoration: none;
 }
 
@@ -361,12 +361,12 @@ a {
 }
 
 a {
-    color: #028a8c;
+    color: var(--nb-accent);
 }
 
 a:hover,
 a:focus {
-    color: #026e6d;
+    color: var(--nb-link-hover);
 }
 
 
@@ -737,12 +737,12 @@ section {
    from Bootstrap 5.3 on; with the 5.1.2 we vendor it resolved to nothing, so
    colour fell back to inherit and button labels came out dark on turquoise.) */
 .nubart-blog a:not(.btn) {
-    color: #028a8c;
+    color: var(--nb-accent);
 }
 
 .nubart-blog a:not(.btn):hover,
 .nubart-blog a:not(.btn):focus {
-    color: #026e6d;
+    color: var(--nb-link-hover);
 }
 
 /* Take-up comparison tables — rounded card, prominent figures */
@@ -983,15 +983,17 @@ section {
     .navbar-mobile .dropdown ul li a {
         display: flex;
         align-items: center;
-        padding: 15px 20px;
+        padding: 15px 20px 15px 17px;
+        border-left: 3px solid transparent;
         white-space: normal;
         min-height: 60px;
+        transition: background-color var(--nb-feedback), border-color var(--nb-feedback), color var(--nb-feedback);
     }
 
     /* Icon styling for mobile */
     .navbar-mobile .dropdown ul li a i.product-icon {
         font-size: 1.4em;
-        color: #53D3C5;
+        color: var(--nb-accent);
         margin-right: 12px;
         margin-left: 0;
         flex-shrink: 0;
@@ -1023,15 +1025,14 @@ section {
     .navbar-mobile .dropdown ul li a:hover,
     .navbar-mobile .dropdown ul li a:focus {
         background-color: #f8f9fa;
-        border-left: 3px solid #53D3C5;
-        padding-left: 17px;
+        border-left-color: var(--nb-accent);
     }
 }
 
 /* Extra small screens */
 @media (max-width: 480px) {
     .navbar-mobile .dropdown ul li a {
-        padding: 12px 18px;
+        padding: 12px 18px 12px 15px;
         min-height: 56px;
     }
 

@@ -1447,7 +1447,7 @@
           "type": "css-url"
         }
       ],
-      "bytes": 54276
+      "bytes": 55083
     },
     "assets/css/revenue-share-figures.css": {
       "direct_route_count": 3,
@@ -1567,7 +1567,7 @@
       "direct_route_count": 85,
       "imports": [],
       "urls": [],
-      "bytes": 35677
+      "bytes": 35846
     },
     "assets/css/nubart-blog.css": {
       "direct_route_count": 1,
@@ -1603,7 +1603,7 @@
       "direct_route_count": 418,
       "imports": [],
       "urls": [],
-      "bytes": 56952
+      "bytes": 57251
     },
     "assets/css/crew-sheet-a5.css": {
       "direct_route_count": 2,
@@ -1873,7 +1873,7 @@
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 56952
+      "bytes": 57251
     },
     {
       "path": "assets/css/demos-trials.css",
@@ -1927,7 +1927,7 @@
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 35677
+      "bytes": 35846
     },
     {
       "path": "assets/css/nubart-contact.css",
@@ -2107,7 +2107,7 @@
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 54276
+      "bytes": 55083
     },
     {
       "path": "assets/css/sync-calculator.css",
