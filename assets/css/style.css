@@ -801,8 +801,21 @@ h1, h2, h3, h4, h5, h6 {
   font-size: 15px;
   color: #15222b;
 }
-.navbar-mobile a:hover, .navbar-mobile .active, .navbar-mobile li:hover > a {
+.navbar-mobile a:hover {
+  color: #15222b; /* Neutralize the desktop hover color on touch-only pointers. */
+}
+.navbar-mobile :is(.active, .active:focus, a:focus-visible, a:active) {
   color: var(--nb-link-hover);
+}
+.navbar-mobile a:focus-visible {
+  outline: 2px solid var(--nb-focus);
+  outline-offset: -2px;
+}
+@media (hover: hover) {
+  .navbar-mobile a:hover,
+  .navbar-mobile li:hover > a {
+    color: var(--nb-link-hover);
+  }
 }
 .navbar-mobile .getstarted, .navbar-mobile .getstarted:focus {
   margin: 15px;

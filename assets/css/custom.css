@@ -932,9 +932,22 @@ section {
     transition: background-color var(--nb-feedback), color var(--nb-feedback);
 }
 
-.navbar .dropdown ul li a:hover,
-.navbar .dropdown ul li a:focus {
+.navbar .dropdown ul li a:focus-visible {
     background-color: #f8f9fa;
+    color: var(--nb-link-hover);
+    outline: 2px solid var(--nb-focus);
+    outline-offset: -2px;
+}
+
+@media (hover: hover) {
+    .navbar .dropdown ul li a:hover {
+        background-color: #f8f9fa;
+        color: var(--nb-link-hover);
+    }
+}
+
+.navbar .dropdown ul li a:active {
+    background-color: var(--nb-accent-soft);
     color: var(--nb-link-hover);
 }
 
@@ -1021,10 +1034,22 @@ section {
         margin: 0;
     }
 
-    /* Enhanced hover effect for mobile */
-    .navbar-mobile .dropdown ul li a:hover,
-    .navbar-mobile .dropdown ul li a:focus {
+    .navbar-mobile .dropdown ul li a:focus-visible {
         background-color: #f8f9fa;
+        border-left-color: var(--nb-accent);
+        outline: 2px solid var(--nb-focus);
+        outline-offset: -2px;
+    }
+
+    @media (hover: hover) {
+        .navbar-mobile .dropdown ul li a:hover {
+            background-color: #f8f9fa;
+            border-left-color: var(--nb-accent);
+        }
+    }
+
+    .navbar-mobile .dropdown ul li a:active {
+        background-color: var(--nb-accent-soft);
         border-left-color: var(--nb-accent);
     }
 }
