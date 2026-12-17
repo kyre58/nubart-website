@@ -662,11 +662,17 @@ h1, h2, h3, h4, h5, h6 {
   border-radius: 4px;
   color: #fff;
   border: 2px solid #fff;
+  transition: color var(--nb-feedback), background-color var(--nb-feedback), border-color var(--nb-feedback);
 }
-.navbar .getstarted:hover, .navbar .getstarted:focus:hover {
-  color: #fff;
-  background: #fd3800;
-  border-color: #53D3C5;
+.navbar .getstarted:is(:hover, :focus-visible) {
+  color: var(--nb-action-ink);
+  background-color: var(--nb-action);
+  border-color: var(--nb-action);
+}
+.navbar .getstarted:active {
+  color: var(--nb-action-ink);
+  background-color: var(--nb-action-pressed);
+  border-color: var(--nb-action-pressed);
 }
 .navbar > ul > li > .getstarted:before {
   visibility: hidden;
@@ -787,6 +793,19 @@ h1, h2, h3, h4, h5, h6 {
 }
 .navbar-mobile .getstarted, .navbar-mobile .getstarted:focus {
   margin: 15px;
+  color: var(--nb-action-ink);
+  background-color: var(--nb-action);
+  border-color: var(--nb-action);
+}
+.navbar-mobile .getstarted:is(:hover, :focus-visible) {
+  color: var(--nb-action-ink);
+  background-color: var(--nb-action-hover);
+  border-color: var(--nb-action-hover);
+}
+.navbar-mobile .getstarted:active {
+  color: var(--nb-action-ink);
+  background-color: var(--nb-action-pressed);
+  border-color: var(--nb-action-pressed);
 }
 .navbar-mobile .dropdown ul {
   position: static;

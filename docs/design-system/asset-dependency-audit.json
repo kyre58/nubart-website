@@ -1447,7 +1447,7 @@
           "type": "css-url"
         }
       ],
-      "bytes": 55334
+      "bytes": 56055
     },
     "assets/css/revenue-share-figures.css": {
       "direct_route_count": 3,
@@ -2107,7 +2107,7 @@
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 55334
+      "bytes": 56055
     },
     {
       "path": "assets/css/sync-calculator.css",
