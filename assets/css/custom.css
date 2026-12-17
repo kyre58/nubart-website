@@ -331,11 +331,14 @@ a.index-item2:hover {
 
 .accordion-button {
     font-weight: bold;
+    transition: background-color var(--nb-feedback), border-color var(--nb-feedback),
+        color var(--nb-feedback), box-shadow var(--nb-feedback);
 }
+.accordion-button::after { transition: transform var(--nb-disclosure), filter var(--nb-feedback); }
 
 .accordion-button:not(.collapsed) {
-    color: #ffffff;
-    background-color: #028a8c;
+    color: var(--nb-action-ink);
+    background-color: var(--nb-action);
     box-shadow: inset 0 -1px 0 rgb(0 0 0 / 13%);
 }
 
@@ -347,9 +350,15 @@ a.index-item2:hover {
 
 .accordion-button:focus {
     z-index: 3;
-    border-color: #86b7fe;
+    border-color: var(--nb-focus);
     outline: 0;
-    box-shadow: 0 0 0 0.25rem rgb(132 240 216 / 25%);
+    box-shadow: none;
+}
+.accordion-button:focus-visible { outline: 2px solid var(--nb-focus); outline-offset: 2px; }
+.accordion-button:not(.collapsed):focus-visible { outline-color: var(--nb-action-ink); }
+.accordion-button:active {
+    color: var(--nb-action-ink);
+    background-color: var(--nb-action-pressed);
 }
 
 /*--------------------------------------------------------------

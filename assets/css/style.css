@@ -447,12 +447,17 @@ body {
   --nb-dark: #121f27;
   --nb-link-hover: var(--nb-action-hover);
   --nb-motion-fade: 220ms;
+  --nb-motion-disclosure: 260ms;
   --nb-ease: cubic-bezier(.4, 0, .2, 1);
   --nb-feedback: var(--nb-motion-fade) var(--nb-ease);
+  --nb-disclosure: var(--nb-motion-disclosure) var(--nb-ease);
 }
 
 @media (prefers-reduced-motion: reduce) {
-  :root { --nb-motion-fade: 0ms; }
+  :root {
+    --nb-motion-fade: 0ms;
+    --nb-motion-disclosure: 0ms;
+  }
 }
 
 /* Legacy equivalent of the adjacent paragraph spacing in nubart.css. */
