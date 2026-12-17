@@ -495,20 +495,33 @@ h1, h2, h3, h4, h5, h6 {
   right: 15px;
   bottom: 15px;
   z-index: 996;
-  background: #53D3C5;
+  background-color: var(--nb-action);
+  color: var(--nb-action-ink);
   width: 40px;
   height: 40px;
   border-radius: 4px;
-  transition: all 0.4s;
+  transition: opacity var(--nb-feedback), visibility var(--nb-feedback),
+    background-color var(--nb-feedback), color var(--nb-feedback);
 }
 .back-to-top i {
   font-size: 24px;
-  color: #fff;
+  color: var(--nb-action-ink);
   line-height: 0;
 }
-.back-to-top:hover {
-  background: #ff6a40;
-  color: #fff;
+.back-to-top:focus-visible {
+  background-color: var(--nb-action-hover);
+  outline: 2px solid var(--nb-focus);
+  outline-offset: 2px;
+}
+@media (hover: hover) {
+  .back-to-top:hover {
+    background-color: var(--nb-action-hover);
+    color: var(--nb-action-ink);
+  }
+}
+.back-to-top:active {
+  background-color: var(--nb-action-pressed);
+  color: var(--nb-action-ink);
 }
 .back-to-top.active {
   visibility: visible;
