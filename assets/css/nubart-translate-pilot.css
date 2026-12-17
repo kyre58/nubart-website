@@ -24,14 +24,27 @@
 }
 .nb-layout-example {
     display: grid;
-    grid-template-rows: 1fr auto;
+    grid-template-rows: minmax(18rem, 1fr) auto;
     justify-items: center;
     gap: var(--nb-space-4);
     margin: 0;
-    background: color-mix(in srgb, var(--nb-dark) 85%, transparent);
     text-align: center;
 }
-.nb-layout-example img { display: block; inline-size: min(100%, 21rem); block-size: auto; }
+.nb-layout-example__phones {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--nb-space-4);
+    inline-size: 100%;
+    min-block-size: 18rem;
+    padding: var(--nb-space-4);
+    border-radius: var(--nb-radius);
+    background: linear-gradient(145deg, #eaf5f3, #fff);
+}
+.nb-layout-example__device {
+    flex: 0 1 7.75rem;
+    inline-size: min(40%, 7.75rem);
+}
 .nb-layout-example figcaption {
     inline-size: 100%;
     padding-block-start: var(--nb-space-3);

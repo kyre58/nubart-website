@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Unique QR access is bound to the first device</title>
+  <desc id="desc">A unique QR code grants audio-guide access on the first phone. A copied or shared scan attempt on another phone is blocked.</desc>
+  <defs>
+    <linearGradient id="qrSurface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d8f1ed"/><stop offset="1" stop-color="#a7ddd4"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-15%" width="140%" height="135%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="7" stdDeviation="10" flood-color="#183b3e" flood-opacity=".12"/></filter>
+    <marker id="tealArrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1 1 10 6 1 11" fill="none" stroke="#08777a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="redArrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1 1 10 6 1 11" fill="none" stroke="#b72d35" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect width="900" height="520" rx="26" fill="#f2f7f7"/>
+  <rect x="2" y="2" width="896" height="516" rx="24" fill="none" stroke="#d7e4e5" stroke-width="2"/>
+  <rect x="28" y="28" width="844" height="464" rx="22" fill="#fff"/>
+
+  <!-- A generic access-code tile: its QR-like pattern is illustrative, not scannable. -->
+  <g filter="url(#shadow)">
+    <rect x="72" y="180" width="166" height="166" rx="20" fill="#fff" stroke="#d7e4e5" stroke-width="2"/>
+    <rect x="86" y="194" width="138" height="138" rx="14" fill="url(#qrSurface)"/>
+    <g fill="#075f63">
+      <path d="M101 209h34v34h-34zm8 8v18h18v-18zM175 209h34v34h-34zm8 8v18h18v-18zM101 283h34v34h-34zm8 8v18h18v-18z" fill-rule="evenodd"/>
+      <path d="M145 210h8v8h-8zm16 0h8v16h-8zm-16 16h8v8h-8zm8 8h8v8h-8zm16 0h8v8h-8zm-24 16h8v8h-8zm16 0h8v8h-8zm16 8h8v8h-8zm-24 8h8v8h-8zm16 8h8v16h-8zm24-8h8v8h-8zm-48 16h8v8h-8zm24 16h8v8h-8zm16 8h8v8h-8z"/>
+    </g>
+  </g>
+
+  <!-- First device: a direct scan unlocks the guide. -->
+  <path d="M244 263h71" fill="none" stroke="#08777a" stroke-width="4" stroke-linecap="round" marker-end="url(#tealArrow)"/>
+  <g filter="url(#shadow)" transform="translate(328 104)">
+    <rect width="190" height="310" rx="31" fill="#17272e"/>
+    <rect x="8" y="8" width="174" height="294" rx="24" fill="#fff"/>
+    <rect x="75" y="15" width="40" height="6" rx="3" fill="#33464c"/>
+    <path d="M8 39h174v42H8z" fill="#08777a"/>
+    <circle cx="28" cy="60" r="7" fill="#bde9e2"/>
+    <rect x="44" y="56" width="75" height="8" rx="4" fill="#e1f4f2"/>
+    <rect x="25" y="101" width="140" height="112" rx="14" fill="#f2f7f7" stroke="#d7e4e5" stroke-width="2"/>
+    <circle cx="95" cy="145" r="23" fill="#e1f4f2"/>
+    <path d="M90 132v26l20-13z" fill="#08777a"/>
+    <rect x="40" y="228" width="110" height="4" rx="2" fill="#d7e4e5"/>
+    <rect x="40" y="228" width="69" height="4" rx="2" fill="#08777a"/>
+    <circle cx="40" cy="230" r="6" fill="#08777a"/>
+    <g stroke="#6dc7b9" stroke-width="4" stroke-linecap="round">
+      <path d="M46 266v-7m11 7v-17m11 17v-11m11 11v-22m11 22v-9m11 9v-18m11 18v-13m11 13v-23m11 23v-8m11 8v-15"/>
+    </g>
+    <circle cx="95" cy="276" r="9" fill="#e1f4f2"/>
+    <path d="m91 276 3 3 6-7" fill="none" stroke="#08777a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Sharing the same code does not authorize a second device. -->
+  <path d="M154 180v-91h558v81" fill="none" stroke="#b72d35" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 9" marker-end="url(#redArrow)"/>
+  <circle cx="432" cy="89" r="22" fill="#fff" stroke="#f0c3c5" stroke-width="2"/>
+  <path d="m423 80 18 18m0-18-18 18" stroke="#b72d35" stroke-width="4" stroke-linecap="round"/>
+
+  <g filter="url(#shadow)" transform="translate(638 165)">
+    <rect width="148" height="242" rx="27" fill="#17272e"/>
+    <rect x="8" y="8" width="132" height="226" rx="20" fill="#fff"/>
+    <rect x="53" y="15" width="42" height="6" rx="3" fill="#33464c"/>
+    <path d="M8 39h132v35H8z" fill="#f2f7f7"/>
+    <circle cx="25" cy="56" r="5" fill="#9bbab6"/>
+    <rect x="38" y="52" width="66" height="7" rx="3.5" fill="#b4c8c5"/>
+    <circle cx="74" cy="139" r="37" fill="#fff1f1"/>
+    <rect x="58" y="134" width="32" height="27" rx="6" fill="#b72d35"/>
+    <path d="M64 134v-8a10 10 0 0 1 20 0v8" fill="none" stroke="#b72d35" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="74" cy="145" r="3" fill="#fff"/>
+    <path d="M74 148v5" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+    <rect x="35" y="195" width="78" height="5" rx="2.5" fill="#d7e4e5"/>
+    <rect x="47" y="207" width="54" height="5" rx="2.5" fill="#e6eeee"/>
+  </g>
+</svg>

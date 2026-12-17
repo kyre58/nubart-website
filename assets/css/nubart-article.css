@@ -48,6 +48,9 @@ html:has(> .nb-article-page) { scroll-behavior: auto; }
 .nb-article__opening { grid-area: opening; min-inline-size: 0; }
 .nb-article__rail { grid-area: toc; min-inline-size: 0; }
 .nb-article__body { grid-area: prose; min-inline-size: 0; }
+/* Keep every editorial article link on Nubart teal, including legacy anchors without .nb-link. */
+.nb-article a[href]:not(.nb-button) { color: var(--nb-accent); }
+.nb-article a[href]:not(.nb-button):is(:hover, :focus-visible, :active) { color: var(--nb-link-hover); }
 @media (min-width: 62rem) {
     .nb-article__layout {
         max-inline-size: var(--nb-wide);

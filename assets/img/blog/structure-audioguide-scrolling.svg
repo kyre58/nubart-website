@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Scroll-and-play-in-place audio guide</title>
+  <desc id="desc">A three-screen sequence keeps the track list visible while playback begins and continues as the visitor scrolls.</desc>
+  <defs>
+    <linearGradient id="art1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8acdc2"/><stop offset="1" stop-color="#d7eee8"/></linearGradient>
+    <linearGradient id="art2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e4a37a"/><stop offset="1" stop-color="#f2d8bf"/></linearGradient>
+    <linearGradient id="art3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#657b8e"/><stop offset="1" stop-color="#c2d4d8"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-15%" width="140%" height="135%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#183b3e" flood-opacity=".12"/></filter>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1 1 10 6 1 11" fill="none" stroke="#08777a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <g id="phone">
+      <rect width="206" height="420" rx="34" fill="#17272e"/>
+      <rect x="8" y="8" width="190" height="404" rx="28" fill="#fff"/>
+      <rect x="82" y="15" width="42" height="6" rx="3" fill="#33464c"/>
+      <rect x="8" y="38" width="190" height="48" fill="#f2f7f7"/>
+      <circle cx="25" cy="61" r="5" fill="#08777a"/>
+      <rect x="39" y="56" width="87" height="8" rx="4" fill="#31565b"/>
+      <rect x="143" y="55" width="38" height="12" rx="6" fill="#dcefeb"/>
+    </g>
+    <g id="thumb">
+      <rect width="38" height="38" rx="8" fill="url(#art1)"/>
+      <path d="M2 29 12 17l7 7 8-12 9 14v10H2z" fill="#fff" opacity=".58"/>
+      <circle cx="27" cy="10" r="4" fill="#f4d597"/>
+    </g>
+    <g id="play">
+      <circle r="12" fill="#e1f4f2"/>
+      <path d="M-3-6v12l9-6z" fill="#08777a"/>
+    </g>
+    <g id="pause">
+      <circle r="12" fill="#08777a"/>
+      <path d="M-4-6h3v12h-3zm7 0h3v12H3z" fill="#fff"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="675" fill="#f2f7f7"/>
+  <rect x="24" y="24" width="1152" height="627" rx="28" fill="#fff" stroke="#d7e4e5" stroke-width="2"/>
+  <g fill="#f7faf9" stroke="#e3ecea" stroke-width="2">
+    <rect x="67" y="76" width="292" height="520" rx="24"/>
+    <rect x="454" y="76" width="292" height="520" rx="24"/>
+    <rect x="841" y="76" width="292" height="520" rx="24"/>
+  </g>
+  <g filter="url(#shadow)">
+    <use href="#phone" x="110" y="124"/>
+    <use href="#phone" x="497" y="124"/>
+    <use href="#phone" x="884" y="124"/>
+  </g>
+
+  <!-- First screen: every track stays in one continuous list. -->
+  <g transform="translate(124 205)">
+    <use href="#thumb"/>
+    <rect x="48" y="4" width="75" height="7" rx="3.5" fill="#233943"/><rect x="48" y="18" width="64" height="5" rx="2.5" fill="#b4c8c5"/>
+    <use href="#play" x="149" y="19"/>
+    <path d="M0 49h164" stroke="#e3ecea" stroke-width="2"/>
+    <use href="#thumb" y="55"/><rect x="48" y="59" width="68" height="7" rx="3.5" fill="#233943"/><rect x="48" y="73" width="83" height="5" rx="2.5" fill="#b4c8c5"/><use href="#play" x="149" y="74"/>
+    <path d="M0 104h164" stroke="#e3ecea" stroke-width="2"/>
+    <use href="#thumb" y="110"/><rect x="48" y="114" width="86" height="7" rx="3.5" fill="#233943"/><rect x="48" y="128" width="61" height="5" rx="2.5" fill="#b4c8c5"/><use href="#play" x="149" y="129"/>
+    <path d="M0 159h164" stroke="#e3ecea" stroke-width="2"/>
+    <use href="#thumb" y="165"/><rect x="48" y="169" width="71" height="7" rx="3.5" fill="#233943"/><rect x="48" y="183" width="77" height="5" rx="2.5" fill="#b4c8c5"/><use href="#play" x="149" y="184"/>
+    <path d="M0 214h164" stroke="#e3ecea" stroke-width="2"/>
+    <use href="#thumb" y="220"/><rect x="48" y="224" width="83" height="7" rx="3.5" fill="#233943"/><rect x="48" y="238" width="58" height="5" rx="2.5" fill="#b4c8c5"/><use href="#play" x="149" y="239"/>
+  </g>
+
+  <!-- Second screen: playback is embedded in the selected list item. -->
+  <g transform="translate(511 205)">
+    <use href="#thumb"/>
+    <rect x="48" y="4" width="75" height="7" rx="3.5" fill="#233943"/><rect x="48" y="18" width="64" height="5" rx="2.5" fill="#b4c8c5"/>
+    <use href="#play" x="149" y="19"/>
+    <path d="M0 49h164" stroke="#e3ecea" stroke-width="2"/>
+    <rect x="-5" y="53" width="174" height="77" rx="12" fill="#e1f4f2"/>
+    <use href="#thumb" y="57"/>
+    <rect x="48" y="61" width="68" height="7" rx="3.5" fill="#075f63"/>
+    <use href="#pause" x="149" y="72"/>
+    <path d="M48 101v-8m8 8V87m8 14v-5m8 5V82m8 19v-9m8 9V88m8 13v-6m8 6V84m8 17v-11m8 11v-7" stroke="#08777a" stroke-width="3" stroke-linecap="round"/>
+    <path d="M48 115h105" stroke="#b9dcd6" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="86" cy="115" r="5" fill="#08777a"/>
+    <path d="M0 137h164" stroke="#c3dfda" stroke-width="2"/>
+    <use href="#thumb" y="143"/><rect x="48" y="147" width="86" height="7" rx="3.5" fill="#233943"/><rect x="48" y="161" width="61" height="5" rx="2.5" fill="#b4c8c5"/><use href="#play" x="149" y="162"/>
+    <path d="M0 192h164" stroke="#e3ecea" stroke-width="2"/>
+    <use href="#thumb" y="198"/><rect x="48" y="202" width="71" height="7" rx="3.5" fill="#233943"/><rect x="48" y="216" width="77" height="5" rx="2.5" fill="#b4c8c5"/><use href="#play" x="149" y="217"/>
+  </g>
+
+  <!-- Third screen: the same playback control remains available while the list scrolls. -->
+  <g transform="translate(898 205)">
+    <use href="#thumb"/>
+    <rect x="48" y="4" width="86" height="7" rx="3.5" fill="#233943"/><rect x="48" y="18" width="58" height="5" rx="2.5" fill="#b4c8c5"/><use href="#play" x="149" y="19"/>
+    <path d="M0 49h164" stroke="#e3ecea" stroke-width="2"/>
+    <use href="#thumb" y="55"/><rect x="48" y="59" width="71" height="7" rx="3.5" fill="#233943"/><rect x="48" y="73" width="77" height="5" rx="2.5" fill="#b4c8c5"/><use href="#play" x="149" y="74"/>
+    <path d="M0 104h164" stroke="#e3ecea" stroke-width="2"/>
+    <rect x="-5" y="108" width="174" height="77" rx="12" fill="#e1f4f2"/>
+    <use href="#thumb" y="112"/><rect x="48" y="116" width="83" height="7" rx="3.5" fill="#075f63"/><use href="#pause" x="149" y="127"/>
+    <path d="M48 156v-5m8 5v-12m8 12v-7m8 7v-16m8 16v-9m8 9v-13m8 13v-5m8 5v-15m8 15v-8m8 8v-12" stroke="#08777a" stroke-width="3" stroke-linecap="round"/>
+    <path d="M0 192h164" stroke="#c3dfda" stroke-width="2"/>
+    <use href="#thumb" y="198"/><rect x="48" y="202" width="71" height="7" rx="3.5" fill="#233943"/><rect x="48" y="216" width="77" height="5" rx="2.5" fill="#b4c8c5"/><use href="#play" x="149" y="217"/>
+    <path d="M14 270h136" stroke="#d8e6e3" stroke-width="2"/>
+    <rect x="18" y="279" width="146" height="42" rx="12" fill="#f2f7f7" stroke="#d7e4e5" stroke-width="2"/>
+    <circle cx="39" cy="300" r="12" fill="#08777a"/><path d="M36 294v12l9-6z" fill="#fff"/>
+    <path d="M61 300v-5m7 5v-10m7 10v-7m7 7v-12m7 12v-5m7 5v-9m7 9v-6m7 6v-11m7 11v-4" stroke="#08777a" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <path d="M379 334h74" fill="none" stroke="#08777a" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <circle cx="412" cy="334" r="13" fill="#fff" stroke="#b9dcd6" stroke-width="2"/><circle cx="412" cy="334" r="4" fill="#6dc7b9"/>
+  <path d="M766 334h74" fill="none" stroke="#08777a" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <circle cx="799" cy="334" r="13" fill="#fff" stroke="#b9dcd6" stroke-width="2"/><circle cx="799" cy="334" r="4" fill="#6dc7b9"/>
+  <path d="M1121 284v104m-8-91 8-13 8 13m-16 77 8 13 8-13" fill="none" stroke="#6dc7b9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

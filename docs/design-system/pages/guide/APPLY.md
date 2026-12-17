@@ -43,7 +43,7 @@ Checked five viewport widths, all 23 anchors, the shared dialogs, keyboard focus
 
 ## Content Production reference
 
-Apply separately to `audio-guides/content-production/index.html` (upstream checked at `06038f8e`). Reuse the solid GUIDE shell and the shared `.nb-article__layout--reference` contents/body composition, also used on Multimedia Features. Preserve the seven original anchors, customer requirements link, all production phases, all eleven service rows and their revision limits, the terms and customer area links, plus the production page’s original form, newsletter, and social destinations. Use the neutral comparison pattern for the four tables, with keyboard-scrollable regions and persistent row labels. Preserve the catalog and FAQ data; the reference WebPage’s `dateModified` records this redesign. No new page stylesheet or script is needed.
+Apply separately to `audio-guides/content-production/index.html` (upstream checked at `06038f8e`). Reuse the solid GUIDE shell and the shared `.nb-article__layout--reference` contents/body composition, also used on Multimedia Features. Add `assets/img/guide/content-production-phases.svg` after the process heading as an overview of Phases 0–4. Preserve the seven original anchors, customer requirements link, all production phases, all eleven service rows and their revision limits, the terms and customer area links, plus the production page’s original form, newsletter, and social destinations. Use the neutral comparison pattern for the four tables, with keyboard-scrollable regions and persistent row labels. Preserve the catalog and FAQ data; the reference WebPage’s `dateModified` records this redesign. No new page stylesheet or script is needed.
 
 ## Customer Materials reference
 

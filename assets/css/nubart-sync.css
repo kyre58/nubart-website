@@ -21,6 +21,80 @@
 .nb-sync-demo__steps img { inline-size: min(100%, 7.5rem); block-size: auto; }
 .nb-sync-demo__steps li:first-child img { inline-size: 100%; }
 .nb-sync-demo__steps figcaption, .nb-sync .nb-about__media figcaption { color: var(--nb-muted); font-size: var(--nb-text-small); text-align: center; }
+
+/* Visitor-flow diagram: the QR and phone UI assets remain the exact product artwork. */
+.nb-sync-flow { display: block; max-inline-size: 64rem; margin: 0 auto; }
+.nb-sync-flow__steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--nb-space-5);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.nb-sync-flow__step {
+    display: grid;
+    grid-template-rows: auto auto minmax(14rem, 1fr) auto;
+    align-content: start;
+    justify-items: center;
+    gap: var(--nb-space-3);
+    min-inline-size: 0;
+    text-align: center;
+}
+.nb-sync-flow__number {
+    display: grid;
+    place-items: center;
+    inline-size: 2rem;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: var(--nb-accent-soft);
+    color: var(--nb-accent);
+    font: 700 1rem/1 var(--nb-font);
+}
+.nb-sync-flow__title { margin: 0; font-size: var(--nb-text-card); }
+.nb-sync-flow__visual {
+    display: grid;
+    place-items: center;
+    inline-size: 100%;
+    min-block-size: 14rem;
+    padding: var(--nb-space-3);
+    border-radius: var(--nb-radius);
+    background: var(--nb-tint);
+}
+.nb-sync-flow__display { display: block; inline-size: min(100%, 16rem); block-size: auto; }
+.nb-sync-flow__qr { display: block; inline-size: min(100%, 11rem); max-inline-size: 100%; block-size: auto; }
+/* The shared phone shell replaces only the old bezel; app pixels stay untouched in this crop. */
+.nb-sync-flow__screens { display: flex; align-items: center; justify-content: center; gap: var(--nb-space-3); }
+.nb-sync-flow__device {
+    flex: 0 1 5.75rem;
+    inline-size: min(44%, 5.75rem);
+}
+.nb-sync-flow__screen img {
+    position: absolute;
+    inset-block-start: -15.69%;
+    inset-inline-start: -12.5%;
+    display: block;
+    inline-size: 125%;
+    max-inline-size: none;
+    block-size: auto;
+}
+.nb-sync-flow__step p { max-inline-size: 30ch; margin: 0; color: var(--nb-muted); font-size: var(--nb-text-small); }
+@media (max-width: 47.99rem) {
+    .nb-sync-flow__steps { grid-template-columns: 1fr; }
+    .nb-sync-flow__step {
+        grid-template-rows: auto auto auto;
+        grid-template-columns: 2rem minmax(0, 1fr);
+        grid-template-areas: "number title" "visual visual" "description description";
+        justify-items: start;
+        text-align: start;
+    }
+    .nb-sync-flow__number { grid-area: number; }
+    .nb-sync-flow__title { grid-area: title; align-self: center; }
+    .nb-sync-flow__visual { grid-area: visual; }
+    .nb-sync-flow__step p { grid-area: description; max-inline-size: none; }
+    .nb-sync-flow__screens { justify-self: center; }
+}
+
 .nb-sync-audio-compat { margin-block-start: var(--nb-space-7); }
 .nb-sync-clients { --nb-logo-columns-middle: 3; --nb-logo-columns-wide: 3; }
 .nb-sync-clients > li { padding: var(--nb-space-4); text-align: center; }

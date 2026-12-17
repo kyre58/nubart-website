@@ -20,3 +20,19 @@
 
 .nb-game .nb-about .nb-icon-list .nb-icon { color: var(--nb-accent); }
 .nb-game .nb-about figcaption { color: var(--nb-muted); font-size: var(--nb-text-small); }
+
+/* Crop only transparent canvas around the existing GAME UI and card artwork. */
+.nb-game-feature__crop {
+    position: relative;
+    aspect-ratio: 704 / 882;
+    overflow: hidden;
+}
+.nb-game-feature__source {
+    position: absolute;
+    inset-block-start: -5.1%;
+    inset-inline-start: -9.52%;
+    display: block;
+    inline-size: 116.76%;
+    max-inline-size: none;
+    block-size: auto;
+}

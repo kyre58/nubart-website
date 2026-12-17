@@ -312,8 +312,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     * License: https://bootstrapmade.com/license/
     ======================================================== -->
     <link href="../assets/css/nubart.css?v=19" rel="stylesheet">
-    <link href="../assets/css/nubart-chrome.css?v=27" rel="stylesheet">
-    <link href="../assets/css/nubart-sync.css?v=5" rel="stylesheet">
+    <link href="../assets/css/nubart-chrome.css?v=28" rel="stylesheet">
+    <link href="../assets/css/nubart-sync.css?v=9" rel="stylesheet">
 </head>
 
 
@@ -649,8 +649,52 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </picture>
         <div class="nb-wrap">
             <div class="nb-section-intro"><h2 class="nb-title">How Nubart SYNC Works</h2><p class="nb-lede">From silent screens to synchronized multilingual audio</p></div>
-            <figure class="nb-card nb-process-figure mb-0">
-                <img src="../assets/img/video-sync-explanation.webp" width="1124" height="512" alt="Diagram explaining how Nubart SYNC streams synchronized audio to smartphones" loading="lazy" decoding="async">
+            <figure class="nb-card nb-sync-flow mb-0">
+                <ol class="nb-sync-flow__steps" aria-label="The visitor experience with Nubart SYNC">
+                    <li class="nb-sync-flow__step">
+                        <span class="nb-sync-flow__number" aria-hidden="true">01</span>
+                        <h3 class="nb-card__title nb-sync-flow__title">Silent video</h3>
+                        <div class="nb-sync-flow__visual">
+                            <svg class="nb-sync-flow__display" viewBox="0 0 280 188" aria-hidden="true" focusable="false">
+                                <rect x="10" y="8" width="260" height="154" rx="12" fill="#14252c"/>
+                                <rect x="18" y="16" width="244" height="138" rx="7" fill="#dcefeb"/>
+                                <circle cx="236" cy="43" r="17" fill="#fff" stroke="#cddfda" stroke-width="1.5"/>
+                                <path d="M223 39h5l7-5v18l-7-5h-5z" fill="#31565b"/>
+                                <path d="m239 39 7 7m0-7-7 7" fill="none" stroke="#076e72" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M18 110 65 72 100 95 142 57 184 97 216 75 262 105v49H18z" fill="#87b8ac"/>
+                                <path d="M18 126 72 99 109 117 158 91 199 112 238 94 262 107v47H18z" fill="#4b8c83"/>
+                                <path d="M18 140c40-7 68-4 103 0 48 5 85-8 141-2v16H18z" fill="#b8d9d1"/>
+                                <path d="M132 162v14m-25 4h50" fill="none" stroke="#31565b" stroke-width="4" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <p>The video stays on the public display, with no room audio.</p>
+                    </li>
+                    <li class="nb-sync-flow__step">
+                        <span class="nb-sync-flow__number" aria-hidden="true">02</span>
+                        <h3 class="nb-card__title nb-sync-flow__title">Scan the QR code</h3>
+                        <div class="nb-sync-flow__visual">
+                            <img class="nb-sync-flow__qr" src="../assets/img/sync/demo-nubart-sync.png" width="267" height="260" alt="Nubart SYNC access QR code" loading="lazy" decoding="async">
+                        </div>
+                        <p>The visitor opens the soundtrack on their own phone.</p>
+                    </li>
+                    <li class="nb-sync-flow__step">
+                        <span class="nb-sync-flow__number" aria-hidden="true">03</span>
+                        <h3 class="nb-card__title nb-sync-flow__title">Choose a language and listen</h3>
+                        <div class="nb-sync-flow__visual nb-sync-flow__screens">
+                            <div class="nb-phone-mockup nb-sync-flow__device">
+                                <div class="nb-phone-mockup__screen nb-sync-flow__screen">
+                                    <img src="../assets/img/sync/demo-nubart-sync-languages.webp" width="300" height="650" alt="Nubart SYNC language selection screen" loading="lazy" decoding="async">
+                                </div>
+                            </div>
+                            <div class="nb-phone-mockup nb-sync-flow__device">
+                                <div class="nb-phone-mockup__screen nb-sync-flow__screen">
+                                    <img src="../assets/img/sync/demo-nubart-sync-play.webp" width="300" height="650" alt="Nubart SYNC audio playback screen" loading="lazy" decoding="async">
+                                </div>
+                            </div>
+                        </div>
+                        <p>The soundtrack plays in sync with the video.</p>
+                    </li>
+                </ol>
                 <figcaption class="nb-lede mt-3 mb-0 text-center">Nubart SYNC works by allowing visitors to scan a QR code with their smartphones. They watch a muted video on-site while Nubart's cloud system streams the synchronized audio in their preferred language directly to their device, with no apps or hardware required.</figcaption>
             </figure>
         </div>

@@ -64,7 +64,7 @@ Apply separately to `audio-guides/content-production/pronunciation-guides-for-vo
 
 ## GUIDE offline mode
 
-Apply separately to `audio-guides/offline-mode-best-practices.html` (upstream checked at `06038f8e`). Reuse the GUIDE article layout, six existing chapter links, and neutral comparison with a keyboard-scrollable region and sticky row labels. Keep all five decision-matrix rows and the published advice, cover, byline, and quote destination. Preserve the reference schema except for `dateModified`. No new CSS or JavaScript.
+Apply separately to `audio-guides/offline-mode-best-practices.html` (upstream checked at `06038f8e`). Reuse the GUIDE article layout, six existing chapter links, and neutral comparison with a keyboard-scrollable region and sticky row labels. Add `assets/img/blog/offline-delivery-modes.svg` after the introductory paragraph in `#three-approaches` to summarize the published streaming, total-offline, and partial-offline descriptions; retain the decision matrix as the detailed comparison. Keep all five decision-matrix rows and the published advice, cover, byline, and quote destination. Preserve the reference schema except for `dateModified`. No new CSS or JavaScript.
 
 ## GUIDE QR codes in museums
 
@@ -76,7 +76,7 @@ Apply separately to `audio-guides/pwa-for-visitor-insights.html` (upstream check
 
 ## GUIDE remote-controlled audio guides
 
-Apply separately to `audio-guides/remote-controlled-guides-solution.html` (upstream checked at `06038f8e`). Use the GUIDE article shell and nest five subsection links under the original three chapters. Preserve the two figures, the Vimeo demo in a responsive, lazy-loaded iframe, the GUIDE quote, and the activation email’s original recipients and subject. Leave Vimeo’s in-player controls to the provider. Only `dateModified` changes in the reference schema.
+Apply separately to `audio-guides/remote-controlled-guides-solution.html` (upstream checked at `06038f8e`). Use the GUIDE article shell and nest five subsection links under the original three chapters. Add `assets/img/guide/remote-guide-tour-modes.svg` before the two mode-specific sections to distinguish live narration from supervised prerecorded playback. Preserve the two original figures, the Vimeo demo in a responsive, lazy-loaded iframe, the GUIDE quote, and the activation email’s original recipients and subject. Leave Vimeo’s in-player controls to the provider. Only `dateModified` changes in the reference schema.
 
 ## GUIDE audio guide navigation
 
@@ -87,11 +87,11 @@ Apply separately to `audio-guides/content-structure-digital-guides.html` (upstre
 Apply these individually against upstream `06038f8e`, preserving existing titles, copy, bylines, editorial links, figures, captions, and metadata. Keep original chapter IDs and add stable IDs only where chapters lacked them. Update the reference articles’ `dateModified` and repoint existing `speakable` selectors where needed. Do not change translations or add cards to the blog hub.
 
 - `ai-simultaneous-interpretation/qr-code-security-gap-ai-interpretation.html`: use the shared TRANSLATE bar and the existing Zoho trial, newsletter, and social routes.
-- `audio-commentary-system/gps-triggered-commentary-sightseeing-vehicles.html` and `audio-commentary-system/gps-trigger-lines-vs-radius-circles.html`: keep the MOTION pricing, FAQ, and demo routes. Share the existing charcoal MOTION bar palette with the product landing page via `.nb-product-nav--motion`. Keep the trigger-lines article’s original six comparison rows in the shared keyboard-scrollable table with row headers.
+- `audio-commentary-system/gps-triggered-commentary-sightseeing-vehicles.html` and `audio-commentary-system/gps-trigger-lines-vs-radius-circles.html`: keep the MOTION pricing, FAQ, and demo routes. Share the existing charcoal MOTION bar palette with the product landing page via `.nb-product-nav--motion`. Keep the trigger-lines article’s original six comparison rows in the shared keyboard-scrollable table with row headers. The sightseeing-vehicles article adds `assets/img/motion/gps-architecture-comparison.svg` below the centralized-GPS explanation; it supplements, rather than replaces, the original map and feedback images.
 - `digital-tour-guide-app/tips-usage-field-trips.html`: keep the original LIVE instructions, pricing, and both in-article trial links, using the shared form adapter.
 - `audio-guides/implementing-pwa-museum-guide.html`, `audio-guides/content-production/translation-guidelines-audio-guides.html`, and `audio-guides/content-production/writing-museum-guide-scripts.html`: keep the existing related stories in shared media cards.
 - `audio-guides/inclusive-museum-qr-codes.html`: retain the existing nested contents, accessibility images, and responsive Vimeo embed. Provider controls stay with Vimeo.
-- `audio-guides/content-production/ai-voices-for-museums.html`, `audio-guides/content-production/writing-scripts-for-children.html`, `audio-guides/tsuruga-museum-hebrew-voiceover.html`, and `audio-guides/postcard-qr-code-souvenirs.html`: keep original editorial images and author credits, the children’s article author biography, and both postcard detail views. Retain the GUIDE quote route on all GUIDE articles.
+- `audio-guides/content-production/ai-voices-for-museums.html`, `audio-guides/content-production/writing-scripts-for-children.html`, `audio-guides/tsuruga-museum-hebrew-voiceover.html`, and `audio-guides/postcard-qr-code-souvenirs.html`: keep original editorial images and author credits, the children’s article author biography, and both postcard detail views. The AI-voices article adds `assets/img/blog/ai-voice-review-paths.svg` after the production options; the children’s-script article adds `assets/img/blog/children-audio-guide-content-focus.svg` after the adult-versus-child content comparison while retaining its original photo. Retain the GUIDE quote route on all GUIDE articles.
 
 ## Verification: headphones reference
 

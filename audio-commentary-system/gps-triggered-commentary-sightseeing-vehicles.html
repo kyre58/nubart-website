@@ -28,7 +28,7 @@
                 "@id": "https://www.nubart.eu/#organization"
             },
             "datePublished": "2026-05-14",
-            "dateModified": "2026-12-05",
+            "dateModified": "2026-12-17",
             "mainEntityOfPage": {
                 "@type": "WebPage",
                 "@id": "https://www.nubart.eu/audio-commentary-system/gps-triggered-commentary-sightseeing-vehicles.html"
@@ -249,7 +249,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     <link href="../assets/css/nubart.css?v=17" rel="stylesheet">
     <link href="../assets/css/nubart-chrome.css?v=30" rel="stylesheet">
-    <link href="../assets/css/nubart-article.css?v=7" rel="stylesheet">
+    <link href="../assets/css/nubart-article.css?v=8" rel="stylesheet">
 </head>
 
 <body class="nb-theme nb-chrome nb-article-page" id="top">
@@ -403,6 +403,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <h2 id="solution">Moving the GPS Off Passenger Devices Entirely</h2>
                 <p>The architectural insight that resolves most of these problems is surprisingly simple: stop asking passenger smartphones to handle GPS positioning individually.</p>
                 <p>Instead, positioning can be centralised on the operator side and synchronised across all connected passenger devices. This removes the need for passengers to grant location permissions, manage GPS settings, or keep browser tabs active in the foreground. The technical complexity stays where it belongs: on the operator's side, where it can be controlled and monitored.</p>
+                <figure class="nb-article__figure">
+                    <img src="../assets/img/motion/gps-architecture-comparison.svg" width="1000" height="920" alt="Comparison of independent GPS on passenger phones with one operator-controlled vessel device synchronising triggers for connected phones without passenger GPS prompts or permissions." loading="lazy" decoding="async">
+                </figure>
                 <p>Passengers receive no GPS prompts, grant no permissions, and need no particular device or browser. They scan a QR code, choose their language, and the audio plays at the right moment.</p>
                 <p>One passenger who experienced this system on a harbour tour in Bilbao described it in five words that are probably the best product review we have ever received: <em>"I don't know how it works. But it really does."</em></p>
                 <p>That invisibility is the point. The complexity is entirely on the operator's side, where it can be controlled. The passenger experience is effortless.</p>

@@ -472,6 +472,47 @@ html:has(.nb-site-header--inner):not(:has(.nb-product-nav)) { scroll-padding-blo
 .nb-process-figure { display: grid; place-items: center; margin: 0 auto var(--nb-space-6); max-inline-size: 64rem; }
 .nb-process-figure img { display: block; max-inline-size: 100%; block-size: auto; border-radius: var(--nb-radius-small); }
 
+/* Keep the product screen artwork independent from its reusable branded phone shell. */
+.nb-phone-mockup {
+    --nb-phone-frame: #14252c;
+    --nb-phone-speaker: #87999c;
+    position: relative;
+    display: block;
+    flex: none;
+    aspect-ratio: 112 / 232;
+    padding: .62rem .2rem .22rem;
+    border: 0;
+    border-radius: 1.25rem;
+    background: var(--nb-phone-frame);
+    box-shadow: 0 .45rem .9rem rgb(20 45 53 / 14%);
+}
+.nb-phone-mockup::before {
+    position: absolute;
+    inset-block-start: .25rem;
+    inset-inline-start: 50%;
+    inline-size: 1rem;
+    block-size: .12rem;
+    border-radius: 999px;
+    background: var(--nb-phone-speaker);
+    content: "";
+    transform: translateX(-50%);
+}
+.nb-phone-mockup__screen {
+    position: relative;
+    inline-size: 100%;
+    block-size: 100%;
+    overflow: hidden;
+    border-radius: .9rem;
+    background: #303030;
+}
+.nb-phone-mockup__screen > img {
+    display: block;
+    inline-size: 100%;
+    max-inline-size: none;
+    block-size: 100%;
+    object-fit: cover;
+}
+
 /* Static illustrated cards stay flat. Linked cards highlight without moving or lifting. */
 .nb-card--media { position: relative; overflow: clip; padding: 0; }
 .nb-card--media > img { display: block; inline-size: 100%; block-size: auto; aspect-ratio: 3/2; object-fit: cover; }

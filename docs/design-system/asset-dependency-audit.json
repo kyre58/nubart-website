@@ -132,7 +132,7 @@
   },
   "external_hosts_in_inline_scripts": {
     "forms.zohopublic.eu": {
-      "routes": 123,
+      "routes": 81,
       "example_pages": [
         "ai-simultaneous-interpretation/index.html",
         "ai-simultaneous-interpretation/terms-and-conditions.html",
@@ -140,11 +140,10 @@
         "audio-guides/index.html",
         "audio-guides/terms-conditions.html",
         "de/audioguides/agb.html",
-        "de/audioguides/als-postkarte-im-museumsshop.html",
-        "de/audioguides/als-pwa-oder-web-app-leitfaden.html"
+        "de/audioguides/ar-quiz-spiel.html",
+        "de/audioguides/index.html"
       ],
       "urls": [
-        "https://forms.zohopublic.eu/rosasala/form/AngebotDeutsch/formperma/svOJfs3r21qZAOIthKcMvt16a4xHm1FMx_vWS2Ry1Vc",
         "https://forms.zohopublic.eu/rosasala/form/Demanderundevisouunchantillon/formperma/5sNo8E7lE5KXjTPdE4CXTwFxbt_TZEUNR1QeHRmvew4",
         "https://forms.zohopublic.eu/rosasala/form/NubartGUIDEQuotedeliverysystemNewform/formperma/jenSf-2G-aVy2Py21XbzZ5gRmLK_WcmRGz4DgxHZR9U",
         "https://forms.zohopublic.eu/rosasala/form/NubartGUIDEQuotedeliverysystemNewform/formperma/jenSf-2G-aVy2Py21XbzZ5gRmLK_WcmRGz4DgxHZR9U?zf_lang=de",
@@ -155,12 +154,17 @@
         "https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=fr",
         "https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=he",
         "https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=it",
-        "https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=ja"
+        "https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=ja",
+        "https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=pl"
       ]
     },
     "nubart-sync.com": {
-      "routes": 1,
+      "routes": 5,
       "example_pages": [
+        "de/sync/index.html",
+        "es/sync/index.html",
+        "fr/sync/index.html",
+        "it/sync/index.html",
         "sync/index.html"
       ],
       "urls": [
@@ -184,16 +188,16 @@
       ]
     },
     "www.nubart.eu": {
-      "routes": 14,
+      "routes": 18,
       "example_pages": [
         "ai-simultaneous-interpretation/nubart-translate-events-clients-proposal.html",
         "audio-commentary-system/nubart-motion-with-translate-recurring-clients-proposal.html",
         "bg/audiogidove.html",
         "de/audioguides/mit-fernbedienung.html",
+        "de/sync/index.html",
         "digital-tour-guide-app/nubart-live-translate-flatrate-clients-proposal.html",
         "es/blog/audioguia-web-app-por-control-remoto.html",
-        "fr/blog/audioguide-qr-web-app-telecommande.html",
-        "it/blog/audioguida-telecomandata-visite-guidate.html"
+        "es/sync/index.html"
       ],
       "urls": [
         "https://www.nubart.eu",
@@ -220,7 +224,7 @@
       "routes": 1
     },
     "forms.zohopublic.eu": {
-      "routes": 288
+      "routes": 296
     },
     "js.hs-scripts.com": {
       "routes": 419
@@ -229,7 +233,7 @@
       "routes": 31
     },
     "nubart-sync.com": {
-      "routes": 1
+      "routes": 5
     },
     "plausible.io": {
       "routes": 437
@@ -250,7 +254,7 @@
       "routes": 4
     },
     "www.nubart.eu": {
-      "routes": 14
+      "routes": 18
     }
   },
   "css_graph": {
@@ -1473,7 +1477,7 @@
       "direct_route_count": 1,
       "imports": [],
       "urls": [],
-      "bytes": 5006
+      "bytes": 8610
     },
     "assets/css/nubart-thankyou.css": {
       "direct_route_count": 1,
@@ -1485,7 +1489,7 @@
       "direct_route_count": 1,
       "imports": [],
       "urls": [],
-      "bytes": 2348
+      "bytes": 4936
     },
     "assets/css/nubart-motion.css": {
       "direct_route_count": 1,
@@ -1503,7 +1507,7 @@
       "direct_route_count": 1,
       "imports": [],
       "urls": [],
-      "bytes": 3949
+      "bytes": 5761
     },
     "assets/css/nubart-home.css": {
       "direct_route_count": 1,
@@ -1521,19 +1525,19 @@
       "direct_route_count": 1,
       "imports": [],
       "urls": [],
-      "bytes": 1420
+      "bytes": 2806
     },
     "assets/css/nubart-guide-ai.css": {
       "direct_route_count": 1,
       "imports": [],
       "urls": [],
-      "bytes": 15874
+      "bytes": 16911
     },
     "assets/css/nubart-game.css": {
       "direct_route_count": 1,
       "imports": [],
       "urls": [],
-      "bytes": 956
+      "bytes": 1350
     },
     "assets/css/nubart-document.css": {
       "direct_route_count": 1,
@@ -1563,7 +1567,7 @@
       "direct_route_count": 85,
       "imports": [],
       "urls": [],
-      "bytes": 34143
+      "bytes": 35677
     },
     "assets/css/nubart-blog.css": {
       "direct_route_count": 1,
@@ -1575,7 +1579,7 @@
       "direct_route_count": 76,
       "imports": [],
       "urls": [],
-      "bytes": 8125
+      "bytes": 8734
     },
     "assets/css/nubart-about.css": {
       "direct_route_count": 1,
@@ -1599,7 +1603,7 @@
       "direct_route_count": 418,
       "imports": [],
       "urls": [],
-      "bytes": 33135
+      "bytes": 56952
     },
     "assets/css/crew-sheet-a5.css": {
       "direct_route_count": 2,
@@ -1685,13 +1689,13 @@
       "direct_route_count": 1,
       "modules": [],
       "literal_loaders": [],
-      "bytes": 1029
+      "bytes": 3678
     },
     "assets/js/translate-calculator.js": {
       "direct_route_count": 9,
       "modules": [],
       "literal_loaders": [],
-      "bytes": 15926
+      "bytes": 16377
     },
     "assets/js/sync-calculator.js": {
       "direct_route_count": 5,
@@ -1721,7 +1725,7 @@
       "direct_route_count": 1,
       "modules": [],
       "literal_loaders": [],
-      "bytes": 1603
+      "bytes": 2253
     },
     "assets/js/nubart-chrome.js": {
       "direct_route_count": 96,
@@ -1757,37 +1761,37 @@
       "direct_route_count": 1,
       "modules": [],
       "literal_loaders": [],
-      "bytes": 13454
+      "bytes": 14247
     },
     "assets/js/live-calculator-nl.js": {
       "direct_route_count": 1,
       "modules": [],
       "literal_loaders": [],
-      "bytes": 13342
+      "bytes": 14135
     },
     "assets/js/live-calculator-it.js": {
       "direct_route_count": 1,
       "modules": [],
       "literal_loaders": [],
-      "bytes": 13376
+      "bytes": 14169
     },
     "assets/js/live-calculator-fr.js": {
       "direct_route_count": 1,
       "modules": [],
       "literal_loaders": [],
-      "bytes": 13486
+      "bytes": 14279
     },
     "assets/js/live-calculator-es.js": {
       "direct_route_count": 1,
       "modules": [],
       "literal_loaders": [],
-      "bytes": 13435
+      "bytes": 14228
     },
     "assets/js/live-calculator-de.js": {
       "direct_route_count": 1,
       "modules": [],
       "literal_loaders": [],
-      "bytes": 13395
+      "bytes": 14188
     },
     "assets/js/demos-trials.js": {
       "direct_route_count": 27,
@@ -1869,7 +1873,7 @@
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 33135
+      "bytes": 56952
     },
     {
       "path": "assets/css/demos-trials.css",
@@ -1905,7 +1909,7 @@
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 8125
+      "bytes": 8734
     },
     {
       "path": "assets/css/nubart-blog.css",
@@ -1923,7 +1927,7 @@
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 34143
+      "bytes": 35677
     },
     {
       "path": "assets/css/nubart-contact.css",
@@ -1968,7 +1972,7 @@
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 956
+      "bytes": 1350
     },
     {
       "path": "assets/css/nubart-guide-ai.css",
@@ -1977,7 +1981,7 @@
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 15874
+      "bytes": 16911
     },
     {
       "path": "assets/css/nubart-guide-features.css",
@@ -1986,7 +1990,7 @@
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 1420
+      "bytes": 2806
     },
     {
       "path": "assets/css/nubart-guide.css",
@@ -2013,7 +2017,7 @@
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 3949
+      "bytes": 5761
     },
     {
       "path": "assets/css/nubart-motion-crew-sheet.css",
@@ -2040,7 +2044,7 @@
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 2348
+      "bytes": 4936
     },
     {
       "path": "assets/css/nubart-thankyou.css",
@@ -2058,7 +2062,7 @@
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 5006
+      "bytes": 8610
     },
     {
       "path": "assets/css/nubart.css",
@@ -3183,172 +3187,11 @@
       "bytes": 21264
     },
     {
-      "path": "assets/img/bg/bg-boat-inside.webp",
-      "direct_route_count": 0,
-      "reachable_route_count": 6,
-      "direct_reference_kinds": [],
-      "bytes": 112298
-    },
-    {
-      "path": "assets/img/bg/bg-boats-2.webp",
-      "direct_route_count": 0,
-      "reachable_route_count": 6,
-      "direct_reference_kinds": [],
-      "bytes": 118202
-    },
-    {
-      "path": "assets/img/bg/bg-guide-2.webp",
-      "direct_route_count": 0,
-      "reachable_route_count": 6,
-      "direct_reference_kinds": [],
-      "bytes": 111556
-    },
-    {
-      "path": "assets/img/bg/bg-mainpage.webp",
-      "direct_route_count": 0,
-      "reachable_route_count": 8,
-      "direct_reference_kinds": [],
-      "bytes": 139594
-    },
-    {
-      "path": "assets/img/campus/campus-hero-bg.webp",
-      "direct_route_count": 0,
-      "reachable_route_count": 1,
-      "direct_reference_kinds": [],
-      "bytes": 245690
-    },
-    {
-      "path": "assets/img/factory/hero-factory.webp",
-      "direct_route_count": 0,
-      "reachable_route_count": 2,
-      "direct_reference_kinds": [],
-      "bytes": 128304
-    },
-    {
-      "path": "assets/img/hero-bg-cards.webp",
-      "direct_route_count": 0,
-      "reachable_route_count": 12,
-      "direct_reference_kinds": [],
-      "bytes": 32468
-    },
-    {
-      "path": "assets/img/hero-bg-content.webp",
-      "direct_route_count": 0,
-      "reachable_route_count": 11,
-      "direct_reference_kinds": [],
-      "bytes": 26812
-    },
-    {
-      "path": "assets/img/hero-bg-game.webp",
-      "direct_route_count": 0,
-      "reachable_route_count": 2,
-      "direct_reference_kinds": [],
-      "bytes": 28630
-    },
-    {
-      "path": "assets/img/hero-bg-multimedia.webp",
-      "direct_route_count": 0,
-      "reachable_route_count": 12,
-      "direct_reference_kinds": [],
-      "bytes": 63154
-    },
-    {
       "path": "assets/img/hero-bg.webp",
       "direct_route_count": 0,
       "reachable_route_count": 426,
       "direct_reference_kinds": [],
       "bytes": 87724
-    },
-    {
-      "path": "assets/img/hero-zoo.webp",
-      "direct_route_count": 0,
-      "reachable_route_count": 4,
-      "direct_reference_kinds": [],
-      "bytes": 135296
-    },
-    {
-      "path": "assets/img/hero14-bg.webp",
-      "direct_route_count": 0,
-      "reachable_route_count": 4,
-      "direct_reference_kinds": [],
-      "bytes": 229162
-    },
-    {
-      "path": "assets/img/hero15-bg.webp",
-      "direct_route_count": 0,
-      "reachable_route_count": 1,
-      "direct_reference_kinds": [],
-      "bytes": 83672
-    },
-    {
-      "path": "assets/img/hero16-bg.webp",
-      "direct_route_count": 0,
-      "reachable_route_count": 1,
-      "direct_reference_kinds": [],
-      "bytes": 127354
-    },
-    {
-      "path": "assets/img/hero9-bg.webp",
-      "direct_route_count": 0,
-      "reachable_route_count": 1,
-      "direct_reference_kinds": [],
-      "bytes": 146574
-    },
-    {
-      "path": "assets/img/live/bg-hero-live-general.webp",
-      "direct_route_count": 0,
-      "reachable_route_count": 6,
-      "direct_reference_kinds": [],
-      "bytes": 181998
-    },
-    {
-      "path": "assets/img/live/bg-hero-live-schools.webp",
-      "direct_route_count": 0,
-      "reachable_route_count": 1,
-      "direct_reference_kinds": [],
-      "bytes": 291984
-    },
-    {
-      "path": "assets/img/sync-hero-ii.webp",
-      "direct_route_count": 0,
-      "reachable_route_count": 3,
-      "direct_reference_kinds": [],
-      "bytes": 151542
-    },
-    {
-      "path": "assets/img/sync/background-sync-section.webp",
-      "direct_route_count": 0,
-      "reachable_route_count": 4,
-      "direct_reference_kinds": [],
-      "bytes": 136498
-    },
-    {
-      "path": "assets/img/translate/bg-translate-2.webp",
-      "direct_route_count": 0,
-      "reachable_route_count": 8,
-      "direct_reference_kinds": [],
-      "bytes": 219000
-    },
-    {
-      "path": "assets/img/translate/event-clapping.webp",
-      "direct_route_count": 0,
-      "reachable_route_count": 8,
-      "direct_reference_kinds": [],
-      "bytes": 69044
-    },
-    {
-      "path": "assets/img/translate/seats-audience.webp",
-      "direct_route_count": 0,
-      "reachable_route_count": 8,
-      "direct_reference_kinds": [],
-      "bytes": 104052
-    },
-    {
-      "path": "assets/img/tsari-mali-grad-kasnoantichna-krepost.webp",
-      "direct_route_count": 0,
-      "reachable_route_count": 1,
-      "direct_reference_kinds": [],
-      "bytes": 233716
     },
     {
       "path": "assets/js/blog-filter.js",
@@ -3402,7 +3245,7 @@
       "direct_reference_kinds": [
         "script"
       ],
-      "bytes": 13395
+      "bytes": 14188
     },
     {
       "path": "assets/js/live-calculator-es.js",
@@ -3411,7 +3254,7 @@
       "direct_reference_kinds": [
         "script"
       ],
-      "bytes": 13435
+      "bytes": 14228
     },
     {
       "path": "assets/js/live-calculator-fr.js",
@@ -3420,7 +3263,7 @@
       "direct_reference_kinds": [
         "script"
       ],
-      "bytes": 13486
+      "bytes": 14279
     },
     {
       "path": "assets/js/live-calculator-it.js",
@@ -3429,7 +3272,7 @@
       "direct_reference_kinds": [
         "script"
       ],
-      "bytes": 13376
+      "bytes": 14169
     },
     {
       "path": "assets/js/live-calculator-nl.js",
@@ -3438,7 +3281,7 @@
       "direct_reference_kinds": [
         "script"
       ],
-      "bytes": 13342
+      "bytes": 14135
     },
     {
       "path": "assets/js/live-calculator-pl.js",
@@ -3447,7 +3290,7 @@
       "direct_reference_kinds": [
         "script"
       ],
-      "bytes": 13454
+      "bytes": 14247
     },
     {
       "path": "assets/js/live-calculator.js",
@@ -3501,7 +3344,7 @@
       "direct_reference_kinds": [
         "script"
       ],
-      "bytes": 1603
+      "bytes": 2253
     },
     {
       "path": "assets/js/nubart-hubspot.js",
@@ -3537,7 +3380,7 @@
       "direct_reference_kinds": [
         "script"
       ],
-      "bytes": 15926
+      "bytes": 16377
     },
     {
       "path": "assets/js/translate-pilot.js",
@@ -3546,7 +3389,7 @@
       "direct_reference_kinds": [
         "script"
       ],
-      "bytes": 1029
+      "bytes": 3678
     },
     {
       "path": "assets/js/zoho-lightbox.js",
