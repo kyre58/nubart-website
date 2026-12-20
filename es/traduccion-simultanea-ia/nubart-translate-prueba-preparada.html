@@ -9,14 +9,11 @@
     <meta name="robots" content="noindex, nofollow">
 
     <!-- Vendor CSS Files -->
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
 
     <!-- Template Main CSS File -->
-    <link href="../../assets/css/style.css" rel="stylesheet">
-    <link href="../../assets/css/custom.css" rel="stylesheet">
 
     <!-- Shared printable stylesheet -->
+    <link href="../../assets/css/nubart-fonts.css" rel="stylesheet">
     <link href="../../assets/css/printable-terms.css" rel="stylesheet">
 
     <!-- Shared demos/trials stylesheet -->
@@ -31,12 +28,12 @@
     <link rel="icon" type="image/svg+xml" sizes="any" href="../../favicon.svg">
 </head>
 
-<body class="nb-theme nb-article-page">
+<body class="nb-theme nb-article-page nb-support-doc">
 
 <main id="main">
 <div class="demo-wrap">
 
-    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
+    <button onclick="window.print()" class="nb-button nb-support-print-control no-print">
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#printer"/></svg> Imprimir instrucciones (A4 vertical)
     </button>
 
@@ -63,7 +60,7 @@
 
         <!-- Login box: speaker device -->
         <div class="login-box">
-            <h2><i class="bi bi-mic me-2"></i>Inicio de sesión para ponentes</h2>
+            <h2><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-microphone"/></svg>Inicio de sesión para ponentes</h2>
             <p class="login-intro">
                 <span class="role-label role-speaker">Dispositivo del ponente</span>
                 Inicia sesión con la misma cuenta que usaste para la prueba gratuita.
@@ -87,19 +84,19 @@
 
         <!-- QR box: listener device -->
         <div class="qr-box">
-            <h2><i class="bi bi-qr-code me-2"></i>Código QR para oyentes</h2>
+            <h2><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-qrcode"/></svg>Código QR para oyentes</h2>
             <p class="qr-intro">
                 <span class="role-label role-listener">Dispositivo del oyente</span>
                 Escanéalo para recibir la traducción en directo en el idioma que elijas.
             </p>
             <div id="qrcode"></div>
             <div id="qr-missing" class="qr-missing" style="display:none;">
-                <i class="bi bi-exclamation-triangle me-2"></i>
+                <svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
                 No se ha proporcionado ningún enlace QR. Escribe a tu persona de contacto en Nubart.
             </div>
             <p id="demo-url-display"></p>
             <p style="font-size:0.78rem; color:#028a8c; margin-top:10px; font-style:italic;">
-                <i class="bi bi-info-circle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-circle-info"/></svg>
                 Este es el mismo código QR que recibiste para tu prueba gratuita. Es permanente: si
                 más adelante haces un pedido para un evento real, tus oyentes utilizarán este mismo código.
             </p>
@@ -126,7 +123,7 @@
             </ul>
             <p>Al subirlos, dale a cada archivo un nombre descriptivo. Los archivos deben contener texto: nuestro sistema no puede leer los documentos escaneados, imágenes, audios o vídeos. Si es necesario, también puedes enviarnos una lista de términos que deban traducirse siempre de una forma concreta.</p>
             <div class="callout">
-                <i class="bi bi-info-circle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-circle-info"/></svg>
                 Cuando hayas subido todo, avísanos por correo electrónico. Empezaremos la preparación en cuanto hayamos recibido tu pago y todo tu material.
             </div>
         </div>
@@ -142,7 +139,7 @@
             <p>Nuestro equipo necesitará unas 24 horas para preparar la IA. En fines de semana
                 y festivos puede tardar más.</p>
             <div class="callout warning">
-                <i class="bi bi-exclamation-triangle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
                 Por favor, no empieces a probar antes de que confirmemos que todo está listo. De lo contrario,
                 estarías probando el sistema estándar y gastando tus minutos de prueba.
             </div>
@@ -176,9 +173,9 @@
                     los términos mal traducidos y los nombres mal pronunciados.</li>
             </ul>
             <div class="callout tip">
-                <i class="bi bi-lightbulb me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-lightbulb"/></svg>
                 El dispositivo del oyente se activa por defecto en el idioma del navegador. Selecciona
-                manualmente el idioma que prefieras con el botón <i class="bi bi-translate"></i>.
+                manualmente el idioma que prefieras con el botón <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-language"/></svg>.
             </div>
             <p>Si tomar notas te supone demasiado trabajo, puedes dejarlo en nuestras manos: nosotros revisaremos la transcripción
                 de tu sesión de prueba.</p>
@@ -215,10 +212,10 @@
 
     <!-- Tips -->
     <div class="trial-tips-box">
-        <h3><i class="bi bi-lightbulb me-2"></i>Conviene saber</h3>
+        <h3><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-lightbulb"/></svg>Conviene saber</h3>
 
         <div class="trial-tip">
-            <i class="bi bi-collection-play tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-photo-film"/></svg>
             <div>
                 <strong>¿Quieres hacer la prueba con una grabación? Envía el sonido por cable.</strong>
                 Una grabación reproducida por altavoces pierde mucha calidad, y la música
@@ -238,7 +235,7 @@
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-ear tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-ear-listen"/></svg>
             <div>
                 <strong>La mayoría de los problemas empiezan en la transcripción.</strong> Un nombre o un término puede
                 fallar en tres puntos: cuando el reconocimiento de voz lo oye, cuando se traduce
@@ -251,7 +248,7 @@
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-check2-circle tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-circle-check"/></svg>
             <div>
                 <strong>Lo que la preparación puede y no puede hacer.</strong> La preparación hace mucho más probable que los nombres
                 y términos se traduzcan correctamente, pero no lo garantiza. En el evento real, el acento del ponente,
@@ -265,7 +262,7 @@
 
     <!-- Link to full instructions -->
     <div class="full-instructions-box">
-        <i class="bi bi-file-earmark-text"></i>
+        <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-file-lines"/></svg>
         <div>
             <strong>Instrucciones completas de uso</strong><br>
             <span style="font-size:0.88rem; color:#555;">Para la configuración del audio, las opciones de micrófono,

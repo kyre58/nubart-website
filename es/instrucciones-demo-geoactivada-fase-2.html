@@ -9,14 +9,11 @@
     <meta name="robots" content="noindex, nofollow" />
 
     <!-- Vendor CSS Files -->
-    <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
-    <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet" />
 
     <!-- Template Main CSS File -->
-    <link href="../assets/css/style.css" rel="stylesheet" />
-    <link href="../assets/css/custom.css" rel="stylesheet" />
 
     <!-- Shared printable stylesheet -->
+    <link href="../assets/css/nubart-fonts.css" rel="stylesheet">
     <link href="../assets/css/printable-terms.css" rel="stylesheet" />
 
     <!-- Shared demos/trials stylesheet -->
@@ -30,12 +27,12 @@
     <link rel="icon" type="image/svg+xml" sizes="any" href="../favicon.svg">
 </head>
 
-<body class="nb-theme nb-article-page">
+<body class="nb-theme nb-article-page nb-support-doc">
 
 <main id="main">
 <div class="demo-wrap">
 
-    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
+    <button onclick="window.print()" class="nb-button nb-support-print-control no-print">
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#printer"/></svg> Imprimir instrucciones (A4 vertical)
     </button>
 
@@ -52,7 +49,7 @@
 
         <!-- Login box -->
         <div class="login-box">
-            <h2><i class="bi bi-phone me-2"></i>Inicio de sesión en el smartphone maestro</h2>
+            <h2><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-mobile-screen-button"/></svg>Inicio de sesión en el smartphone maestro</h2>
             <p class="login-intro">Tiene que hacer login en el smartphone maestro para acceder al panel de control remoto.</p>
 
             <p class="login-label">Paso 1 – Solo la primera vez: cree su cuenta</p>
@@ -72,17 +69,17 @@
                 </a>
             </div>
             <p style="font-size:0.8rem; color:#888; margin-top:6px;">
-               <i class="bi bi-bookmark me-1"></i> 
+               <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-bookmark"/></svg>
                 Añada esta dirección a los favoritos del smartphone maestro para acceder rápidamente antes de cada viaje.
             </p>
         </div>
         <!-- QR box (same as Phase 1) -->
         <div class="qr-box">
-            <h2><i class="bi bi-qr-code me-2"></i>Código QR de demostración para pasajeros</h2>
+            <h2><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-qrcode"/></svg>Código QR de demostración para pasajeros</h2>
             <p class="qr-intro">Escanee este código QR con el segundo dispositivo para abrir la audioguía como pasajero.</p>
             <div id="qrcode"></div>
             <div id="qr-missing" class="qr-missing" style="display:none;">
-                <i class="bi bi-exclamation-triangle me-2"></i>
+                <svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
                 No se proporciona ninguna URL de demostración. Póngase en contacto con su representante de Nubart.
             </div>
             <p id="demo-url-display"></p>
@@ -99,11 +96,11 @@
         sin necesidad de interacción. Este segundo dispositivo le permitirá reproducir la experiencia que tendrán sus pasajeros.
     </div>
 
-    <img src="../assets/img/motion/motion-master-smartphone.webp" alt="Diagram showing GPS signal reaching the master smartphone in the cabin, which then relays audio triggers to all passenger smartphones" class="img-fluid w-100 my-3" />
+    <img src="../assets/img/motion/motion-master-smartphone.webp" alt="Diagram showing GPS signal reaching the master smartphone in the cabin, which then relays audio triggers to all passenger smartphones" class="nb-support-fluid-image nb-support-full-width nb-support-space-block-3" />
 
     <!-- Why remote control -->
     <div class="why-box">
-        <h4><i class="bi bi-info-circle me-2"></i>¿Por qué control remoto en lugar de geolocalización individual por GSP en cada teléfono?</h4>
+        <h4><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-circle-info"/></svg>¿Por qué control remoto en lugar de geolocalización individual por GSP en cada teléfono?</h4>
         <ul>
             <li><strong>No se necesitan permisos de los pasajeros.</strong> El GPS de los teléfonos inteligentes requiere
                 permisos de ubicación del navegador. Otorgar esos permisos es complicado, especialmente en los iPhone. Con un
@@ -118,7 +115,7 @@
 
     <!-- Two devices required -->
     <div class="two-device-banner">
-        <i class="bi bi-phone-flip"></i>
+        <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-phone-flip"/></svg>
         <div>
            <strong>Necesitará dos smartphones para esta prueba.</strong><br>
            <span class="device-label device-master">smartphone maestro</span>
@@ -135,7 +132,7 @@
     <!-- Recommended equipment -->
     <div class="step-block">
         <div class="step-header">
-            <span class="step-number"><i class="bi bi-phone" style="font-size:0.8rem;"></i></span>
+            <span class="step-number"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-mobile-screen-button"/></svg></span>
             <h3>Equipos y navegadores recomendados</h3>
         </div>
         <div class="step-body">
@@ -149,7 +146,7 @@
                     utilizan el GPS</li>
             </ul>
             <div class="callout warning">
-               <i class="bi bi-exclamation-triangle me-1"></i> 
+               <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
                 No utilice Firefox en el smartphone maestro. Firefox no tiene acceso completo a
                 las bases de datos de ubicación de Google o Apple, lo que puede provocar que los rastros se activen demasiado pronto,
                 demasiado tarde o no se activen en absoluto.
@@ -170,7 +167,7 @@
             <p>No es necesario que conceda ningún permiso de ubicación en este dispositivo. Simplemente mantenga el navegador
                 abierto y la pantalla activa.</p>
             <div class="callout tip">
-               <i class="bi bi-lightbulb me-1"></i> 
+               <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-lightbulb"/></svg>
                 Ajuste el volumen lo suficiente para escuchar las pistas con claridad durante la prueba.
             </div>
         </div>
@@ -193,7 +190,7 @@
                 <li>Mantenga esta pantalla abierta durante toda la prueba; no salga de ella ni bloquee la pantalla.</li>
             </ol>
             <div class="callout tip">
-                <i class="bi bi-map me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-map"/></svg>
                 <strong>Compruebe que el GPS funciona antes de partir.</strong> En el
                 <span class="device-label device-passenger">dispositivo del pasajero</span>,
                 abra el mapa utilizando el botón situado a la derecha de la audioguía.
@@ -203,7 +200,7 @@
                 vuelva a comprobar los permisos antes de continuar.
             </div>
             <div class="callout warning">
-               <i class="bi bi-exclamation-triangle me-1"></i> 
+               <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
                 La pantalla del mando a distancia debe permanecer abierta y visible en el smartphone maestro durante todo el trayecto.
                 Si la pantalla se bloquea o se cierra el navegador, la activación de las pistas se detendrá.
             </div>
@@ -228,7 +225,7 @@
                 </li>
             </ol>
             <div class="callout tip">
-               <i class="bi bi-lightbulb me-1"></i> 
+               <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-lightbulb"/></svg>
                 Para repetir la prueba con los colores pre-establecidos, pulse <strong>Reiniciar recorrido</strong> en la parte inferior
                 de la pantalla de control remoto. Esto es opcional: el control remoto funcionará aunque no lo haga, pero hacerlo le permitirá ver de nuevo los colores originales de las pistas.
             </div>
@@ -255,11 +252,11 @@
 
             </ol>
             <div class="callout">
-               <i class="bi bi-info-circle me-1"></i> 
+               <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-circle-info"/></svg>
                 Si una pista se reproduce antes o después de lo previsto, anótelo. El equipo de nubart podrá ajustar las líneas de activación después de la prueba.
             </div>
             <div class="callout tip">
-               <i class="bi bi-lightbulb me-1"></i> 
+               <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-lightbulb"/></svg>
                 Para repetir la prueba con los colores restablecidos, pulse <strong>Reiniciar recorrido</strong> en la parte inferior
                 de la pantalla de control remoto.
             </div>
@@ -268,20 +265,20 @@
 
     <!-- Troubleshooting -->
     <div class="troubleshooting-title" onclick="toggleTroubleshooting()" id="ts-toggle">
-       <i class="bi bi-tools"></i> 
+       <svg class="nb-icon nb-icon--tools" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-screwdriver-wrench"/></svg>
         Solución de problemas
-       <i class="bi bi-chevron-down ms-auto" id="ts-chevron"></i> 
+       <svg class="nb-icon nb-support-push-end" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg>
     </div>
 
     <div class="troubleshooting-body" id="ts-body" style="display:none;">
 
         <div class="trouble-item">
-            <strong><i class="bi bi-x-circle me-2 text-danger"></i>El dispositivo del pasajero no recibe ningún tipo de audio</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-danger" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-circle-xmark"/></svg>El dispositivo del pasajero no recibe ningún tipo de audio</strong>
             <p>Asegúrese de que la pantalla del mando a distancia siga abierta en el smartphone maestro y de que la pantalla no se haya bloqueado. Compruebe que el dispositivo del pasajero tenga el volumen activado y que ninguna aplicación en segundo plano esté captando la salida de audio.</p>
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-geo me-2 text-danger"></i>Las pistas activadas por GPS no se reproducen (smartphone maestro)</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-danger" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-location-dot"/></svg>Las pistas activadas por GPS no se reproducen (smartphone maestro)</strong>
             <p>Compruebe que el smartphone maestro tiene habilitados los permisos de ubicación tanto en los
                 ajustes del sistema como en los del navegador. Asegúrese de que está utilizando Chrome (Android) o Safari
                 (iPhone), no Firefox. Intente acercar el teléfono a una ventana o colocarlo en una
@@ -289,7 +286,7 @@
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-browser-safari me-2 text-warning"></i>El GPS funciona en Chrome pero no en Safari (smartphone maestro iPhone)</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-warning" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-compass"/></svg>El GPS funciona en Chrome pero no en Safari (smartphone maestro iPhone)</strong>
             <p>El navegador Safari de los iPhone requiere que la geolocalización esté habilitada en tres niveles:</p>
             <ol style="font-size:0.88rem;">
                 <li><strong>Sistema:</strong> <em>Ajustes → Privacidad y seguridad → Servicios de localización</em> → ACTIVADO</li>
@@ -301,14 +298,14 @@
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-crosshair me-2 text-warning"></i>La ubicación da saltos continuamente en el smartphone maestro</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-warning" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-crosshairs"/></svg>La ubicación da saltos continuamente en el smartphone maestro</strong>
             <p>Asegúrese de tener activada la <em>la ubicación precisa</em>, no solo la ubicación general. Si el problema
                 persistiera en exteriores, es posible que el dispositivo tenga un chipset GPS débil; pruebe con un
                 modelo de smartphone diferente.</p>
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-door-open me-2 text-danger"></i>La pantalla de control remoto ha desaparecido / la sesión ha caducado</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-danger" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-door-open"/></svg>La pantalla de control remoto ha desaparecido / la sesión ha caducado</strong>
             <p>Vuelva a iniciar sesión en <a class="nb-link" href="https://www.nub.art/customer/login" target="_blank" rel="noopener">www.nub.art/customer/login</a>, vaya a «Control remoto» y seleccione
                su ruta de nuevo. Para que no vuelva a suceder, mantenga la pantalla encendida y el navegador abierto en todo momento.</p>
         </div>

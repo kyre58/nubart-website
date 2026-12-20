@@ -9,14 +9,11 @@
     <meta name="robots" content="noindex, nofollow">
 
     <!-- Vendor CSS Files -->
-    <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
 
     <!-- Template Main CSS File -->
-    <link href="../assets/css/style.css" rel="stylesheet">
-    <link href="../assets/css/custom.css" rel="stylesheet">
 
     <!-- Shared printable stylesheet -->
+    <link href="../assets/css/nubart-fonts.css" rel="stylesheet">
     <link href="../assets/css/printable-terms.css" rel="stylesheet">
 
     <!-- Shared demos/trials stylesheet -->
@@ -30,12 +27,12 @@
     <link rel="icon" type="image/svg+xml" sizes="any" href="../favicon.svg">
 </head>
 
-<body class="nb-theme nb-article-page">
+<body class="nb-theme nb-article-page nb-support-doc">
 
 <main id="main">
 <div class="demo-wrap">
 
-    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
+    <button onclick="window.print()" class="nb-button nb-support-print-control no-print">
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#printer"/></svg> Print Instructions (A4 portrait)
     </button>
 
@@ -53,7 +50,7 @@
 
         <!-- Login box -->
         <div class="login-box">
-            <h2><i class="bi bi-phone me-2"></i>Master Smartphone Login</h2>
+            <h2><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-mobile-screen-button"/></svg>Master Smartphone Login</h2>
             <p class="login-intro">Use this on the master smartphone to access the remote control panel.</p>
 
             <p class="login-label">Step 1 &ndash; First time only: create your account</p>
@@ -73,17 +70,17 @@
                 </a>
             </div>
             <p style="font-size:0.8rem; color:#888; margin-top:6px;">
-                <i class="bi bi-bookmark me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-bookmark"/></svg>
                 Bookmark this address on the master smartphone for quick access before each journey.
             </p>
         </div>
         <!-- QR box (same as Phase 1) -->
         <div class="qr-box">
-            <h2><i class="bi bi-qr-code me-2"></i>Passenger Demo QR Code</h2>
+            <h2><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-qrcode"/></svg>Passenger Demo QR Code</h2>
             <p class="qr-intro">Scan this with the second device to open the audio guide as a passenger.</p>
             <div id="qrcode"></div>
             <div id="qr-missing" class="qr-missing" style="display:none;">
-                <i class="bi bi-exclamation-triangle me-2"></i>
+                <svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
                 No demo URL provided. Please contact your Nubart representative.
             </div>
             <p id="demo-url-display"></p>
@@ -102,11 +99,11 @@
 
     <img src="../assets/img/motion/motion-master-smartphone.webp"
          alt="Diagram showing GPS signal reaching the master smartphone in the cabin, which then relays audio triggers to all passenger smartphones"
-         class="img-fluid w-100 my-3">
+         class="nb-support-fluid-image nb-support-full-width nb-support-space-block-3">
 
     <!-- Why remote control -->
     <div class="why-box">
-        <h4><i class="bi bi-info-circle me-2"></i>Why remote control instead of individual GPS?</h4>
+        <h4><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-circle-info"/></svg>Why remote control instead of individual GPS?</h4>
         <ul>
             <li><strong>No permissions needed from passengers.</strong> GPS on smartphones requires browser
                 location permissions, which are confusing &ndash; especially on iPhones. With a master
@@ -121,7 +118,7 @@
 
     <!-- Two devices required -->
     <div class="two-device-banner">
-        <i class="bi bi-phone-flip"></i>
+        <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-phone-flip"/></svg>
         <div>
             <strong>You will need two smartphones for this test.</strong><br>
             <span class="device-label device-master">Master smartphone</span>
@@ -138,7 +135,7 @@
     <!-- Recommended equipment -->
     <div class="step-block">
         <div class="step-header">
-            <span class="step-number"><i class="bi bi-phone" style="font-size:0.8rem;"></i></span>
+            <span class="step-number"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-mobile-screen-button"/></svg></span>
             <h3>Recommended Equipment &amp; Browsers</h3>
         </div>
         <div class="step-body">
@@ -152,7 +149,7 @@
                     use GPS</li>
             </ul>
             <div class="callout warning">
-                <i class="bi bi-exclamation-triangle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
                 Do not use Firefox on the master smartphone. Firefox does not have full access to
                 Google's or Apple's location databases, which can cause tracks to trigger too early,
                 too late, or not at all.
@@ -173,7 +170,7 @@
             <p>You do not need to grant any location permissions on this device. Just keep the browser
                 open and the screen active.</p>
             <div class="callout tip">
-                <i class="bi bi-lightbulb me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-lightbulb"/></svg>
                 Set the volume high enough to hear the tracks clearly during the test.
             </div>
         </div>
@@ -197,7 +194,7 @@
             </ol>
 
             <div class="callout tip">
-                <i class="bi bi-map me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-map"/></svg>
                 <strong>Verify GPS is working before you set off.</strong> On the
                 <span class="device-label device-passenger">Passenger device</span>,
                 open the map using the button on the right-hand side of the audio guide.
@@ -206,7 +203,7 @@
                 recheck permissions before continuing.
             </div>
             <div class="callout warning">
-                <i class="bi bi-exclamation-triangle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
                 The Remote Control screen must remain visible on the <span class="device-label device-master">Master smartphone</span> throughout the journey.
                 If the screen locks or the browser is closed, triggering will stop.
             </div>
@@ -232,7 +229,7 @@
                 </li>
             </ol>
             <div class="callout tip">
-                <i class="bi bi-lightbulb me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-lightbulb"/></svg>
                 To repeat the test with colours reset, tap <strong>Restart Tour</strong> at the bottom
                 of the Remote Control screen. This is optional &ndash; the remote control works
                 regardless, but resetting lets you see the original track colours again.
@@ -260,12 +257,12 @@
                 <li>On the master smartphone, tracks change colour once they have been sent.</li>
             </ol>
             <div class="callout">
-                <i class="bi bi-info-circle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-circle-info"/></svg>
                 If a track plays slightly early or late, note it. Triggering zones can be adjusted
                 after the test.
             </div>
             <div class="callout tip">
-                <i class="bi bi-lightbulb me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-lightbulb"/></svg>
                 To repeat the test with colours reset, tap <strong>Restart Tour</strong> at the bottom
                 of the Remote Control screen.
             </div>
@@ -274,22 +271,22 @@
 
     <!-- Troubleshooting -->
     <div class="troubleshooting-title" onclick="toggleTroubleshooting()" id="ts-toggle">
-        <i class="bi bi-tools"></i>
+        <svg class="nb-icon nb-icon--tools" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-screwdriver-wrench"/></svg>
         Troubleshooting
-        <i class="bi bi-chevron-down ms-auto" id="ts-chevron"></i>
+        <svg class="nb-icon nb-support-push-end" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg>
     </div>
 
     <div class="troubleshooting-body" id="ts-body" style="display:none;">
 
         <div class="trouble-item">
-            <strong><i class="bi bi-x-circle me-2 text-danger"></i>Passenger device receives no audio at all</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-danger" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-circle-xmark"/></svg>Passenger device receives no audio at all</strong>
             <p>Make sure the Remote Control screen is still open on the master smartphone and the screen
                 has not locked. Check that the passenger device has its volume turned up and no background
                 app is capturing the audio output.</p>
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-geo me-2 text-danger"></i>GPS-triggered tracks are not firing (master smartphone)</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-danger" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-location-dot"/></svg>GPS-triggered tracks are not firing (master smartphone)</strong>
             <p>Check that the master smartphone has location permissions enabled in both the system
                 settings and the browser settings. Make sure you are using Chrome (Android) or Safari
                 (iPhone) &ndash; not Firefox. Try holding the phone closer to a window or moving to a
@@ -297,7 +294,7 @@
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-browser-safari me-2 text-warning"></i>GPS works on Chrome but not on Safari (iPhone master smartphone)</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-warning" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-compass"/></svg>GPS works on Chrome but not on Safari (iPhone master smartphone)</strong>
             <p>Safari on iPhone requires geolocation enabled at three levels:</p>
             <ol style="font-size:0.88rem;">
                 <li><strong>System:</strong> <em>Settings → Privacy &amp; Security → Location Services</em> → ON</li>
@@ -309,14 +306,14 @@
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-crosshair me-2 text-warning"></i>Location jumps around on the master smartphone</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-warning" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-crosshairs"/></svg>Location jumps around on the master smartphone</strong>
             <p>Make sure <em>precise location</em> is granted, not just a general area. If the problem
                 persists outdoors, the device may have a weak GPS chipset &ndash; try a different
                 smartphone model.</p>
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-door-open me-2 text-danger"></i>Remote Control screen disappeared / session expired</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-danger" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-door-open"/></svg>Remote Control screen disappeared / session expired</strong>
             <p>Log back in at <a class="nb-link" href="https://www.nub.art/customer/login" target="_blank"
                rel="noopener">www.nub.art/customer/login</a>, go to Remote Control, and select
                your tour again. To avoid this, keep the screen on and the browser open at all times.</p>

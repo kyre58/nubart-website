@@ -531,18 +531,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="theme-color" content="#ffffff">
     <!-- ./Icons -->
 
-    <!-- Vendor CSS Files -->
-    <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Independent media vendor -->
     <link href="../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-
-    <!-- Lazy-load JS -->
-
-    <!-- Template Main CSS File -->
-    <link href="../assets/css/style.css" rel="stylesheet">
-
-
-    <link href="../assets/css/custom.css" rel="stylesheet">
-
 
     <!-- =======================================================
     * Template Name: Dewi - v4.6.0
@@ -550,9 +540,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     * Author: BootstrapMade.com
     * License: https://bootstrapmade.com/license/
     ======================================================== -->
-    <link href="../assets/css/nubart.css?v=19" rel="stylesheet">
+    <link href="../assets/css/nubart.css?v=20" rel="stylesheet">
     <link href="../assets/css/nubart-chrome.css?v=33" rel="stylesheet">
-    <link href="../assets/css/nubart-motion.css?v=1" rel="stylesheet">
+    <link href="../assets/css/nubart-motion.css?v=2" rel="stylesheet">
 </head>
 
 
@@ -683,17 +673,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <article class="nb-card">
                     <span class="nb-card__badge"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#translate"/></svg></span>
                     <h3 class="nb-card__title">Nubart TRANSLATE</h3>
-                    <p class="fw-semibold">Human Guide Live Translation</p>
+                    <p class="nb-motion-choice__lead">Human Guide Live Translation</p>
                     <p>Real-time AI translation of your guide's commentary into multiple languages. Passengers hear everything in their preferred language through their smartphones.</p>
-                    <p class="fw-semibold mb-2">Choose this if you have:</p>
+                    <p class="nb-motion-choice__label">Choose this if you have:</p>
                     <ul class="nb-icon-list" role="list"><li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg><span>Human guides leading tours</span></li><li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg><span>Interactive, Q&A-style experiences</span></li><li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg><span>Reliable internet connection</span></li></ul>
                 </article>
                 <article class="nb-card">
                     <span class="nb-card__badge"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#bus-front-fill"/></svg></span>
                     <h3 class="nb-card__title">Nubart MOTION</h3>
-                    <p class="fw-semibold">Auto-Triggered Audio Tours</p>
+                    <p class="nb-motion-choice__lead">Auto-Triggered Audio Tours</p>
                     <p>Automated multilingual commentary that plays automatically at the right moments. Professional narration without human guides.</p>
-                    <p class="fw-semibold mb-2">Choose this if you have:</p>
+                    <p class="nb-motion-choice__label">Choose this if you have:</p>
                     <ul class="nb-icon-list" role="list"><li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg><span>Self-guided operations</span></li><li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg><span>Large capacity vehicles</span></li><li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg><span>Variable internet coverage</span></li></ul>
                 </article>
             </div>
@@ -752,7 +742,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <section id="passenger-experience" class="nb-section">
         <div class="nb-wrap">
             <div class="nb-section-intro"><h2 class="nb-title">Simple for Your Passengers</h2><p class="nb-lede">No apps to download, no accounts to create, no complicated setup. Just three simple steps to multilingual audio commentary.</p></div>
-            <ol class="nb-grid nb-grid--three list-unstyled mb-0" role="list">
+            <ol class="nb-grid nb-grid--three nb-motion__passenger-steps" role="list">
                 <li class="nb-card">
                     <span class="nb-card__badge"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#qr-code-scan"/></svg></span>
                     <h3 class="nb-card__title">Scan QR Code</h3>
@@ -769,7 +759,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <p>Hear professional audio in their language–whether automated commentary or live guide translation</p>
                 </li>
             </ol>
-            <p class="nb-motion-note text-center"><strong>That's it! No registration, no personal data collection, no friction. Passengers can focus on enjoying your tour.</strong></p>
+            <p class="nb-motion-note"><strong>That's it! No registration, no personal data collection, no friction. Passengers can focus on enjoying your tour.</strong></p>
         </div>
     </section>
 
@@ -855,24 +845,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <div id="collapseFreeDemo" class="nb-accordion__panel" aria-labelledby="headingFreeDemo" hidden>
                             <div class="nb-accordion__body">
                                 <div>
-                                    <p class="lead">
+                                    <p>
                                         Shortly after filling out the form, you'll receive an email requesting
                                         information for your
                                         personalized demo based on which solution interests you:
                                     </p>
 
-                                    <p class="lead">
+                                    <p>
                                         <strong>For Nubart TRANSLATE (live guide translation):</strong><br>
                                         You'll receive a guide login and a QR code to test AI-powered translation free
                                         for 30 cumulative minutes. You can split this test time across several days to
                                         experience the system in real tour conditions.
                                     </p>
 
-                                    <p class="lead">
+                                    <p>
                                         <strong>For Nubart MOTION (automated commentary):</strong><br>
                                         We'll ask you for:
                                     </p>
-                                    <ul class="lead">
+                                    <ul>
                                         <li>A list of 5-6 main points of interest along your route (names and brief
                                             descriptions)
                                         </li>
@@ -880,13 +870,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                         <li>Tour duration, required languages, and vehicle type</li>
                                     </ul>
 
-                                    <p class="lead">
+                                    <p>
                                         Within a few days, you'll receive a custom QR code with 5-6 points of interest
                                         activated using the triggering methods we consider most suitable for your
                                         specific case. You'll test this under real conditions–on your vehicle during an
                                         actual route.
                                     </p>
-                                    <p class="lead">
+                                    <p>
                                         Of course, you can also request a demo for both options.
                                     </p>
                                 </div>
@@ -903,26 +893,26 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <div id="collapseContentCreation" class="nb-accordion__panel" aria-labelledby="headingContentCreation" hidden>
                             <div class="nb-accordion__body">
                                 <div>
-                                    <p class="lead">
+                                    <p>
                                         Whoever you prefer! You have complete flexibility:
                                     </p>
 
-                                    <p class="lead">
+                                    <p>
                                         <strong>Use your existing content:</strong> If you already have audio commentary
                                         from a previous system, we'll gladly incorporate it into Nubart MOTION.
                                     </p>
 
-                                    <p class="lead">
+                                    <p>
                                         <strong>Produce it yourself:</strong> If you want to create new content
                                         in-house, no problem–we'll integrate whatever you provide.
                                     </p>
 
-                                    <p class="lead">
+                                    <p>
                                         <strong>Let us produce it for you:</strong> Our professional content production
                                         team includes experienced scriptwriters, translators, and voice-over artists
                                         with strict quality control. We offer two options:
                                     </p>
-                                    <ul class="lead">
+                                    <ul>
                                         <li><strong>Premium production:</strong> Fully human-created, professionally
                                             voiced content
                                         </li>
@@ -945,21 +935,21 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <div id="collapseTimeline" class="nb-accordion__panel" aria-labelledby="headingTimeline" hidden>
                             <div class="nb-accordion__body">
                                 <div>
-                                    <p class="lead">
+                                    <p>
                                         Timeline depends on your chosen solution and content readiness:
                                     </p>
 
-                                    <p class="lead">
+                                    <p>
                                         <strong>Nubart TRANSLATE (live guide translation):</strong> You can implement
                                         our AI-powered translation system immediately.
                                     </p>
 
-                                    <p class="lead">
+                                    <p>
                                         <strong>Nubart MOTION with existing content:</strong> Approximately 2 weeks to
                                         configure your automated triggered audio guide.
                                     </p>
 
-                                    <p class="lead">
+                                    <p>
                                         <strong>Nubart MOTION with new content production:</strong> 3-6 weeks, depending
                                         on the complexity of your route and number of languages required.
                                     </p>
@@ -978,12 +968,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <div id="collapseRouteChanges" class="nb-accordion__panel" aria-labelledby="headingRouteChanges" hidden>
                             <div class="nb-accordion__body">
                                 <div>
-                                    <p class="lead">
+                                    <p>
                                         No problem! We offer a "Custom Geolocation for Nubart MOTION" package that
                                         includes up to 2 route adaptations per year at no additional cost.
                                     </p>
 
-                                    <p class="lead">
+                                    <p>
                                         If you need more frequent updates, additional adaptations are available for €500
                                         each.
                                     </p>
@@ -1002,17 +992,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <div id="collapseDataWifi" class="nb-accordion__panel" aria-labelledby="headingDataWifi" hidden>
                             <div class="nb-accordion__body">
                                 <div>
-                                    <p class="lead">
+                                    <p>
                                         Internet requirements vary by solution:
                                     </p>
 
-                                    <p class="lead">
+                                    <p>
                                         <strong>Nubart TRANSLATE (live guide translation):</strong> Yes, your vehicle
                                         must have reliable internet access throughout the entire route–either Wi-Fi or
                                         mobile data–for real-time AI translation to function.
                                     </p>
 
-                                    <p class="lead">
+                                    <p>
                                         <strong>Nubart MOTION (automated triggered tours):</strong> Minimal internet
                                         required. Passengers only need good connectivity at the beginning when they scan
                                         the QR code, as the entire system preloads onto their smartphones. During the
@@ -1020,12 +1010,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                         signals from the remote control.
                                     </p>
 
-                                    <p class="lead">
+                                    <p>
                                         <strong>No internet at all?</strong> We can configure a time-triggered system
                                         that works completely offline–no internet connection required during the tour.
                                     </p>
 
-                                    <p class="lead">
+                                    <p>
                                         Our free custom demo will help us determine which triggering method is most
                                         suitable for your specific route and identify any potential connectivity issues.
                                     </p>
@@ -1042,17 +1032,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <div class="nb-section-intro"><h2 class="nb-title">From Demo to Launch: Your Journey with Nubart</h2><p class="nb-lede">Clear milestones from first contact to live tours</p></div>
             <div class="nb-grid nb-grid--two">
                 <article class="nb-card nb-motion-timeline">
-                    <div class="d-flex align-items-center gap-3 mb-3"><span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#translate"/></svg></span><h3 class="nb-card__title mb-0">Nubart TRANSLATE Timeline</h3></div>
+                    <div class="nb-card-heading nb-card-heading--compact"><span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#translate"/></svg></span><h3 class="nb-card__title">Nubart TRANSLATE Timeline</h3></div>
                     <ol class="nb-steps" role="list">
                         <li><div><strong>Day 1</strong><br>Request demo, receive immediate access</div></li>
                         <li><div><strong>Days 1-7</strong><br>Test with your guides and passengers (30 min free)</div></li>
                         <li><div><strong>Week 2</strong><br>Consultation, custom quote, sign agreement</div></li>
                         <li><div><strong>Go Live</strong><br>Start translating tours immediately</div></li>
                     </ol>
-                    <p class="mt-auto pt-3 mb-0"><strong>Total time:</strong> 1-2 weeks from inquiry to live operation</p>
+                    <p class="nb-motion-timeline__total"><strong>Total time:</strong> 1-2 weeks from inquiry to live operation</p>
                 </article>
                 <article class="nb-card nb-motion-timeline">
-                    <div class="d-flex align-items-center gap-3 mb-3"><span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#bus-front-fill"/></svg></span><h3 class="nb-card__title mb-0">Nubart MOTION Timeline</h3></div>
+                    <div class="nb-card-heading nb-card-heading--compact"><span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#bus-front-fill"/></svg></span><h3 class="nb-card__title">Nubart MOTION Timeline</h3></div>
                     <ol class="nb-steps" role="list">
                         <li><div><strong>Day 1</strong><br>Request demo, provide route details</div></li>
                         <li><div><strong>Week 1</strong><br>Receive custom demo for on-site testing</div></li>
@@ -1061,7 +1051,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <li><div><strong>Week 9-10</strong><br>System configuration & testing</div></li>
                         <li><div><strong>Go Live</strong><br>Launch multilingual tours</div></li>
                     </ol>
-                    <p class="mt-auto pt-3 mb-0"><strong>Total time:</strong> 2 weeks (existing content) to 10 weeks (new content production)</p>
+                    <p class="nb-motion-timeline__total"><strong>Total time:</strong> 2 weeks (existing content) to 10 weeks (new content production)</p>
                 </article>
             </div>
         </div>
@@ -1072,21 +1062,21 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <div class="nb-section-intro"><h2 class="nb-title">Simple, Transparent Pricing</h2><p class="nb-lede">No hidden fees, no per-passenger charges.</p></div>
             <div class="nb-grid nb-grid--two">
                 <article class="nb-card">
-                    <div class="d-flex align-items-center gap-3 mb-4"><span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#translate"/></svg></span><h3 class="nb-card__title mb-0">Nubart TRANSLATE</h3></div>
+                    <div class="nb-card-heading nb-card-heading--spacious"><span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#translate"/></svg></span><h3 class="nb-card__title">Nubart TRANSLATE</h3></div>
                     <h4 class="nb-card__title">Pricing Model:</h4>
                     <p>Custom monthly license based on your operation (tour frequency, duration, number of vessels)</p>
                     <h4 class="nb-card__title">What's Included:</h4>
                     <ul class="nb-icon-list" role="list"><li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg><span><strong>No per-passenger fees</strong> – unlimited listeners</span></li><li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg><span><strong>35 languages available</strong> – no extra cost per language</span></li><li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg><span>Transparent overage pricing if you exceed your usage hours</span></li><li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg><span>Technical support and system maintenance</span></li></ul>
                 </article>
                 <article class="nb-card">
-                    <div class="d-flex align-items-center gap-3 mb-4"><span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#bus-front-fill"/></svg></span><h3 class="nb-card__title mb-0">Nubart MOTION</h3></div>
+                    <div class="nb-card-heading nb-card-heading--spacious"><span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#bus-front-fill"/></svg></span><h3 class="nb-card__title">Nubart MOTION</h3></div>
                     <h4 class="nb-card__title">Pricing Model:</h4>
                     <p>Monthly or annual license for QR code usage (minimum 1-year commitment)</p>
                     <h4 class="nb-card__title">What's Included:</h4>
                     <ul class="nb-icon-list" role="list"><li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg><span><strong>No per-passenger fees</strong> – unlimited scans</span></li><li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg><span><strong>Unlimited languages</strong> – add as many as you need</span></li><li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg><span><strong>Any route complexity</strong> – pricing doesn't change</span></li><li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg><span><strong>Any triggering method</strong> – GPS, manual, automatic, or timed</span></li><li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg><span>Up to 2 route adaptations per year</span></li><li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg><span>Advanced analytics dashboard (GDPR-compliant)</span></li><li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg><span>Integrated passenger feedback system</span></li><li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#check2"/></svg><span>Technical support and maintenance</span></li></ul>
                     <h4 class="nb-card__title">One-Time Setup:</h4>
                     <p>Initial setup fees apply (digital configuration, custom triggering, optional content production)</p>
-                    <p class="small mb-0">Physical card options available for specific use cases – discuss during demo.</p>
+                    <p class="nb-motion__small-note">Physical card options available for specific use cases – discuss during demo.</p>
                 </article>
             </div>
         </div>
@@ -1095,8 +1085,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <section id="samples" class="nb-section nb-section--tint">
         <div class="nb-wrap">
             <div class="nb-section-intro"><h2 class="nb-title">Experience a Tailored Audio Guide</h2><p class="nb-lede">Get a free, customized demo that proves our solution works for your specific tour</p></div>
-            <h3 class="nb-card__title text-center mb-4">Choose Your Demo Experience:</h3>
-            <div class="nb-grid nb-grid--two mb-5">
+            <h3 class="nb-card__title nb-motion__demo-heading">Choose Your Demo Experience:</h3>
+            <div class="nb-grid nb-grid--two nb-motion__demo-grid">
                 <article class="nb-card">
                     <span class="nb-card__badge"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#translate"/></svg></span>
                     <h4 class="nb-card__title">Nubart TRANSLATE Demo</h4>

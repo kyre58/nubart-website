@@ -10,25 +10,23 @@
     <meta name="robots" content="noindex, nofollow">
 
     <!-- Vendor CSS Files -->
-    <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
 
     <!-- Template Main CSS File (site fonts) -->
-    <link href="../assets/css/style.css" rel="stylesheet">
     <link href="../assets/css/nubart.css" rel="stylesheet">
 
     <!-- Printable A5 crew sheet -->
     <link href="../assets/css/crew-sheet-a5.css" rel="stylesheet">
+    <link href="../assets/css/nubart-fonts.css" rel="stylesheet">
     <link href="../assets/css/nubart-motion-crew-sheet.css" rel="stylesheet">
 
     <link rel="icon" type="image/svg+xml" sizes="any" href="../favicon.svg">
 </head>
 
-<body class="nb-theme">
+<body class="nb-theme nb-support-doc">
 
 <div class="sheet-toolbar no-print">
-    <button onclick="window.print()" class="btn nb-button mb-3">
-        <i class="bi bi-printer" aria-hidden="true"></i>&nbsp; Print the crew sheet (A5 portrait)
+    <button onclick="window.print()" class="nb-button nb-support-print-control">
+        <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-print"/></svg>&nbsp; Print the crew sheet (A5 portrait)
     </button>
     <ul>
         <li>You can type into the blank fields before printing, or fill them in by hand afterwards. Nothing you type is saved or sent anywhere.</li>
@@ -58,24 +56,24 @@
         <div class="always-box">
             <h2>Always</h2>
             <ul>
-                <li><i class="bi bi-arrow-up-circle" aria-hidden="true"></i> Place the phone at the highest point, near a window, away from radars.</li>
-                <li><i class="bi bi-plug" aria-hidden="true"></i> Keep it plugged in.</li>
-                <li><i class="bi bi-unlock" aria-hidden="true"></i> Keep the screen unlocked.</li>
-                <li><i class="bi bi-window" aria-hidden="true"></i> Keep the &ldquo;Remote Control&rdquo; tab open for the whole journey.</li>
+                <li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-circle-arrow-up"/></svg> Place the phone at the highest point, near a window, away from radars.</li>
+                <li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-plug"/></svg> Keep it plugged in.</li>
+                <li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-unlock"/></svg> Keep the screen unlocked.</li>
+                <li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-window-maximize"/></svg> Keep the &ldquo;Remote Control&rdquo; tab open for the whole journey.</li>
             </ul>
         </div>
 
         <h2>Reconnect after a restart, or if the page was closed</h2>
         <ol>
             <li>Unlock the phone.
-                <div class="fill mt-1">
+                <div class="fill nb-support-space-before-1">
                     <label for="pin">PIN:</label>
                     <input type="text" id="pin" autocomplete="off">
                 </div>
             </li>
             <li>Open Chrome (Android) or Safari (iPhone). Do not use other browsers.</li>
             <li>Go to <strong>www.nub.art/customer/login</strong> and log in:
-                <div class="fill mt-1">
+                <div class="fill nb-support-space-before-1">
                     <label for="login-email">Email:</label>
                     <input type="text" id="login-email" autocomplete="off">
                 </div>
@@ -101,7 +99,7 @@
             <span class="side">Crew sheet &middot; Back</span>
         </div>
 
-        <h2 id="sheet-back-title" class="mt-0">The Remote Control screen</h2>
+        <h2 id="sheet-back-title" class="nb-support-space-before-0">The Remote Control screen</h2>
 
         <div class="screen-row">
             <img src="../assets/img/motion/remote-control-phone-for-instructions.webp" class="screen-img"
@@ -141,7 +139,7 @@
         <div class="support-box">
             <p><strong>Nubart support:</strong> +49 (0)30 216 02 001 &middot; info@nubart.eu<br>
                 Monday to Friday, 9:00&ndash;17:00 Berlin time</p>
-            <div class="fill mb-0">
+            <div class="fill nb-support-compact">
                 <label for="onboard-contact">Onboard contact:</label>
                 <input type="text" id="onboard-contact" autocomplete="off">
             </div>

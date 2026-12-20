@@ -11,10 +11,10 @@
   <link rel="icon" type="image/svg+xml" sizes="any" href="../favicon.svg">
 
   <!-- CSS -->
-  <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"/>
   <link href="../assets/css/printable-terms.css" rel="stylesheet"/>
   <link href="../assets/css/nubart.css" rel="stylesheet"/>
   <link href="../assets/css/nubart-article.css" rel="stylesheet"/>
+  <link href="../assets/css/nubart-document.css" rel="stylesheet"/>
 
   <style>
     @media screen and (max-width: 36rem) {
@@ -76,15 +76,13 @@
 
 <main id="main">
 <div class="terms-container">
-  <div class="row justify-content-center">
-   <div class="col-lg-8">
-    <div class="content-area nb-article nb-article__body">
+  <article class="content-area nb-document__reference nb-article nb-article__body">
 
-    <div class="d-flex justify-content-between align-items-start mb-4">
-      <button onclick="window.print()" class="btn nb-button no-print">
+    <div class="nb-document__masthead">
+      <button onclick="window.print()" class="nb-button no-print">
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#printer"/></svg> Print this document
       </button>
-      <img src="../assets/img/logos/logo-nubart-sync-teal.svg" alt="Nubart SYNC" style="width: 260px;">
+      <img class="nb-document__logo" src="../assets/img/logos/logo-nubart-sync-teal.svg" alt="Nubart SYNC">
     </div>
 
     <h1 class="nb-title nb-title--display">Nubart SYNC Video Integration</h1>
@@ -93,8 +91,8 @@
     <p><strong>Author:</strong> Simon Effing</p>
     <p><strong>Date:</strong> 9 August 2026</p>
 
-    <div class="alert alert-warning my-4">
-      <p class="mb-0"><strong>Technical / integration partner reference.</strong> This page is not indexed and not linked from public navigation. It documents direct, code-level integration with Nubart SYNC's video-position sync endpoint, intended for developers and AV integrators building a custom player. If you're deploying to a BrightSign player, use the <a class="nb-link" href="nubart-sync-brightsign-instructions.html" target="_blank">standard BrightSign Instructions guide</a> instead – this document is for players that need a lower-level integration.</p>
+    <div class="nb-document__notice">
+      <p><strong>Technical / integration partner reference.</strong> This page is not indexed and not linked from public navigation. It documents direct, code-level integration with Nubart SYNC's video-position sync endpoint, intended for developers and AV integrators building a custom player. If you're deploying to a BrightSign player, use the <a class="nb-link" href="nubart-sync-brightsign-instructions.html" target="_blank">standard BrightSign Instructions guide</a> instead – this document is for players that need a lower-level integration.</p>
     </div>
 
     <h2>1. OVERVIEW</h2>
@@ -102,7 +100,7 @@
     <p>If your video player doesn't support browser-based playback, you can integrate video position synchronization directly into your player's JavaScript code by reusing the <code>sendVideoPos</code> function from the generated script.</p>
 
     <p>If your player cannot be programmed with JavaScript at all, you can use as a blueprint the generated HTML file on your Nubart platform: </p>
-        <img class="img-fluid d-block my-4 border rounded" src="../assets/img/sync/instructions/step7-download-player-script.png" alt="Button to download the player script in the Nubart SYNC video instances table">
+        <img class="nb-document__inline-figure" src="../assets/img/sync/instructions/step7-download-player-script.png" alt="Button to download the player script in the Nubart SYNC video instances table">
         <p>Just reimplement the same request pattern in whatever language or scripting environment your player does support.</p>
 
     <h2>2. INTEGRATION STEPS</h2>
@@ -134,8 +132,8 @@
       <li>Also call it on transport events &ndash; playback start, resume after pause, seek, and loop or restart &ndash; since these change the position discontinuously and shouldn't wait for the next poll.</li>
     </ul>
 
-    <div class="bg-light p-4 my-3 border-start border-4 border-primary">
-      <p class="mb-0"><strong>IMPORTANT:</strong> The exact interval is not critical. As long as the video runs continuously, our server extrapolates the current position from the last one it received, so a longer interval &ndash; or an occasional missed update &ndash; makes no practical difference. What matters is that a new position is sent whenever playback jumps, which is why the transport events above are worth wiring up if your player provides them.</p>
+    <div class="nb-document__panel nb-document__panel--accent">
+      <p><strong>IMPORTANT:</strong> The exact interval is not critical. As long as the video runs continuously, our server extrapolates the current position from the last one it received, so a longer interval &ndash; or an occasional missed update &ndash; makes no practical difference. What matters is that a new position is sent whenever playback jumps, which is why the transport events above are worth wiring up if your player provides them.</p>
     </div>
 
     <p>If your player exposes no transport events at all, the periodic poll alone is sufficient; sync will simply take up to one interval to catch up after a jump.</p>
@@ -152,8 +150,8 @@
   }
 });</code></pre>
 
-    <div class="bg-light p-4 my-3 border-start border-4 border-primary">
-      <p class="mb-0"><strong>RELATED:</strong> The customer portal's "Sync status" indicator (on the Nubart SYNC tab) reflects how recently <code>sendVideoPos()</code> was last successfully called for a given video. It updates purely from what your player reports here &ndash; it is not affected by whether any listener's phone is connected or playing audio.</p>
+    <div class="nb-document__panel nb-document__panel--accent">
+      <p><strong>RELATED:</strong> The customer portal's "Sync status" indicator (on the Nubart SYNC tab) reflects how recently <code>sendVideoPos()</code> was last successfully called for a given video. It updates purely from what your player reports here &ndash; it is not affected by whether any listener's phone is connected or playing audio.</p>
     </div>
 
     <h2>3. NOTES</h2>
@@ -163,15 +161,13 @@
       <li>The <code>playerId</code> is generated automatically when the page loads and remains constant for that session.</li>
     </ul>
 
-    <footer class="mt-5 pt-3 border-top text-center text-muted small">
+    <footer class="nb-document__footer">
       <p>Nubart SYNC &ndash; Video Integration Reference v2.0<br>
       Nubart GmbH, Berlin, Germany &nbsp;|&nbsp; Digital Tangible SL, Barcelona, Spain<br>
       Technical / integration partner reference. Not for public distribution.</p>
     </footer>
 
-    </div>
-   </div>
-  </div>
+  </article>
 </div>
 </main><!-- End #main -->
 

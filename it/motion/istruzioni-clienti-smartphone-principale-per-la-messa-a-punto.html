@@ -11,16 +11,13 @@
 
 
     <!-- File CSS dei fornitori -->
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
 
 
     <!-- File CSS principale del template -->
-    <link href="../../assets/css/style.css" rel="stylesheet">
-    <link href="../../assets/css/custom.css" rel="stylesheet">
 
 
     <!-- Foglio di stile condiviso per la stampa -->
+    <link href="../../assets/css/nubart-fonts.css" rel="stylesheet">
     <link href="../../assets/css/printable-terms.css" rel="stylesheet">
 
     <!-- Foglio di stile condiviso per demo e versioni di prova -->
@@ -30,11 +27,11 @@
     <link rel="icon" type="image/svg+xml" sizes="any" href="../../favicon.svg">
 </head>
 
-<body class="nb-theme nb-article-page">
+<body class="nb-theme nb-article-page nb-support-doc">
 
 <main id="main">
 <div class="demo-wrap">
-    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
+    <button onclick="window.print()" class="nb-button nb-support-print-control no-print">
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#printer"/></svg> Istruzioni per la stampa (A4 verticale)
     </button>
 
@@ -55,7 +52,7 @@
 
     <!-- Perché, sintetizzato in 3 punti -->
     <div class="why-box">
-        <h4><i class="bi bi-info-circle me-2"></i>Perché te lo chiediamo</h4>
+        <h4><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-circle-info"/></svg>Perché te lo chiediamo</h4>
         <ul>
 
             <li><strong>Abbiamo bisogno dei dati reali del percorso</strong> per mettere a punto con precisione quando e per quanto tempo deve essere riprodotta ciascuna traccia.</li>
@@ -68,7 +65,7 @@
 
     <!-- Casella di accesso -->
     <div class="login-box">
-        <h2><i class="bi bi-phone me-2"></i>Accedi allo smartphone Master</h2>
+        <h2><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-mobile-screen-button"/></svg>Accedi allo smartphone Master</h2>
 
         <p class="login-intro">Usalo sull’unico telefono che stai utilizzando come smartphone Master.</p>
 
@@ -104,20 +101,20 @@
             </a>
         </div>
         <p style="font-size:0.8rem; color:#888; margin-top:6px;">
-            <i class="bi bi-bookmark me-1"></i>
+            <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-bookmark"/></svg>
             Aggiungi questo indirizzo ai preferiti sul tuo smartphone Master per accedervi velocemente prima di ogni viaggio.
         </p>
     </div>
 
 
     <div class="callout tip">
-        <i class="bi bi-calendar-check me-1"></i>
+        <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-calendar-check"/></svg>
         Concorderemo con te in anticipo le date esatte dei test. Tieni il telefono carico e pronto all’uso
         in quei giorni.
     </div>
 
     <div class="callout">
-        <i class="bi bi-telephone me-1"></i>
+        <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-phone"/></svg>
 
         <strong>Opzionale:</strong> se durante il percorso occorre apportare qualche modifica, è utile che il nostro team possa
         contattare direttamente il membro dell’equipaggio responsabile. Solo se ciò è possibile e non comporta rischi per la tua sicurezza, ti preghiamo di fornirci un numero di WhatsApp o di cellulare che possiamo utilizzare durante i percorsi di prova.
@@ -141,7 +138,7 @@
                 <li>Posizionalo nel punto più alto dell'imbarcazione, vicino a un finestrino.</li>
             </ul>
             <div class="callout warning">
-                <i class="bi bi-exclamation-triangle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
                 Per favore, non usare Firefox né altri browser per questa operazione. Non hanno pieno accesso ai dati di localizzazione e potrebbero
                 far scattare le tracce nel momento sbagliato.
 
@@ -166,7 +163,7 @@
                 <li>Tieni aperta la schermata del Controllo remoto e il telefono sbloccato per tutto il percorso.</li>
             </ol>
             <div class="callout warning">
-                <i class="bi bi-exclamation-triangle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
                 Se lo schermo si blocca o il browser si chiude, l'attivazione delle tracce si interromperà.
             </div>
         </div>
@@ -186,7 +183,7 @@
                 prima che venga resa disponibile ai passeggeri.</p>
             <p>Non devi usare il telefono durante il percorso. Non c'è bisogno di prendere appunti; il nostro team seguirà il percorso da remoto. </p>
             <div class="callout">
-                <i class="bi bi-info-circle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-circle-info"/></svg>
                 Se una traccia parte troppo presto, troppo tardi o non nella posizione prevista, per favore non provare a
                 risolvere il problema da solo – il nostro team lo esaminerà da remoto.
             </div>
@@ -196,16 +193,16 @@
 
     <!-- Risoluzione dei problemi -->
     <div class="troubleshooting-title" onclick="toggleTroubleshooting()" id="ts-toggle">
-        <i class="bi bi-tools"></i>
+        <svg class="nb-icon nb-icon--tools" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-screwdriver-wrench"/></svg>
         Risoluzione dei problemi
-        <i class="bi bi-chevron-down ms-auto" id="ts-chevron"></i>
+        <svg class="nb-icon nb-support-push-end" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg>
 
     </div>
 
     <div class="troubleshooting-body" id="ts-body" style="display:none;">
 
         <div class="trouble-item">
-            <strong><i class="bi bi-geo me-2 text-danger"></i>Non si attiva proprio nulla</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-danger" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-location-dot"/></svg>Non si attiva proprio nulla</strong>
 
             <p>Le autorizzazioni di localizzazione possono esistere su tre livelli – controllali tutti:</p>
             <ol style="font-size:0.88rem;">
@@ -220,7 +217,7 @@
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-browser-safari me-2 text-warning"></i>Il GPS funziona su Chrome ma non su
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-warning" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-compass"/></svg>Il GPS funziona su Chrome ma non su
                 Safari (iPhone)</strong>
 
             <p>Safari su iPhone richiede che la geolocalizzazione sia abilitata su tre livelli:</p>
@@ -237,7 +234,7 @@
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-door-open me-2 text-danger"></i>La schermata del telecomando è scomparsa /
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-danger" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-door-open"/></svg>La schermata del telecomando è scomparsa /
 
                 la sessione è scaduta</strong>
             <p>Accedi di nuovo su <a class="nb-link" href="https://www.nub.art/customer/login" target="_blank"

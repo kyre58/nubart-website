@@ -222,13 +222,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <!-- ./Icons -->
 
     <!-- Vendor CSS Files -->
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-
     <link href="../../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
     <!-- Template Main CSS File -->
-    <link href="../../assets/css/style.css" rel="stylesheet">
-    <link href="../../assets/css/custom.css" rel="stylesheet">
+    <link href="../../assets/css/nubart-fonts.css?v=1" rel="stylesheet">
     <link href="../../assets/css/zoho-lightbox.css" rel="stylesheet">
     <link href="../../assets/css/nubart.css?v=19" rel="stylesheet">
     <link href="../../assets/css/nubart-chrome.css?v=33" rel="stylesheet">
@@ -374,10 +371,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     <section id="about" class="nb-section nb-about">
         <div class="nb-wrap nb-grid nb-about__layout">
-            <figure class="nb-about__media mb-0">
+            <figure class="nb-about__media">
                 <img src="../../assets/img/about-game.webp" width="640" height="480" alt="" loading="lazy" decoding="async">
                 <a href="https://vimeo.com/829109710" class="nb-button nb-about__play glightbox" data-gallery="game-overview" aria-label="Das Nubart-GAME-Video ansehen"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#play-fill"/></svg></a>
-                <figcaption class="mt-2">Verpassen Sie unser Video nicht</figcaption>
+                <figcaption>Verpassen Sie unser Video nicht</figcaption>
             </figure>
             <div>
                 <h2 class="nb-title">Gamification &amp; Audioguide, alles in einem</h2>
@@ -398,7 +395,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <section id="why-nubart" class="nb-section nb-section--dark nb-photo">
         <img src="../../assets/img/hero-bg-cards.webp" class="nb-photo__media" width="1300" height="1000" alt="" loading="lazy" decoding="async">
         <div class="nb-wrap nb-wrap--narrow">
-            <div class="nb-section-intro mb-0">
+            <div class="nb-section-intro nb-game__why-intro">
                 <h2 class="nb-title">Warum Nubart GAME?</h2>
                 <p class="nb-lede">Weil es immer wichtiger wird, Interaktivität in Museen und anderen kulturellen Einrichtungen anzubieten, um ein junges Publikum anzuziehen und zu begeistern.</p>
                 <p class="nb-lede">Wir bieten eine integrierte Komplettlösung an, welche die klassische Nutzung des Audioguides in keiner Weise beeinträchtigt. Denn jeder darf spielen, aber niemand muss!</p>
@@ -427,9 +424,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <p>Sie können das Spiel nutzen, um neue Besucher anzuziehen. Sie können für Ihr Café oder Geschäft als Ort werben, an dem der Preis abgeholt werden kann. Die Ergebnisse werden Material für Ihre sozialen Netzwerke generieren.</p>
                     </article>
                 </div>
-                <figure class="mb-0">
+                <figure class="nb-game__feature-figure">
                     <img src="../../assets/img/audioguide-game.webp" class="nb-feature-layout__image" width="822" height="1000" alt="Nubart Game: Gamification-Tool für Ihren Nubart-Audioguide" loading="lazy" decoding="async">
-                    <div class="nb-actions justify-content-center mt-3"><a class="nb-button" href="#samples">Demo-Codes anfordern</a></div>
+                    <div class="nb-actions nb-actions--center nb-game__feature-action"><a class="nb-button" href="#samples">Demo-Codes anfordern</a></div>
                 </figure>
                 <div class="nb-feature-layout__side">
                     <article class="nb-card">
@@ -456,25 +453,25 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <div class="nb-wrap nb-wrap--narrow">
             <div class="nb-section-intro"><h2 class="nb-title">Anleitung zum Spielen mit Nubart GAME</h2><p class="nb-lede">So funktioniert's</p></div>
             <div class="nb-card nb-card--light">
-                <ol class="nb-steps mt-0" role="list">
+                <ol class="nb-steps" role="list">
                     <li>
-                        <div><h3 class="nb-card__title">Scannen Sie den QR-Code auf der Karte</h3><p class="mb-0">Wählen Sie dann Ihre Sprache aus dem Menü. Wir können Nubart GAME an alle Sprachen Ihres Audioguides anpassen.</p></div>
+                        <div><h3 class="nb-card__title">Scannen Sie den QR-Code auf der Karte</h3><p class="nb-game__step-copy">Wählen Sie dann Ihre Sprache aus dem Menü. Wir können Nubart GAME an alle Sprachen Ihres Audioguides anpassen.</p></div>
                     </li>
                     <li>
-                        <div><h3 class="nb-card__title">Hören Sie sich die Tonspur an</h3><p class="mb-0">Tonspuren mit Gamification sind mit der Schaltfläche „Spielen“ versehen. Sie können sie ganz einfach finden, indem Sie durch den Audioguide scrollen.</p></div>
+                        <div><h3 class="nb-card__title">Hören Sie sich die Tonspur an</h3><p class="nb-game__step-copy">Tonspuren mit Gamification sind mit der Schaltfläche „Spielen“ versehen. Sie können sie ganz einfach finden, indem Sie durch den Audioguide scrollen.</p></div>
                     </li>
                     <li>
-                        <div><h3 class="nb-card__title">Fangen Sie das animierte Widget</h3><p class="mb-0">Nach dem Anhören der Tonspur klicken Sie auf „Spielen“, schauen Sie sich um und fangen Sie das Widget ein, das Sie in der Nähe der entsprechenden Station finden. Damit wird die Frage des nächsten Schritts freigeschaltet.</p></div>
+                        <div><h3 class="nb-card__title">Fangen Sie das animierte Widget</h3><p class="nb-game__step-copy">Nach dem Anhören der Tonspur klicken Sie auf „Spielen“, schauen Sie sich um und fangen Sie das Widget ein, das Sie in der Nähe der entsprechenden Station finden. Damit wird die Frage des nächsten Schritts freigeschaltet.</p></div>
                     </li>
                     <li>
-                        <div><h3 class="nb-card__title">Beantworten Sie die Frage</h3><p class="mb-0">Die Antwort auf die Frage ist in der Tonspur enthalten. Wenn Sie also aufmerksam zugehört haben, werden Sie die Antwort wissen.</p></div>
+                        <div><h3 class="nb-card__title">Beantworten Sie die Frage</h3><p class="nb-game__step-copy">Die Antwort auf die Frage ist in der Tonspur enthalten. Wenn Sie also aufmerksam zugehört haben, werden Sie die Antwort wissen.</p></div>
                     </li>
                     <li>
-                        <div><h3 class="nb-card__title">Wiederholen Sie dies, bis Sie gewinnen ... oder verlieren</h3><p class="mb-0">Wiederholen Sie die obigen Schritte mit allen Tonspuren, die mit der Schaltfläche „Spielen“ versehen sind. Wenn Sie eine Gewinnnachricht erhalten, können Sie Ihren Preis einfordern. Der Code auf der Karte dient als Nachweis. Das Spiel verschwindet aus dem Audioguide, sobald es beendet wurde.</p></div>
+                        <div><h3 class="nb-card__title">Wiederholen Sie dies, bis Sie gewinnen ... oder verlieren</h3><p class="nb-game__step-copy">Wiederholen Sie die obigen Schritte mit allen Tonspuren, die mit der Schaltfläche „Spielen“ versehen sind. Wenn Sie eine Gewinnnachricht erhalten, können Sie Ihren Preis einfordern. Der Code auf der Karte dient als Nachweis. Das Spiel verschwindet aus dem Audioguide, sobald es beendet wurde.</p></div>
                     </li>
                 </ol>
             </div>
-            <div class="nb-actions justify-content-center mt-4">
+            <div class="nb-actions nb-actions--center nb-game__action-after">
                 <a class="nb-button nb-button--outline glightbox" href="https://vimeo.com/829109710" data-gallery="game-steps"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#play-circle"/></svg>Sehen Sie alle Schritte von Nubart GAME in Aktion</a>
             </div>
         </div>
@@ -506,7 +503,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     </div>
                 </article>
             </div>
-            <div class="nb-actions justify-content-center mt-4">
+            <div class="nb-actions nb-actions--center nb-game__action-after">
                 <a class="nb-button" href="../kunden/" target="_blank" rel="noopener">Sämtliche Nubart-Kunden anzeigen</a>
             </div>
         </div>

@@ -19,7 +19,7 @@ body {
 }
 
 h1, h2, h3, h4, h5, h6 {
-    font-family: "Raleway", sans-serif;
+    font-family: "Open Sans", sans-serif;
 }
 
 /* ─── Screen styles ─── */
@@ -211,7 +211,7 @@ h1, h2, h3, h4, h5, h6 {
     user-select: none;
 }
 
-.troubleshooting-title .bi-tools { color: #028a8c; }
+.troubleshooting-title .nb-icon--tools { color: #028a8c; }
 .troubleshooting-body { padding-top: 10px; }
 .trouble-item { margin-bottom: 12px; }
 
@@ -416,7 +416,7 @@ h1, h2, h3, h4, h5, h6 {
     gap: 16px;
 }
 
-.full-instructions-box .bi {
+.full-instructions-box .nb-icon {
     font-size: 1.8rem;
     color: #028a8c;
     flex-shrink: 0;
@@ -468,7 +468,7 @@ h1, h2, h3, h4, h5, h6 {
     align-items: flex-start;
 }
 
-.two-device-banner .bi {
+.two-device-banner .nb-icon {
     font-size: 1.5rem;
     color: #e07b00;
     flex-shrink: 0;
@@ -1299,6 +1299,18 @@ h1, h2, h3, h4, h5, h6 {
 
 [dir="rtl"] .role-label,
 [dir="rtl"] .device-label { margin-right: 0; margin-left: 6px; letter-spacing: normal; }
+
+/* Semantic utility replacements scoped to the support and trial documents. */
+.nb-support-doc .nb-support-print-control { margin-block-end: var(--nb-space-3); }
+.nb-support-doc .nb-support-compact { margin-block-end: 0; }
+.nb-support-doc .nb-support-space-before-1 { margin-block-start: var(--nb-space-1); }
+.nb-support-doc .nb-support-space-before-0 { margin-block-start: 0; }
+.nb-support-doc .nb-support-space-block-3 { margin-block: var(--nb-space-3); }
+.nb-support-doc .nb-support-push-end { margin-inline-start: auto; }
+.nb-support-doc .nb-support-fluid-image { max-inline-size: 100%; block-size: auto; }
+.nb-support-doc .nb-support-full-width { inline-size: 100%; }
+.nb-support-doc .nb-support-text-danger { color: var(--nb-danger, #b72d35); }
+.nb-support-doc .nb-support-text-warning { color: var(--nb-caution, #946100); }
 
 @media print {
     [dir="rtl"] .step-number { margin-right: 0; margin-left: 7pt; }

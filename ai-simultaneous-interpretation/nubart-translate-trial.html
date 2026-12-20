@@ -9,14 +9,11 @@
     <meta name="robots" content="noindex, nofollow">
 
     <!-- Vendor CSS Files -->
-    <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
 
     <!-- Template Main CSS File -->
-    <link href="../assets/css/style.css" rel="stylesheet">
-    <link href="../assets/css/custom.css" rel="stylesheet">
 
     <!-- Shared printable stylesheet -->
+    <link href="../assets/css/nubart-fonts.css" rel="stylesheet">
     <link href="../assets/css/printable-terms.css" rel="stylesheet">
 
     <!-- Shared demos/trials stylesheet -->
@@ -30,12 +27,12 @@
     <link rel="icon" type="image/svg+xml" sizes="any" href="../favicon.svg">
 </head>
 
-<body class="nb-theme nb-article-page">
+<body class="nb-theme nb-article-page nb-support-doc">
 
 <main id="main">
 <div class="demo-wrap">
 
-    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
+    <button onclick="window.print()" class="nb-button nb-support-print-control no-print">
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#printer"/></svg> Print Instructions (A4 portrait)
     </button>
 
@@ -61,7 +58,7 @@
 
         <!-- Login box: speaker device -->
         <div class="login-box">
-            <h2><i class="bi bi-mic me-2"></i>Speaker Login</h2>
+            <h2><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-microphone"/></svg>Speaker Login</h2>
             <p class="login-intro">
                 <span class="role-label role-speaker">Speaker device</span>
                 Log in here to activate the translation and start speaking.
@@ -99,19 +96,19 @@
 
         <!-- QR box: listener device -->
         <div class="qr-box">
-            <h2><i class="bi bi-qr-code me-2"></i>Listener QR Code</h2>
+            <h2><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-qrcode"/></svg>Listener QR Code</h2>
             <p class="qr-intro">
                 <span class="role-label role-listener">Listener device</span>
                 Scan this to receive the live translation in your chosen language.
             </p>
             <div id="qrcode"></div>
             <div id="qr-missing" class="qr-missing" style="display:none;">
-                <i class="bi bi-exclamation-triangle me-2"></i>
+                <svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
                 No QR link provided. Please contact your Nubart representative.
             </div>
             <p id="demo-url-display"></p>
             <p style="font-size:0.78rem; color:#028a8c; margin-top:10px; font-style:italic;">
-                <i class="bi bi-info-circle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-circle-info"/></svg>
                 This is your permanent QR code. If you place an order, your listeners will use
                 this exact code. We don't change QR codes for our customers, so you can
                 safely print it on permanent materials.
@@ -122,10 +119,10 @@
 
     <!-- Trial tips -->
     <div class="trial-tips-box">
-        <h3><i class="bi bi-lightbulb me-2"></i>How to get the best out of your trial</h3>
+        <h3><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-lightbulb"/></svg>How to get the best out of your trial</h3>
 
         <div class="trial-tip">
-            <i class="bi bi-people tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-people-group"/></svg>
             <div>
                 <strong>Test with another person.</strong> Testing alone is possible but gives you a much less realistic
                 sense of the experience.
@@ -133,7 +130,7 @@
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-phone-flip tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-phone-flip"/></svg>
             <div>
                 <strong>You will need two devices.</strong> One acts as the
                 <span class="role-label role-speaker">Speaker device</span> (this can be a smartphone or a laptop) and logs in to transmit. The other acts as the
@@ -143,7 +140,7 @@
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-soundwave tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-wave-square"/></svg>
             <div>
                 <strong>Keep the two devices apart &ndash; or use headphones.</strong> The AI
                 captures all audio it hears, including the translated audio coming from the
@@ -154,7 +151,7 @@
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-collection-play tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-photo-film"/></svg>
             <div>
                 <strong>Testing with a recording or a video? Send the sound by cable.</strong>
                 Many people test with a recording because it gives the same conditions every time. That works, but only if the sound reaches the speaker device the way it would at your event. A recording played through loudspeakers and picked up again by a microphone loses much of its quality, and background music confuses the speech recognition. A video played in another browser tab on the speaker device is the worst case: the browser may treat its sound as echo and filter it out.
@@ -169,18 +166,18 @@
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-translate tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-language"/></svg>
             <div>
                 <strong>The listener defaults to the browser's language.</strong> If the
                 speaker and listener are both using browsers set to the same language &ndash; a very common scenario in a trial! –  the listener
                 device will simply repeat the speaker's words in an AI voice, rather than
                 translating them. Ask the listener to manually select a different language using the
-                language selector button <i class="bi bi-translate"></i> on their screen. This will not happen in a real case scenario with foreign listeners, as their browsers will already be set to their native languages.
+                language selector button <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-language"/></svg> on their screen. This will not happen in a real case scenario with foreign listeners, as their browsers will already be set to their native languages.
             </div>
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-pencil tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-pencil"/></svg>
             <div>
                 <strong>Note down any mispronounced names or terms.</strong> AI translation handles
                 everyday language very well, but may stumble on unusual proper nouns, brand names,
@@ -210,7 +207,7 @@
                 <li>Tap <strong>Unmute</strong> and start speaking naturally.</li>
             </ol>
             <div class="callout warning">
-                <i class="bi bi-exclamation-triangle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
                 If you change language during the test, always update the selected speaker language
                 before continuing. Forgetting to do this is the most common cause of poor
                 translation quality.
@@ -229,12 +226,12 @@
             <p>On the <span class="role-label role-listener">Listener device</span>, scan the QR
                 code at the top of this page (or tap the link below it).</p>
             <ol>
-                <li>Select the language you want to <strong>hear the translation in</strong> by tapping <i class="bi bi-translate"></i>.</li>
+                <li>Select the language you want to <strong>hear the translation in</strong> by tapping <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-language"/></svg>.</li>
                 <li>Make sure your volume is turned up.</li>
                 <li>No login, no app, no permissions required.</li>
             </ol>
             <div class="callout tip">
-                <i class="bi bi-lightbulb me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-lightbulb"/></svg>
                 For the clearest audio experience, use headphones or earphones on the listener device.
             </div>
         </div>
@@ -257,7 +254,7 @@
                     your audio setup.</li>
             </ul>
             <div class="callout">
-                <i class="bi bi-info-circle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-circle-info"/></svg>
                 For a full explanation of the quality indicators and audio setup options, see the
                 complete instructions linked below.
             </div>
@@ -266,7 +263,7 @@
 
     <!-- Link to full instructions -->
     <div class="full-instructions-box">
-        <i class="bi bi-file-earmark-text"></i>
+        <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-file-lines"/></svg>
         <div>
             <strong>Full operational instructions</strong><br>
             <span style="font-size:0.88rem; color:#555;">For detailed guidance on audio setup,
@@ -288,7 +285,7 @@
                  class="rep-photo"
                  onerror="this.style.display='none'; document.getElementById('rep-photo-fallback').style.display='flex';">
             <div class="rep-photo-placeholder" id="rep-photo-fallback" style="display:none;">
-                <i class="bi bi-person"></i>
+                <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-user"/></svg>
             </div>
         </div>
         <div class="rep-info">
@@ -297,11 +294,11 @@
             <h4>Evelyn Crende</h4>
             <p class="rep-title">Sales Manager</p>
             <div class="rep-contact">
-                <i class="bi bi-envelope me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-envelope"/></svg>
                 <a class="nb-link" href="mailto:evelyn@nubart.eu">evelyn@nubart.eu</a><br>
-                <i class="bi bi-telephone me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-phone"/></svg>
                 Europe: +49 307 5669416<br>
-                <i class="bi bi-telephone me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-phone"/></svg>
                 USA: +1 (305) 454-2085
             </div>
         </div>

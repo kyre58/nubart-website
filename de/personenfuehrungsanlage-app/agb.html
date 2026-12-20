@@ -38,21 +38,21 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <!-- ./Icons -->
 
     <!-- Vendor CSS Files -->
-    <link href="../../assets/vendor/aos/aos.css" rel="stylesheet">
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
 
     <!-- Template Main CSS File -->
-    <link href="../../assets/css/style.css" rel="stylesheet">
-    <link href="../../assets/css/custom.css" rel="stylesheet">
     <link href="../../assets/css/zoho-lightbox.css" rel="stylesheet">
     <link href="../../assets/css/printable-terms.css" rel="stylesheet">
 
     <!-- Canonical / hreflang: zunächst nur DE. Weitere Sprachen ergänzen, sobald Übersetzungen vorliegen. -->
     <link rel="canonical" href="https://www.nubart.eu/de/personenfuehrungsanlage-app/agb.html"/>
     <link rel="alternate" href="https://www.nubart.eu/de/personenfuehrungsanlage-app/agb.html" hreflang="de"/>
+
+    <link href="../../assets/css/nubart-fonts.css" rel="stylesheet">
+    <link href="../../assets/css/nubart.css" rel="stylesheet">
+    <link href="../../assets/css/nubart-document.css" rel="stylesheet">
+    <link href="../../assets/css/nubart-legacy-docs.css" rel="stylesheet">
 </head>
-<body class="inner-page">
+<body class="inner-page nb-theme nb-legacy-document">
 
 <!-- ======= Header ======= -->
 <header id="header" class="fixed-top header-inner-pages">
@@ -63,11 +63,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <nav id="navbar" class="navbar">
             <ul>
                 <li class="dropdown primary-menu">
-                    <a href="#"><span>Produkte</span> <i class="bi bi-chevron-down"></i></a>
+                    <a href="#"><span>Produkte</span> <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg></a>
                     <ul style="text-align: left;">
                         <li>
                             <a href="../audioguides/">
-                                <i class="bi bi-headphones product-icon"></i>
+                                <svg class="nb-icon product-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-ear-listen"/></svg>
                                 <div class="product-text">
                                     <span class="product-name">NUBART GUIDE</span>
                                     <span class="product-description">QR-basierte Multimedia-Audioguides (PWA)</span>
@@ -79,7 +79,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </li>
                         <li>
                             <a href="./">
-                                <i class="bi bi-headset product-icon"></i>
+                                <svg class="nb-icon product-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-headset"/></svg>
                                 <div class="product-text">
                                     <span class="product-name">NUBART LIVE</span>
                                     <span class="product-description">Gruppenführungssystem mit KI-Übersetzung in Echtzeit</span>
@@ -91,7 +91,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </li>
                         <li>
                             <a href="../audioguides/fuer-bootsfahrten-und-schiffstouren.html">
-                                <i class="bi bi-bus-front-fill product-icon"></i>
+                                <svg class="nb-icon product-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-bus"/></svg>
                                 <div class="product-text">
                                     <span class="product-name">NUBART MOTION</span>
                                     <span class="product-description">Kommentarsystem für Fahrzeuge mit automatischer Aktivierung</span>
@@ -103,7 +103,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </li>
                         <li>
                             <a href="../simultan-uebersetzung-ki/">
-                                <i class="bi bi-translate product-icon"></i>
+                                <svg class="nb-icon product-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-language"/></svg>
                                 <div class="product-text">
                                     <span class="product-name">NUBART TRANSLATE</span>
                                     <span class="product-description">Simultane KI-Übersetzung in Echtzeit für Ihre Veranstaltungen</span>
@@ -115,7 +115,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </li>
                         <li>
                             <a href="../audioguides/ar-quiz-spiel.html">
-                                <i class="bi bi-controller product-icon"></i>
+                                <svg class="nb-icon product-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-gamepad"/></svg>
                                 <div class="product-text">
                                     <span class="product-name">NUBART GAME</span>
                                     <span class="product-description">Interaktives AR-Spiel und Quiz für Audioguides</span>
@@ -127,7 +127,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </li>
                         <li>
                             <a href="https://www.nubart.eu/de/sync/">
-                                <i class="bi bi-person-video3 product-icon"></i>
+                                <svg class="nb-icon product-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-photo-film"/></svg>
                                 <div class="product-text">
                                     <span class="product-name">NUBART SYNC</span>
                                     <span class="product-description">Synchronisiertes Streaming des Tons von vor Ort abgespielten Videos</span>
@@ -138,7 +138,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </li>
                 <li><a class="nav-link scrollto" href="../blog/">Blog</a></li>
                 <li class="dropdown">
-                    <a href="#"><span>Kontakt</span> <i class="bi bi-chevron-down"></i></a>
+                    <a href="#"><span>Kontakt</span> <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg></a>
                     <ul>
                         <li><a href="../ueber-uns.html">Über uns</a></li>
                         <li><a href="../kontakt.html">Kontakt zu Nubart</a></li>
@@ -147,11 +147,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <li class="d-flex">
                     <a class="nav-link scrollto" rel="nofollow" target="_blank"
                        href="https://www.nub.art/customer/login">
-                        <i class="bi bi-person-circle"></i>&nbsp; Login </a>
+                        <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-circle-user"/></svg>&nbsp; Login </a>
                 </li>
 
                 <li class="dropdown d-none d-md-block">
-                    <a href="#"><i style="font-size: 18px;" class="bi bi-globe"></i> <i class="bi bi-chevron-down"></i></a>
+                    <a href="#"><svg class="nb-icon" aria-hidden="true" focusable="false" style="font-size: 18px;"><use href="../../assets/img/icons/nubart-icons.svg#fa-globe"/></svg> <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg></a>
                     <ul>
                         <li><a href="/">English</a></li>
                         <li><a href="../../es/">Español</a></li>
@@ -167,7 +167,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </li>
                 <!-- Mobile-only secondary menu items -->
                 <li class="mobile-secondary-menu-divider d-md-none"><hr></li>
-                <li class="mobile-secondary-header d-md-none" style="color: #028a8c;"><i class="bi bi-headset product-icon"></i>&nbsp;<span>NUBART LIVE</span></li>
+                <li class="mobile-secondary-header d-md-none" style="color: #028a8c;"><svg class="nb-icon product-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-headset"/></svg>&nbsp;<span>NUBART LIVE</span></li>
                 <li class="d-md-none"><a href="./#faq">FAQ</a></li>
                 <li class="d-md-none"><a href="anleitung-nubart-live.html" target="_blank">
                     Anleitung</a>
@@ -178,7 +178,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <a href="https://forms.zohopublic.eu/rosasala/form/RequestquoteorsamplesNUBARTLIVE/formperma/7NeCqnbCGES1hs80n0vCySQb5GOc77_HRFnoS5KgYRA?zf_lang=de" target="_blank" onclick="ZohoLightbox.open(); return false;">Test-Kit anfordern</a>
                 </li>
             </ul>
-            <i class="bi bi-list mobile-nav-toggle"></i>
+            <button class="nb-legacy-menu-toggle" type="button" aria-label="Navigation öffnen" aria-controls="navbar" aria-expanded="false"><span class="nb-legacy-menu-toggle__icon" aria-hidden="true"></span></button>
         </nav>
     </div>
 </header><!-- End Header -->
@@ -191,7 +191,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <div class="d-flex justify-content-between align-items-center" style="width: 100%;">
                 <div style="color: white;">
                     <a href="./" style="font-size: 20px;">
-                        <i class="bi bi-headset product-icon" style="font-size: inherit;"></i>&nbsp;&nbsp;
+                        <svg class="nb-icon product-icon" aria-hidden="true" focusable="false" style="font-size: inherit;"><use href="../../assets/img/icons/nubart-icons.svg#fa-headset"/></svg>&nbsp;&nbsp;
                         <b>NUBART LIVE:</b>
                     </a>
                 </div>
@@ -199,7 +199,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <ul id="secondary-menu-items" class="secondary-menu-list"
                     style="margin-left: 10px; display: flex; align-items: center;">
                     <li class="dropdown secondary-menu" style="margin-right: 30px;">
-                        <a href="#"><span>Anwendungsfälle</span> <i class="bi bi-chevron-down"></i></a>
+                        <a href="#"><span>Anwendungsfälle</span> <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg></a>
                         <ul>
                             <li><a href="werksbesichtigung.html">Werksbesichtigungen</a></li>
                             <li><a href="hinweise-verwendung-gruppenreisen.html">Gruppenreisen</a></li>
@@ -208,7 +208,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <li style="margin-right: 22px;"><a href="./#faq">FAQ</a></li>
                     <li style="margin-right: 22px;"><a target="_blank"
                                                        href="anleitung-nubart-live.html">
-                        <i class="bi bi-box-arrow-down" style="font-size: 1.2em; color: white;"></i>&nbsp;&nbsp;Anleitung</a>
+                        <svg class="nb-icon" aria-hidden="true" focusable="false" style="font-size: 1.2em; color: white;"><use href="../../assets/img/icons/nubart-icons.svg#fa-arrow-down"/></svg>&nbsp;&nbsp;Anleitung</a>
                     </li>
                     <li style="margin-right: 22px;"><a href="./#pricing">Preise</a></li>
                     <li style="margin-right: 22px;"><a href="agb.html" aria-current="page">AGB</a></li>
@@ -223,7 +223,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </nav>
     </div>
 </header>
-<div class="d-md-none" style="height: 60px;"></div>
+
 
 <!-- Breadcrumbs -->
 <section class="breadcrumbs d-none d-md-block">
@@ -1033,14 +1033,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             <strong>Email:</strong> info@nubart.eu<br>
                         </p>
                         <div class="social-links mt-3">
-                            <a href="https://www.linkedin.com/company/nubart-eu/" class="linkedin" target="_blank"><i
-                                    class="bi bi-linkedin"></i></a>
-                            <a href="https://twitter.com/nubartEN" class="twitter" target="_blank"><i
-                                    class="bi bi-twitter"></i></a>
-                            <a href="https://www.facebook.com/Nubart/" class="facebook" target="_blank"><i
-                                    class="bi bi-facebook"></i></a>
-                            <a href="https://www.instagram.com/nubart.eu/" class="instagram" target="_blank"><i
-                                    class="bi bi-instagram"></i></a>
+                            <a href="https://www.linkedin.com/company/nubart-eu/" class="linkedin" target="_blank"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-brand-linkedin"/></svg></a>
+                            <a href="https://twitter.com/nubartEN" class="twitter" target="_blank"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-brand-x-twitter"/></svg></a>
+                            <a href="https://www.facebook.com/Nubart/" class="facebook" target="_blank"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-brand-facebook"/></svg></a>
+                            <a href="https://www.instagram.com/nubart.eu/" class="instagram" target="_blank"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-brand-instagram"/></svg></a>
                         </div>
                     </div>
                 </div>
@@ -1048,12 +1044,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <div class="col-lg-4 col-md-6 footer-links">
                     <p class="fs-4">Nützliche Links</p>
                     <ul>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../kontakt.html">Kontakt</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../impressum.html" rel="nofollow">Impressum</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="agb.html" rel="nofollow">Allgemeine Geschäftsbedingungen - Nubart LIVE</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../datenschutz-web.html" rel="nofollow">Datenschutz</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a data-cc="show-consentModal">Cookie-Einstellungen</a></li>
-                        <li><i class="bi bi-chevron-right"></i>
+                        <li><svg class="nb-icon nb-icon--rotate-270" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg> <a href="../kontakt.html">Kontakt</a></li>
+                        <li><svg class="nb-icon nb-icon--rotate-270" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg> <a href="../impressum.html" rel="nofollow">Impressum</a></li>
+                        <li><svg class="nb-icon nb-icon--rotate-270" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg> <a href="agb.html" rel="nofollow">Allgemeine Geschäftsbedingungen - Nubart LIVE</a></li>
+                        <li><svg class="nb-icon nb-icon--rotate-270" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg> <a href="../datenschutz-web.html" rel="nofollow">Datenschutz</a></li>
+                        <li><svg class="nb-icon nb-icon--rotate-270" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg> <a data-cc="show-consentModal">Cookie-Einstellungen</a></li>
+                        <li><svg class="nb-icon nb-icon--rotate-270" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg>
                             <a href="https://share.hsforms.com/1zz_2kT0_SPqvfHoYSBleWw1g33q" rel="nofollow">Abonnieren Sie unseren Newsletter</a></li>
                     </ul>
                 </div>
@@ -1069,20 +1065,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     </div>
 </footer><!-- End Footer -->
 
-<div id="preloader"></div>
-<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i
-        class="bi bi-arrow-up-short"></i></a>
+
+<a href="#" class="nb-document__back-top no-print" aria-label="Zum Seitenanfang" hidden><svg class="nb-icon nb-icon--rotate-180" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-arrow-down"/></svg></a>
 
 <!-- Vendor JS Files -->
-<script src="../../assets/vendor/aos/aos.js"></script>
-<script src="../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="../../assets/vendor/glightbox/js/glightbox.min.js"></script>
-<script src="../../assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
 <script src="../../assets/vendor/purecounter/purecounter.js"></script>
-<script src="../../assets/vendor/swiper/swiper-bundle.min.js"></script>
 
 <!-- Template Main JS File -->
-<script src="../../assets/js/main.js"></script>
 
 <!-- Table of Contents Generation Script -->
 <script>
@@ -1145,5 +1134,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         ZohoLightbox.init('https://forms.zohopublic.eu/rosasala/form/RequestquoteorsamplesNUBARTLIVE/formperma/7NeCqnbCGES1hs80n0vCySQb5GOc77_HRFnoS5KgYRA?zf_lang=de');
     });
 </script>
+
+<script src="../../assets/js/nubart-chrome.js"></script>
+<script src="../../assets/js/nubart-legacy-docs.js"></script>
 </body>
 </html>

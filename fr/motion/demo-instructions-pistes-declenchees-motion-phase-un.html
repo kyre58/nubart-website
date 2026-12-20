@@ -10,14 +10,11 @@
     <meta name="robots" content="noindex, nofollow">
 
     <!-- Vendor CSS Files -->
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
 
     <!-- Template Main CSS File -->
-    <link href="../../assets/css/style.css" rel="stylesheet">
-    <link href="../../assets/css/custom.css" rel="stylesheet">
 
     <!-- Shared printable stylesheet -->
+    <link href="../../assets/css/nubart-fonts.css" rel="stylesheet">
     <link href="../../assets/css/printable-terms.css" rel="stylesheet">
 
     <!-- Shared demos/trials stylesheet -->
@@ -29,10 +26,10 @@
     <link rel="icon" type="image/svg+xml" sizes="any" href="../../favicon.svg">
 </head>
 
-<body class="nb-theme nb-article-page">
+<body class="nb-theme nb-article-page nb-support-doc">
 <main id="main">
 <div class="demo-wrap">
-    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
+    <button onclick="window.print()" class="nb-button nb-support-print-control no-print">
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#printer"/></svg> Imprimer les instructions (A4 portrait)
     </button>
     <!-- Header -->
@@ -44,11 +41,11 @@
 
     <!-- QR Code (generated dynamically from ?demo= parameter) -->
     <div class="qr-box">
-        <h2><i class="bi bi-qr-code me-2"></i>Votre QR code de démonstration personnel</h2>
+        <h2><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-qrcode"/></svg>Votre QR code de démonstration personnel</h2>
         <p class="qr-intro">Scannez ce code avec votre smartphone pour ouvrir votre guide audio de démonstration.</p>
         <div id="qrcode"></div>
         <div id="qr-missing" class="qr-missing" style="display:none;">
-            <i class="bi bi-exclamation-triangle me-2"></i>
+            <svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
             Aucun lien de démonstration n'a été fourni. Veuillez contacter votre interlocuteur Nubart afin de recevoir votre lien personnalisé.
         </div>
         <p id="demo-url-display"></p>
@@ -95,7 +92,7 @@
         <div class="step-body">
             <p>Nous avons placé une piste audio temporaire à l'emplacement de vos locaux. Scannez le QR code ci-dessus et patientez quelques instants. Si la piste démarre automatiquement, cela signifie que les autorisations sont correctement configurées et que vous êtes prêt à effectuer le parcours.</p>
             <div class="callout tip">
-                <i class="bi bi-lightbulb me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-lightbulb"/></svg>
                 Si la piste se lance dans vos locaux, tout fonctionne correctement &ndash; vous pouvez vous rendre directement au véhicule.
             </div>
             <p>Si rien ne se lance, consultez la section « Résolution des problèmes » ci-dessous avant de poursuivre.</p>
@@ -118,7 +115,7 @@
                 <li>Pour refaire le test, <strong>actualisez la page ou scannez de nouveau le QR code</strong> afin de redémarrer le guide depuis le début.</li>
             </ul>
             <div class="callout">
-                <i class="bi bi-info-circle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-circle-info"/></svg>
                 Le suivi géographique est activé pour votre démonstration. Après votre essai, nous analyserons les cartes thermiques afin d'identifier les éventuelles zones de faible couverture et nous discuterons avec vous des solutions possibles. Votre interlocuteur Nubart passera en revue les résultats avec vous.
             </div>
         </div>
@@ -126,14 +123,14 @@
 
     <!-- Troubleshooting (collapsed on screen, always expanded in print) -->
     <div class="troubleshooting-title" onclick="toggleTroubleshooting()" id="ts-toggle">
-        <i class="bi bi-tools"></i>
+        <svg class="nb-icon nb-icon--tools" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-screwdriver-wrench"/></svg>
         Résolution des problèmes
-        <i class="bi bi-chevron-down ms-auto" id="ts-chevron"></i>
+        <svg class="nb-icon nb-support-push-end" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg>
     </div>
 
     <div class="troubleshooting-body" id="ts-body" style="display:none;">
         <div class="trouble-item">
-            <strong><i class="bi-apple me-2 text-warning"></i>Le GPS fonctionne avec Chrome (Android), mais pas avec Safari (iPhone)</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-warning" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-brand-apple"/></svg>Le GPS fonctionne avec Chrome (Android), mais pas avec Safari (iPhone)</strong>
             <p>Sur iPhone, Safari nécessite que la géolocalisation soit activée à trois niveaux distincts. Veuillez vérifier chacun d'eux :</p>
             <ol>
                 <li><strong>Niveau système :</strong> Ouvrez <em>Réglages → Confidentialité et sécurité → Service de localisation</em> et vérifiez que <strong>le service de localisation est activé.</strong></li>
@@ -144,27 +141,27 @@
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-volume-mute me-2 text-danger"></i>La piste audio se lance, mais aucun son n'est audible</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-danger" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-volume-xmark"/></svg>La piste audio se lance, mais aucun son n'est audible</strong>
             <p>Une autre application utilise peut-être actuellement la sortie audio. Fermez toutes les applications exécutées en arrière-plan et réessayez. Redémarrez votre téléphone si nécessaire.</p>
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-geo me-2 text-danger"></i>La piste audio ne se déclenche pas à l'endroit prévu</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-danger" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-location-dot"/></svg>La piste audio ne se déclenche pas à l'endroit prévu</strong>
             <p>Ouvrez la carte dans le guide audio et appuyez sur la petite icône représentant une personne, située en haut à gauche. La carte doit se centrer sur votre position actuelle. Si ce n'est pas le cas, vérifiez les trois niveaux d'autorisation décrits à l'étape 1.</p>
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-crosshair me-2 text-warning"></i>Votre position est visible, mais elle saute sur la carte</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-warning" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-crosshairs"/></svg>Votre position est visible, mais elle saute sur la carte</strong>
             <p>Assurez-vous d'avoir autorisé l'accès à la <em>position précise</em> et non à une localisation approximative. Si le problème persiste à l'extérieur, il est possible que votre appareil soit équipé d'une puce GPS peu performante &ndash; essayez avec un autre modèle de smartphone.</p>
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-reception-0 me-2 text-danger"></i>Certaines pistes audio ne se déclenchent jamais</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-danger" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-signal"/></svg>Certaines pistes audio ne se déclenchent jamais</strong>
             <p>Ces points se trouvent probablement dans des zones où la couverture internet ou GPS est limitée. Notez lesquels sont concernés et informez-nous-en &ndash; dans les rares zones de faible couverture, nous pouvons mettre en œuvre d'autres stratégies de déclenchement, par exemple un déclenchement temporisé.</p>
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-x-circle me-2 text-danger"></i>De nombreuses pistes audio ne se déclenchent pas</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-danger" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-circle-xmark"/></svg>De nombreuses pistes audio ne se déclenchent pas</strong>
             <p>Cela signifie généralement que votre véhicule ne bénéficie pas d'un signal GPS ou d'une connexion internet suffisamment fiable. Essayez d'actualiser la page, puis recommencez le parcours en tenant le téléphone près d'une fenêtre. Si le problème persiste sur l'ensemble de l'itinéraire, votre zone pourrait nécessiter une antenne satellite &ndash; contactez-nous et nous vous conseillerons sur la meilleure solution.</p>
         </div>
 
@@ -174,18 +171,18 @@
     <div class="order-section">
         <img src="../../assets/img/team/maria-round.webp" alt="Votre contact chez Nubart" class="rep-photo" onerror="this.style.display='none'; document.getElementById('rep-photo-fallback').style.display='flex';" />
         <div class="rep-photo-placeholder" id="rep-photo-fallback" style="display:none;">
-            <i class="bi bi-person"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-user"/></svg>
         </div>
         <div class="rep-info">
             <p class="rep-intro">Avez-vous des questions ? Je suis votre contact pour ce test et je serai ravie de vous aider :</p>
             <h4>María Pacheco</h4>
             <p class="rep-title">Développement commercial – Francophonie</p>
             <div class="rep-contact">
-                <i class="bi bi-envelope me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-envelope"/></svg>
                 <a href="mailto:maria.eduarda@nubart.eu">maria.eduarda@nubart.eu</a><br>
-                <i class="bi bi-telephone me-2"></i>
+                <svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-phone"/></svg>
                 +49 307 5668857<br>
-                <i class="bi bi-whatsapp me-2"></i>+49 152 33523015
+                <svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-brand-whatsapp"/></svg>+49 152 33523015
             </div>
         </div>
     </div>

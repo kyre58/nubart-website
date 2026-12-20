@@ -10,14 +10,11 @@
     <meta name="robots" content="noindex, nofollow">
 
     <!-- Vendor CSS Files -->
-    <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
 
     <!-- Template Main CSS File -->
-    <link href="../assets/css/style.css" rel="stylesheet">
-    <link href="../assets/css/custom.css" rel="stylesheet">
 
     <!-- Shared printable stylesheet -->
+    <link href="../assets/css/nubart-fonts.css" rel="stylesheet">
     <link href="../assets/css/printable-terms.css" rel="stylesheet">
 
     <!-- Shared demos/trials stylesheet -->
@@ -29,11 +26,11 @@
     <link rel="icon" type="image/svg+xml" sizes="any" href="../favicon.svg">
 </head>
 
-<body class="nb-theme nb-article-page">
+<body class="nb-theme nb-article-page nb-support-doc">
 
 <main id="main">
 <div class="demo-wrap">
-    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
+    <button onclick="window.print()" class="nb-button nb-support-print-control no-print">
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#printer"/></svg> Print Instructions (A4 portrait)
     </button>
     <!-- Header -->
@@ -45,11 +42,11 @@
 
     <!-- QR Code (generated dynamically from ?demo= parameter) -->
     <div class="qr-box">
-        <h2><i class="bi bi-qr-code me-2"></i>Your Personal Demo QR Code</h2>
+        <h2><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-qrcode"/></svg>Your Personal Demo QR Code</h2>
         <p class="qr-intro">Scan this code with your smartphone to open your demo audio guide.</p>
         <div id="qrcode"></div>
         <div id="qr-missing" class="qr-missing" style="display:none;">
-            <i class="bi bi-exclamation-triangle me-2"></i>
+            <svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
             No demo URL was provided. Please contact your Nubart representative to receive your personalized link.
         </div>
         <p id="demo-url-display"></p>
@@ -104,7 +101,7 @@
                 moment. If the track starts playing automatically, your permissions are correctly set and you
                 are ready to go out on the route.</p>
             <div class="callout tip">
-                <i class="bi bi-lightbulb me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-lightbulb"/></svg>
                 If the track plays at your office, everything is working &ndash; head straight to the vehicle.
             </div>
             <p>If nothing plays, check the Troubleshooting section below before proceeding.</p>
@@ -128,7 +125,7 @@
                     the guide restarts from the beginning.</li>
             </ul>
             <div class="callout">
-                <i class="bi bi-info-circle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-circle-info"/></svg>
                 We have geo-tracking enabled for your demo. After your test we will review the heatmaps to
                 identify any connectivity gaps and discuss solutions with you. Your Nubart contact person will review the results with you.
             </div>
@@ -137,14 +134,14 @@
 
     <!-- Troubleshooting (collapsed on screen, always expanded in print) -->
     <div class="troubleshooting-title" onclick="toggleTroubleshooting()" id="ts-toggle">
-        <i class="bi bi-tools"></i>
+        <svg class="nb-icon nb-icon--tools" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-screwdriver-wrench"/></svg>
         Troubleshooting
-        <i class="bi bi-chevron-down ms-auto" id="ts-chevron"></i>
+        <svg class="nb-icon nb-support-push-end" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg>
     </div>
 
     <div class="troubleshooting-body" id="ts-body" style="display:none;">
         <div class="trouble-item">
-            <strong><i class="bi-apple me-2 text-warning"></i>GPS works on Chrome (Android) but not on Safari (iPhone)</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-warning" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-brand-apple"/></svg>GPS works on Chrome (Android) but not on Safari (iPhone)</strong>
             <p>Safari on iPhone requires geolocation to be enabled at three separate levels. Please check each one:</p>
             <ol>
                 <li><strong>System level:</strong> Go to <em>Settings → Privacy & Security → Location Services</em> and make sure <strong>Location Services is switched on.</strong></li>
@@ -154,33 +151,33 @@
             <p>Also make sure you have selected <strong>Precise Location</strong> rather than a general area. Once all three levels are enabled, reload the page and try again.</p>
         </div>
         <div class="trouble-item">
-            <strong><i class="bi bi-volume-mute me-2 text-danger"></i>Track plays but there is no sound</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-danger" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-volume-xmark"/></svg>Track plays but there is no sound</strong>
             <p>Another app may be capturing your audio output. Close all background apps and try again.
                 Restart your phone if necessary.</p>
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-geo me-2 text-danger"></i>Track is not triggered at your location</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-danger" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-location-dot"/></svg>Track is not triggered at your location</strong>
             <p>Open the map in the audio guide and tap the small figure icon in the upper left corner. The map should
                 centre on your current position. If it does not, check all three permission levels described
                 in Step 1.</p>
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-crosshair me-2 text-warning"></i>Location visible but jumps around on the map</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-warning" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-crosshairs"/></svg>Location visible but jumps around on the map</strong>
             <p>Make sure you have granted <em>precise location</em> access rather than just a general area.
                 If jumps persist outdoors, your device may have a weak GPS chipset &ndash; try with a
                 different smartphone model.</p>
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-reception-0 me-2 text-danger"></i>A few tracks do not trigger at all</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-danger" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-signal"/></svg>A few tracks do not trigger at all</strong>
             <p>These points likely fall in areas with limited internet or GPS coverage. Note which ones and
                 let us know &ndash; in rare coverage gaps, we can apply alternative triggering strategies, like timed triggers.</p>
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-x-circle me-2 text-danger"></i>Many tracks are not triggering</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-danger" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-circle-xmark"/></svg>Many tracks are not triggering</strong>
             <p>This usually means there is no reliable internet or GPS signal in your vehicle. Try refreshing
                 and repeating the route with the phone held close to a window. If the problem persists across
                 the whole route, your area may need a satellite antenna &ndash; contact us and we will advise.</p>

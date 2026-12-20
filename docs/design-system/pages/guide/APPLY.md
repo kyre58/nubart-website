@@ -18,7 +18,7 @@ Use the current Nubart page as the source of truth. Apply the structural and cla
 | `assets/img/guide/pilot/hero-480.webp`, `hero-768.webp`, `hero-1280.webp` | Responsive versions of the existing museum hero |
 | `assets/img/guide/pilot/hero-product-trim.webp` | Unframed product cutout with its outer transparency trimmed |
 
-Keep `style.css`, `custom.css`, Bootstrap CSS, GLightbox (CSS and JS), the Zoho lightbox (CSS and JS), and cookie consent. The six FAQ controls use the shared heading-preserving accordion; do not load the Bootstrap JavaScript bundle. Load the three Nubart CSS files above in order after the existing styles; load deferred Nubart scripts in order after GLightbox. The rest of the imagery is already present in Nubart's repo. Do not copy `_headers`, screenshots, fork settings, or this page's full reference as a replacement.
+Do not re-add `style.css`, `custom.css`, or Bootstrap CSS: the current page uses local Open Sans, Nubart styles, and the scoped `.nb-guide--bootstrap-free` reset. Keep GLightbox (CSS and JS), the Zoho lightbox (CSS and JS), and cookie consent. The six FAQ controls use the shared heading-preserving accordion; do not load the Bootstrap JavaScript bundle. Load the three Nubart CSS files above in order after the existing styles; load deferred Nubart scripts in order after GLightbox. The rest of the imagery is already present in Nubart's repo. Do not copy `_headers`, screenshots, fork settings, or this page's full reference as a replacement.
 
 ## Apply to the current page
 

@@ -37,24 +37,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="theme-color" content="#ffffff"/>
 
     <!-- CSS Files -->
+    <link href="../assets/css/nubart-fonts.css" rel="stylesheet">
     <link href="../assets/css/printable-terms.css" rel="stylesheet"/>
-    <link href="../assets/vendor/aos/aos.css" rel="stylesheet"/>
-    <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"/>
-    <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet"/>
-    <link href="../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet"/>
-    <link href="../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet"/>
-    <link href="../assets/css/style.css" rel="stylesheet"/>
-    <link href="../assets/css/custom.css" rel="stylesheet"/>
     <link href="../assets/css/nubart.css" rel="stylesheet"/>
+    <link href="../assets/css/nubart-document.css" rel="stylesheet">
     <link href="../assets/css/nubart-article.css" rel="stylesheet"/>
 
     <!-- Lazy-load JS -->
     <script src="../assets/vendor/lazysizes/lazysizes.min.js" async=""></script>
 </head>
-<body class="nb-theme nb-article-page">
+<body class="nb-theme nb-article-page nb-support-doc">
 <main id="main" class="nb-article">
 <div class="instructions-quick-reference">
-    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
+    <button onclick="window.print()" class="nb-button no-print">
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#printer"/></svg> Print Instructions (A4 Landscape)
     </button>
 
@@ -72,7 +67,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <h3>Before Starting (Day of Event)</h3>
                 <p><strong>Restart your speaker device</strong> for optimal performance.</p>
 
-                <div class="alert alert-info">
+                <div class="nb-document__notice--info nb-document__notice">
                     <strong>Speaker busy or moving around?</strong> If the speaker walks around the room, the speaker device is in a booth or away from the stage, or the speaker needs full attention for the talk, a person from the organiser's team can operate the speaker device instead. See "Speaker Device Out of Reach" on the Special Scenarios page.
                 </div>
 
@@ -86,7 +81,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <h3>2. Select Spoken Language</h3>
                 <p>Select the language you will speak during presentation.</p>
                 
-                <div class="alert alert-danger">
+                <div class="nb-document__notice--danger nb-document__notice">
                     <strong>⚠️ CRITICAL:</strong> If you change spoken language during event, ALWAYS use the <strong>"Change language"</strong> <strong style="color: green;">(4)</strong> before continuing. Forgetting this is the #1 cause of red quality indicators.
                 </div>
 
@@ -97,7 +92,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <li><strong>Start speaking naturally</strong> – do NOT insert artificial pauses</li>
                 </ol>
 
-                <div class="alert alert-info">
+                <div class="nb-document__notice--info nb-document__notice">
                     <strong>Normal delay:</strong> First translated words appear a few seconds after you start speaking. Continue speaking naturally; system will catch up.
                 </div>
 
@@ -173,7 +168,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <li>Mute/unmute anytime using icon <strong style="color: red;">(8)</strong></li>
                 </ul>
 
-                <div class="alert alert-warning">
+                <div class="nb-document__notice">
                     <strong>If you can't hear audio:</strong>
                     <ul>
                         <li>Check device volume</li>
@@ -239,7 +234,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                 <p><strong>For speakers (upload):</strong> The speaker's device requires a stable upload connection of approx. 256 kbit/s per active speaker.</p>
 
-                <div class="alert alert-info">
+                <div class="nb-document__notice--info nb-document__notice">
                     <strong>Recommendation:</strong> Plan a safety margin of approx. 20% to ensure stable performance.
                 </div>
                 <h3>Firewall Allowlisting:</h3>
@@ -249,7 +244,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <li><strong>Ports:</strong> TCP 443 (HTTPS/WSS, all traffic) and TCP 80 (redirect only). No UDP, no CDN.</li>
 
                 </ul>
-                <div class="alert alert-info">
+                <div class="nb-document__notice--info nb-document__notice">
                     <strong>TLS inspection:</strong> Allowlist these domains for TLS-inspection bypass. Some proxies break the WebSocket upgrade under inspection.
                 </div>
                 <h3>Minimum Bandwidth (Download Speed):</h3>
@@ -300,7 +295,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <li><strong>Review:</strong> Our team reviews the AI draft and refines it by hand</li>
                 </ol>
 
-                <div class="alert alert-info">
+                <div class="nb-document__notice--info nb-document__notice">
                     <strong>Why context documents work better than long glossaries:</strong> Real documents show terminology in natural use. Standalone term lists of 100+ entries often contain common words the AI already knows while missing truly unique terminology. Short lists of critical terms (names, acronyms, terms with a required translation) are welcome. Preparation is selective by design: an overloaded preparation makes results worse.
                 </div>
             </div>
@@ -320,7 +315,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <li>✅ Reduce mic sensitivity/room volume so mic captures speaker clearly but not room/listener devices</li>
                 </ul>
 
-                <div class="alert alert-info">
+                <div class="nb-document__notice--info nb-document__notice">
                     This is a physical acoustic requirement (same as professional interpreting booths).
                 </div>
             </div>
@@ -376,7 +371,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <li>Set the output level of the audio source low, or use an adapter with attenuation. Line level is much louder than microphone level and will distort.</li>
                     <li>Mono is enough. Most current phones use the CTIA pin order.</li>
                 </ul>
-                <div class="alert alert-warning"><strong>Always test with the actual devices and adapter before the event.</strong></div>
+                <div class="nb-document__notice"><strong>Always test with the actual devices and adapter before the event.</strong></div>
             </div>
             <h2> Your two main diagnostic tools:</h2>
 
@@ -430,7 +425,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <li>Adjust microphone position/sensitivity</li>
                 </ol>
 
-                <div class="alert alert-success">
+                <div class="nb-document__notice--success nb-document__notice">
                     <strong>Target:</strong> Keep indicator green (85%+) throughout your event
                 </div>
             </div>
@@ -455,7 +450,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <li>They assume AI "just works"</li>
                 </ul>
 
-                <div class="alert alert-danger">
+                <div class="nb-document__notice--danger nb-document__notice">
                     <strong>The Reality:</strong> Audio optimized for PA ≠ Audio optimized for speech-to-text. What sounds perfect through venue speakers may reach Nubart TRANSLATE with echo, distortion, or competing audio sources.
                 </div>
 
@@ -508,11 +503,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 
                 <p>Read the live transcript in your language. Compare spoken words with displayed text.</p>
 
-                <div class="alert alert-success">
+                <div class="nb-document__notice--success nb-document__notice">
                     <strong>Target:</strong> 90-95%+ match between spoken and displayed text
                 </div>
 
-                <div class="alert alert-danger">
+                <div class="nb-document__notice--danger nb-document__notice">
                     <strong>If significantly lower:</strong> Audio input quality is insufficient
                 </div>
             </div>
@@ -638,7 +633,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <li><strong>15 minutes before start:</strong> Quick recheck</li>
                 </ul>
 
-                <div class="alert alert-warning">
+                <div class="nb-document__notice">
                     <strong>Don't skip testing just because you tested yesterday.</strong> Venue acoustics change with number of people present, and different technicians may alter audio settings.
                 </div>
             </div>
@@ -672,7 +667,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <div class="section-box">
                 <h2>Problem: "Translation doesn't make sense"</h2>
                 
-                <div class="alert alert-danger">
+                <div class="nb-document__notice--danger nb-document__notice">
                     <strong>This is almost always due to poor audio input.</strong>
                 </div>
 
@@ -779,7 +774,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <div class="section-box">
                 <h2>Problem: "Translation takes too long to begin"</h2>
                 
-                <div class="alert alert-info">
+                <div class="nb-document__notice--info nb-document__notice">
                     <strong>Normal behavior:</strong> AI needs a few seconds to begin processing. It's normal for first translated words to appear a few seconds after speaker starts.
                 </div>
 
@@ -955,7 +950,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <li><strong>Single QR for all rooms:</strong> Use one QR code for all rooms. Listeners choose their room after scanning.</li>
                 </ul>
 
-                <div class="alert alert-warning">
+                <div class="nb-document__notice">
                     <strong>⏱️ Billing Note:</strong> Translation time counted per room. One hour across 3 simultaneous rooms = 3 billable hours.
                 </div>
             </div>
@@ -984,7 +979,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <li>Place this device in speaker's view (on podium/table)</li>
                 </ol>
 
-                <div class="alert alert-danger">
+                <div class="nb-document__notice--danger nb-document__notice">
                     <strong>⚠️ CRITICAL:</strong> Keep microphone <strong>MUTED</strong> on the second device at all times!
                 </div>
 
@@ -1009,11 +1004,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <li>Clicks "Mute" <strong style="color: green;">(2)</strong> during breaks and "Unmute" when the talk continues</li>
                 </ul>
 
-                <div class="alert alert-warning">
+                <div class="nb-document__notice">
                     <strong>Plan this person before the event.</strong> If nobody looks after the speaker device, a forgotten language switch or a poor audio signal goes unnoticed.
                 </div>
 
-                <div class="alert alert-info">
+                <div class="nb-document__notice--info nb-document__notice">
                     <strong>Note:</strong> If you lack admin permissions to create employee accounts, contact Nubart support at info@nubart.eu. We can also disable audience questions completely.
                 </div>
             </div>
@@ -1038,7 +1033,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <li>Requires coordination between speakers</li>
                 </ul>
 
-                <div class="alert alert-info">
+                <div class="nb-document__notice--info nb-document__notice">
                     <strong>Tip:</strong> For panels, designate one "technical operator" to control unmute/mute timing. This prevents confusion and overlapping audio.
                 </div>
             </div>
@@ -1085,7 +1080,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <li>Verify green quality indicator <strong style="color: green;">(5)</strong></li>
                 </ul>
 
-                <div class="alert alert-danger">
+                <div class="nb-document__notice--danger nb-document__notice">
                     <strong>⚠️ Critical:</strong> Forgetting to change spoken language is the #1 cause of "nonsense translation" complaints. Brief all speakers on this requirement.
                 </div>
 
@@ -1154,7 +1149,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <li><strong>"Non-confidential event - Generic QR-code"</strong></li>
                 </ul>
 
-                <div class="alert alert-danger">
+                <div class="nb-document__notice--danger nb-document__notice">
                     <strong>⚠️ IMPORTANT:</strong> The option must match the code your listeners have. If it does not, no translation reaches them: a listener with the standard QR code gets nothing when "Confidential" is selected, and a listener with an LWAC card gets nothing when "Non-confidential" is selected.
                 </div>
 
@@ -1188,7 +1183,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <h2>Professional Excellence, Not Perfection</h2>
                     <p><strong>Nubart TRANSLATE provides professional-grade simultaneous interpretation comparable to experienced human interpreters (85-95% accuracy range).</strong></p>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>AI translation is NOT:</strong>
                         <ul>
                             <li>Mathematical certainty (language is subjective)</li>
@@ -1220,12 +1215,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </tr>
                     </table>
 
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                         <strong>Double Challenge:</strong> AI must first convert speech to text (with accents, noise, imperfect mics), THEN translate.
 
                     <strong>The analogy:</strong> Comparing simultaneous interpretation with document translation is like comparing a live broadcast with a studio-edited video. Both can be excellent, but they play by completely different rules.
                     </div>
-                    <div class="alert alert-success">
+                    <div class="nb-document__notice--success nb-document__notice">
                         <strong>How Nubart Helps:</strong> We prepare the speech recognition and the translation engine from your event's documents (agendas, technical papers, manuals). AI drafts the preparation and our team reviews it, like briefing a human interpreter. See Page 2 for details.
                     </div>
                 </div>
@@ -1315,7 +1310,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </tr>
                     </table>
 
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                         <strong>AI is not magic.</strong> Requires optimal input conditions like human interpreters need good equipment and booth isolation.
                     </div>
                 </div>
@@ -1377,7 +1372,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <li>Faster processing, lower latency</li>
                     </ul>
 
-                    <div class="alert alert-success">
+                    <div class="nb-document__notice--success nb-document__notice">
                         What seems challenging today may work flawlessly next year.
                     </div>
                 </div>
@@ -1554,19 +1549,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     </a>
 </div>
 
-<div id="preloader"></div>
-<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i
-        class="bi bi-arrow-up-short"></i></a>
+
+<a href="#" class="nb-document__back-top no-print" aria-label="Back to top" hidden><svg class="nb-icon nb-icon--rotate-180" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-arrow-down"/></svg></a>
 
 <!-- Critical JS Files -->
-<script src="../assets/vendor/swiper/swiper-bundle.min.js" defer></script>
-<script src="../assets/vendor/glightbox/js/glightbox.min.js" defer></script>
 
 
 <!-- Non-Critical JS Files - Still deferred but loaded directly -->
-<script src="../assets/vendor/aos/aos.js" defer></script>
 <script src="../assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-<script src="../assets/js/main-min.js" defer></script>
 
 <!-- Hubspot Analytics scripts with proper async loading -->
 <script type="text/plain" data-category="analytics" id="hs-script-loader" async
@@ -1574,5 +1564,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 <script type="module" src="/js/cookieconsent-config.js"></script>
+<script src="../assets/js/nubart-chrome.js"></script>
 </body>
 </html>

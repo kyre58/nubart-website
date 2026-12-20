@@ -10,7 +10,6 @@
     <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
     <link rel="mask-icon" href="../safari-pinned-tab.svg" color="#076e72">
     <meta name="theme-color" content="#ffffff">
-    <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
     <link href="../assets/css/zoho-lightbox.css" rel="stylesheet">
     <link href="../assets/css/nubart.css?v=17" rel="stylesheet">
     <link href="../assets/css/nubart-chrome.css?v=29" rel="stylesheet">
@@ -95,12 +94,12 @@
                 <a class="nb-link" href="../">Home</a>
                 <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
                 <a class="nb-link" href="./">Nubart TRANSLATE</a>
-                <svg class="nb-icon d-none d-md-block" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
-                <span class="nb-breadcrumb__context ms-0" aria-current="page">Live AI Translation Comparison</span>
+                <svg class="nb-icon nb-breadcrumb__separator--context" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                <span class="nb-breadcrumb__context nb-breadcrumb__context--inline" aria-current="page">Live AI Translation Comparison</span>
             </nav>
             <h1 class="nb-title nb-title--display" id="translate-comparison-title">AI Live Translation Tools for Events</h1>
             <p class="nb-lede">Compare eight tools for events side by side, including how attendees join, how vendors price their plans, and how they handle event data.</p>
-            <div class="d-flex flex-wrap align-items-center gap-3 mt-4">
+            <div class="nb-actions nb-article__actions">
                 <a class="nb-button" href="#comparison">Compare Tools</a>
                 <a class="nb-link" href="#sources">View Sources</a>
             </div>
@@ -117,8 +116,8 @@
                 <p class="nb-comparison__hint" id="comparison-scroll-hint">Scroll the table sideways to see all tools <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#arrow-right"/></svg></p>
                 <div class="nb-comparison__scroll" role="region" aria-labelledby="comparison" aria-describedby="comparison-scroll-hint comparison-reading-note" tabindex="0">
                     <!-- Comparison claims and footnotes match research/vendor-comparison/translate-comparison-table.html. -->
-                    <table class="caption-top" aria-describedby="comparison-scope">
-                        <caption><span class="position-sticky start-0 d-inline-block px-3"><span class="d-none d-sm-inline">AI live translation tools for events. </span>Checked on <time datetime="2026-12-06">6 December 2026</time>.</span></caption>
+                    <table aria-describedby="comparison-scope">
+                        <caption><span class="nb-comparison__caption"><span class="nb-comparison__caption-prefix">AI live translation tools for events. </span>Checked on <time datetime="2026-12-06">6 December 2026</time>.</span></caption>
                         <thead>
                           <tr>
                             <th scope="col">Feature</th>
@@ -346,7 +345,7 @@
                       </table>
                 </div>
             </div>
-            <p class="small mt-3" id="comparison-scope">This table compares selected features based on public information. It is not a full test.</p>
+            <p class="nb-article__scope-note" id="comparison-scope">This table compares selected features based on public information. It is not a full test.</p>
         </div>
     </section>
 
@@ -356,7 +355,7 @@
                 <h2 class="nb-title" id="sources">Sources and Pricing Notes</h2>
                 <p class="nb-lede">The numbered links match the references in the table. Prices and plan terms may change; check the provider’s page before booking.</p>
             </div>
-            <ol class="small" id="comparison-sources">
+            <ol class="nb-article__sources" id="comparison-sources">
               <li id="src-1"><a class="nb-link" href="https://boostlingo.com/solutions/multilingual-events/" rel="nofollow noopener" target="_blank">Boostlingo Events | multilingual events</a>, checked 2026-12-06.</li>
               <li id="src-2"><a class="nb-link" href="https://www.interprefy.com/solutions/ai-speech-translation" rel="nofollow noopener" target="_blank">Interprefy | ai speech translation</a>, checked 2026-12-06.</li>
               <li id="src-3"><a class="nb-link" href="https://kudo.ai/pricing-plans-and-features/" rel="nofollow noopener" target="_blank">KUDO | pricing plans and features</a>, checked 2026-12-06.</li>
@@ -397,7 +396,7 @@
               <li id="src-38"><a class="nb-link" href="https://www.snapsight.com/en/about" rel="nofollow noopener" target="_blank">Snapsight | about</a>, checked 2026-12-06.</li>
               <li id="src-39"><a class="nb-link" href="https://www.wordly.ai/about" rel="nofollow noopener" target="_blank">Wordly | about</a>, checked 2026-12-06.</li>
             </ol>
-            <p class="mt-4"><a class="nb-link" href="#comparison">Back to the Comparison</a></p>
+            <p class="nb-article__return"><a class="nb-link" href="#comparison">Back to the Comparison</a></p>
         </div>
     </section>
 </main>

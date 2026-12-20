@@ -36,10 +36,10 @@ function fmt(n) {
 function calcGoToStep(n) {
     for (let i = 1; i <= 4; i++) {
         const el = document.getElementById('calc-step-' + i);
-        if (el) el.classList.toggle('d-none', i !== n);
+        if (el) el.hidden = i !== n;
     }
     const panel = document.getElementById('calc-quote-panel');
-    if (panel) panel.classList.add('d-none');
+    if (panel) panel.hidden = true;
 }
 
 // ---- Whole-number validation: counts such as cards, guides or videos can't be fractional ----
@@ -48,12 +48,12 @@ function calcWholeError(el, show) {
     if (!fb) {
         fb = document.createElement('div');
         fb.id = el.id + '-whole-error';
-        fb.className = 'invalid-feedback';
+        fb.className = 'nb-sync__field-error';
         el.insertAdjacentElement('afterend', fb);
     }
     if (show) {
         fb.textContent = ((window.SYNC_CALC_I18N && window.SYNC_CALC_I18N.wholeNumberError) || 'Only whole numbers can be entered (no decimals).');
-        el.classList.add('is-invalid');
+        el.classList.add('nb-sync__field--invalid');
         el.setAttribute('aria-describedby', fb.id);
     } else {
         fb.textContent = '';
@@ -83,7 +83,7 @@ function calcAttachWholeGuard(id) {
     });
     el.addEventListener('input', function () {
         const v = calcReadWhole(el);
-        if (v !== null) el.classList.remove('is-invalid');
+        if (v !== null) el.classList.remove('nb-sync__field--invalid');
     });
 }
 
@@ -95,10 +95,10 @@ function calcStep1Next() {
     const input = document.getElementById('calc-videos');
     const val = calcReadWhole(input);
     if (!val || val < 1) {
-        input.classList.add('is-invalid');
+        input.classList.add('nb-sync__field--invalid');
         return;
     }
-    input.classList.remove('is-invalid');
+    input.classList.remove('nb-sync__field--invalid');
     calcState.videos = val;
     calcGoToStep(2);
 }
@@ -108,21 +108,19 @@ function calcSetExhibitionType(type) {
 
     const tempBtn = document.getElementById('btn-type-temp');
     const permBtn = document.getElementById('btn-type-perm');
-    tempBtn.classList.toggle('btn-primary', type === 'temporary');
-    tempBtn.classList.toggle('btn-outline-secondary', type !== 'temporary');
-    permBtn.classList.toggle('btn-primary', type === 'permanent');
-    permBtn.classList.toggle('btn-outline-secondary', type !== 'permanent');
+    tempBtn.classList.toggle('nb-button--outline', type !== 'temporary');
+    permBtn.classList.toggle('nb-button--outline', type !== 'permanent');
 
-    document.getElementById('calc-temp-form').classList.toggle('d-none', type !== 'temporary');
-    document.getElementById('calc-perm-form').classList.toggle('d-none', type !== 'permanent');
-    document.getElementById('calc-step2-warning').classList.add('d-none');
+    document.getElementById('calc-temp-form').hidden = type !== 'temporary';
+    document.getElementById('calc-perm-form').hidden = type !== 'permanent';
+    document.getElementById('calc-step2-warning').hidden = true;
 }
 
 function calcCheckMinMonths() {
     const input = document.getElementById('calc-months');
     const warning = document.getElementById('calc-months-warning');
     const val = calcReadWhole(input);
-    warning.classList.toggle('d-none', !(val && val < PRICING.minMonths));
+    warning.hidden = !(val && val < PRICING.minMonths);
 }
 
 function calcSetBilling(billing) {
@@ -130,12 +128,10 @@ function calcSetBilling(billing) {
 
     const monthlyBtn = document.getElementById('btn-billing-monthly');
     const yearlyBtn = document.getElementById('btn-billing-yearly');
-    monthlyBtn.classList.toggle('btn-primary', billing === 'monthly');
-    monthlyBtn.classList.toggle('btn-outline-secondary', billing !== 'monthly');
-    yearlyBtn.classList.toggle('btn-primary', billing === 'yearly');
-    yearlyBtn.classList.toggle('btn-outline-secondary', billing !== 'yearly');
+    monthlyBtn.classList.toggle('nb-button--outline', billing !== 'monthly');
+    yearlyBtn.classList.toggle('nb-button--outline', billing !== 'yearly');
 
-    document.getElementById('calc-step2-warning').classList.add('d-none');
+    document.getElementById('calc-step2-warning').hidden = true;
 }
 
 function calcStep2Next() {
@@ -145,19 +141,19 @@ function calcStep2Next() {
         const input = document.getElementById('calc-months');
         const val = calcReadWhole(input);
         if (!val) {
-            warning.classList.remove('d-none');
+            warning.hidden = false;
             return;
         }
         calcState.months = Math.max(val, PRICING.minMonths);
         calcGoToStep(3);
     } else if (calcState.exhibitionType === 'permanent') {
         if (!calcState.billing) {
-            warning.classList.remove('d-none');
+            warning.hidden = false;
             return;
         }
         calcGoToStep(3);
     } else {
-        warning.classList.remove('d-none');
+        warning.hidden = false;
     }
 }
 
@@ -166,17 +162,15 @@ function calcSetPwa(value) {
 
     const yesBtn = document.getElementById('btn-pwa-yes');
     const noBtn = document.getElementById('btn-pwa-no');
-    yesBtn.classList.toggle('btn-primary', value === true);
-    yesBtn.classList.toggle('btn-outline-secondary', value !== true);
-    noBtn.classList.toggle('btn-primary', value === false);
-    noBtn.classList.toggle('btn-outline-secondary', value !== false);
+    yesBtn.classList.toggle('nb-button--outline', value !== true);
+    noBtn.classList.toggle('nb-button--outline', value !== false);
 
-    document.getElementById('calc-pwa-warning').classList.add('d-none');
+    document.getElementById('calc-pwa-warning').hidden = true;
 }
 
 function calcStep3Next() {
     if (calcState.pwa === null) {
-        document.getElementById('calc-pwa-warning').classList.remove('d-none');
+        document.getElementById('calc-pwa-warning').hidden = false;
         return;
     }
     calcRender();
@@ -242,11 +236,11 @@ function calcRender() {
 
     const chipWrap = document.getElementById('calc-summary-chips');
     chipWrap.innerHTML = r.chips.map(c =>
-        `<span class="badge rounded-pill" style="background:#e6f7f6; color:#028a8c; font-weight:500; padding:0.5em 0.9em;">${c}</span>`
+        `<span class="nb-sync__badge nb-sync__pill" style="background:#e6f7f6; color:#028a8c; font-weight:500; padding:0.5em 0.9em;">${c}</span>`
     ).join('');
 
     const list = document.getElementById('calc-result-breakdown');
-    list.innerHTML = r.breakdown.map(b => `<li class="mb-1">${b}</li>`).join('');
+    list.innerHTML = r.breakdown.map(b => `<li class="nb-sync__breakdown-item">${b}</li>`).join('');
 }
 
 function calcRequestQuote() {
@@ -276,12 +270,12 @@ function calcRequestQuote() {
     const mailto = document.getElementById('calc-quote-mailto');
     mailto.href = `mailto:info@nubart.eu?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 
-    document.getElementById('calc-quote-panel').classList.remove('d-none');
+    document.getElementById('calc-quote-panel').hidden = false;
     document.getElementById('calc-quote-panel').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 }
 
 function calcCloseQuotePanel() {
-    document.getElementById('calc-quote-panel').classList.add('d-none');
+    document.getElementById('calc-quote-panel').hidden = true;
 }
 
 document.addEventListener('DOMContentLoaded', function () {

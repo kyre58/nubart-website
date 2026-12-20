@@ -174,7 +174,7 @@
     font-size: 10.5px;
     line-height: 1.35;
 }
-.gai-phone-foot > i { color: var(--gai-teal); }
+.gai-phone-foot > .nb-icon { color: var(--gai-teal); }
 
 /* Grey text lines used in all mockups */
 .gai-lines { display: flex; flex-direction: column; gap: 6px; }
@@ -224,7 +224,7 @@
     font-size: 16px;
 }
 .gai-checks li { display: flex; align-items: flex-start; gap: 10px; }
-.gai-checks li > i { flex: none; color: var(--gai-teal); font-size: 20px; line-height: 1.3; }
+.gai-checks li > .nb-icon { flex: none; color: var(--gai-teal); font-size: 20px; line-height: 1.3; }
 
 /* Sources */
 .gai-rights { background: var(--gai-tint); border: 1px solid var(--gai-line); border-radius: 12px; padding: 20px 22px; }
@@ -257,9 +257,9 @@
     font-weight: 600;
     color: var(--gai-teal-dark);
 }
-.gai-mock-arrow > i { font-size: 20px; }
+.gai-mock-arrow > .nb-icon { font-size: 20px; }
 .gai .gai-mock-ref { margin: 16px 0 0; display: flex; align-items: center; gap: 8px; font-size: 13px; }
-.gai-mock-ref > i { color: var(--gai-teal); }
+.gai-mock-ref > .nb-icon { color: var(--gai-teal); }
 
 /* Curator view mockup */
 .gai-portal {
@@ -362,7 +362,7 @@
     font-weight: 600;
     color: var(--gai-ink);
 }
-.gai-flow-node > i { color: var(--gai-teal-dark); font-size: 18px; }
+.gai-flow-node > .nb-icon { color: var(--gai-teal-dark); font-size: 18px; }
 .gai-flow-arrow { padding-left: 22px; color: var(--gai-teal-dark); font-size: 18px; line-height: 1; }
 .gai-flow-branches { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 .gai-flow-branch { padding: 12px 14px; border: 1px solid var(--gai-line); border-radius: 10px; background: #fff; }
@@ -388,7 +388,7 @@
     font-weight: 600;
     color: var(--gai-ink);
 }
-.gai-collection-title > i { color: var(--gai-teal-dark); }
+.gai-collection-title > .nb-icon { color: var(--gai-teal-dark); }
 .gai-collection-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
 .gai-collection-grid > span { aspect-ratio: 1; border-radius: 8px; background: #c9dfdb; }
 .gai-collection-grid > .gai-tile-2 { background: #b4d3cd; }
@@ -536,3 +536,12 @@
     .gai-split { gap: 40px; }
     .gai-flow-branches { grid-template-columns: 1fr; }
 }
+
+/* Page-family variants replace Bootstrap utilities without adding a generic utility layer. */
+.nb-hero__tagline.gai-hero-tagline--after { margin-block-end: var(--nb-space-4); }
+.gai .gai-intro-copy--after { margin-block-end: var(--nb-space-4); }
+.gai .gai-intro-copy--after-grid { margin-block-end: var(--nb-space-5); }
+.gai .gai-section-title { margin-block-end: var(--nb-space-5); }
+.gai .gai-visit-steps { margin-block: 0 var(--nb-space-5); padding-inline-start: 0; list-style: none; }
+.gai .gai-plan-cards { margin-block-end: var(--nb-space-5); }
+.gai .gai-card-stack { display: flex; flex-direction: column; gap: var(--nb-space-4); }

@@ -84,6 +84,14 @@
 }
 
 .nb-theme [hidden] { display: none; }
+
+/* Transitional shim for pages that have removed Dewi's shared CSS but still need a
+   scoped subset of its link, section, or Bootstrap-primary behavior. Remove the
+   variant as each page's remaining legacy needs are migrated. */
+.nb-theme.nb-legacy-css-exit { --bs-primary: var(--nb-action); --bs-primary-rgb: 8, 119, 122; }
+.nb-theme.nb-legacy-css-exit section { overflow: hidden; }
+.nb-theme.nb-legacy-css-exit :where(a[href]) { color: var(--nb-accent); text-decoration: none; }
+.nb-theme.nb-legacy-css-exit :where(a[href]:is(:hover, :focus)) { color: var(--nb-link-hover); }
 .nb-theme.nb-theme--embedded { background-color: transparent; }
 
 /* Draw the underline as a line on each wrapped fragment; animate its length, not text decoration. */
@@ -218,6 +226,10 @@
     font-size: 1.4rem;
 }
 .nb-card__badge--inline { flex: none; margin-block-end: 0; }
+.nb-card-heading { display: flex; align-items: center; gap: var(--nb-space-4); }
+.nb-card-heading--compact { margin-block-end: var(--nb-space-4); }
+.nb-card-heading--spacious { margin-block-end: var(--nb-space-5); }
+.nb-card-heading .nb-card__title { margin: 0; }
 
 .nb-actions {
     display: flex;
@@ -225,6 +237,7 @@
     gap: var(--nb-space-3);
     align-items: center;
 }
+.nb-actions--center { justify-content: center; }
 
 .nb-theme.nb-embedded-form { background: transparent; }
 .nb-theme.nb-embedded-form input.hs-button.nb-button { min-inline-size: 7rem; }
@@ -278,6 +291,42 @@
 }
 .nb-theme .nb-button--outline:active { background: color-mix(in srgb, var(--nb-ink) 22%, transparent); }
 .nb-theme.nb-embedded-form input.hs-button.nb-button:is(:disabled, .inactive) { opacity: .65; cursor: not-allowed; }
+.nb-theme .nb-button--success { border-color: var(--nb-success); background: var(--nb-success); color: #fff; }
+.nb-theme .nb-button--success:focus-visible { background: color-mix(in srgb, var(--nb-success) 82%, black); outline: 2px solid var(--nb-focus); outline-offset: 3px; }
+@media (hover: hover) {
+    .nb-theme .nb-button--success:hover { background: color-mix(in srgb, var(--nb-success) 88%, black); }
+}
+.nb-theme .nb-button--success:active { background: color-mix(in srgb, var(--nb-success) 76%, black); }
+
+/* Shared semantic form controls for migrated calculators and site forms. */
+.nb-theme .nb-field {
+    display: block;
+    box-sizing: border-box;
+    inline-size: 100%;
+    min-block-size: var(--nb-hit);
+    padding: .65rem .75rem;
+    border: 1px solid var(--nb-line);
+    border-radius: var(--nb-radius-small);
+    background: var(--nb-surface);
+    color: var(--nb-ink);
+    font: inherit;
+    transition: border-color var(--nb-feedback), box-shadow var(--nb-feedback);
+}
+.nb-theme .nb-field:focus-visible { border-color: var(--nb-accent); outline: 2px solid var(--nb-focus); outline-offset: 2px; }
+.nb-theme .nb-field--invalid { border-color: var(--nb-danger); }
+.nb-theme .nb-field--invalid:focus-visible { border-color: var(--nb-danger); outline-color: var(--nb-danger); }
+.nb-theme .nb-field-label { display: block; margin-block-end: var(--nb-space-2); color: var(--nb-ink); font-weight: 600; }
+.nb-theme .nb-field-help, .nb-theme .nb-field-error { margin-block-start: var(--nb-space-1); font-size: var(--nb-text-small); }
+.nb-theme .nb-field-help { display: block; color: var(--nb-muted); }
+.nb-theme .nb-field-error { display: none; color: var(--nb-danger); }
+.nb-theme .nb-field--invalid ~ .nb-field-error { display: block; }
+.nb-theme .nb-field-error:empty { display: none; }
+.nb-theme .nb-muted { color: var(--nb-muted); }
+.nb-theme .nb-small { font-size: var(--nb-text-small); }
+.nb-theme .nb-weight-semibold { font-weight: 600; }
+.nb-theme .nb-weight-normal { font-weight: 400; }
+.nb-theme .nb-text-center { text-align: center; }
+.nb-theme .nb-block { display: block; }
 
 .nb-icon {
     display: inline-block;
@@ -287,6 +336,10 @@
     fill: currentColor;
     vertical-align: -.125em;
 }
+.nb-icon--space-1 { margin-inline-end: var(--nb-space-1, .25rem); }
+.nb-icon--space-2 { margin-inline-end: var(--nb-space-2, .5rem); }
+.nb-icon--rotate-180 { transform: rotate(180deg); }
+.nb-icon--rotate-270 { transform: rotate(270deg); }
 
 /* Shared accordion spacing and state styling. Legacy Bootstrap consumers remain supported during migration. */
 .nb-theme .nb-accordion {

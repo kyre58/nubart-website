@@ -10,25 +10,23 @@
     <meta name="robots" content="noindex, nofollow">
 
     <!-- Archivos CSS de terceros -->
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
 
     <!-- CSS principal de la plantilla (tipografías del sitio) -->
-    <link href="../../assets/css/style.css" rel="stylesheet">
     <link href="../../assets/css/nubart.css" rel="stylesheet">
 
     <!-- Hoja A5 imprimible para la tripulación -->
     <link href="../../assets/css/crew-sheet-a5.css" rel="stylesheet">
+    <link href="../../assets/css/nubart-fonts.css" rel="stylesheet">
     <link href="../../assets/css/nubart-motion-crew-sheet.css" rel="stylesheet">
 
     <link rel="icon" type="image/svg+xml" sizes="any" href="../../favicon.svg">
 </head>
 
-<body class="nb-theme">
+<body class="nb-theme nb-support-doc">
 
 <div class="sheet-toolbar no-print">
-    <button onclick="window.print()" class="btn nb-button mb-3">
-        <i class="bi bi-printer" aria-hidden="true"></i>&nbsp; Imprimir la hoja para la tripulación (A5 vertical)
+    <button onclick="window.print()" class="nb-button nb-support-print-control">
+        <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-print"/></svg>&nbsp; Imprimir la hoja para la tripulación (A5 vertical)
     </button>
     <ul>
         <li>Puede escribir en los campos en blanco antes de imprimir o rellenarlos a mano después. Nada de lo que escriba se guarda ni se envía a ningún sitio.</li>
@@ -58,24 +56,24 @@
         <div class="always-box">
             <h2>Siempre</h2>
             <ul>
-                <li><i class="bi bi-arrow-up-circle" aria-hidden="true"></i> Colocar el teléfono en el punto más alto, cerca de una ventana y lejos de los radares.</li>
-                <li><i class="bi bi-plug" aria-hidden="true"></i> Mantenerlo enchufado.</li>
-                <li><i class="bi bi-unlock" aria-hidden="true"></i> Mantener la pantalla desbloqueada.</li>
-                <li><i class="bi bi-window" aria-hidden="true"></i> Mantener abierta la pestaña &ldquo;Remote Control&rdquo; durante todo el trayecto.</li>
+                <li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-circle-arrow-up"/></svg> Colocar el teléfono en el punto más alto, cerca de una ventana y lejos de los radares.</li>
+                <li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-plug"/></svg> Mantenerlo enchufado.</li>
+                <li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-unlock"/></svg> Mantener la pantalla desbloqueada.</li>
+                <li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-window-maximize"/></svg> Mantener abierta la pestaña &ldquo;Remote Control&rdquo; durante todo el trayecto.</li>
             </ul>
         </div>
 
         <h2>Volver a conectar tras un reinicio o si se cerró la página</h2>
         <ol>
             <li>Desbloquear el teléfono.
-                <div class="fill mt-1">
+                <div class="fill nb-support-space-before-1">
                     <label for="pin">PIN:</label>
                     <input type="text" id="pin" autocomplete="off">
                 </div>
             </li>
             <li>Abrir Chrome (Android) o Safari (iPhone). No usar otros navegadores.</li>
             <li>Ir a <strong>www.nub.art/customer/login</strong> e iniciar sesión:
-                <div class="fill mt-1">
+                <div class="fill nb-support-space-before-1">
                     <label for="login-email">Correo electrónico:</label>
                     <input type="text" id="login-email" autocomplete="off">
                 </div>
@@ -101,7 +99,7 @@
             <span class="side">Hoja de tripulación &middot; Reverso</span>
         </div>
 
-        <h2 id="sheet-back-title" class="mt-0">La pantalla Remote Control</h2>
+        <h2 id="sheet-back-title" class="nb-support-space-before-0">La pantalla Remote Control</h2>
 
         <div class="screen-row">
             <img src="../../assets/img/motion/remote-control-phone-for-instructions.webp" class="screen-img"
@@ -141,7 +139,7 @@
         <div class="support-box">
             <p><strong>Soporte de Nubart:</strong> +49 (0)30 216 02 001 &middot; info@nubart.eu<br>
                 De lunes a viernes, 9:00&ndash;17:00 (hora de Berlín)</p>
-            <div class="fill mb-0">
+            <div class="fill nb-support-compact">
                 <label for="onboard-contact">Contacto a bordo:</label>
                 <input type="text" id="onboard-contact" autocomplete="off">
             </div>

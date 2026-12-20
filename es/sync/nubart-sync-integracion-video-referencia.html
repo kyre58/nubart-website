@@ -11,10 +11,10 @@
   <link rel="icon" type="image/svg+xml" sizes="any" href="../../favicon.svg">
 
   <!-- CSS -->
-  <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"/>
   <link href="../../assets/css/printable-terms.css" rel="stylesheet"/>
   <link href="../../assets/css/nubart.css" rel="stylesheet"/>
   <link href="../../assets/css/nubart-article.css" rel="stylesheet"/>
+  <link href="../../assets/css/nubart-document.css" rel="stylesheet"/>
 
   <style>
     @media screen and (max-width: 36rem) {
@@ -76,15 +76,13 @@
 
 <main id="main">
 <div class="terms-container">
-  <div class="row justify-content-center">
-   <div class="col-lg-8">
-    <div class="content-area nb-article nb-article__body">
+  <article class="content-area nb-document__reference nb-article nb-article__body">
 
-    <div class="d-flex justify-content-between align-items-start mb-4">
-      <button onclick="window.print()" class="btn nb-button no-print">
+    <div class="nb-document__masthead">
+      <button onclick="window.print()" class="nb-button no-print">
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#printer"/></svg> imprimir este documento
       </button>
-      <img src="../../assets/img/logos/logo-nubart-sync-teal.svg" alt="Nubart SYNC" style="width: 260px;">
+      <img class="nb-document__logo" src="../../assets/img/logos/logo-nubart-sync-teal.svg" alt="Nubart SYNC">
     </div>
 
     <h1 class="nb-title nb-title--display">INTEGRACIÓN DE VÍDEO NUBART SYNC</h1>
@@ -94,14 +92,14 @@
         <p><strong>Autor:</strong> Simon Effing</p>
         <p><strong>Fecha:</strong> 9 de agosto de 2026</p>
 
-        <div class="alert alert-warning my-4">
-            <p class="mb-0"><strong>Referencia para socios técnicos y de integración.</strong> Esta página no está indexada ni enlazada desde la navegación pública. Documenta la integración directa, a nivel de código, con el punto final (endpoint)de sincronización de posición de vídeo de Nubart SYNC, y está pensada para desarrolladores e integradores audiovisuales que estén creando un reproductor personalizado. Si vas a implementarlo en un reproductor BrightSign, usa mejor <a href="nubart-sync-brightsign-instrucciones.html" target="_blank">la guía estándar de instrucciones de BrightSign</a>; este documento es para reproductores que necesitan una integración de nivel más bajo.</p>
+        <div class="nb-document__notice">
+            <p><strong>Referencia para socios técnicos y de integración.</strong> Esta página no está indexada ni enlazada desde la navegación pública. Documenta la integración directa, a nivel de código, con el punto final (endpoint)de sincronización de posición de vídeo de Nubart SYNC, y está pensada para desarrolladores e integradores audiovisuales que estén creando un reproductor personalizado. Si vas a implementarlo en un reproductor BrightSign, usa mejor <a href="nubart-sync-brightsign-instrucciones.html" target="_blank">la guía estándar de instrucciones de BrightSign</a>; este documento es para reproductores que necesitan una integración de nivel más bajo.</p>
         </div>
 
         <h2>1. DESCRIPCIÓN GENERAL</h2>
         <p>Si tu reproductor de vídeo no admite la reproducción basada en navegador, puedes integrar la sincronización de la posición del vídeo directamente en el código JavaScript de tu reproductor reutilizando la función <code>sendVideoPos</code> del script generado.</p>
         <p>Si tu reproductor no se puede programar en absoluto con JavaScript, puedes utilizar el archivo HTML generado como plantilla en tu plataforma Nubart: </p>
-        <img class="img-fluid d-block my-4 border rounded" src="../../assets/img/sync/instructions/step7-download-player-script.png" alt="Botón para descargar el script del reproductor en la tabla de instancias de vídeo de Nubart SYNC">
+        <img class="nb-document__inline-figure" src="../../assets/img/sync/instructions/step7-download-player-script.png" alt="Botón para descargar el script del reproductor en la tabla de instancias de vídeo de Nubart SYNC">
 
         <p>
             Reimplementa el mismo patrón de solicitud en cualquier lenguaje o entorno de scripting que admita tu reproductor.</p>
@@ -137,8 +135,8 @@
             <li>Llámala también en los eventos de transporte —inicio de la reproducción, reanudación tras una pausa, salto y bucle o reinicio—, ya que estos cambian la posición de forma discontinua y no deberías esperar al siguiente sondeo.</li>
         </ul>
 
-        <div class="bg-light p-4 my-3 border-start border-4 border-primary">
-            <p class="mb-0"><strong>IMPORTANTE:</strong> El intervalo exacto no es crucial. Mientras el vídeo se reproduzca de forma continua, nuestro servidor extrapola la posición actual a partir de la última que recibió, así que un intervalo más largo —o que se te pase alguna actualización de vez en cuando— no supone ninguna diferencia práctica. Lo que importa es que se envíe una nueva posición cada vez que la reproducción salte, por eso vale la pena conectar los eventos de transporte anteriores si tu reproductor los ofrece.</p>
+        <div class="nb-document__panel nb-document__panel--accent">
+            <p><strong>IMPORTANTE:</strong> El intervalo exacto no es crucial. Mientras el vídeo se reproduzca de forma continua, nuestro servidor extrapola la posición actual a partir de la última que recibió, así que un intervalo más largo —o que se te pase alguna actualización de vez en cuando— no supone ninguna diferencia práctica. Lo que importa es que se envíe una nueva posición cada vez que la reproducción salte, por eso vale la pena conectar los eventos de transporte anteriores si tu reproductor los ofrece.</p>
         </div>
 
         <p>Si tu reproductor no ofrece ningún evento de transporte, basta con el sondeo periódico: la sincronización puede tardar hasta un intervalo completo en ponerse al día tras un salto.</p>
@@ -155,8 +153,8 @@
   }
 });</code></pre>
 
-    <div class="bg-light p-4 my-3 border-start border-4 border-primary">
-        <p class="mb-0"><strong>RELACIONADO:</strong> El indicador «Sync Status» del portal del cliente (en la pestaña «Nubart SYNC») muestra cuándo fue la última vez que se llamó con éxito a <code>sendVideoPos()</code> para un vídeo concreto. Se actualiza únicamente en función de lo que te informe aquí tu reproductor; no le afecta si el teléfono de algún oyente está conectado o reproduciendo audio.</p>
+    <div class="nb-document__panel nb-document__panel--accent">
+        <p><strong>RELACIONADO:</strong> El indicador «Sync Status» del portal del cliente (en la pestaña «Nubart SYNC») muestra cuándo fue la última vez que se llamó con éxito a <code>sendVideoPos()</code> para un vídeo concreto. Se actualiza únicamente en función de lo que te informe aquí tu reproductor; no le afecta si el teléfono de algún oyente está conectado o reproduciendo audio.</p>
 
     </div>
 
@@ -168,15 +166,13 @@
         </ul>
 
 
-        <footer class="mt-5 pt-3 border-top text-center text-muted small">
+        <footer class="nb-document__footer">
             <p>Nubart SYNC — Referencia de integración de vídeo v2.0<br>
                 Nubart GmbH, Berlín, Alemania &nbsp;|&nbsp; Digital Tangible SL, Barcelona, España<br>
                 Referencia para socios técnicos y de integración. No destinada a la distribución pública.</p>
         </footer>
 
-    </div>
-   </div>
-  </div>
+  </article>
 </div>
 </main><!-- End #main -->
 

@@ -1,11 +1,11 @@
-/* English GUIDE composition. Shared layout, chrome and motion live in the Nubart foundation. */
+/* GUIDE composition. Shared layout, chrome and motion live in the Nubart foundation. */
 .nb-guide {
     --nb-product-nav-surface: #08777a;
     --nb-product-nav-hover: #065f63;
     --nb-guide-card-radius: var(--nb-radius-large);
 }
 
-/* Replace Bootstrap Reboot only on English landings that no longer load Bootstrap. */
+/* Replace Bootstrap Reboot only on GUIDE landings that no longer load Bootstrap. */
 .nb-guide--bootstrap-free main :where(p:not(.nb-lede)) { margin-block-start: 0; margin-block-end: 1rem; }
 .nb-guide--bootstrap-free main :where(ul, ol) { margin-block: 0 1rem; padding-inline-start: 2rem; }
 .nb-guide--bootstrap-free main :where(sup, sub) { position: relative; font-size: .75em; line-height: 0; vertical-align: baseline; }
@@ -24,11 +24,86 @@
     .nb-guide-referral img { width: min(38%, 7rem); }
 }
 
+/* Keep the small legacy behaviors still used by GUIDE pages after custom.css exits. */
+.nb-guide--legacy-css-exit { --bs-primary: var(--nb-action); --bs-primary-rgb: 8, 119, 122; }
+.nb-guide--legacy-css-exit section { overflow: hidden; }
+.nb-guide--legacy-css-exit a[href] { color: var(--nb-accent); text-decoration: none; }
+.nb-guide--legacy-css-exit a[href]:is(:hover, :focus) { color: var(--nb-link-hover); }
+
+/* Preserve the legacy mid-width product-bar wrap without loading custom.css. */
+@media (min-width: 768px) and (max-width: 1199.98px) {
+    .nb-guide #secondary-navbar > .nb-product-nav__inner { flex-wrap: wrap; row-gap: 4px; }
+    .nb-guide #secondary-navbar #secondary-menu-items {
+        flex-wrap: wrap;
+        row-gap: 4px;
+        margin-inline-start: 0 !important;
+        min-block-size: 0;
+    }
+}
+
 .nb-guide-band .nb-wrap { max-inline-size: 56rem; text-align: center; }
 .nb-guide-band .nb-lede { margin-inline: auto; max-inline-size: var(--nb-measure); }
 .nb-guide-band .nb-actions { justify-content: center; margin-block-start: var(--nb-space-5); }
 .nb-guide-band .nb-actions + p { margin: var(--nb-space-4) auto 0; }
 .nb-guide-band__compare { margin-block: var(--nb-space-5) 0; }
+
+.nb-guide__delivery-accordion { margin-block-start: var(--nb-space-5); }
+.nb-guide__transfer-layout {
+    display: grid;
+    grid-template-areas: "detail" "copy";
+    column-gap: var(--nb-space-5);
+    row-gap: 0;
+}
+.nb-guide__transfer-copy { grid-area: copy; padding-block-start: var(--nb-space-4); min-inline-size: 0; }
+.nb-guide__transfer-detail { grid-area: detail; padding-block-start: var(--nb-space-4); min-inline-size: 0; }
+.nb-guide__workflow-title {
+    margin: 0 0 var(--nb-space-5);
+    font-size: 1.75rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+.nb-guide__workflow-step {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    column-gap: var(--nb-space-5);
+    row-gap: var(--nb-space-4);
+    align-items: center;
+    margin-block-end: var(--nb-space-5);
+}
+.nb-guide__workflow-step-title { grid-column: 1 / -1; margin: 0; }
+.nb-guide__workflow-heading { margin: 0; color: var(--nb-danger); font-weight: 700; line-height: 1.2; }
+.nb-guide__workflow-image, .nb-guide__workflow-copy { min-inline-size: 0; }
+.nb-guide__responsive-image { display: block; max-inline-size: 100%; block-size: auto; }
+.nb-guide__step-list { margin-block: 0 1rem; padding: 0; list-style: none; }
+.nb-guide__step-item { display: flex; align-items: flex-start; gap: var(--nb-space-2); margin-block-end: var(--nb-space-2); }
+.nb-guide__step-item--spaced { margin-block-end: var(--nb-space-3); }
+.nb-guide__step-item--last { margin-block-end: 0; }
+.nb-guide__step-item .nb-icon--raised { flex: 0 0 1em; margin-block-start: .25rem; }
+.nb-guide__status-list { margin: 0; padding: 0; list-style: none; }
+.nb-guide__status-list .nb-icon--spaced { margin-inline-end: var(--nb-space-2); }
+.nb-guide__plan-list { margin-block: var(--nb-space-4) var(--nb-space-5); padding: 0; list-style: none; text-align: start; }
+.nb-guide__plan-fit-title { font-weight: 600; }
+.nb-guide__plan-fit-note { color: var(--nb-muted); font-size: var(--nb-text-small); }
+.nb-guide__small { font-size: var(--nb-text-small); }
+.nb-guide__plan-heading { margin: 0 0 var(--nb-space-2); font-size: 1.25rem; font-weight: 700; line-height: 1.2; }
+.nb-guide__concerns-intro { margin-block-end: var(--nb-space-5); }
+.nb-guide__concerns-lede { margin-block-end: var(--nb-space-5); text-align: center; }
+.nb-guide__concerns-accordion { inline-size: 100%; }
+.nb-guide__faq-body { text-align: start; }
+.nb-guide .nb-icon--danger { color: var(--nb-danger); }
+.nb-guide .nb-icon--success { color: var(--nb-success); }
+.nb-guide .nb-icon--primary { color: var(--nb-action); }
+.nb-guide .nb-icon--spaced { margin-inline-end: var(--nb-space-2); }
+@media (min-width: 48rem) {
+    .nb-guide__workflow-step { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+}
+@media (min-width: 62rem) {
+    .nb-guide__transfer-layout {
+        grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+        grid-template-areas: "copy detail";
+    }
+    .nb-guide__transfer-copy, .nb-guide__transfer-detail { padding-block-start: 0; }
+}
 
 .nb-guide-cards { --nb-grid-min: 15rem; }
 .nb-guide-media-card {
@@ -51,6 +126,30 @@
 .nb-guide .nb-card__title { font-weight: 700; }
 .nb-guide__video-note { text-align: center; font-size: var(--nb-text-small); }
 .nb-guide__form-note { margin-block-end: var(--nb-space-4); }
+.nb-guide__centered-lede { margin-block-end: 0; text-align: center; }
+.nb-guide__sample-form { align-self: center; }
+.nb-guide__sample-form .nb-guide__field {
+    display: block;
+    inline-size: 100%;
+    margin-block-end: 1rem;
+    padding: .375rem .75rem;
+    border: 1px solid #ced4da;
+    border-radius: .375rem;
+    background: #fff;
+    color: var(--nb-ink);
+    font: inherit;
+    line-height: 1.5;
+    transition: border-color var(--nb-feedback), box-shadow var(--nb-feedback);
+}
+.nb-guide__sample-form .nb-guide__field:focus-visible {
+    border-color: var(--nb-accent);
+    outline: 2px solid var(--nb-focus);
+    outline-offset: 2px;
+}
+.nb-guide__bootstrap-feature-image { display: none; }
+@media (min-width: 62rem) {
+    .nb-guide__bootstrap-feature-image { display: block; margin-inline: auto; }
+}
 .nb-guide__single-customer { inline-size: 100%; margin-inline: auto; }
 @media (min-width: 48rem) { .nb-guide__single-customer { inline-size: 50%; } }
 @media (min-width: 62rem) { .nb-guide__single-customer { inline-size: 33.333333%; } }

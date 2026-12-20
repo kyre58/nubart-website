@@ -1,13 +1,13 @@
 {
   "generated_by": ".claude/scripts/audit-asset-graph.py",
-  "site_inventory_upstream_master": "e194a818b5ad5a3b4101d692f64dcb3039b79665",
-  "site_inventory_sha256": "cf3dc33751d3e7994c85781d817b075d07b719bfb86db111b679160f85a7c93b",
-  "tracked_html_count": 571,
-  "direct_local_asset_count": 72,
-  "direct_stylesheet_count": 40,
-  "direct_script_count": 31,
-  "css_nodes_scanned": 40,
-  "js_nodes_scanned": 31,
+  "site_inventory_upstream_master": "10be73f8ca815a9d1230611890faa6dc49a064ed",
+  "site_inventory_sha256": "06724cad224f89ca1f47c95c86a54fd48c02f4d57fa0f892d448859be041472f",
+  "tracked_html_count": 577,
+  "direct_local_asset_count": 61,
+  "direct_stylesheet_count": 34,
+  "direct_script_count": 26,
+  "css_nodes_scanned": 34,
+  "js_nodes_scanned": 26,
   "missing_direct_assets": [],
   "ignored_cloudflare_injected_assets": [
     {
@@ -16,24 +16,11 @@
       "path": "cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
     }
   ],
-  "missing_transitive_assets": [
-    {
-      "source": "assets/css/style.css",
-      "reference": "../assets/img/about-boxes-bg1.jpg",
-      "path": "assets/assets/img/about-boxes-bg1.jpg",
-      "type": "css-url"
-    },
-    {
-      "source": "assets/css/style.css",
-      "reference": "../assets/img/testimonials-bg2.webp",
-      "path": "assets/assets/img/testimonials-bg2.webp",
-      "type": "css-url"
-    }
-  ],
+  "missing_transitive_assets": [],
   "missing_inline_css_assets": [],
   "external_hosts_in_direct_asset_tags_or_css": {
     "cdn.jsdelivr.net": {
-      "routes": 469,
+      "routes": 478,
       "example_pages": [
         "about.html",
         "ai-simultaneous-interpretation/ai-interpretation-guest-notice.html",
@@ -52,7 +39,7 @@
       ]
     },
     "js.hs-scripts.com": {
-      "routes": 419,
+      "routes": 423,
       "example_pages": [
         "about.html",
         "ai-simultaneous-interpretation/ai-interpretation-guest-notice.html",
@@ -65,20 +52,16 @@
       ]
     },
     "js.hsforms.net": {
-      "routes": 25,
+      "routes": 4,
       "example_pages": [
-        "de/audioguides/ar-quiz-spiel.html",
-        "de/audioguides/fuer-bootsfahrten-und-schiffstouren.html",
-        "de/audioguides/fuer-zoos.html",
-        "de/audioguides/index.html",
-        "es/audioguia-zoos.html",
-        "es/audioguias.html",
-        "es/gamificacion-juego-audioguia.html",
-        "es/tours-barcos-buses.html"
+        "audio-guides/nubart-guide-ai.html",
+        "de/audioguides/nubart-guide-ki.html",
+        "es/audioguias/nubart-guide-con-inteligencia-artificial.html",
+        "fr/audioguide/nubart-guide-avec-ia.html"
       ]
     },
     "plausible.io": {
-      "routes": 437,
+      "routes": 442,
       "example_pages": [
         "about.html",
         "ai-simultaneous-interpretation/ai-interpretation-guest-notice.html",
@@ -88,25 +71,12 @@
         "ai-simultaneous-interpretation/nubart-translate-comparison.html",
         "ai-simultaneous-interpretation/nubart-translate-instructions.html",
         "ai-simultaneous-interpretation/qr-code-security-gap-ai-interpretation.html"
-      ]
-    },
-    "player.vimeo.com": {
-      "routes": 52,
-      "example_pages": [
-        "de/kunden/albertina-audioguide.html",
-        "de/kunden/alcazar-segovia-audioguide.html",
-        "de/kunden/atenea-sky-valencia-audioguide.html",
-        "de/kunden/audioguide-altenberg.html",
-        "de/kunden/audioguide-antikenmuseum-basel.html",
-        "de/kunden/britischer-friedhof-madrid-audioguide.html",
-        "de/kunden/caesarea-besucherzentrum-audioguide-barrierefrei.html",
-        "de/kunden/caves-campanet-audioguide.html"
       ]
     }
   },
   "dynamic_external_hosts_from_literal_css_js_references": {
     "cdn.jsdelivr.net": {
-      "routes": 459,
+      "routes": 463,
       "example_pages": [
         "about.html",
         "ai-simultaneous-interpretation/ai-interpretation-guest-notice.html",
@@ -119,14 +89,16 @@
       ]
     },
     "js.hsforms.net": {
-      "routes": 6,
+      "routes": 31,
       "example_pages": [
         "audio-commentary-system/index.html",
         "audio-guides/ar-game-quiz.html",
         "audio-guides/digital-campus-tour.html",
         "audio-guides/index.html",
         "audio-guides/zoo-guide.html",
-        "panoramic-guide/index.html"
+        "de/audioguides/ar-quiz-spiel.html",
+        "de/audioguides/fuer-bootsfahrten-und-schiffstouren.html",
+        "de/audioguides/fuer-zoos.html"
       ]
     }
   },
@@ -172,7 +144,7 @@
       ]
     },
     "www.googletagmanager.com": {
-      "routes": 437,
+      "routes": 441,
       "example_pages": [
         "about.html",
         "ai-simultaneous-interpretation/ai-interpretation-guest-notice.html",
@@ -218,181 +190,170 @@
   "external_hosts_in_inline_styles": {},
   "combined_external_host_route_counts": {
     "cdn.jsdelivr.net": {
-      "routes": 488
+      "routes": 492
     },
     "fonts.googleapis.com": {
       "routes": 1
     },
     "forms.zohopublic.eu": {
-      "routes": 296
+      "routes": 294
     },
     "js.hs-scripts.com": {
-      "routes": 419
+      "routes": 423
     },
     "js.hsforms.net": {
-      "routes": 31
+      "routes": 35
     },
     "nubart-sync.com": {
       "routes": 5
     },
     "plausible.io": {
-      "routes": 437
+      "routes": 442
     },
     "play.gumlet.io": {
       "routes": 7
     },
     "player.vimeo.com": {
-      "routes": 86
+      "routes": 87
     },
     "share.hsforms.com": {
-      "routes": 412
+      "routes": 429
     },
     "www.googletagmanager.com": {
-      "routes": 437
-    },
-    "www.nub.art": {
-      "routes": 4
+      "routes": 441
     },
     "www.nubart.eu": {
       "routes": 18
     }
   },
   "css_graph": {
-    "assets/vendor/swiper/swiper-bundle.min.css": {
-      "direct_route_count": 362,
-      "imports": [],
-      "urls": [],
-      "bytes": 15561
-    },
     "assets/vendor/glightbox/css/glightbox.min.css": {
-      "direct_route_count": 384,
+      "direct_route_count": 120,
       "imports": [],
       "urls": [],
       "bytes": 13785
     },
-    "assets/vendor/bootstrap/css/bootstrap.rtl.min.css": {
-      "direct_route_count": 2,
-      "imports": [],
-      "urls": [],
-      "bytes": 163996
-    },
-    "assets/vendor/bootstrap/css/bootstrap.min.css": {
-      "direct_route_count": 441,
-      "imports": [],
-      "urls": [],
-      "bytes": 163891
-    },
-    "assets/vendor/bootstrap-icons/bootstrap-icons.min.css": {
-      "direct_route_count": 410,
-      "imports": [],
-      "urls": [
-        {
-          "reference": "fonts/bootstrap-icons.woff2?e34853135f9e39acf64315236852cd5a",
-          "path": "assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "fonts/bootstrap-icons.woff?e34853135f9e39acf64315236852cd5a",
-          "path": "assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff",
-          "exists": true,
-          "type": "css-url"
-        }
-      ],
-      "bytes": 87008
-    },
-    "assets/vendor/bootstrap-icons/bootstrap-icons.css": {
-      "direct_route_count": 9,
-      "imports": [],
-      "urls": [
-        {
-          "reference": "./fonts/bootstrap-icons.woff2?e34853135f9e39acf64315236852cd5a",
-          "path": "assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "./fonts/bootstrap-icons.woff?e34853135f9e39acf64315236852cd5a",
-          "path": "assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff",
-          "exists": true,
-          "type": "css-url"
-        }
-      ],
-      "bytes": 99556
-    },
-    "assets/vendor/aos/aos.css": {
-      "direct_route_count": 385,
-      "imports": [],
-      "urls": [],
-      "bytes": 26053
-    },
     "assets/css/zoho-lightbox.css": {
-      "direct_route_count": 153,
+      "direct_route_count": 229,
       "imports": [],
       "urls": [],
       "bytes": 2285
     },
     "assets/css/translate-calculator.css": {
-      "direct_route_count": 13,
+      "direct_route_count": 9,
       "imports": [],
       "urls": [],
-      "bytes": 3469
+      "bytes": 2662
     },
     "assets/css/sync-calculator.css": {
       "direct_route_count": 5,
       "imports": [],
       "urls": [],
-      "bytes": 2878
+      "bytes": 2363
     },
-    "assets/css/style.css": {
-      "direct_route_count": 426,
+    "assets/css/revenue-share-figures.css": {
+      "direct_route_count": 3,
+      "imports": [],
+      "urls": [],
+      "bytes": 3253
+    },
+    "assets/css/printable-terms.css": {
+      "direct_route_count": 84,
+      "imports": [],
+      "urls": [],
+      "bytes": 13268
+    },
+    "assets/css/nubart.css": {
+      "direct_route_count": 521,
+      "imports": [],
+      "urls": [],
+      "bytes": 21292
+    },
+    "assets/css/nubart-translate-pilot.css": {
+      "direct_route_count": 9,
+      "imports": [],
+      "urls": [],
+      "bytes": 16786
+    },
+    "assets/css/nubart-thankyou.css": {
+      "direct_route_count": 11,
+      "imports": [],
+      "urls": [],
+      "bytes": 660
+    },
+    "assets/css/nubart-sync.css": {
+      "direct_route_count": 5,
+      "imports": [],
+      "urls": [],
+      "bytes": 11372
+    },
+    "assets/css/nubart-quote-form.css": {
+      "direct_route_count": 4,
+      "imports": [],
+      "urls": [],
+      "bytes": 1165
+    },
+    "assets/css/nubart-motion.css": {
+      "direct_route_count": 7,
+      "imports": [],
+      "urls": [],
+      "bytes": 2681
+    },
+    "assets/css/nubart-motion-crew-sheet.css": {
+      "direct_route_count": 2,
+      "imports": [],
+      "urls": [],
+      "bytes": 508
+    },
+    "assets/css/nubart-live.css": {
+      "direct_route_count": 10,
+      "imports": [],
+      "urls": [],
+      "bytes": 15892
+    },
+    "assets/css/nubart-legacy-docs.css": {
+      "direct_route_count": 30,
+      "imports": [],
+      "urls": [],
+      "bytes": 19838
+    },
+    "assets/css/nubart-home.css": {
+      "direct_route_count": 10,
+      "imports": [],
+      "urls": [],
+      "bytes": 3515
+    },
+    "assets/css/nubart-guide.css": {
+      "direct_route_count": 24,
+      "imports": [],
+      "urls": [],
+      "bytes": 10027
+    },
+    "assets/css/nubart-guide-features.css": {
+      "direct_route_count": 9,
+      "imports": [],
+      "urls": [],
+      "bytes": 2806
+    },
+    "assets/css/nubart-guide-ai.css": {
+      "direct_route_count": 4,
+      "imports": [],
+      "urls": [],
+      "bytes": 17594
+    },
+    "assets/css/nubart-game.css": {
+      "direct_route_count": 5,
+      "imports": [],
+      "urls": [],
+      "bytes": 1811
+    },
+    "assets/css/nubart-fonts.css": {
+      "direct_route_count": 128,
       "imports": [],
       "urls": [
         {
-          "reference": "/assets/fonts/open-sans-v29-latin-300.eot",
-          "path": "assets/fonts/open-sans-v29-latin-300.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-300.eot?#iefix",
-          "path": "assets/fonts/open-sans-v29-latin-300.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
           "reference": "/assets/fonts/open-sans-v29-latin-300.woff2",
           "path": "assets/fonts/open-sans-v29-latin-300.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-300.woff",
-          "path": "assets/fonts/open-sans-v29-latin-300.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-300.ttf",
-          "path": "assets/fonts/open-sans-v29-latin-300.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-300.svg#OpenSans",
-          "path": "assets/fonts/open-sans-v29-latin-300.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-regular.eot",
-          "path": "assets/fonts/open-sans-v29-latin-regular.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-regular.eot?#iefix",
-          "path": "assets/fonts/open-sans-v29-latin-regular.eot",
           "exists": true,
           "type": "css-url"
         },
@@ -403,68 +364,8 @@
           "type": "css-url"
         },
         {
-          "reference": "/assets/fonts/open-sans-v29-latin-regular.woff",
-          "path": "assets/fonts/open-sans-v29-latin-regular.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-regular.ttf",
-          "path": "assets/fonts/open-sans-v29-latin-regular.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-regular.svg#OpenSans",
-          "path": "assets/fonts/open-sans-v29-latin-regular.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-500.eot",
-          "path": "assets/fonts/open-sans-v29-latin-500.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-500.eot?#iefix",
-          "path": "assets/fonts/open-sans-v29-latin-500.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
           "reference": "/assets/fonts/open-sans-v29-latin-500.woff2",
           "path": "assets/fonts/open-sans-v29-latin-500.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-500.woff",
-          "path": "assets/fonts/open-sans-v29-latin-500.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-500.ttf",
-          "path": "assets/fonts/open-sans-v29-latin-500.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-500.svg#OpenSans",
-          "path": "assets/fonts/open-sans-v29-latin-500.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-600.eot",
-          "path": "assets/fonts/open-sans-v29-latin-600.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-600.eot?#iefix",
-          "path": "assets/fonts/open-sans-v29-latin-600.eot",
           "exists": true,
           "type": "css-url"
         },
@@ -475,68 +376,8 @@
           "type": "css-url"
         },
         {
-          "reference": "/assets/fonts/open-sans-v29-latin-600.woff",
-          "path": "assets/fonts/open-sans-v29-latin-600.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-600.ttf",
-          "path": "assets/fonts/open-sans-v29-latin-600.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-600.svg#OpenSans",
-          "path": "assets/fonts/open-sans-v29-latin-600.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-700.eot",
-          "path": "assets/fonts/open-sans-v29-latin-700.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-700.eot?#iefix",
-          "path": "assets/fonts/open-sans-v29-latin-700.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
           "reference": "/assets/fonts/open-sans-v29-latin-700.woff2",
           "path": "assets/fonts/open-sans-v29-latin-700.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-700.woff",
-          "path": "assets/fonts/open-sans-v29-latin-700.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-700.ttf",
-          "path": "assets/fonts/open-sans-v29-latin-700.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-700.svg#OpenSans",
-          "path": "assets/fonts/open-sans-v29-latin-700.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-300italic.eot",
-          "path": "assets/fonts/open-sans-v29-latin-300italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-300italic.eot?#iefix",
-          "path": "assets/fonts/open-sans-v29-latin-300italic.eot",
           "exists": true,
           "type": "css-url"
         },
@@ -547,68 +388,8 @@
           "type": "css-url"
         },
         {
-          "reference": "/assets/fonts/open-sans-v29-latin-300italic.woff",
-          "path": "assets/fonts/open-sans-v29-latin-300italic.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-300italic.ttf",
-          "path": "assets/fonts/open-sans-v29-latin-300italic.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-300italic.svg#OpenSans",
-          "path": "assets/fonts/open-sans-v29-latin-300italic.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-italic.eot",
-          "path": "assets/fonts/open-sans-v29-latin-italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-italic.eot?#iefix",
-          "path": "assets/fonts/open-sans-v29-latin-italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
           "reference": "/assets/fonts/open-sans-v29-latin-italic.woff2",
           "path": "assets/fonts/open-sans-v29-latin-italic.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-italic.woff",
-          "path": "assets/fonts/open-sans-v29-latin-italic.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-italic.ttf",
-          "path": "assets/fonts/open-sans-v29-latin-italic.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-italic.svg#OpenSans",
-          "path": "assets/fonts/open-sans-v29-latin-italic.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-500italic.eot",
-          "path": "assets/fonts/open-sans-v29-latin-500italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-500italic.eot?#iefix",
-          "path": "assets/fonts/open-sans-v29-latin-500italic.eot",
           "exists": true,
           "type": "css-url"
         },
@@ -619,68 +400,8 @@
           "type": "css-url"
         },
         {
-          "reference": "/assets/fonts/open-sans-v29-latin-500italic.woff",
-          "path": "assets/fonts/open-sans-v29-latin-500italic.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-500italic.ttf",
-          "path": "assets/fonts/open-sans-v29-latin-500italic.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-500italic.svg#OpenSans",
-          "path": "assets/fonts/open-sans-v29-latin-500italic.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-600italic.eot",
-          "path": "assets/fonts/open-sans-v29-latin-600italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-600italic.eot?#iefix",
-          "path": "assets/fonts/open-sans-v29-latin-600italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
           "reference": "/assets/fonts/open-sans-v29-latin-600italic.woff2",
           "path": "assets/fonts/open-sans-v29-latin-600italic.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-600italic.woff",
-          "path": "assets/fonts/open-sans-v29-latin-600italic.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-600italic.ttf",
-          "path": "assets/fonts/open-sans-v29-latin-600italic.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-600italic.svg#OpenSans",
-          "path": "assets/fonts/open-sans-v29-latin-600italic.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-700italic.eot",
-          "path": "assets/fonts/open-sans-v29-latin-700italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-700italic.eot?#iefix",
-          "path": "assets/fonts/open-sans-v29-latin-700italic.eot",
           "exists": true,
           "type": "css-url"
         },
@@ -689,900 +410,60 @@
           "path": "assets/fonts/open-sans-v29-latin-700italic.woff2",
           "exists": true,
           "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-700italic.woff",
-          "path": "assets/fonts/open-sans-v29-latin-700italic.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-700italic.ttf",
-          "path": "assets/fonts/open-sans-v29-latin-700italic.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/open-sans-v29-latin-700italic.svg#OpenSans",
-          "path": "assets/fonts/open-sans-v29-latin-700italic.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-300.eot",
-          "path": "assets/fonts/raleway-v27-latin-300.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-300.eot?#iefix",
-          "path": "assets/fonts/raleway-v27-latin-300.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-300.woff2",
-          "path": "assets/fonts/raleway-v27-latin-300.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-300.woff",
-          "path": "assets/fonts/raleway-v27-latin-300.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-300.ttf",
-          "path": "assets/fonts/raleway-v27-latin-300.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-300.svg#Raleway",
-          "path": "assets/fonts/raleway-v27-latin-300.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-regular.eot",
-          "path": "assets/fonts/raleway-v27-latin-regular.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-regular.eot?#iefix",
-          "path": "assets/fonts/raleway-v27-latin-regular.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-regular.woff2",
-          "path": "assets/fonts/raleway-v27-latin-regular.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-regular.woff",
-          "path": "assets/fonts/raleway-v27-latin-regular.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-regular.ttf",
-          "path": "assets/fonts/raleway-v27-latin-regular.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-regular.svg#Raleway",
-          "path": "assets/fonts/raleway-v27-latin-regular.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-500.eot",
-          "path": "assets/fonts/raleway-v27-latin-500.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-500.eot?#iefix",
-          "path": "assets/fonts/raleway-v27-latin-500.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-500.woff2",
-          "path": "assets/fonts/raleway-v27-latin-500.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-500.woff",
-          "path": "assets/fonts/raleway-v27-latin-500.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-500.ttf",
-          "path": "assets/fonts/raleway-v27-latin-500.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-500.svg#Raleway",
-          "path": "assets/fonts/raleway-v27-latin-500.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-600.eot",
-          "path": "assets/fonts/raleway-v27-latin-600.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-600.eot?#iefix",
-          "path": "assets/fonts/raleway-v27-latin-600.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-600.woff2",
-          "path": "assets/fonts/raleway-v27-latin-600.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-600.woff",
-          "path": "assets/fonts/raleway-v27-latin-600.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-600.ttf",
-          "path": "assets/fonts/raleway-v27-latin-600.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-600.svg#Raleway",
-          "path": "assets/fonts/raleway-v27-latin-600.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-700.eot",
-          "path": "assets/fonts/raleway-v27-latin-700.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-700.eot?#iefix",
-          "path": "assets/fonts/raleway-v27-latin-700.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-700.woff2",
-          "path": "assets/fonts/raleway-v27-latin-700.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-700.woff",
-          "path": "assets/fonts/raleway-v27-latin-700.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-700.ttf",
-          "path": "assets/fonts/raleway-v27-latin-700.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-700.svg#Raleway",
-          "path": "assets/fonts/raleway-v27-latin-700.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-300italic.eot",
-          "path": "assets/fonts/raleway-v27-latin-300italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-300italic.eot?#iefix",
-          "path": "assets/fonts/raleway-v27-latin-300italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-300italic.woff2",
-          "path": "assets/fonts/raleway-v27-latin-300italic.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-300italic.woff",
-          "path": "assets/fonts/raleway-v27-latin-300italic.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-300italic.ttf",
-          "path": "assets/fonts/raleway-v27-latin-300italic.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-300italic.svg#Raleway",
-          "path": "assets/fonts/raleway-v27-latin-300italic.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-italic.eot",
-          "path": "assets/fonts/raleway-v27-latin-italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-italic.eot?#iefix",
-          "path": "assets/fonts/raleway-v27-latin-italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-italic.woff2",
-          "path": "assets/fonts/raleway-v27-latin-italic.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-italic.woff",
-          "path": "assets/fonts/raleway-v27-latin-italic.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-italic.ttf",
-          "path": "assets/fonts/raleway-v27-latin-italic.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-italic.svg#Raleway",
-          "path": "assets/fonts/raleway-v27-latin-italic.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-500italic.eot",
-          "path": "assets/fonts/raleway-v27-latin-500italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-500italic.eot?#iefix",
-          "path": "assets/fonts/raleway-v27-latin-500italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-500italic.woff2",
-          "path": "assets/fonts/raleway-v27-latin-500italic.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-500italic.woff",
-          "path": "assets/fonts/raleway-v27-latin-500italic.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-500italic.ttf",
-          "path": "assets/fonts/raleway-v27-latin-500italic.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-500italic.svg#Raleway",
-          "path": "assets/fonts/raleway-v27-latin-500italic.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-600italic.eot",
-          "path": "assets/fonts/raleway-v27-latin-600italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-600italic.eot?#iefix",
-          "path": "assets/fonts/raleway-v27-latin-600italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-600italic.woff2",
-          "path": "assets/fonts/raleway-v27-latin-600italic.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-600italic.woff",
-          "path": "assets/fonts/raleway-v27-latin-600italic.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-600italic.ttf",
-          "path": "assets/fonts/raleway-v27-latin-600italic.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-600italic.svg#Raleway",
-          "path": "assets/fonts/raleway-v27-latin-600italic.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-700italic.eot",
-          "path": "assets/fonts/raleway-v27-latin-700italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-700italic.eot?#iefix",
-          "path": "assets/fonts/raleway-v27-latin-700italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-700italic.woff2",
-          "path": "assets/fonts/raleway-v27-latin-700italic.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-700italic.woff",
-          "path": "assets/fonts/raleway-v27-latin-700italic.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-700italic.ttf",
-          "path": "assets/fonts/raleway-v27-latin-700italic.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/raleway-v27-latin-700italic.svg#Raleway",
-          "path": "assets/fonts/raleway-v27-latin-700italic.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-300.eot",
-          "path": "assets/fonts/poppins-v20-latin-300.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-300.eot?#iefix",
-          "path": "assets/fonts/poppins-v20-latin-300.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-300.woff2",
-          "path": "assets/fonts/poppins-v20-latin-300.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-300.woff",
-          "path": "assets/fonts/poppins-v20-latin-300.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-300.ttf",
-          "path": "assets/fonts/poppins-v20-latin-300.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-300.svg#Poppins",
-          "path": "assets/fonts/poppins-v20-latin-300.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-300italic.eot",
-          "path": "assets/fonts/poppins-v20-latin-300italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-300italic.eot?#iefix",
-          "path": "assets/fonts/poppins-v20-latin-300italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-300italic.woff2",
-          "path": "assets/fonts/poppins-v20-latin-300italic.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-300italic.woff",
-          "path": "assets/fonts/poppins-v20-latin-300italic.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-300italic.ttf",
-          "path": "assets/fonts/poppins-v20-latin-300italic.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-300italic.svg#Poppins",
-          "path": "assets/fonts/poppins-v20-latin-300italic.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-regular.eot",
-          "path": "assets/fonts/poppins-v20-latin-regular.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-regular.eot?#iefix",
-          "path": "assets/fonts/poppins-v20-latin-regular.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-regular.woff2",
-          "path": "assets/fonts/poppins-v20-latin-regular.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-regular.woff",
-          "path": "assets/fonts/poppins-v20-latin-regular.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-regular.ttf",
-          "path": "assets/fonts/poppins-v20-latin-regular.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-regular.svg#Poppins",
-          "path": "assets/fonts/poppins-v20-latin-regular.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-italic.eot",
-          "path": "assets/fonts/poppins-v20-latin-italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-italic.eot?#iefix",
-          "path": "assets/fonts/poppins-v20-latin-italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-italic.woff2",
-          "path": "assets/fonts/poppins-v20-latin-italic.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-italic.woff",
-          "path": "assets/fonts/poppins-v20-latin-italic.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-italic.ttf",
-          "path": "assets/fonts/poppins-v20-latin-italic.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-italic.svg#Poppins",
-          "path": "assets/fonts/poppins-v20-latin-italic.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-500.eot",
-          "path": "assets/fonts/poppins-v20-latin-500.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-500.eot?#iefix",
-          "path": "assets/fonts/poppins-v20-latin-500.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-500.woff2",
-          "path": "assets/fonts/poppins-v20-latin-500.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-500.woff",
-          "path": "assets/fonts/poppins-v20-latin-500.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-500.ttf",
-          "path": "assets/fonts/poppins-v20-latin-500.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-500.svg#Poppins",
-          "path": "assets/fonts/poppins-v20-latin-500.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-500italic.eot",
-          "path": "assets/fonts/poppins-v20-latin-500italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-500italic.eot?#iefix",
-          "path": "assets/fonts/poppins-v20-latin-500italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-500italic.woff2",
-          "path": "assets/fonts/poppins-v20-latin-500italic.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-500italic.woff",
-          "path": "assets/fonts/poppins-v20-latin-500italic.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-500italic.ttf",
-          "path": "assets/fonts/poppins-v20-latin-500italic.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-500italic.svg#Poppins",
-          "path": "assets/fonts/poppins-v20-latin-500italic.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-600.eot",
-          "path": "assets/fonts/poppins-v20-latin-600.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-600.eot?#iefix",
-          "path": "assets/fonts/poppins-v20-latin-600.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-600.woff2",
-          "path": "assets/fonts/poppins-v20-latin-600.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-600.woff",
-          "path": "assets/fonts/poppins-v20-latin-600.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-600.ttf",
-          "path": "assets/fonts/poppins-v20-latin-600.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-600.svg#Poppins",
-          "path": "assets/fonts/poppins-v20-latin-600.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-600italic.eot",
-          "path": "assets/fonts/poppins-v20-latin-600italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-600italic.eot?#iefix",
-          "path": "assets/fonts/poppins-v20-latin-600italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-600italic.woff2",
-          "path": "assets/fonts/poppins-v20-latin-600italic.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-600italic.woff",
-          "path": "assets/fonts/poppins-v20-latin-600italic.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-600italic.ttf",
-          "path": "assets/fonts/poppins-v20-latin-600italic.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-600italic.svg#Poppins",
-          "path": "assets/fonts/poppins-v20-latin-600italic.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-700.eot",
-          "path": "assets/fonts/poppins-v20-latin-700.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-700.eot?#iefix",
-          "path": "assets/fonts/poppins-v20-latin-700.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-700.woff2",
-          "path": "assets/fonts/poppins-v20-latin-700.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-700.woff",
-          "path": "assets/fonts/poppins-v20-latin-700.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-700.ttf",
-          "path": "assets/fonts/poppins-v20-latin-700.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-700.svg#Poppins",
-          "path": "assets/fonts/poppins-v20-latin-700.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-700italic.eot",
-          "path": "assets/fonts/poppins-v20-latin-700italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-700italic.eot?#iefix",
-          "path": "assets/fonts/poppins-v20-latin-700italic.eot",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-700italic.woff2",
-          "path": "assets/fonts/poppins-v20-latin-700italic.woff2",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-700italic.woff",
-          "path": "assets/fonts/poppins-v20-latin-700italic.woff",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-700italic.ttf",
-          "path": "assets/fonts/poppins-v20-latin-700italic.ttf",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "/assets/fonts/poppins-v20-latin-700italic.svg#Poppins",
-          "path": "assets/fonts/poppins-v20-latin-700italic.svg",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "../img/hero-bg.webp",
-          "path": "assets/img/hero-bg.webp",
-          "exists": true,
-          "type": "css-url"
-        },
-        {
-          "reference": "../assets/img/about-boxes-bg1.jpg",
-          "path": "assets/assets/img/about-boxes-bg1.jpg",
-          "exists": false,
-          "type": "css-url"
-        },
-        {
-          "reference": "../assets/img/testimonials-bg2.webp",
-          "path": "assets/assets/img/testimonials-bg2.webp",
-          "exists": false,
-          "type": "css-url"
         }
       ],
-      "bytes": 57117
-    },
-    "assets/css/revenue-share-figures.css": {
-      "direct_route_count": 3,
-      "imports": [],
-      "urls": [],
-      "bytes": 3253
-    },
-    "assets/css/printable-terms.css": {
-      "direct_route_count": 92,
-      "imports": [],
-      "urls": [],
-      "bytes": 12942
-    },
-    "assets/css/portfolio-customers.css": {
-      "direct_route_count": 8,
-      "imports": [],
-      "urls": [],
-      "bytes": 3463
-    },
-    "assets/css/nubart.css": {
-      "direct_route_count": 114,
-      "imports": [],
-      "urls": [],
-      "bytes": 18060
-    },
-    "assets/css/nubart-translate-pilot.css": {
-      "direct_route_count": 1,
-      "imports": [],
-      "urls": [],
-      "bytes": 8610
-    },
-    "assets/css/nubart-thankyou.css": {
-      "direct_route_count": 1,
-      "imports": [],
-      "urls": [],
-      "bytes": 660
-    },
-    "assets/css/nubart-sync.css": {
-      "direct_route_count": 1,
-      "imports": [],
-      "urls": [],
-      "bytes": 4936
-    },
-    "assets/css/nubart-motion.css": {
-      "direct_route_count": 1,
-      "imports": [],
-      "urls": [],
-      "bytes": 1288
-    },
-    "assets/css/nubart-motion-crew-sheet.css": {
-      "direct_route_count": 1,
-      "imports": [],
-      "urls": [],
-      "bytes": 508
-    },
-    "assets/css/nubart-live.css": {
-      "direct_route_count": 1,
-      "imports": [],
-      "urls": [],
-      "bytes": 5761
-    },
-    "assets/css/nubart-home.css": {
-      "direct_route_count": 1,
-      "imports": [],
-      "urls": [],
-      "bytes": 1851
-    },
-    "assets/css/nubart-guide.css": {
-      "direct_route_count": 5,
-      "imports": [],
-      "urls": [],
-      "bytes": 5421
-    },
-    "assets/css/nubart-guide-features.css": {
-      "direct_route_count": 1,
-      "imports": [],
-      "urls": [],
-      "bytes": 2806
-    },
-    "assets/css/nubart-guide-ai.css": {
-      "direct_route_count": 1,
-      "imports": [],
-      "urls": [],
-      "bytes": 16911
-    },
-    "assets/css/nubart-game.css": {
-      "direct_route_count": 1,
-      "imports": [],
-      "urls": [],
-      "bytes": 1350
+      "bytes": 1844
     },
     "assets/css/nubart-document.css": {
-      "direct_route_count": 1,
+      "direct_route_count": 64,
       "imports": [],
       "urls": [],
-      "bytes": 4843
+      "bytes": 8749
     },
     "assets/css/nubart-customers.css": {
-      "direct_route_count": 1,
+      "direct_route_count": 9,
       "imports": [],
       "urls": [],
-      "bytes": 2875
+      "bytes": 2958
     },
     "assets/css/nubart-customer-detail.css": {
-      "direct_route_count": 29,
+      "direct_route_count": 120,
       "imports": [],
       "urls": [],
       "bytes": 2253
     },
     "assets/css/nubart-contact.css": {
-      "direct_route_count": 1,
+      "direct_route_count": 11,
       "imports": [],
       "urls": [],
       "bytes": 794
     },
-    "assets/css/nubart-chrome.css": {
-      "direct_route_count": 85,
+    "assets/css/nubart-compare-status.css": {
+      "direct_route_count": 1,
       "imports": [],
       "urls": [],
-      "bytes": 35846
+      "bytes": 688
+    },
+    "assets/css/nubart-chrome.css": {
+      "direct_route_count": 426,
+      "imports": [],
+      "urls": [],
+      "bytes": 36434
     },
     "assets/css/nubart-blog.css": {
-      "direct_route_count": 1,
+      "direct_route_count": 9,
       "imports": [],
       "urls": [],
       "bytes": 2599
     },
     "assets/css/nubart-article.css": {
-      "direct_route_count": 76,
+      "direct_route_count": 325,
       "imports": [],
       "urls": [],
-      "bytes": 8734
+      "bytes": 9199
     },
     "assets/css/nubart-about.css": {
-      "direct_route_count": 1,
+      "direct_route_count": 9,
       "imports": [],
       "urls": [],
       "bytes": 2746
@@ -1591,19 +472,13 @@
       "direct_route_count": 7,
       "imports": [],
       "urls": [],
-      "bytes": 3200
+      "bytes": 2431
     },
     "assets/css/demos-trials.css": {
       "direct_route_count": 32,
       "imports": [],
       "urls": [],
-      "bytes": 30824
-    },
-    "assets/css/custom.css": {
-      "direct_route_count": 418,
-      "imports": [],
-      "urls": [],
-      "bytes": 58733
+      "bytes": 31674
     },
     "assets/css/crew-sheet-a5.css": {
       "direct_route_count": 2,
@@ -1616,17 +491,11 @@
       "imports": [],
       "urls": [],
       "bytes": 6101
-    },
-    "assets/css/blog-filter.css": {
-      "direct_route_count": 8,
-      "imports": [],
-      "urls": [],
-      "bytes": 1234
     }
   },
   "js_graph": {
     "js/cookieconsent-config.js": {
-      "direct_route_count": 459,
+      "direct_route_count": 463,
       "modules": [
         {
           "reference": "https://cdn.jsdelivr.net/gh/orestbida/cookieconsent@3.0.1/dist/cookieconsent.esm.js",
@@ -1637,56 +506,38 @@
       "literal_loaders": [],
       "bytes": 22338
     },
-    "assets/vendor/swiper/swiper-bundle.min.js": {
-      "direct_route_count": 378,
-      "modules": [],
-      "literal_loaders": [],
-      "bytes": 135167
-    },
     "assets/vendor/purecounter/purecounter.js": {
-      "direct_route_count": 31,
+      "direct_route_count": 2,
       "modules": [],
       "literal_loaders": [],
       "bytes": 5002
     },
     "assets/vendor/lazysizes/lazysizes.min.js": {
-      "direct_route_count": 363,
+      "direct_route_count": 41,
       "modules": [],
       "literal_loaders": [],
       "bytes": 7889
     },
     "assets/vendor/isotope-layout/isotope.pkgd.min.js": {
-      "direct_route_count": 378,
+      "direct_route_count": 21,
       "modules": [],
       "literal_loaders": [],
       "bytes": 35445
     },
     "assets/vendor/glightbox/js/glightbox.min.js": {
-      "direct_route_count": 396,
+      "direct_route_count": 120,
       "modules": [],
       "literal_loaders": [],
       "bytes": 56222
     },
-    "assets/vendor/bootstrap/js/bootstrap.bundle.min.js": {
-      "direct_route_count": 368,
-      "modules": [],
-      "literal_loaders": [],
-      "bytes": 78129
-    },
-    "assets/vendor/aos/aos.js": {
-      "direct_route_count": 385,
-      "modules": [],
-      "literal_loaders": [],
-      "bytes": 14690
-    },
     "assets/js/zoho-lightbox.js": {
-      "direct_route_count": 153,
+      "direct_route_count": 229,
       "modules": [],
       "literal_loaders": [],
       "bytes": 7233
     },
     "assets/js/translate-pilot.js": {
-      "direct_route_count": 1,
+      "direct_route_count": 9,
       "modules": [],
       "literal_loaders": [],
       "bytes": 3678
@@ -1695,22 +546,22 @@
       "direct_route_count": 9,
       "modules": [],
       "literal_loaders": [],
-      "bytes": 16377
+      "bytes": 15673
     },
     "assets/js/sync-calculator.js": {
       "direct_route_count": 5,
       "modules": [],
       "literal_loaders": [],
-      "bytes": 11348
+      "bytes": 10835
     },
-    "assets/js/portfolio-filters.js": {
-      "direct_route_count": 8,
+    "assets/js/nubart-legacy-docs.js": {
+      "direct_route_count": 30,
       "modules": [],
       "literal_loaders": [],
-      "bytes": 2743
+      "bytes": 4591
     },
     "assets/js/nubart-hubspot.js": {
-      "direct_route_count": 6,
+      "direct_route_count": 31,
       "modules": [],
       "literal_loaders": [
         {
@@ -1721,77 +572,65 @@
       ],
       "bytes": 3585
     },
+    "assets/js/nubart-guide-features.js": {
+      "direct_route_count": 9,
+      "modules": [],
+      "literal_loaders": [],
+      "bytes": 1649
+    },
     "assets/js/nubart-customers.js": {
-      "direct_route_count": 1,
+      "direct_route_count": 9,
       "modules": [],
       "literal_loaders": [],
       "bytes": 2253
     },
     "assets/js/nubart-chrome.js": {
-      "direct_route_count": 96,
+      "direct_route_count": 474,
       "modules": [],
       "literal_loaders": [],
-      "bytes": 10163
-    },
-    "assets/js/mdb.min.js": {
-      "direct_route_count": 14,
-      "modules": [],
-      "literal_loaders": [],
-      "bytes": 153364
-    },
-    "assets/js/main.js": {
-      "direct_route_count": 29,
-      "modules": [],
-      "literal_loaders": [],
-      "bytes": 6440
-    },
-    "assets/js/main-min.js": {
-      "direct_route_count": 356,
-      "modules": [],
-      "literal_loaders": [],
-      "bytes": 3901
+      "bytes": 10478
     },
     "assets/js/live-calculator.js": {
       "direct_route_count": 1,
       "modules": [],
       "literal_loaders": [],
-      "bytes": 13975
+      "bytes": 13552
     },
     "assets/js/live-calculator-pl.js": {
       "direct_route_count": 1,
       "modules": [],
       "literal_loaders": [],
-      "bytes": 14247
+      "bytes": 13824
     },
     "assets/js/live-calculator-nl.js": {
       "direct_route_count": 1,
       "modules": [],
       "literal_loaders": [],
-      "bytes": 14135
+      "bytes": 13712
     },
     "assets/js/live-calculator-it.js": {
       "direct_route_count": 1,
       "modules": [],
       "literal_loaders": [],
-      "bytes": 14169
+      "bytes": 13746
     },
     "assets/js/live-calculator-fr.js": {
       "direct_route_count": 1,
       "modules": [],
       "literal_loaders": [],
-      "bytes": 14279
+      "bytes": 13856
     },
     "assets/js/live-calculator-es.js": {
       "direct_route_count": 1,
       "modules": [],
       "literal_loaders": [],
-      "bytes": 14228
+      "bytes": 13805
     },
     "assets/js/live-calculator-de.js": {
       "direct_route_count": 1,
       "modules": [],
       "literal_loaders": [],
-      "bytes": 14188
+      "bytes": 13765
     },
     "assets/js/demos-trials.js": {
       "direct_route_count": 27,
@@ -1826,29 +665,6 @@
   },
   "assets": [
     {
-      "path": "assets/assets/img/about-boxes-bg1.jpg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": null
-    },
-    {
-      "path": "assets/assets/img/testimonials-bg2.webp",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": null
-    },
-    {
-      "path": "assets/css/blog-filter.css",
-      "direct_route_count": 8,
-      "reachable_route_count": 8,
-      "direct_reference_kinds": [
-        "stylesheet"
-      ],
-      "bytes": 1234
-    },
-    {
       "path": "assets/css/breakeven-calculator-nubart-guide.css",
       "direct_route_count": 3,
       "reachable_route_count": 3,
@@ -1867,22 +683,13 @@
       "bytes": 4400
     },
     {
-      "path": "assets/css/custom.css",
-      "direct_route_count": 418,
-      "reachable_route_count": 418,
-      "direct_reference_kinds": [
-        "stylesheet"
-      ],
-      "bytes": 58733
-    },
-    {
       "path": "assets/css/demos-trials.css",
       "direct_route_count": 32,
       "reachable_route_count": 32,
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 30824
+      "bytes": 31674
     },
     {
       "path": "assets/css/live-calculator.css",
@@ -1891,12 +698,12 @@
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 3200
+      "bytes": 2431
     },
     {
       "path": "assets/css/nubart-about.css",
-      "direct_route_count": 1,
-      "reachable_route_count": 1,
+      "direct_route_count": 9,
+      "reachable_route_count": 9,
       "direct_reference_kinds": [
         "stylesheet"
       ],
@@ -1904,17 +711,17 @@
     },
     {
       "path": "assets/css/nubart-article.css",
-      "direct_route_count": 76,
-      "reachable_route_count": 76,
+      "direct_route_count": 325,
+      "reachable_route_count": 325,
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 8734
+      "bytes": 9199
     },
     {
       "path": "assets/css/nubart-blog.css",
-      "direct_route_count": 1,
-      "reachable_route_count": 1,
+      "direct_route_count": 9,
+      "reachable_route_count": 9,
       "direct_reference_kinds": [
         "stylesheet"
       ],
@@ -1922,17 +729,26 @@
     },
     {
       "path": "assets/css/nubart-chrome.css",
-      "direct_route_count": 85,
-      "reachable_route_count": 85,
+      "direct_route_count": 426,
+      "reachable_route_count": 426,
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 35846
+      "bytes": 36434
+    },
+    {
+      "path": "assets/css/nubart-compare-status.css",
+      "direct_route_count": 1,
+      "reachable_route_count": 1,
+      "direct_reference_kinds": [
+        "stylesheet"
+      ],
+      "bytes": 688
     },
     {
       "path": "assets/css/nubart-contact.css",
-      "direct_route_count": 1,
-      "reachable_route_count": 1,
+      "direct_route_count": 11,
+      "reachable_route_count": 11,
       "direct_reference_kinds": [
         "stylesheet"
       ],
@@ -1940,8 +756,8 @@
     },
     {
       "path": "assets/css/nubart-customer-detail.css",
-      "direct_route_count": 29,
-      "reachable_route_count": 29,
+      "direct_route_count": 120,
+      "reachable_route_count": 120,
       "direct_reference_kinds": [
         "stylesheet"
       ],
@@ -1949,44 +765,53 @@
     },
     {
       "path": "assets/css/nubart-customers.css",
-      "direct_route_count": 1,
-      "reachable_route_count": 1,
+      "direct_route_count": 9,
+      "reachable_route_count": 9,
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 2875
+      "bytes": 2958
     },
     {
       "path": "assets/css/nubart-document.css",
-      "direct_route_count": 1,
-      "reachable_route_count": 1,
+      "direct_route_count": 64,
+      "reachable_route_count": 64,
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 4843
+      "bytes": 8749
+    },
+    {
+      "path": "assets/css/nubart-fonts.css",
+      "direct_route_count": 128,
+      "reachable_route_count": 128,
+      "direct_reference_kinds": [
+        "stylesheet"
+      ],
+      "bytes": 1844
     },
     {
       "path": "assets/css/nubart-game.css",
-      "direct_route_count": 1,
-      "reachable_route_count": 1,
+      "direct_route_count": 5,
+      "reachable_route_count": 5,
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 1350
+      "bytes": 1811
     },
     {
       "path": "assets/css/nubart-guide-ai.css",
-      "direct_route_count": 1,
-      "reachable_route_count": 1,
+      "direct_route_count": 4,
+      "reachable_route_count": 4,
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 16911
+      "bytes": 17594
     },
     {
       "path": "assets/css/nubart-guide-features.css",
-      "direct_route_count": 1,
-      "reachable_route_count": 1,
+      "direct_route_count": 9,
+      "reachable_route_count": 9,
       "direct_reference_kinds": [
         "stylesheet"
       ],
@@ -1994,35 +819,44 @@
     },
     {
       "path": "assets/css/nubart-guide.css",
-      "direct_route_count": 5,
-      "reachable_route_count": 5,
+      "direct_route_count": 24,
+      "reachable_route_count": 24,
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 5421
+      "bytes": 10027
     },
     {
       "path": "assets/css/nubart-home.css",
-      "direct_route_count": 1,
-      "reachable_route_count": 1,
+      "direct_route_count": 10,
+      "reachable_route_count": 10,
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 1851
+      "bytes": 3515
+    },
+    {
+      "path": "assets/css/nubart-legacy-docs.css",
+      "direct_route_count": 30,
+      "reachable_route_count": 30,
+      "direct_reference_kinds": [
+        "stylesheet"
+      ],
+      "bytes": 19838
     },
     {
       "path": "assets/css/nubart-live.css",
-      "direct_route_count": 1,
-      "reachable_route_count": 1,
+      "direct_route_count": 10,
+      "reachable_route_count": 10,
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 5761
+      "bytes": 15892
     },
     {
       "path": "assets/css/nubart-motion-crew-sheet.css",
-      "direct_route_count": 1,
-      "reachable_route_count": 1,
+      "direct_route_count": 2,
+      "reachable_route_count": 2,
       "direct_reference_kinds": [
         "stylesheet"
       ],
@@ -2030,26 +864,35 @@
     },
     {
       "path": "assets/css/nubart-motion.css",
-      "direct_route_count": 1,
-      "reachable_route_count": 1,
+      "direct_route_count": 7,
+      "reachable_route_count": 7,
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 1288
+      "bytes": 2681
+    },
+    {
+      "path": "assets/css/nubart-quote-form.css",
+      "direct_route_count": 4,
+      "reachable_route_count": 4,
+      "direct_reference_kinds": [
+        "stylesheet"
+      ],
+      "bytes": 1165
     },
     {
       "path": "assets/css/nubart-sync.css",
-      "direct_route_count": 1,
-      "reachable_route_count": 1,
+      "direct_route_count": 5,
+      "reachable_route_count": 5,
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 4936
+      "bytes": 11372
     },
     {
       "path": "assets/css/nubart-thankyou.css",
-      "direct_route_count": 1,
-      "reachable_route_count": 1,
+      "direct_route_count": 11,
+      "reachable_route_count": 11,
       "direct_reference_kinds": [
         "stylesheet"
       ],
@@ -2057,39 +900,30 @@
     },
     {
       "path": "assets/css/nubart-translate-pilot.css",
-      "direct_route_count": 1,
-      "reachable_route_count": 1,
+      "direct_route_count": 9,
+      "reachable_route_count": 9,
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 8610
+      "bytes": 16786
     },
     {
       "path": "assets/css/nubart.css",
-      "direct_route_count": 114,
-      "reachable_route_count": 114,
+      "direct_route_count": 521,
+      "reachable_route_count": 521,
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 18060
-    },
-    {
-      "path": "assets/css/portfolio-customers.css",
-      "direct_route_count": 8,
-      "reachable_route_count": 8,
-      "direct_reference_kinds": [
-        "stylesheet"
-      ],
-      "bytes": 3463
+      "bytes": 21292
     },
     {
       "path": "assets/css/printable-terms.css",
-      "direct_route_count": 92,
-      "reachable_route_count": 92,
+      "direct_route_count": 84,
+      "reachable_route_count": 84,
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 12942
+      "bytes": 13268
     },
     {
       "path": "assets/css/revenue-share-figures.css",
@@ -2101,1097 +935,101 @@
       "bytes": 3253
     },
     {
-      "path": "assets/css/style.css",
-      "direct_route_count": 426,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [
-        "stylesheet"
-      ],
-      "bytes": 57117
-    },
-    {
       "path": "assets/css/sync-calculator.css",
       "direct_route_count": 5,
       "reachable_route_count": 5,
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 2878
+      "bytes": 2363
     },
     {
       "path": "assets/css/translate-calculator.css",
-      "direct_route_count": 13,
-      "reachable_route_count": 13,
+      "direct_route_count": 9,
+      "reachable_route_count": 9,
       "direct_reference_kinds": [
         "stylesheet"
       ],
-      "bytes": 3469
+      "bytes": 2662
     },
     {
       "path": "assets/css/zoho-lightbox.css",
-      "direct_route_count": 153,
-      "reachable_route_count": 153,
+      "direct_route_count": 229,
+      "reachable_route_count": 229,
       "direct_reference_kinds": [
         "stylesheet"
       ],
       "bytes": 2285
     },
     {
-      "path": "assets/fonts/open-sans-v29-latin-300.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 18317
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-300.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 59394
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-300.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 31436
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-300.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 20748
-    },
-    {
       "path": "assets/fonts/open-sans-v29-latin-300.woff2",
       "direct_route_count": 0,
-      "reachable_route_count": 426,
+      "reachable_route_count": 128,
       "direct_reference_kinds": [],
       "bytes": 16812
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-300italic.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 19619
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-300italic.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 65955
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-300italic.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 33520
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-300italic.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 21928
     },
     {
       "path": "assets/fonts/open-sans-v29-latin-300italic.woff2",
       "direct_route_count": 0,
-      "reachable_route_count": 426,
+      "reachable_route_count": 128,
       "direct_reference_kinds": [],
       "bytes": 17828
     },
     {
-      "path": "assets/fonts/open-sans-v29-latin-500.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 18357
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-500.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 60014
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-500.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 31408
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-500.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 20772
-    },
-    {
       "path": "assets/fonts/open-sans-v29-latin-500.woff2",
       "direct_route_count": 0,
-      "reachable_route_count": 426,
+      "reachable_route_count": 128,
       "direct_reference_kinds": [],
       "bytes": 16812
     },
     {
-      "path": "assets/fonts/open-sans-v29-latin-500italic.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 19700
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-500italic.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 66010
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-500italic.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 33464
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-500italic.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 21868
-    },
-    {
       "path": "assets/fonts/open-sans-v29-latin-500italic.woff2",
       "direct_route_count": 0,
-      "reachable_route_count": 426,
+      "reachable_route_count": 128,
       "direct_reference_kinds": [],
       "bytes": 17896
     },
     {
-      "path": "assets/fonts/open-sans-v29-latin-600.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 18300
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-600.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 60014
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-600.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 31416
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-600.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 20664
-    },
-    {
       "path": "assets/fonts/open-sans-v29-latin-600.woff2",
       "direct_route_count": 0,
-      "reachable_route_count": 426,
+      "reachable_route_count": 128,
       "direct_reference_kinds": [],
       "bytes": 16796
     },
     {
-      "path": "assets/fonts/open-sans-v29-latin-600italic.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 19614
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-600italic.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 65987
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-600italic.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 33456
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-600italic.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 21812
-    },
-    {
       "path": "assets/fonts/open-sans-v29-latin-600italic.woff2",
       "direct_route_count": 0,
-      "reachable_route_count": 426,
+      "reachable_route_count": 128,
       "direct_reference_kinds": [],
       "bytes": 17836
     },
     {
-      "path": "assets/fonts/open-sans-v29-latin-700.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 17855
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-700.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 60000
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-700.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 31420
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-700.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 20164
-    },
-    {
       "path": "assets/fonts/open-sans-v29-latin-700.woff2",
       "direct_route_count": 0,
-      "reachable_route_count": 426,
+      "reachable_route_count": 128,
       "direct_reference_kinds": [],
       "bytes": 16360
     },
     {
-      "path": "assets/fonts/open-sans-v29-latin-700italic.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 19102
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-700italic.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 65948
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-700italic.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 33340
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-700italic.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 21244
-    },
-    {
       "path": "assets/fonts/open-sans-v29-latin-700italic.woff2",
       "direct_route_count": 0,
-      "reachable_route_count": 426,
+      "reachable_route_count": 128,
       "direct_reference_kinds": [],
       "bytes": 17396
     },
     {
-      "path": "assets/fonts/open-sans-v29-latin-italic.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 19602
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-italic.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 65977
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-italic.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 33344
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-italic.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 21848
-    },
-    {
       "path": "assets/fonts/open-sans-v29-latin-italic.woff2",
       "direct_route_count": 0,
-      "reachable_route_count": 426,
+      "reachable_route_count": 128,
       "direct_reference_kinds": [],
       "bytes": 17816
     },
     {
-      "path": "assets/fonts/open-sans-v29-latin-regular.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 18273
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-regular.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 59998
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-regular.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 31380
-    },
-    {
-      "path": "assets/fonts/open-sans-v29-latin-regular.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 20704
-    },
-    {
       "path": "assets/fonts/open-sans-v29-latin-regular.woff2",
       "direct_route_count": 0,
-      "reachable_route_count": 426,
+      "reachable_route_count": 128,
       "direct_reference_kinds": [],
       "bytes": 16720
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-300.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 8598
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-300.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 52673
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-300.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 16172
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-300.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 10500
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-300.woff2",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 7840
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-300italic.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 9584
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-300italic.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 57713
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-300italic.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 17432
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-300italic.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 11572
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-300italic.woff2",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 8712
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-500.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 8496
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-500.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 52767
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-500.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 16100
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-500.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 10376
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-500.woff2",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 7748
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-500italic.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 9369
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-500italic.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 57719
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-500italic.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 17360
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-500italic.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 11340
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-500italic.woff2",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 8504
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-600.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 8750
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-600.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 52524
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-600.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 16044
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-600.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 10604
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-600.woff2",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 8000
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-600italic.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 9594
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-600italic.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 57594
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-600italic.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 17296
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-600italic.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 11556
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-600italic.woff2",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 8724
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-700.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 8522
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-700.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 51619
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-700.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 15816
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-700.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 10436
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-700.woff2",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 7816
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-700italic.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 9428
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-700italic.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 56982
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-700italic.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 17104
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-700italic.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 11424
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-700italic.woff2",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 8596
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-italic.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 9513
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-italic.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 57798
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-italic.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 17340
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-italic.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 11476
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-italic.woff2",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 8668
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-regular.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 8633
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-regular.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 52843
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-regular.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 16148
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-regular.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 10536
-    },
-    {
-      "path": "assets/fonts/poppins-v20-latin-regular.woff2",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 7884
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-300.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 24569
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-300.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 51952
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-300.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 46780
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-300.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 25776
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-300.woff2",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 21212
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-300italic.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 25004
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-300italic.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 55796
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-300italic.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 46200
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-300italic.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 26228
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-300italic.woff2",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 21552
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-500.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 24038
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-500.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 52213
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-500.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 46748
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-500.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 25336
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-500.woff2",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 20796
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-500italic.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 24349
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-500italic.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 56088
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-500italic.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 46200
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-500italic.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 25604
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-500italic.woff2",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 21016
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-600.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 25033
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-600.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 52288
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-600.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 46796
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-600.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 26176
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-600.woff2",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 21536
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-600italic.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 25427
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-600italic.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 56187
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-600italic.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 46244
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-600italic.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 26552
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-600italic.woff2",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 21724
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-700.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 25011
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-700.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 52479
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-700.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 46708
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-700.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 26220
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-700.woff2",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 21456
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-700italic.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 25394
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-700italic.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 56410
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-700italic.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 46128
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-700italic.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 26576
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-700italic.woff2",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 21704
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-italic.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 24982
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-italic.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 55912
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-italic.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 46104
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-italic.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 26216
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-italic.woff2",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 21480
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-regular.eot",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 24669
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-regular.svg",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 52121
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-regular.ttf",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 46760
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-regular.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 25896
-    },
-    {
-      "path": "assets/fonts/raleway-v27-latin-regular.woff2",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 21264
-    },
-    {
-      "path": "assets/img/hero-bg.webp",
-      "direct_route_count": 0,
-      "reachable_route_count": 426,
-      "direct_reference_kinds": [],
-      "bytes": 87724
     },
     {
       "path": "assets/js/blog-filter.js",
@@ -3245,7 +1083,7 @@
       "direct_reference_kinds": [
         "script"
       ],
-      "bytes": 14188
+      "bytes": 13765
     },
     {
       "path": "assets/js/live-calculator-es.js",
@@ -3254,7 +1092,7 @@
       "direct_reference_kinds": [
         "script"
       ],
-      "bytes": 14228
+      "bytes": 13805
     },
     {
       "path": "assets/js/live-calculator-fr.js",
@@ -3263,7 +1101,7 @@
       "direct_reference_kinds": [
         "script"
       ],
-      "bytes": 14279
+      "bytes": 13856
     },
     {
       "path": "assets/js/live-calculator-it.js",
@@ -3272,7 +1110,7 @@
       "direct_reference_kinds": [
         "script"
       ],
-      "bytes": 14169
+      "bytes": 13746
     },
     {
       "path": "assets/js/live-calculator-nl.js",
@@ -3281,7 +1119,7 @@
       "direct_reference_kinds": [
         "script"
       ],
-      "bytes": 14135
+      "bytes": 13712
     },
     {
       "path": "assets/js/live-calculator-pl.js",
@@ -3290,7 +1128,7 @@
       "direct_reference_kinds": [
         "script"
       ],
-      "bytes": 14247
+      "bytes": 13824
     },
     {
       "path": "assets/js/live-calculator.js",
@@ -3299,70 +1137,52 @@
       "direct_reference_kinds": [
         "script"
       ],
-      "bytes": 13975
-    },
-    {
-      "path": "assets/js/main-min.js",
-      "direct_route_count": 356,
-      "reachable_route_count": 356,
-      "direct_reference_kinds": [
-        "script"
-      ],
-      "bytes": 3901
-    },
-    {
-      "path": "assets/js/main.js",
-      "direct_route_count": 29,
-      "reachable_route_count": 29,
-      "direct_reference_kinds": [
-        "script"
-      ],
-      "bytes": 6440
-    },
-    {
-      "path": "assets/js/mdb.min.js",
-      "direct_route_count": 14,
-      "reachable_route_count": 14,
-      "direct_reference_kinds": [
-        "script"
-      ],
-      "bytes": 153364
+      "bytes": 13552
     },
     {
       "path": "assets/js/nubart-chrome.js",
-      "direct_route_count": 96,
-      "reachable_route_count": 96,
+      "direct_route_count": 474,
+      "reachable_route_count": 474,
       "direct_reference_kinds": [
         "script"
       ],
-      "bytes": 10163
+      "bytes": 10478
     },
     {
       "path": "assets/js/nubart-customers.js",
-      "direct_route_count": 1,
-      "reachable_route_count": 1,
+      "direct_route_count": 9,
+      "reachable_route_count": 9,
       "direct_reference_kinds": [
         "script"
       ],
       "bytes": 2253
     },
     {
+      "path": "assets/js/nubart-guide-features.js",
+      "direct_route_count": 9,
+      "reachable_route_count": 9,
+      "direct_reference_kinds": [
+        "script"
+      ],
+      "bytes": 1649
+    },
+    {
       "path": "assets/js/nubart-hubspot.js",
-      "direct_route_count": 6,
-      "reachable_route_count": 6,
+      "direct_route_count": 31,
+      "reachable_route_count": 31,
       "direct_reference_kinds": [
         "script"
       ],
       "bytes": 3585
     },
     {
-      "path": "assets/js/portfolio-filters.js",
-      "direct_route_count": 8,
-      "reachable_route_count": 8,
+      "path": "assets/js/nubart-legacy-docs.js",
+      "direct_route_count": 30,
+      "reachable_route_count": 30,
       "direct_reference_kinds": [
         "script"
       ],
-      "bytes": 2743
+      "bytes": 4591
     },
     {
       "path": "assets/js/sync-calculator.js",
@@ -3371,7 +1191,7 @@
       "direct_reference_kinds": [
         "script"
       ],
-      "bytes": 11348
+      "bytes": 10835
     },
     {
       "path": "assets/js/translate-calculator.js",
@@ -3380,12 +1200,12 @@
       "direct_reference_kinds": [
         "script"
       ],
-      "bytes": 16377
+      "bytes": 15673
     },
     {
       "path": "assets/js/translate-pilot.js",
-      "direct_route_count": 1,
-      "reachable_route_count": 1,
+      "direct_route_count": 9,
+      "reachable_route_count": 9,
       "direct_reference_kinds": [
         "script"
       ],
@@ -3393,94 +1213,17 @@
     },
     {
       "path": "assets/js/zoho-lightbox.js",
-      "direct_route_count": 153,
-      "reachable_route_count": 153,
+      "direct_route_count": 229,
+      "reachable_route_count": 229,
       "direct_reference_kinds": [
         "script"
       ],
       "bytes": 7233
     },
     {
-      "path": "assets/vendor/aos/aos.css",
-      "direct_route_count": 385,
-      "reachable_route_count": 385,
-      "direct_reference_kinds": [
-        "stylesheet"
-      ],
-      "bytes": 26053
-    },
-    {
-      "path": "assets/vendor/aos/aos.js",
-      "direct_route_count": 385,
-      "reachable_route_count": 385,
-      "direct_reference_kinds": [
-        "script"
-      ],
-      "bytes": 14690
-    },
-    {
-      "path": "assets/vendor/bootstrap-icons/bootstrap-icons.css",
-      "direct_route_count": 9,
-      "reachable_route_count": 9,
-      "direct_reference_kinds": [
-        "stylesheet"
-      ],
-      "bytes": 99556
-    },
-    {
-      "path": "assets/vendor/bootstrap-icons/bootstrap-icons.min.css",
-      "direct_route_count": 410,
-      "reachable_route_count": 410,
-      "direct_reference_kinds": [
-        "stylesheet"
-      ],
-      "bytes": 87008
-    },
-    {
-      "path": "assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff",
-      "direct_route_count": 0,
-      "reachable_route_count": 419,
-      "direct_reference_kinds": [],
-      "bytes": 180288
-    },
-    {
-      "path": "assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff2",
-      "direct_route_count": 0,
-      "reachable_route_count": 419,
-      "direct_reference_kinds": [],
-      "bytes": 134044
-    },
-    {
-      "path": "assets/vendor/bootstrap/css/bootstrap.min.css",
-      "direct_route_count": 441,
-      "reachable_route_count": 441,
-      "direct_reference_kinds": [
-        "stylesheet"
-      ],
-      "bytes": 163891
-    },
-    {
-      "path": "assets/vendor/bootstrap/css/bootstrap.rtl.min.css",
-      "direct_route_count": 2,
-      "reachable_route_count": 2,
-      "direct_reference_kinds": [
-        "stylesheet"
-      ],
-      "bytes": 163996
-    },
-    {
-      "path": "assets/vendor/bootstrap/js/bootstrap.bundle.min.js",
-      "direct_route_count": 368,
-      "reachable_route_count": 368,
-      "direct_reference_kinds": [
-        "script"
-      ],
-      "bytes": 78129
-    },
-    {
       "path": "assets/vendor/glightbox/css/glightbox.min.css",
-      "direct_route_count": 384,
-      "reachable_route_count": 384,
+      "direct_route_count": 120,
+      "reachable_route_count": 120,
       "direct_reference_kinds": [
         "stylesheet"
       ],
@@ -3488,8 +1231,8 @@
     },
     {
       "path": "assets/vendor/glightbox/js/glightbox.min.js",
-      "direct_route_count": 396,
-      "reachable_route_count": 396,
+      "direct_route_count": 120,
+      "reachable_route_count": 120,
       "direct_reference_kinds": [
         "script"
       ],
@@ -3497,8 +1240,8 @@
     },
     {
       "path": "assets/vendor/isotope-layout/isotope.pkgd.min.js",
-      "direct_route_count": 378,
-      "reachable_route_count": 378,
+      "direct_route_count": 21,
+      "reachable_route_count": 21,
       "direct_reference_kinds": [
         "script"
       ],
@@ -3506,8 +1249,8 @@
     },
     {
       "path": "assets/vendor/lazysizes/lazysizes.min.js",
-      "direct_route_count": 363,
-      "reachable_route_count": 363,
+      "direct_route_count": 41,
+      "reachable_route_count": 41,
       "direct_reference_kinds": [
         "script"
       ],
@@ -3515,30 +1258,12 @@
     },
     {
       "path": "assets/vendor/purecounter/purecounter.js",
-      "direct_route_count": 31,
-      "reachable_route_count": 31,
+      "direct_route_count": 2,
+      "reachable_route_count": 2,
       "direct_reference_kinds": [
         "script"
       ],
       "bytes": 5002
-    },
-    {
-      "path": "assets/vendor/swiper/swiper-bundle.min.css",
-      "direct_route_count": 362,
-      "reachable_route_count": 362,
-      "direct_reference_kinds": [
-        "stylesheet"
-      ],
-      "bytes": 15561
-    },
-    {
-      "path": "assets/vendor/swiper/swiper-bundle.min.js",
-      "direct_route_count": 378,
-      "reachable_route_count": 378,
-      "direct_reference_kinds": [
-        "script"
-      ],
-      "bytes": 135167
     },
     {
       "path": "cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
@@ -3551,8 +1276,8 @@
     },
     {
       "path": "js/cookieconsent-config.js",
-      "direct_route_count": 459,
-      "reachable_route_count": 459,
+      "direct_route_count": 463,
+      "reachable_route_count": 463,
       "direct_reference_kinds": [
         "script"
       ],

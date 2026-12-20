@@ -37,15 +37,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="theme-color" content="#ffffff"/>
 
     <!-- CSS Files -->
+    <link href="../../assets/css/nubart-fonts.css" rel="stylesheet">
     <link href="../../assets/css/printable-terms.css" rel="stylesheet"/>
-    <link href="../../assets/vendor/aos/aos.css" rel="stylesheet"/>
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"/>
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet"/>
-    <link href="../../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet"/>
-    <link href="../../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet"/>
-    <link href="../../assets/css/style.css" rel="stylesheet"/>
-    <link href="../../assets/css/custom.css" rel="stylesheet"/>
     <link href="../../assets/css/nubart.css" rel="stylesheet"/>
+    <link href="../../assets/css/nubart-document.css" rel="stylesheet">
 
     <!-- Lazy-load JS -->
     <script src="../../assets/vendor/lazysizes/lazysizes.min.js" async=""></script>
@@ -143,11 +138,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         }
     </style>
 </head>
-<body class="nb-theme nb-article-page">
+<body class="nb-theme nb-article-page nb-support-doc">
 <main id="main">
 <div class="instructions-quick-reference">
 
-    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
+    <button onclick="window.print()" class="nb-button no-print">
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#printer"/></svg> Druckanleitung (A4 Querformat)
     </button>
 
@@ -185,7 +180,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <div class="section-box">
                     <h2>3. Videos in „Assets“ hochladen</h2>
                     <p>Gehen Sie zu <strong>„Assets“</strong> und laden Sie Ihre Videos nacheinander hoch.</p>
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>Das müssen nicht Ihre endgültigen Dateien sein.</strong> Kopien mit Wasserzeichen oder in niedriger Auflösung reichen völlig aus. Sie dienen nur als Referenz und zur Überprüfung der Synchronisation. Wichtig ist, dass Länge und Inhalt genau mit dem Video übereinstimmen, das Sie letztendlich veröffentlichen werden.
                     </div>
                 </div>
@@ -197,7 +192,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </div>
 
                 <div class="section-box">
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                         <strong>Wählen Sie den Namen sorgfältig aus – er kann später nicht mehr geändert werden.</strong> Verwenden Sie einen aussagekräftigen Namen, den unser Produktionsteam eindeutig zuordnen kann. Z. B. <em>„3 – Interview mit Picasso“</em> statt nur <em>„3“</em>.
                     </div>
 
@@ -257,7 +252,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             <figcaption>3. QR-Code herunterladen</figcaption>
                         </figure>
                     </div>
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                         <strong>Soundtracks müssen genau der Länge des Videos entsprechen und eine konstante Bitrate haben.</strong> Sagen Sie uns Bescheid, wenn Sie Hilfe bei der Vorbereitung brauchen.
                     </div>
                 </div>
@@ -304,7 +299,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                 <div class="section-box">
                     <h2>Bevor Sie loslegen</h2>
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                         <strong>Ihr BrightSign-Player benötigt eine permanente Internetverbindung</strong> (Ethernet oder WLAN), um mit dem Backend von Nubart synchron zu bleiben. Der Bandbreitenbedarf ist minimal – das Video selbst wird immer lokal vom Player abgespielt.
 
                     </div>
@@ -316,11 +311,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <p>Sie brauchen genau zwei Dateien, die zusammen in einem Ordner liegen, der sonst nichts anderes enthält:</p>
 
                     <ul>
-                        <li><i class="bi bi-film"></i> Ihr Video, umbenannt in <code>video.mp4</code></li>
-                        <li><i class="bi bi-filetype-html"></i> Die Datei <code>videoplayer.html</code>, die Sie auf Seite 1 heruntergeladen haben</li>
+                        <li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-photo-film"/></svg> Ihr Video, umbenannt in <code>video.mp4</code></li>
+                        <li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-file-lines"/></svg> Die Datei <code>videoplayer.html</code>, die Sie auf Seite 1 heruntergeladen haben</li>
 
                     </ul>
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                         <strong>Diese beiden Dateinamen sind festgelegt.</strong> Sie müssen immer genau <code>video.mp4</code> und <code>videoplayer.html</code> heißen – der Ordner selbst kann jedoch beliebig benannt werden, solange Sie den Überblick behalten.
                     </div>
                 </div>
@@ -364,7 +359,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <img class="step-image" src="../../assets/img/sync/instructions/brightauthor-schedule-publish.png" alt="BrightSign Author-Zeitplanbildschirm mit ausgewähltem Zielgerät und der Schaltfläche „Veröffentlichen“">
 
                 <p>Wählen Sie das Zielgerät aus Ihrer Netzwerkliste aus und klicken Sie erneut auf <strong>Publish</strong>.</p>
-                <div class="alert alert-success">
+                <div class="nb-document__notice--success nb-document__notice">
                     <strong>Wiederholen Sie diesen gesamten Vorgang</strong> für jedes Video, das Sie veröffentlichen möchten.
                 </div>
             </div>
@@ -404,7 +399,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                         <p>🔴 <strong>Rot</strong> – kein aktueller Check-in.</p>
                     </div>
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>Rot ist nicht immer ein Problem.</strong> Wenn ein Video so eingestellt ist, dass es <em>nicht</em> in einer Schleife läuft und nur gelegentlich abgespielt wird, ist es völlig normal, dass die Ampel zwischen den Wiedergaben rot leuchtet.
 
                     </div>
@@ -419,7 +414,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <li>Während das Video läuft, sollte der Status grün bleiben, wenn die Seite aktualisiert wird.</li>
 
                     </ol>
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
 
                         Wenn der Status während dieses aktiven Tests nicht grün wird, erreicht uns das Signal nicht – schreiben Sie an <a class="nb-link" href="mailto:info@nubart.eu">info@nubart.eu</a>.
                     </div>
@@ -447,7 +442,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <h2>Audio-Versatz oder -Sprünge nur auf dem iPhone</h2>
                     <p>Wenn synchronisiertes Audio speziell auf iPhones (Safari) springt oder versetzt ist, während derselbe Titel auf Android einwandfrei abgespielt wird, liegt die Ursache fast immer in der Kodierung der Tonspur. Sie muss <strong>konstante Bitrate (CBR)</strong>, <strong>44,1 kHz</strong>, <strong>MPEG Version 1, Layer 3</strong> haben – variable Bitrate (eine häufige Standardeinstellung in Programmen wie Audacity) ist meist der Übeltäter.</p>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         Sie sind Sich nicht sicher, wie Ihre Datei kodiert wurde? Schicken Sie sie an <a class="nb-link" href="mailto:info@nubart.eu">info@nubart.eu</a> und wir prüfen das für Sie.
                     </div>
                 </div>
@@ -456,7 +451,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <h2>Geringe zeitliche Abweichungen zwischen Handys</h2>
                     <p>Wenn Sie mehrere Handys nebeneinander testen, wunderen Sie sich nicht, wenn sie nicht perfekt aufeinander abgestimmt sind – die Hardware, das Betriebssystem und die Netzwerkverbindung jedes Handys verhalten sich etwas anders. Das bleibt in der Regel unter 0,3 Sekunden, bei Android oft sogar noch weniger.</p>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         Das fällt nur auf, wenn man mehrere Handys gleichzeitig vergleicht. Ein echter Besucher, der nur auf seinem eigenen Handy zuhört, wird das nicht bemerken.
                     </div>
                 </div>
@@ -518,19 +513,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     </a>
 </div>
 
-<div id="preloader"></div>
-<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i
-        class="bi bi-arrow-up-short"></i></a>
+
+<a href="#" class="nb-document__back-top no-print" aria-label="Zum Seitenanfang" hidden><svg class="nb-icon nb-icon--rotate-180" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-arrow-down"/></svg></a>
 
 <!-- Critical JS Files -->
-<script src="../../assets/vendor/swiper/swiper-bundle.min.js" defer></script>
-<script src="../../assets/vendor/glightbox/js/glightbox.min.js" defer></script>
 
 
 <!-- Non-Critical JS Files - Still deferred but loaded directly -->
-<script src="../../assets/vendor/aos/aos.js" defer></script>
 <script src="../../assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-<script src="../../assets/js/main-min.js" defer></script>
 
 <!-- Hubspot Analytics scripts with proper async loading -->
 <script type="text/plain" data-category="analytics" id="hs-script-loader" async
@@ -538,5 +528,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 <script type="module" src="/js/cookieconsent-config.js"></script>
+<script src="../../assets/js/nubart-chrome.js"></script>
 </body>
 </html>

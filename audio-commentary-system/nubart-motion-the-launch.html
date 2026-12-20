@@ -46,27 +46,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <!-- ./Icons -->
 
     <!-- supplier CSS Files -->
-    <link href="../assets/vendor/aos/aos.css" rel="stylesheet" />
-    <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
-    <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet" />
-    <link href="../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet" />
-    <link href="../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
 
     <!-- Lazy-load JS -->
     <script src="../assets/vendor/lazysizes/lazysizes.min.js" async=""></script>
 
     <!-- Template Main CSS File -->
-    <link href="../assets/css/style.css" rel="stylesheet" />
 
 
 
-    <link href="../assets/css/custom.css" rel="stylesheet" />
     <link href="../assets/css/nubart.css" rel="stylesheet" />
     <link href="../assets/css/nubart-article.css" rel="stylesheet" />
 
+
+    <link href="../assets/css/nubart-fonts.css" rel="stylesheet">
+    <link href="../assets/css/nubart-document.css" rel="stylesheet">
+    <link href="../assets/css/nubart-legacy-docs.css" rel="stylesheet">
 </head>
 
-<body id="top" class="nb-theme nb-article-page">
+<body id="top" class="nb-theme nb-article-page nb-legacy-document">
 
 <!-- First Navbar -->
 <header id="header" class="fixed-top header-inner-pages">
@@ -75,11 +72,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <nav id="navbar" class="navbar">
             <ul>
                 <li class="dropdown">
-                    <a href="#"><span>Products</span> <i class="bi bi-chevron-down"></i></a>
+                    <a href="#"><span>Products</span> <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg></a>
                     <ul>
                         <li>
                             <a href="../audio-guides/">
-                                <i class="bi bi-headphones product-icon"></i>
+                                <svg class="nb-icon product-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-ear-listen"/></svg>
                                 <div class="product-text">
                                     <span class="product-name">NUBART GUIDE</span>
                                     <span class="product-description">Self-guided QR-based audio tours (PWA)</span>
@@ -90,7 +87,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                         <li>
                             <a href="../digital-tour-guide-app/">
-                                <i class="bi bi-headset product-icon"></i>
+                                <svg class="nb-icon product-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-headset"/></svg>
                                 <div class="product-text">
                                     <span class="product-name">NUBART LIVE</span>
                                     <span class="product-description">Tour guide system with live AI translation</span>
@@ -100,7 +97,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <li><hr class="dropdown-divider"></li>
                         <li>
                             <a href="../audio-commentary-system/">
-                                <i class="bi bi-bus-front-fill product-icon"></i>
+                                <svg class="nb-icon product-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-bus"/></svg>
                                 <div class="product-text">
                                     <span class="product-name">NUBART MOTION</span>
                                     <span class="product-description">Triggered commentary system for boats, buses & other vehicles</span>
@@ -110,7 +107,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <li><hr class="dropdown-divider"></li>
                         <li>
                             <a href="../ai-simultaneous-interpretation/">
-                                <i class="bi bi-translate product-icon"></i>
+                                <svg class="nb-icon product-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-language"/></svg>
                                 <div class="product-text">
                                     <span class="product-name">NUBART TRANSLATE</span>
                                     <span class="product-description">Simultaneous AI-translation in real-time for your events</span>
@@ -120,7 +117,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <li><hr class="dropdown-divider"></li>
                         <li>
                             <a href="../audio-guides/ar-game-quiz.html">
-                                <i class="bi bi-controller product-icon"></i>
+                                <svg class="nb-icon product-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-gamepad"/></svg>
                                 <div class="product-text">
                                     <span class="product-name">NUBART GAME</span>
                                     <span class="product-description">Interactive AR game and quiz to integrate in your audio guide.</span>
@@ -131,7 +128,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                         <li>
                             <a href="https://www.nubart.eu/sync/">
-                                <i class="bi bi-person-video3 product-icon"></i>
+                                <svg class="nb-icon product-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-photo-film"/></svg>
                                 <div class="product-text">
                                     <span class="product-name">NUBART SYNC</span>
                                     <span class="product-description">A QR-code to stream the multilingual audio of your on-site videos in perfect sync.</span>
@@ -143,7 +140,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                 <li><a class="nav-link scrollto" href="../x-blog/">Blog</a></li>
                 <li class="dropdown">
-                    <a href="#"><span>Contact</span> <i class="bi bi-chevron-down"></i></a>
+                    <a href="#"><span>Contact</span> <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg></a>
                     <ul>
                         <li><a href="../about.html">About us</a></li>
                         <li><a href="../contact.html">Contact Nubart</a></li>
@@ -151,11 +148,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </li>
                 <li class="d-flex">
                     <a class="nav-link scrollto" rel="nofollow" target="_blank"
-                       href="https://www.nub.art/customer/login"> <i class="bi bi-person-circle"></i>&nbsp; Login </a>
+                       href="https://www.nub.art/customer/login"> <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-circle-user"/></svg>&nbsp; Login </a>
                 </li>
 
                 <li class="dropdown d-none d-md-block">
-                    <a href="#"><i style="font-size: 18px;" class="bi bi-globe"></i> <i class="bi bi-chevron-down"></i></a>
+                    <a href="#"><svg class="nb-icon" aria-hidden="true" focusable="false" style="font-size: 18px;"><use href="../assets/img/icons/nubart-icons.svg#fa-globe"/></svg> <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg></a>
                     <ul>
                         <li><a href="../es/">Español</a></li>
                         <li><a href="../de/">Deutsch</a></li>
@@ -173,13 +170,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <li class="mobile-secondary-menu-divider d-md-none">
                     <hr>
                 </li>
-                <li class="mobile-secondary-header d-md-none"  style="color: #028a8c;"><i class="bi bi-bus-front-fill product-icon"></i>
+                <li class="mobile-secondary-header d-md-none"  style="color: #028a8c;"><svg class="nb-icon product-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-bus"/></svg>
                     &nbsp<span>NUBART MOTION</span></li>
 
 
                 <li class="d-md-none"><a href="./#samples">Request a Custom Demo</a></li>
             </ul>
-            <i class="bi bi-list mobile-nav-toggle"></i>
+            <button class="nb-legacy-menu-toggle" type="button" aria-label="Open navigation" aria-controls="navbar" aria-expanded="false"><span class="nb-legacy-menu-toggle__icon" aria-hidden="true"></span></button>
         </nav>
     </div>
 </header><!-- End Header -->
@@ -192,7 +189,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <div class="d-flex justify-content-between align-items-center" style="width: 100%;">
                 <div style="color: white;">
                     <a href="../audio-commentary-system/" style="font-size: 20px;">
-                        <i class="bi bi-bus-front-fill product-icon"></i>&nbsp;&nbsp;
+                        <svg class="nb-icon product-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-bus"/></svg>&nbsp;&nbsp;
                         <b>Nubart MOTION</b>
                     </a>
                 </div>
@@ -210,7 +207,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </header>
 
 <!-- Breadcrumbs -->
-<div class="d-md-none" style="height: 60px;"></div>
+
 <section class="breadcrumbs d-none d-md-block">
     <div class="container">
         <ol>
@@ -475,7 +472,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                     <p>
                         <a class="btn nb-button" href="nubart-motion-master-phone-crew-sheet.html" target="_blank" rel="nofollow">
-                            <i class="bi bi-printer" aria-hidden="true"></i>&nbsp; Open the printable crew sheet (A5)
+                            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-print"/></svg>&nbsp; Open the printable crew sheet (A5)
                         </a>
                     </p>
 
@@ -516,15 +513,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                     <h2 id="passenger-phones">Passengers' phones</h2>
 
-                    <div class="accordion nb-accordion mb-4" id="phonesAccordion">
-                        <div class="accordion-item">
-                            <h3 class="accordion-header" id="phonesAccordion-h1">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#phonesAccordion-c1" aria-expanded="false" aria-controls="phonesAccordion-c1">
-                                    Does the guide need an internet connection?
+                    <div class="nb-accordion nb-accordion--controlled mb-4" id="phonesAccordion" data-nb-accordion="single">
+                        <div class="nb-accordion__item">
+                            <h3 class="nb-accordion__heading" id="phonesAccordion-h1">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="phonesAccordion-c1">
+                                    <span class="nb-accordion__label">Does the guide need an internet connection?</span>
                                 </button>
                             </h3>
-                            <div id="phonesAccordion-c1" class="accordion-collapse collapse" aria-labelledby="phonesAccordion-h1">
-                                <div class="accordion-body">
+                            <div id="phonesAccordion-c1" class="nb-accordion__panel" aria-labelledby="phonesAccordion-h1" hidden>
+                                <div class="nb-accordion__body">
                                     <p>That depends on how the guide is set up. There are three ways to deliver the tracks to the passengers' phones:</p>
                                     <ul>
                                         <li><strong>Streaming:</strong> each track is fetched when it is needed. Phones need a mobile data connection or Wi-Fi throughout the trip.</li>
@@ -536,26 +533,26 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                 </div>
                             </div>
                         </div>
-                        <div class="accordion-item">
-                            <h3 class="accordion-header" id="phonesAccordion-h2">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#phonesAccordion-c2" aria-expanded="false" aria-controls="phonesAccordion-c2">
-                                    A passenger cannot hear the commentary well
+                        <div class="nb-accordion__item">
+                            <h3 class="nb-accordion__heading" id="phonesAccordion-h2">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="phonesAccordion-c2">
+                                    <span class="nb-accordion__label">A passenger cannot hear the commentary well</span>
                                 </button>
                             </h3>
-                            <div id="phonesAccordion-c2" class="accordion-collapse collapse" aria-labelledby="phonesAccordion-h2">
-                                <div class="accordion-body">
+                            <div id="phonesAccordion-c2" class="nb-accordion__panel" aria-labelledby="phonesAccordion-h2" hidden>
+                                <div class="nb-accordion__body">
                                     <p>Ask the passenger to raise the volume on their phone. The maximum volume differs considerably between phone models, so the same track can sound quieter on one phone than on another. On a noisy vessel, earphones, wired or wireless, give a much better result than the phone's speaker. A passenger without earphones can hold the phone close to the ear, as described in the next question.</p>
                                 </div>
                             </div>
                         </div>
-                        <div class="accordion-item">
-                            <h3 class="accordion-header" id="phonesAccordion-h3">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#phonesAccordion-c3" aria-expanded="false" aria-controls="phonesAccordion-c3">
-                                    What if passengers don't have headphones?
+                        <div class="nb-accordion__item">
+                            <h3 class="nb-accordion__heading" id="phonesAccordion-h3">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="phonesAccordion-c3">
+                                    <span class="nb-accordion__label">What if passengers don't have headphones?</span>
                                 </button>
                             </h3>
-                            <div id="phonesAccordion-c3" class="accordion-collapse collapse" aria-labelledby="phonesAccordion-h3">
-                                <div class="accordion-body">
+                            <div id="phonesAccordion-c3" class="nb-accordion__panel" aria-labelledby="phonesAccordion-h3" hidden>
+                                <div class="nb-accordion__body">
                                     <p>They can hold the phone close to the ear with the volume low. The guide plays through the phone's main speaker, not through the earpiece used for calls, so the speaker, usually at the bottom of the phone, should face the ear. At low volume the commentary is barely audible to others.</p>
                                     <p>For the whole trip, earphones are more comfortable and work much better on a noisy vessel. It therefore helps to tell passengers in advance to bring them, for example in the booking confirmation, on the website and at the ticket office. If you want to offer headphones yourself, a low-cost pair at the ticket office is an option. Phones use different connectors, so check which kind suits most of your passengers.</p>
                                 </div>
@@ -565,29 +562,29 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                     <h2 id="troubleshooting">Troubleshooting and support</h2>
 
-                    <div class="accordion nb-accordion mb-4" id="troubleshootingAccordion">
-                        <div class="accordion-item">
-                            <h3 class="accordion-header" id="troubleshootingAccordion-h1">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#troubleshootingAccordion-c1" aria-expanded="false" aria-controls="troubleshootingAccordion-c1">
-                                    A passenger says a track did not start
+                    <div class="nb-accordion nb-accordion--controlled mb-4" id="troubleshootingAccordion" data-nb-accordion="single">
+                        <div class="nb-accordion__item">
+                            <h3 class="nb-accordion__heading" id="troubleshootingAccordion-h1">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="troubleshootingAccordion-c1">
+                                    <span class="nb-accordion__label">A passenger says a track did not start</span>
                                 </button>
                             </h3>
-                            <div id="troubleshootingAccordion-c1" class="accordion-collapse collapse" aria-labelledby="troubleshootingAccordion-h1">
-                                <div class="accordion-body">
+                            <div id="troubleshootingAccordion-c1" class="nb-accordion__panel" aria-labelledby="troubleshootingAccordion-h1" hidden>
+                                <div class="nb-accordion__body">
                                     <p>Ask the passenger not to press play, and to wait for the next sight. The commentary follows the route: each track starts by itself when the vessel reaches its trigger point.</p>
                                     <p>Playing a track manually has a side effect. While a track is running, no other track can start, so a passenger who plays a track manually misses the next automatic one. The guide warns passengers about this when they use the controls.</p>
                                     <p>If tracks are missing for all passengers, or repeatedly at the same place, see the next two questions.</p>
                                 </div>
                             </div>
                         </div>
-                        <div class="accordion-item">
-                            <h3 class="accordion-header" id="troubleshootingAccordion-h2">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#troubleshootingAccordion-c2" aria-expanded="false" aria-controls="troubleshootingAccordion-c2">
-                                    Tracks do not start, or the master smartphone has dropped out
+                        <div class="nb-accordion__item">
+                            <h3 class="nb-accordion__heading" id="troubleshootingAccordion-h2">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="troubleshootingAccordion-c2">
+                                    <span class="nb-accordion__label">Tracks do not start, or the master smartphone has dropped out</span>
                                 </button>
                             </h3>
-                            <div id="troubleshootingAccordion-c2" class="accordion-collapse collapse" aria-labelledby="troubleshootingAccordion-h2">
-                                <div class="accordion-body">
+                            <div id="troubleshootingAccordion-c2" class="nb-accordion__panel" aria-labelledby="troubleshootingAccordion-h2" hidden>
+                                <div class="nb-accordion__body">
                                     <p>Check that the master smartphone is connected to power, that the screen is unlocked and that the "Remote Control" tab is open on the right vessel. If the phone has restarted or the browser was closed, reconnect as described under <a class="nb-link" href="#maintenance">Maintenance</a>.</p>
                                     <p>A track that shows yellow on the Remote Control screen could not be sent, normally because there was no connectivity at that spot.</p>
                                     <p>For tracks marked with a hand icon, the crew can start the track by tapping it on the Remote Control screen.</p>
@@ -595,14 +592,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                 </div>
                             </div>
                         </div>
-                        <div class="accordion-item">
-                            <h3 class="accordion-header" id="troubleshootingAccordion-h3">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#troubleshootingAccordion-c3" aria-expanded="false" aria-controls="troubleshootingAccordion-c3">
-                                    A track starts too early, too late or not at all
+                        <div class="nb-accordion__item">
+                            <h3 class="nb-accordion__heading" id="troubleshootingAccordion-h3">
+                                <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="troubleshootingAccordion-c3">
+                                    <span class="nb-accordion__label">A track starts too early, too late or not at all</span>
                                 </button>
                             </h3>
-                            <div id="troubleshootingAccordion-c3" class="accordion-collapse collapse" aria-labelledby="troubleshootingAccordion-h3">
-                                <div class="accordion-body">
+                            <div id="troubleshootingAccordion-c3" class="nb-accordion__panel" aria-labelledby="troubleshootingAccordion-h3" hidden>
+                                <div class="nb-accordion__body">
                                     <p>Nubart can adjust the trigger lines remotely, without a visit to the vessel. Email the name of the trigger and the vessel to <a class="nb-link" href="mailto:info@nubart.eu">info@nubart.eu</a>.</p>
                                 </div>
                             </div>
@@ -657,14 +654,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             <strong>Email:</strong> info@nubart.eu<br>
                         </p>
                         <div class="social-links mt-3"><a href="https://www.linkedin.com/company/nubart-eu/"
-                                                          class="linkedin" target="_blank"><i
-                                class="bi bi-linkedin"></i></a>
-                            <a href="https://twitter.com/nubartEN" class="twitter" target="_blank"><i
-                                    class="bi bi-twitter"></i></a>
-                            <a href="https://www.facebook.com/Nubart/" class="facebook" target="_blank"><i
-                                    class="bi bi-facebook"></i></a>
-                            <a href="https://www.instagram.com/nubart.eu/" class="instagram" target="_blank"><i
-                                    class="bi bi-instagram"></i></a>
+                                                          class="linkedin" target="_blank"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-brand-linkedin"/></svg></a>
+                            <a href="https://twitter.com/nubartEN" class="twitter" target="_blank"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-brand-x-twitter"/></svg></a>
+                            <a href="https://www.facebook.com/Nubart/" class="facebook" target="_blank"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-brand-facebook"/></svg></a>
+                            <a href="https://www.instagram.com/nubart.eu/" class="instagram" target="_blank"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-brand-instagram"/></svg></a>
 
                         </div>
                     </div>
@@ -674,14 +667,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <p class="fs-4">Useful Links</p>
                     <ul>
 
-                        <li><i class="bi bi-chevron-right"></i> <a href="../contact.html">Contact</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../legal-notice.html" rel="nofollow">Legal
+                        <li><svg class="nb-icon nb-icon--rotate-270" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg> <a href="../contact.html">Contact</a></li>
+                        <li><svg class="nb-icon nb-icon--rotate-270" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg> <a href="../legal-notice.html" rel="nofollow">Legal
                             notice</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../terms-conditions.html" rel="nofollow">Terms and Conditions</a>
+                        <li><svg class="nb-icon nb-icon--rotate-270" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg> <a href="../terms-conditions.html" rel="nofollow">Terms and Conditions</a>
                         </li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../privacy-policy.html" rel="nofollow">Privacy
+                        <li><svg class="nb-icon nb-icon--rotate-270" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg> <a href="../privacy-policy.html" rel="nofollow">Privacy
                             policy website</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a data-cc="show-consentModal">Cookie Preferences</a></li>
+                        <li><svg class="nb-icon nb-icon--rotate-270" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg> <a data-cc="show-consentModal">Cookie Preferences</a></li>
                     </ul>
                 </div>
 
@@ -702,19 +695,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     </div>
 </footer><!-- End Footer -->
 
-<div id="preloader"></div>
-<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i
-        class="bi bi-arrow-up-short"></i></a>
+
+<a href="#" class="nb-document__back-top no-print" aria-label="Back to top" hidden><svg class="nb-icon nb-icon--rotate-180" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-arrow-down"/></svg></a>
 
 <!-- Critical JS Files -->
-<script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
-<script src="../assets/vendor/swiper/swiper-bundle.min.js" defer></script>
-<script src="../assets/vendor/glightbox/js/glightbox.min.js" defer></script>
 
 <!-- Non-Critical JS Files - Still deferred but loaded directly -->
-<script src="../assets/vendor/aos/aos.js" defer></script>
-<script src="../assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-<script src="../assets/js/main-min.js" defer></script>
+<script src="../assets/js/nubart-chrome.js?v=18" defer></script>
 
 <!-- Hubspot Analytics scripts with proper async loading -->
 <script type="text/plain" data-category="analytics" id="hs-script-loader" async
@@ -745,5 +732,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </script>
 
 <script type="module" src="/js/cookieconsent-config.js"></script>
+
+<script src="../assets/js/nubart-legacy-docs.js"></script>
 </body>
 </html>

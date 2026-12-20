@@ -11,6 +11,16 @@ body {
     padding: 2rem 1rem;
 }
 
+.terms-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+}
+.terms-layout > * { min-width: 0; }
+@media (min-width: 992px) {
+    .terms-layout--toc { grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); }
+}
+
 /* Table of Contents */
 #toc {
     position: sticky;
@@ -345,19 +355,19 @@ html {
 }
 
 /* Alert boxes - screen view */
-.instructions-quick-reference .alert {
+.instructions-quick-reference :is(.alert, .nb-document__notice) {
     font-size: 0.9rem;
     line-height: 1.35;
     padding: 0.5rem 0.75rem;
     margin: 0.5rem 0;
 }
 
-.instructions-quick-reference .alert ul {
+.instructions-quick-reference :is(.alert, .nb-document__notice) ul {
     font-size: 0.9rem;
     margin-bottom: 0.25rem;
 }
 
-.instructions-quick-reference .alert li {
+.instructions-quick-reference :is(.alert, .nb-document__notice) li {
     margin-bottom: 0.15rem;
 }
 

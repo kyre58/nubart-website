@@ -1,4 +1,4 @@
-/* English TRANSLATE composition and legacy widgets. */
+/* TRANSLATE composition and shared legacy widgets. */
 .nb-work { --nb-grid-min: 17rem; }
 .nb-work .nb-card { box-shadow: var(--nb-shadow); }
 .nb-work .nb-card:nth-child(2) { --nb-surface: var(--nb-accent-soft); }
@@ -124,7 +124,7 @@
     font-size: var(--nb-text-small);
 }
 .nb-translate-testimonial figcaption strong { color: var(--nb-ink); }
-/* The calculator retains Bootstrap's state and print hooks; its composition is Nubart-owned. */
+/* Shared pricing summary used by the semantic TRANSLATE calculator variant. */
 @media screen {
     .nb-price-summary {
         display: grid;
@@ -139,6 +139,92 @@
     .nb-price-features { margin-block-end: var(--nb-space-5); }
 }
 
+/* Bootstrap-free TRANSLATE calculator. The scoped spacing subset preserves its existing layout. */
+.nb-translate--bootstrap-free .nb-translate__centered-row { display: grid; justify-items: center; }
+.nb-translate--bootstrap-free .nb-translate__centered-col { inline-size: 100%; text-align: center; }
+.nb-translate--bootstrap-free .nb-translate__space-top-7 { margin-block-start: 3rem; }
+.nb-translate--bootstrap-free .nb-translate__space-bottom-5 { margin-block-end: 1.5rem; }
+.nb-translate--bootstrap-free .nb-translate__space-top-5 { margin-block-start: 1.5rem; }
+.nb-translate--bootstrap-free .nb-translate__phase-heading { margin-block: 3rem 1.5rem; }
+.nb-translate--bootstrap-free .nb-translate__layout-gallery { max-inline-size: 52rem; margin-block-start: 1.5rem; margin-inline: auto; }
+.nb-translate--bootstrap-free .nb-translate__layout-example { display: grid; grid-template-rows: auto auto; justify-items: center; gap: 0; margin: 0; text-align: center; }
+.nb-translate--bootstrap-free .nb-translate__layout-example .nb-translate__image-fluid { max-block-size: 22rem; object-fit: contain; }
+.nb-translate--bootstrap-free .nb-translate__layout-caption { margin-block-start: .5rem; color: var(--nb-muted); font-size: var(--nb-text-small); font-weight: 600; text-wrap: balance; }
+.nb-translate--bootstrap-free .nb-translate__illustration-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--nb-space-4); }
+.nb-translate--bootstrap-free .nb-translate__illustration-grid > * { min-inline-size: 0; }
+.nb-translate--bootstrap-free .nb-translate__illustration-grid > * > .nb-card { block-size: 100%; }
+.nb-translate--bootstrap-free .nb-translate__image-fluid { display: block; max-inline-size: 100%; block-size: auto; }
+.nb-translate--bootstrap-free .nb-translate__illustration-title { margin-block-start: 1rem; }
+.nb-translate--bootstrap-free .nb-translate__layout-caption { margin-block-start: .5rem; }
+.nb-translate--bootstrap-free .nb-translate__pricing-plan { min-inline-size: 0; }
+.nb-translate--bootstrap-free .nb-translate__pricing-plan.nb-card { display: flex; flex-direction: column; block-size: 100%; }
+.nb-translate--bootstrap-free .nb-translate__plan-body { display: flex; flex: 1; flex-direction: column; min-block-size: 100%; }
+.nb-translate--bootstrap-free .nb-translate__plan-title-row { display: flex; align-items: center; margin-block-end: 1rem; }
+.nb-translate--bootstrap-free .nb-translate__plan-note { margin-block-start: auto; }
+.nb-translate--bootstrap-free .nb-translate__calc-step { margin-block-end: 1rem; }
+.nb-translate--bootstrap-free .nb-translate__input-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+.nb-translate--bootstrap-free .nb-translate__choice-group { display: flex; flex-wrap: wrap; gap: 1rem; margin-block-end: 1rem; }
+.nb-translate--bootstrap-free .nb-translate__step-actions { margin-block-start: 1rem; text-align: end; }
+.nb-translate--bootstrap-free .nb-translate__button-wide { padding-inline: 1.5rem; }
+.nb-translate--bootstrap-free .nb-translate__button-small { padding-inline: .8rem; font-size: var(--nb-text-small); }
+.nb-translate--bootstrap-free .nb-translate__field-after { margin-block-end: 1rem; }
+.nb-translate--bootstrap-free .nb-translate__field-compact { min-inline-size: 8rem; }
+.nb-translate--bootstrap-free .nb-translate__room-table { inline-size: 100%; border-collapse: collapse; font-size: .85rem; }
+.nb-translate--bootstrap-free .nb-translate__room-table :is(th, td) { padding: .25rem; border: 1px solid var(--nb-line); text-align: start; vertical-align: middle; }
+.nb-translate--bootstrap-free .nb-translate__room-label { font-weight: 600; }
+.nb-translate--bootstrap-free .nb-translate__pyo-info { display: flex; align-items: center; gap: 1rem; margin-block-end: 1rem; padding: 1rem; border-radius: var(--nb-radius-small); }
+.nb-translate--bootstrap-free .nb-translate__warning { color: var(--nb-danger); }
+.nb-translate--bootstrap-free .nb-translate__summary-chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-block-end: 1.5rem; }
+.nb-translate--bootstrap-free .nb-translate__summary-chip { padding: .25rem .75rem; border: 1px solid #2ec4b6; border-radius: 2rem; background: #e9f9f7; color: #065f46; font-size: .78rem; font-weight: 600; }
+.nb-translate--bootstrap-free .nb-translate__result-total-box { margin-block-end: 1rem; padding: 1.5rem; border-radius: .5rem; }
+.nb-translate--bootstrap-free .nb-translate__result-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: center; gap: 1.5rem; }
+.nb-translate--bootstrap-free .nb-translate__result-breakdown-list { margin: 0; padding: 0; list-style: none; }
+.nb-translate--bootstrap-free .nb-translate__breakdown-row,
+.nb-translate--bootstrap-free .nb-translate__breakdown-total { display: flex; justify-content: space-between; gap: 1rem; }
+.nb-translate--bootstrap-free .nb-translate__breakdown-row { margin-block-end: .25rem; padding-block-end: .25rem; border-block-end: 1px solid var(--nb-line); }
+.nb-translate--bootstrap-free .nb-translate__notice { border-radius: var(--nb-radius-small); }
+.nb-translate--bootstrap-free .nb-translate__calculator-actions,
+.nb-translate--bootstrap-free .nb-translate__quote-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.nb-translate--bootstrap-free .nb-translate__quote-panel { margin-block-start: .5rem; }
+.nb-translate--bootstrap-free .nb-translate__quote-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; margin-block-end: 1rem; }
+.nb-translate--bootstrap-free .nb-translate__quote-header .nb-card__title { margin-block-end: 0; }
+.nb-translate--bootstrap-free .nb-translate__quote-meta { margin-block-end: .5rem; }
+.nb-translate--bootstrap-free .nb-translate__close-button { inline-size: var(--nb-hit); block-size: var(--nb-hit); flex: none; padding: 0; }
+.nb-translate--bootstrap-free .nb-translate__enterprise-hint { margin-block-start: 1rem; text-align: center; }
+.nb-translate--bootstrap-free .nb-translate__text-end { text-align: end; }
+.nb-translate--bootstrap-free .nb-translate__space-end-1 { margin-inline-end: .25rem; }
+.nb-translate--bootstrap-free .nb-translate__space-end-2 { margin-inline-end: .5rem; }
+.nb-translate--bootstrap-free .nb-translate__space-start-1 { margin-inline-start: .25rem; }
+.nb-translate--bootstrap-free .nb-button .nb-translate__space-end-1 { margin-inline-end: 0; }
+.nb-translate--bootstrap-free .nb-translate__padding-3 { padding: 1rem; }
+.nb-translate--bootstrap-free .nb-translate__padding-4 { padding: 1.5rem; }
+.nb-translate--bootstrap-free .nb-translate__rounded { border-radius: .5rem; }
+.nb-translate--bootstrap-free .nb-translate__mt-1 { margin-block-start: .25rem; }
+.nb-translate--bootstrap-free .nb-translate__mt-2 { margin-block-start: .5rem; }
+.nb-translate--bootstrap-free .nb-translate__mt-3 { margin-block-start: 1rem; }
+.nb-translate--bootstrap-free .nb-translate__mt-auto { margin-block-start: auto; }
+.nb-translate--bootstrap-free .nb-translate__mb-0 { margin-block-end: 0; }
+.nb-translate--bootstrap-free .nb-translate__mb-1 { margin-block-end: .25rem; }
+.nb-translate--bootstrap-free .nb-translate__mb-2 { margin-block-end: .5rem; }
+.nb-translate--bootstrap-free .nb-translate__mb-3 { margin-block-end: 1rem; }
+.nb-translate--bootstrap-free .nb-translate__mb-4 { margin-block-end: 1.5rem; }
+@media (min-width: 36rem) {
+    .nb-translate--bootstrap-free .nb-translate__input-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 48rem) {
+    .nb-translate--bootstrap-free .nb-translate__illustration-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); inline-size: 83.333%; margin-inline: auto; }
+}
+@media (min-width: 36rem) {
+    .nb-translate--bootstrap-free .nb-translate__result-breakdown { margin-block-start: 0; }
+}
+@media (min-width: 62rem) {
+    .nb-translate--bootstrap-free .nb-translate__centered-col { inline-size: 66.6667%; }
+}
+@media (max-width: 35.99rem) {
+    .nb-translate--bootstrap-free .nb-translate__result-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Customer logo carousel: three slides, fades with the shared token, controls are real buttons. */
 /* Customer logo carousel: three slides, fades with the shared token, controls are real buttons. */
 .nb-carousel__slides { display: grid; margin: 0; padding: 0; list-style: none; }
 .nb-carousel__slide { grid-area: 1 / 1; min-inline-size: 0; }

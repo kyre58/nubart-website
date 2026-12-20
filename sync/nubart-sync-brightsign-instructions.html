@@ -37,15 +37,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="theme-color" content="#ffffff"/>
 
     <!-- CSS Files -->
+    <link href="../assets/css/nubart-fonts.css" rel="stylesheet">
     <link href="../assets/css/printable-terms.css" rel="stylesheet"/>
-    <link href="../assets/vendor/aos/aos.css" rel="stylesheet"/>
-    <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"/>
-    <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet"/>
-    <link href="../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet"/>
-    <link href="../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet"/>
-    <link href="../assets/css/style.css" rel="stylesheet"/>
-    <link href="../assets/css/custom.css" rel="stylesheet"/>
     <link href="../assets/css/nubart.css" rel="stylesheet"/>
+    <link href="../assets/css/nubart-document.css" rel="stylesheet">
 
     <!-- Lazy-load JS -->
     <script src="../assets/vendor/lazysizes/lazysizes.min.js" async=""></script>
@@ -143,10 +138,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         }
     </style>
 </head>
-<body class="nb-theme nb-article-page">
+<body class="nb-theme nb-article-page nb-support-doc">
 <main id="main">
 <div class="instructions-quick-reference">
-    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
+    <button onclick="window.print()" class="nb-button no-print">
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#printer"/></svg> Print Instructions (A4 Landscape)
     </button>
 
@@ -181,7 +176,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <div class="section-box">
                 <h2>3. Upload Videos to Assets</h2>
                 <p>Go to <strong>Assets</strong> and upload your videos one by one.</p>
-                <div class="alert alert-info">
+                <div class="nb-document__notice--info nb-document__notice">
                     <strong>These don't need to be your final files.</strong> Watermarked or low-resolution copies work fine here – they're only used for reference and to check synchronization. What matters is that length and content exactly match the video you'll ultimately publish.
                 </div>
             </div>
@@ -193,7 +188,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             </div>
 
             <div class="section-box">
-                <div class="alert alert-warning">
+                <div class="nb-document__notice">
                     <strong>Choose the name carefully – it can't be changed later.</strong> Use something descriptive our production team will recognize, e.g. <em>"3-Interview with Picasso"</em> rather than just <em>"3"</em>.
                 </div>
                 <h3>One Instance, or Two?</h3>
@@ -246,7 +241,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <figcaption>3. Download QR</figcaption>
                     </figure>
                 </div>
-                <div class="alert alert-danger">
+                <div class="nb-document__notice--danger nb-document__notice">
                     <strong>Soundtracks must match the video's exact length and use a constant bitrate.</strong> Let us know if you'd like a hand preparing them.
                 </div>
             </div>
@@ -289,7 +284,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
             <div class="section-box">
                 <h2>Before You Start</h2>
-                <div class="alert alert-warning">
+                <div class="nb-document__notice">
                     <strong>Your BrightSign player needs a permanent internet connection</strong> (Ethernet or Wi-Fi) to stay in sync with Nubart's backend. Bandwidth needs are minimal – the video itself always plays locally from the player.
                 </div>
                 <p>On the Video Sync tab of our platform, the <strong>BrightSign Instructions</strong> button opens a short walkthrough video. Worth watching before you start.</p>
@@ -299,10 +294,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <h2>1. Prepare Your Files</h2>
                 <p>You need exactly two files, placed together in one folder that contains nothing else:</p>
                 <ul>
-                    <li><i class="bi bi-film"></i> Your video, renamed to <code>video.mp4</code></li>
-                    <li><i class="bi bi-filetype-html"></i> The <code>videoplayer.html</code> file you downloaded on page 1</li>
+                    <li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-photo-film"/></svg> Your video, renamed to <code>video.mp4</code></li>
+                    <li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-file-lines"/></svg> The <code>videoplayer.html</code> file you downloaded on page 1</li>
                 </ul>
-                <div class="alert alert-danger">
+                <div class="nb-document__notice--danger nb-document__notice">
                     <strong>These two file names are fixed.</strong> They must always be called exactly <code>video.mp4</code> and <code>videoplayer.html</code> – but the folder itself can be named however helps you stay organized.
                 </div>
             </div>
@@ -341,7 +336,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <h2>5. Select the Device &amp; Publish</h2>
                 <img class="step-image" src="../assets/img/sync/instructions/brightauthor-schedule-publish.png" alt="BrightSign Author schedule screen with a target device selected and the Publish button">
                 <p>Choose the target device from your network list and click <strong>Publish</strong> again.</p>
-                <div class="alert alert-success">
+                <div class="nb-document__notice--success nb-document__notice">
                     <strong>Repeat this whole process</strong> for every video you need to publish.
                 </div>
             </div>
@@ -376,7 +371,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <p>🟢 <strong>Green</strong> – checking in normally, everything is working.</p>
                     <p>🔴 <strong>Red</strong> – no recent check-in.</p>
                 </div>
-                <div class="alert alert-info">
+                <div class="nb-document__notice--info nb-document__notice">
                     <strong>Red isn't always a problem.</strong> If a video is set to <em>not</em> loop and only plays occasionally, it's completely normal for the light to show red between plays.
                 </div>
             </div>
@@ -389,7 +384,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <li>While the video is running, the status should stay green when the page is refreshed.</li>
 
                 </ol>
-                <div class="alert alert-warning">
+                <div class="nb-document__notice">
                     If the status doesn't turn green during this active test, the signal isn't reaching us – write to <a class="nb-link" href="mailto:info@nubart.eu">info@nubart.eu</a>.
                 </div>
             </div>
@@ -413,7 +408,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <div class="section-box">
                 <h2>Audio Drifts or Jumps on iPhone Only</h2>
                 <p>If synced audio jumps or drifts specifically on iPhones (Safari), while the same track plays fine on Android, the soundtrack's encoding is almost always the cause. It needs to be <strong>constant bitrate (CBR)</strong>, <strong>44.1 kHz</strong>, <strong>MPEG Version 1, Layer 3</strong> – variable bitrate (a common default in tools like Audacity) is the usual culprit.</p>
-                <div class="alert alert-info">
+                <div class="nb-document__notice--info nb-document__notice">
                     Not sure how your file was encoded? Send it to <a class="nb-link" href="mailto:info@nubart.eu">info@nubart.eu</a> and we'll check it for you.
                 </div>
             </div>
@@ -421,7 +416,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <div class="section-box">
                 <h2>Small Timing Differences Between Phones</h2>
                 <p>If you test with several phones side by side, don't be surprised if they're not perfectly aligned with each other – each phone's hardware, OS, and network connection behave slightly differently. This typically stays under 0.3 seconds, often less on Android.</p>
-                <div class="alert alert-info">
+                <div class="nb-document__notice--info nb-document__notice">
                     This is only noticeable when comparing multiple phones at once. A real visitor, listening on their own phone alone, won't perceive it.
                 </div>
             </div>
@@ -480,19 +475,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     </a>
 </div>
 
-<div id="preloader"></div>
-<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i
-        class="bi bi-arrow-up-short"></i></a>
+
+<a href="#" class="nb-document__back-top no-print" aria-label="Back to top" hidden><svg class="nb-icon nb-icon--rotate-180" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-arrow-down"/></svg></a>
 
 <!-- Critical JS Files -->
-<script src="../assets/vendor/swiper/swiper-bundle.min.js" defer></script>
-<script src="../assets/vendor/glightbox/js/glightbox.min.js" defer></script>
 
 
 <!-- Non-Critical JS Files - Still deferred but loaded directly -->
-<script src="../assets/vendor/aos/aos.js" defer></script>
 <script src="../assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-<script src="../assets/js/main-min.js" defer></script>
 
 <!-- Hubspot Analytics scripts with proper async loading -->
 <script type="text/plain" data-category="analytics" id="hs-script-loader" async
@@ -500,5 +490,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 <script type="module" src="/js/cookieconsent-config.js"></script>
+<script src="../assets/js/nubart-chrome.js"></script>
 </body>
 </html>

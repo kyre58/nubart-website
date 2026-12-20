@@ -10,14 +10,11 @@
     <meta name="robots" content="noindex, nofollow" />
 
     <!-- Vendor CSS Files -->
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet" />
 
     <!-- Template Main CSS File -->
-    <link href="../../assets/css/style.css" rel="stylesheet" />
-    <link href="../../assets/css/custom.css" rel="stylesheet" />
 
     <!-- Shared printable stylesheet -->
+    <link href="../../assets/css/nubart-fonts.css" rel="stylesheet">
     <link href="../../assets/css/printable-terms.css" rel="stylesheet" />
 
     <!-- Shared demos/trials stylesheet -->
@@ -29,11 +26,11 @@
     <link rel="icon" type="image/svg+xml" sizes="any" href="../../favicon.svg">
 </head>
 
-<body class="nb-theme nb-article-page">
+<body class="nb-theme nb-article-page nb-support-doc">
 
 <main id="main">
 <div class="demo-wrap">
-    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
+    <button onclick="window.print()" class="nb-button nb-support-print-control no-print">
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#printer"/></svg> Anleitung drucken (A4 Hochformat)
     </button>
     <!-- Header -->
@@ -45,11 +42,11 @@
 
     <!-- QR Code (generated dynamically from ?demo= parameter) -->
     <div class="qr-box">
-        <h2><i class="bi bi-qr-code me-2"></i>Ihr persönlicher Demo-QR-Code</h2>
+        <h2><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-qrcode"/></svg>Ihr persönlicher Demo-QR-Code</h2>
         <p class="qr-intro">Scannen Sie diesen Code mit Ihrem Smartphone, um Ihren Demo-Audioguide zu öffnen.</p>
         <div id="qrcode"></div>
         <div id="qr-missing" class="qr-missing" style="display:none;">
-           <i class="bi bi-exclamation-triangle me-2"></i> 
+           <svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
             Es wurde keine Demo-URL angegeben. Bitte wenden Sie sich an Ihren Nubart-Ansprechpartner, um Ihren persönlichen Link zu erhalten.
         </div>
         <p id="demo-url-display"></p>
@@ -104,7 +101,7 @@ benötigt Ihr Browser Zugriff auf den Standort. Sie werden automatisch dazu aufg
                 Moment. Wenn der Audiotrack automatisch abgespielt wird, sind Ihre Berechtigungen korrekt eingestellt und Sie
                 sind bereit, die Route zu befahren.</p>
             <div class="callout tip">
-               <i class="bi bi-lightbulb me-1"></i>
+               <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-lightbulb"/></svg>
                 Wenn der Track in Ihrem Büro automatisch abgespielt wird, funktioniert alles – begeben Sie sich direkt zum Fahrzeug.
             </div>
             <p>Wenn nichts abgespielt wird, lesen Sie bitte den Abschnitt „Fehlerbehebung“ weiter unten, bevor Sie fortfahren.</p>
@@ -128,7 +125,7 @@ benötigt Ihr Browser Zugriff auf den Standort. Sie werden automatisch dazu aufg
                     der Guide von vorne beginnt.</li>
             </ul>
             <div class="callout">
-               <i class="bi bi-info-circle me-1"></i> 
+               <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-circle-info"/></svg>
                 Für Ihre Demo haben wir die Standortverfolgung aktiviert. Nach Ihrem Test werden wir die Heatmaps überprüfen, um
                 etwaige Verbindungslücken zu identifizieren und Lösungen mit Ihnen zu besprechen. Ihr Ansprechpartner bei Nubart wird die Ergebnisse mit Ihnen besprechen.
             </div>
@@ -137,14 +134,14 @@ benötigt Ihr Browser Zugriff auf den Standort. Sie werden automatisch dazu aufg
 
     <!-- Troubleshooting (collapsed on screen, always expanded in print) -->
     <div class="troubleshooting-title" onclick="toggleTroubleshooting()" id="ts-toggle">
-       <i class="bi bi-tools"></i> 
+       <svg class="nb-icon nb-icon--tools" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-screwdriver-wrench"/></svg>
         Fehlerbehebung
-       <i class="bi bi-chevron-down ms-auto" id="ts-chevron"></i> 
+       <svg class="nb-icon nb-support-push-end" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg>
     </div>
 
     <div class="troubleshooting-body" id="ts-body" style="display:none;">
         <div class="trouble-item">
-            <strong><i class="bi-apple me-2 text-warning"></i>GPS funktioniert in Chrome (Android), jedoch nicht in Safari (iPhone)</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-warning" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-brand-apple"/></svg>GPS funktioniert in Chrome (Android), jedoch nicht in Safari (iPhone)</strong>
             <p>Bei Safari auf dem iPhone muss die Standortbestimmung auf drei verschiedenen Ebenen aktiviert sein. Bitte überprüfen Sie jede einzelne:</p>
             <ol>
                 <li><strong>Systemebene:</strong> Gehen Sie zu <em>„Einstellungen“ → „Datenschutz &amp; Sicherheit“ → „Ortungsdienste“</em> und stellen Sie sicher, dass <strong>die Ortungsdienste aktiviert sind.</strong></li>
@@ -154,33 +151,33 @@ benötigt Ihr Browser Zugriff auf den Standort. Sie werden automatisch dazu aufg
             <p>Stellen Sie außerdem sicher, dass Sie <strong>„Genaue Position“</strong> anstelle eines allgemeinen Bereichs ausgewählt haben. Sobald alle drei Ebenen aktiviert sind, laden Sie die Seite neu und versuchen Sie es erneut.</p>
         </div>
         <div class="trouble-item">
-            <strong><i class="bi bi-volume-mute me-2 text-danger"></i>Der Audiotrack wird abgespielt, aber es ist kein Ton zu hören</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-danger" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-volume-xmark"/></svg>Der Audiotrack wird abgespielt, aber es ist kein Ton zu hören</strong>
             <p>Möglicherweise erfasst eine andere App Ihre Audioausgabe. Schließen Sie alle Hintergrund-Apps und versuchen Sie es erneut.
                 Starten Sie Ihr Smartphone gegebenenfalls neu.</p>
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-geo me-2 text-danger"></i>Der Audiotrack wird an Ihrem Standort nicht ausgelöst</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-danger" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-location-dot"/></svg>Der Audiotrack wird an Ihrem Standort nicht ausgelöst</strong>
             <p>Öffnen Sie die Karte im Audioguide und tippen Sie auf das kleine Figuren-Symbol in der oberen linken Ecke. Die Karte sollte
                 Ihre aktuelle Position in die Mitte rücken. Ist dies nicht der Fall, überprüfen Sie alle drei in
                 Schritt 1 beschriebenen Berechtigungsstufen.</p>
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-crosshair me-2 text-warning"></i>Standort ist sichtbar, springt aber auf der Karte hin und her</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-warning" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-crosshairs"/></svg>Standort ist sichtbar, springt aber auf der Karte hin und her</strong>
             <p>Stellen Sie sicher, dass Sie den Zugriff <em>auf den genauen Standort</em> und nicht nur auf einen allgemeinen Bereich gewährt haben.
                 Wenn die Sprünge im Freien weiterhin auftreten, verfügt Ihr Gerät möglicherweise über einen schwachen GPS-Chip – versuchen Sie es mit einem
                 anderen Smartphone-Modell.</p>
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-reception-0 me-2 text-danger"></i>Einige Tracks werden überhaupt nicht ausgelöst</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-danger" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-signal"/></svg>Einige Tracks werden überhaupt nicht ausgelöst</strong>
             <p>Diese Punkte liegen wahrscheinlich in Gebieten mit eingeschränkter Internet- oder GPS-Abdeckung. Notieren Sie sich, welche das sind, und
                 teilen Sie uns dies mit – bei seltenen Lücken in der Abdeckung können wir alternative Auslösestrategien anwenden, wie z. B. zeitgesteuerte Auslöser.</p>
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-x-circle me-2 text-danger"></i>Viele Audiotracks werden nicht ausgelöst</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-danger" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-circle-xmark"/></svg>Viele Audiotracks werden nicht ausgelöst</strong>
             <p>Dies bedeutet in der Regel, dass in Ihrem Fahrzeug kein zuverlässiges Internet- oder GPS-Signal vorhanden ist. Versuchen Sie, die Seite zu aktualisieren
 und die Route zu wiederholen, wobei Sie das Telefon nahe an ein Fenster halten. Wenn das Problem über
 die gesamte Strecke hinweg anhält, benötigt Ihr Fahrzeug möglicherweise eine Satellitenantenne – kontaktieren Sie uns, und wir beraten Sie gerne.</p>

@@ -10,14 +10,11 @@
     <meta name="robots" content="noindex, nofollow" />
 
     <!-- Vendor CSS Files -->
-    <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
-    <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet" />
 
     <!-- Template Main CSS File -->
-    <link href="../assets/css/style.css" rel="stylesheet" />
-    <link href="../assets/css/custom.css" rel="stylesheet" />
 
     <!-- Shared printable stylesheet -->
+    <link href="../assets/css/nubart-fonts.css" rel="stylesheet">
     <link href="../assets/css/printable-terms.css" rel="stylesheet" />
 
     <!-- Shared demos/trials stylesheet -->
@@ -29,11 +26,11 @@
     <link rel="icon" type="image/svg+xml" sizes="any" href="../favicon.svg">
 </head>
 
-<body class="nb-theme nb-article-page">
+<body class="nb-theme nb-article-page nb-support-doc">
 
 <main id="main">
 <div class="demo-wrap">
-    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
+    <button onclick="window.print()" class="nb-button nb-support-print-control no-print">
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#printer"/></svg> Stampa le istruzioni (A4 verticale)
     </button>
     <!-- Header -->
@@ -45,11 +42,11 @@
 
     <!-- QR Code -->
     <div class="qr-box">
-        <h2><i class="bi bi-qr-code me-2"></i>Il tuo codice QR personale per la demo</h2>
+        <h2><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-qrcode"/></svg>Il tuo codice QR personale per la demo</h2>
         <p class="qr-intro">Scansiona questo codice con il tuo smartphone per aprire la tua demo dell'audioguida.</p>
         <div id="qrcode"></div>
         <div id="qr-missing" class="qr-missing" style="display:none;">
-           <i class="bi bi-exclamation-triangle me-2"></i> 
+           <svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
             Non è stato fornito alcun URL di demo. Contatta il tuo rappresentante Nubart per ricevere il tuo link personalizzato.
         </div>
         <p id="demo-url-display"></p>
@@ -100,7 +97,7 @@
             <p>Abbiamo inserito una traccia audio temporanea nella posizione del tuo ufficio. Scansiona il codice QR qui sopra e aspetta qualche secondo.
                 Se la traccia inizia a riprodursi automaticamente, le autorizzazioni sono configurate correttamente e puoi uscire a provare il percorso.</p>
             <div class="callout tip">
-               <i class="bi bi-lightbulb me-1"></i> 
+               <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-lightbulb"/></svg>
                 Se la traccia viene riprodotta nel tuo ufficio, è tutto a posto: vai direttamente al veicolo.
             </div>
             <p>Se non viene riprodotto nulla, consulta la sezione Risoluzione dei problemi prima di continuare.</p>
@@ -123,7 +120,7 @@
                 <li>Per ripetere il test, <strong>aggiorna la pagina o scansiona nuovamente il codice QR</strong> per ricominciare la guida dall'inizio.</li>
             </ul>
             <div class="callout">
-               <i class="bi bi-info-circle me-1"></i> 
+               <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-circle-info"/></svg>
                 Abbiamo attivato la geolocalizzazione di tracciamento per la tua demo. Dopo la prova esamineremo le mappe di calore per identificare eventuali zone senza copertura e discutere le soluzioni con te.
                 Il tuo referente Nubart esaminerà i risultati con te.
             </div>
@@ -132,37 +129,37 @@
 
     <!-- Resolución de problemas (contraído en pantalla, siempre expandido en impresión) -->
     <div class="troubleshooting-title" onclick="toggleTroubleshooting()" id="ts-toggle">
-       <i class="bi bi-tools"></i> 
+       <svg class="nb-icon nb-icon--tools" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-screwdriver-wrench"/></svg>
         Risoluzione dei problemi
-       <i class="bi bi-chevron-down ms-auto" id="ts-chevron"></i> 
+       <svg class="nb-icon nb-support-push-end" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg>
     </div>
 
     <div class="troubleshooting-body" id="ts-body" style="display:none;">
 
         <div class="trouble-item">
-            <strong><i class="bi bi-volume-mute me-2 text-danger"></i>Il brano viene riprodotto ma non si sente nulla</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-danger" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-volume-xmark"/></svg>Il brano viene riprodotto ma non si sente nulla</strong>
             <p>Un'altra app potrebbe stare registrando l'audio. Chiudi tutte le app in background e riprova. Riavvia il telefono se necessario.</p>
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-geo me-2 text-danger"></i>Il brano non si attiva nella tua posizione</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-danger" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-location-dot"/></svg>Il brano non si attiva nella tua posizione</strong>
             <p>Apri la mappa all'interno dell'audioguida e tocca l'icona della piccola figura nell'angolo in alto a sinistra. La mappa dovrebbe centrarsi sulla tua posizione attuale.
                 Se non lo fa, controlla i tre livelli di autorizzazioni descritti nel Passo 1.</p>
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-crosshair me-2 text-warning"></i>La posizione appare ma salta sulla mappa</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-warning" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-crosshairs"/></svg>La posizione appare ma salta sulla mappa</strong>
             <p>Assicurati di aver concesso l'accesso alla <em>posizione precisa</em> e non solo a una posizione approssimativa.
                 Se i salti continuano anche all'aperto, il tuo dispositivo potrebbe avere un chipset GPS debole: prova con un altro modello di smartphone.</p>
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-reception-0 me-2 text-danger"></i>Alcuni percorsi non si attivano</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-danger" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-signal"/></svg>Alcuni percorsi non si attivano</strong>
             <p>È probabile che quei punti si trovino in zone con copertura Internet o GPS limitata. Prendi nota e faccelo sapere: in casi specifici possiamo applicare strategie di attivazione alternative, come l'attivazione a tempo.</p>
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-x-circle me-2 text-danger"></i>Molte tracce audio non si attivano</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-danger" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-circle-xmark"/></svg>Molte tracce audio non si attivano</strong>
             <p>Di solito questo significa che non c'è un segnale Internet o GPS affidabile nel tuo veicolo. Aggiorna la pagina e ripeti il percorso mettendo il telefono vicino a un finestrino.
                 Se il problema persiste per tutto il percorso, potrebbe essere necessaria un'antenna satellitare – contattaci e ti daremo consigli.</p>
         </div>

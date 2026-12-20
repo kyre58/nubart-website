@@ -37,24 +37,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="theme-color" content="#ffffff" />
 
     <!-- CSS Files -->
+    <link href="../../assets/css/nubart-fonts.css" rel="stylesheet">
     <link href="../../assets/css/printable-terms.css" rel="stylesheet" />
-    <link href="../../assets/vendor/aos/aos.css" rel="stylesheet" />
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet" />
-    <link href="../../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet" />
-    <link href="../../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
-    <link href="../../assets/css/style.css" rel="stylesheet" />
-    <link href="../../assets/css/custom.css" rel="stylesheet" />
     <link href="../../assets/css/nubart.css" rel="stylesheet" />
+    <link href="../../assets/css/nubart-document.css" rel="stylesheet">
     <link href="../../assets/css/nubart-article.css" rel="stylesheet" />
 
     <!-- Lazy-load JS -->
     <script src="../../assets/vendor/lazysizes/lazysizes.min.js" async=""></script>
 </head>
-<body class="nb-theme nb-article-page">
+<body class="nb-theme nb-article-page nb-support-doc">
 <main id="main" class="nb-article">
 <div class="instructions-quick-reference">
-    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
+    <button onclick="window.print()" class="nb-button no-print">
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#printer"/></svg> Stampa le istruzioni (formato A4 orizzontale)
     </button>
 
@@ -73,7 +68,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <p><strong>Riavvia il tuo dispositivo (computer portatile o smartphone)</strong> per avere prestazioni ottimali
 .</p>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>Il relatore è impegnato o si muove nella sala?</strong> Se il relatore si sposta per la sala, il dispositivo del relatore si trova in una cabina o lontano dal palco, oppure il relatore ha bisogno della massima attenzione per il suo intervento, una persona del team dell'organizzatore può usare il dispositivo del relatore al suo posto. Vedi «Il relatore non può vedere il dispositivo audio» nella pagina «Casi particolari».
                     </div>
 
@@ -87,7 +82,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <h3>2. Scegli la lingua</h3>
                     <p>Scegli la lingua che userai durante la presentazione.</p>
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                       <strong>⚠️ IMPORTANTE:</strong> se cambi lingua durante l'evento,
                         usa sempre l'opzione "Cambia lingua" <strong style="color: green;">(4)</strong> prima di
                         continuare. Dimenticarsi di farlo è la causa più frequente dei valori negativi nell'indicatore di qualità audio!
@@ -102,7 +97,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </li>
                     </ol>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                       <strong>Ritardo normale:</strong> le prime parole tradotte appariranno pochi secondi
                         dopo che hai iniziato a parlare. Continua a parlare normalmente, il sistema si adatterà
                         automaticamente.
@@ -192,7 +187,7 @@ traduzione)
                         <li>Puoi silenziare o attivare l'audio in qualsiasi momento usando il simbolo <strong style="color: red;">(8)</strong></li>
                     </ul>
 
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                         <strong>Se non senti alcun suono:</strong>
                         <ul>
                             <li>Controlla il volume del dispositivo</li>
@@ -261,7 +256,7 @@ traduzione.</p>
 
                     <p><strong>Per i relatori (upload):</strong> Il dispositivo del relatore richiede una connessione in upload stabile di circa 256 kbit/s per relatore attivo.</p>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>Raccomandazione:</strong> Prevedi un margine di sicurezza di circa il 20% per garantire stabilità.
                     </div>
 
@@ -271,7 +266,7 @@ traduzione.</p>
                         <li><strong>Domini:</strong> nub.art, www.nub.art, digitaltangible.s3.eu-west-1.amazonaws.com, digitaltangible-customer.s3.eu-west-1.amazonaws.com, digitaltangible-temp.s3.eu-west-1.amazonaws.com, digitaltangible-user.s3.eu-west-1.amazonaws.com. Gli IP edge sono dinamici: inserisci in whitelist il nome di dominio, non l'indirizzo IP.</li>
                         <li><strong>Porte:</strong> TCP 443 (HTTPS/WSS, tutto il traffico) e TCP 80 (solo reindirizzamento). Nessun UDP, nessuna CDN.</li>
                     </ul>
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>Ispezione TLS:</strong> inserisci questi domini in whitelist per bypassare l'ispezione TLS. Alcuni proxy interrompono l'upgrade della connessione WebSocket quando l'ispezione è attiva.
                     </div>
 
@@ -332,7 +327,7 @@ traduzione.</p>
                         </li>
                     </ol>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                       <strong>Perché i documenti di contesto funzionano meglio dei glossari lunghi:</strong> i documenti reali mostrano
                         la terminologia nel suo uso naturale. Gli elenchi isolati di oltre 100 termini contengono spesso parole comuni
                         già note all'IA e trascurano la terminologia realmente specifica. Brevi elenchi di termini critici (nomi, sigle,
@@ -361,7 +356,7 @@ traduzione.</p>
                         </li>
                     </ul>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         Questo è un requisito acustico fisico, simile a quello delle cabine di interpretariato professionali.
                     </div>
                 </div>
@@ -462,7 +457,7 @@ il volume in generale potrebbe peggiorare il segnale per la trascrizione.
                         <li>Regola la posizione/sensibilità del microfono.</li>
                     </ol>
 
-                    <div class="alert alert-success">
+                    <div class="nb-document__notice--success nb-document__notice">
                       <strong>Obiettivo:</strong> mantieni l'indicatore verde (85%+) per tutto l'evento.
                     </div>
                 </div>
@@ -487,7 +482,7 @@ il volume in generale potrebbe peggiorare il segnale per la trascrizione.
                         <li>Pensi che l'IA "funzioni e basta"</li>
                     </ul>
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                       <strong>La realtà:</strong> un suono ottimizzato per i sistemi di amplificazione non è la stessa cosa di
 un suono ottimizzato per i sistemi di trascrizione basati sull'intelligenza artificiale. Ciò che suona perfetto attraverso gli altoparlanti dell'evento
 può arrivare a Nubart TRANSLATE con eco, distorsioni o fonti audio che si sovrappongono.
@@ -546,11 +541,11 @@ può arrivare a Nubart TRANSLATE con eco, distorsioni o fonti audio che si sovra
                     <p>Leggi la trascrizione nella tua lingua. Confronta le parole che stai dicendo con
 il testo sullo schermo.</p>
 
-                    <div class="alert alert-success">
+                    <div class="nb-document__notice--success nb-document__notice">
                       <strong>Obiettivo:</strong> 90-95%+ di corrispondenza tra quello che dici e il testo sullo schermo
                     </div>
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                       <strong>Se il risultato è significativamente inferiore:</strong> la qualità dell'audio in ingresso non va bene
                     </div>
                 </div>
@@ -690,7 +685,7 @@ o mostra delle barre rosse</p>
                         <li><strong>15 minuti prima dell'inizio:</strong> breve revisione</li>
                     </ul>
 
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                       <strong>Non saltare il test solo perché l'hai già fatto ieri.</strong>
                         L'acustica del luogo dell'evento cambia a seconda del numero di persone presenti e altri tecnici potrebbero aver modificato le impostazioni audio.
                     </div>
@@ -725,7 +720,7 @@ o mostra delle barre rosse</p>
                 <div class="section-box">
                     <h2>Problema: «La traduzione non ha senso»</h2>
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                         <strong>Questo è quasi sempre dovuto a un ingresso audio di scarsa qualità.</strong>
                     </div>
 
@@ -841,7 +836,7 @@ Problema: "L'indicatore di qualità audio (5) è rosso".</p>
                 <div class="section-box">
                     <h2>Problema: «La traduzione inizia troppo tardi».</h2>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                       <strong>Comportamento normale:</strong> l'IA inizia con un breve ritardo. Le prime
                         parole tradotte appaiono pochi secondi dopo l'inizio del discorso.
                     </div>
@@ -1034,7 +1029,7 @@ sul nostro sito web.</p>
                         <li><strong>Un unico codice QR per tutte le sale:</strong> usa un solo codice QR per tutte le sale. Gli ascoltatori scelgono la loro sala dopo la scansione.</li>
                     </ul>
 
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                       <strong>⏱️ Nota sulla fatturazione:</strong> il tempo di traduzione viene calcolato per sala. Un'ora
                         di utilizzo in tre sale contemporaneamente = tre ore fatturabili.
                     </div>
@@ -1069,7 +1064,7 @@ sul nostro sito web.</p>
                         <li>Metti questo dispositivo nel campo visivo del relatore.</li>
                     </ol>
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                       <strong>⚠️ IMPORTANTE:</strong> il microfono del secondo dispositivo deve essere disattivato.
                     </div>
 
@@ -1093,11 +1088,11 @@ sul nostro sito web.</p>
                         <li>Clicca su «Silenzia» <strong style="color: green;">(2)</strong> durante le pause e su «Disattiva silenzio» quando l'intervento riprende</li>
                     </ul>
 
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                         <strong>Individua questa persona prima dell'evento.</strong> Se nessuno si occupa del dispositivo del relatore, un cambio di lingua dimenticato o un segnale audio scadente passano inosservati.
                     </div>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                       <strong>Nota:</strong> se non hai i diritti di amministratore, contatta
 info@nubart.eu. Possiamo anche disattivare completamente la funzione delle domande.
                     </div>
@@ -1123,7 +1118,7 @@ info@nubart.eu. Possiamo anche disattivare completamente la funzione delle doman
                             <li>Richiede un po' di coordinamento tra chi parla</li>
                         </ul>
 
-                        <div class="alert alert-info">
+                        <div class="nb-document__notice--info nb-document__notice">
                           <strong>Suggerimento:</strong> per le tavole rotonde, scegli un "tecnico" che si occupi di accendere e spegnere il sistema. Così eviti confusione e sovrapposizioni nel suono.
                         </div>
                     </div>
@@ -1173,7 +1168,7 @@ info@nubart.eu. Possiamo anche disattivare completamente la funzione delle doman
                         </li>
                     </ul>
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                       <strong>⚠️ Importante:</strong> dimenticare di cambiare lingua è la causa più comune delle "traduzioni assurde". Informa tutti i relatori di questo requisito.
                     </div>
 
@@ -1241,7 +1236,7 @@ info@nubart.eu. Possiamo anche disattivare completamente la funzione delle doman
                         <li><strong>"Non-confidential event - Generic QR-code"</strong> (evento non riservato, codice QR generico)</li>
                     </ul>
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                       <strong>⚠️ IMPORTANTE:</strong> l'opzione deve corrispondere al codice che hanno i tuoi ascoltatori. In caso contrario, la traduzione non arriva a nessuno di loro: un ascoltatore con il codice QR standard non riceve nulla se è selezionato "Confidential", e un ascoltatore con una scheda LWAC non riceve nulla se è selezionato "Non-confidential".
                     </div>
 
@@ -1276,7 +1271,7 @@ info@nubart.eu. Possiamo anche disattivare completamente la funzione delle doman
                     <p><strong>Nubart TRANSLATE offre traduzioni simultanee professionali paragonabili a quelle di interpreti umani esperti
 (precisione dell'85-95%).</strong></p>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>La traduzione in tempo reale tramite IA NON offre:</strong>
                         <ul>
                             <li>Precisione matematica esatta (il linguaggio è soggettivo)</li>
@@ -1308,14 +1303,14 @@ info@nubart.eu. Possiamo anche disattivare completamente la funzione delle doman
                         </tr>
                     </table>
 
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                       <strong>Doppia sfida:</strong> prima l'IA deve convertire il parlato in testo (con accenti, rumori, microfoni imperfetti) e POI tradurlo.
 
  <strong>L'analogia:</strong> paragonare l'interpretazione simultanea alla traduzione di documenti è
 come paragonare una trasmissione in diretta a un video montato in studio. Entrambi possono
 essere eccellenti, ma seguono regole completamente diverse.
                     </div>
-                    <div class="alert alert-success">
+                    <div class="nb-document__notice--success nb-document__notice">
                       <strong>Ecco come Nubart ti aiuta:</strong> prepariamo il riconoscimento vocale e il motore di traduzione a partire dai documenti
 del tuo evento (ordine del giorno, articoli specializzati, manuali). L'IA redige una bozza della preparazione e il nostro team la rivede,
 un po' come si farebbe con un interprete umano. Trovi più info a pagina 2.
@@ -1409,7 +1404,7 @@ luoghi (Valdepeñas, Móstoles)</p>
                         </tr>
                     </table>
 
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                       <strong>L'IA non è magia.</strong> Richiede condizioni di input ottimali, proprio come
                         gli interpreti umani hanno bisogno di una buona attrezzatura e di una cabina isolata.
                     </div>
@@ -1474,7 +1469,7 @@ luoghi (Valdepeñas, Móstoles)</p>
                         <li>Elaborazione più veloce, latenza ridotta</li>
                     </ul>
 
-                    <div class="alert alert-success">
+                    <div class="nb-document__notice--success nb-document__notice">
                         ciò che oggi è ancora una sfida, l'anno prossimo potrebbe funzionare alla grande
 .
                     </div>
@@ -1660,24 +1655,20 @@ per sviluppare un sistema potente e facile da usare.</p>
     </a>
 </div>
 
-<div id="preloader"></div>
-<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+<a href="#" class="nb-document__back-top no-print" aria-label="Torna all’inizio" hidden><svg class="nb-icon nb-icon--rotate-180" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-arrow-down"/></svg></a>
 
 <!-- Critical JS Files -->
-<script src="../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
-<script src="../../assets/vendor/swiper/swiper-bundle.min.js" defer></script>
-<script src="../../assets/vendor/glightbox/js/glightbox.min.js" defer></script>
 
 
 <!-- Non-Critical JS Files - Still deferred but loaded directly -->
-<script src="../../assets/vendor/aos/aos.js" defer></script>
 <script src="../../assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-<script src="../../assets/js/main-min.js" defer></script>
 
 <!-- Hubspot Analytics scripts with proper async loading -->
 <script type="text/plain" data-category="analytics" id="hs-script-loader" async src="//js.hs-scripts.com/2430134.js"></script>
 
 
 <script type="module" src="/js/cookieconsent-config.js"></script>
+<script src="../../assets/js/nubart-chrome.js"></script>
 </body>
 </html>

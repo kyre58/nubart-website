@@ -91,6 +91,9 @@ html:has(> .nb-article-page) { scroll-behavior: auto; }
 }
 .nb-article__video iframe { display: block; inline-size: 100%; block-size: 100%; border: 0; }
 .nb-article__intro { max-inline-size: var(--nb-measure); }
+.nb-article__actions { margin-block-start: var(--nb-space-5); }
+.nb-article__action-row { margin-block-start: var(--nb-space-3); }
+.nb-article__scope-note { margin-block-start: var(--nb-space-3); color: var(--nb-muted); font-size: var(--nb-text-small); }
 .nb-article__badge {
     display: inline-block;
     padding: .35em .65em;
@@ -107,6 +110,8 @@ html:has(> .nb-article-page) { scroll-behavior: auto; }
 .nb-article__muted { color: var(--nb-muted); }
 
 .nb-article__toc { padding: var(--nb-space-4); }
+.nb-comparison__caption { position: sticky; inset-inline-start: 0; display: inline-block; padding-inline: var(--nb-space-3); }
+@media (max-width: 35.99rem) { .nb-comparison__caption-prefix { display: none; } }
 .nb-article__toc ul { list-style: none; margin: 0; padding: 0; }
 .nb-article__toc ul ul { margin-inline-start: var(--nb-space-3); padding-inline-start: var(--nb-space-3); border-inline-start: 1px solid var(--nb-line); }
 .nb-article__toc a {

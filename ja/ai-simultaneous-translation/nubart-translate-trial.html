@@ -9,14 +9,11 @@
     <meta name="robots" content="noindex, nofollow" />
 
     <!-- Vendor CSS Files -->
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet" />
 
     <!-- Template Main CSS File -->
-    <link href="../../assets/css/style.css" rel="stylesheet" />
-    <link href="../../assets/css/custom.css" rel="stylesheet" />
 
     <!-- Shared printable stylesheet -->
+    <link href="../../assets/css/nubart-fonts.css" rel="stylesheet">
     <link href="../../assets/css/printable-terms.css" rel="stylesheet" />
 
     <!-- Shared demos/trials stylesheet -->
@@ -30,11 +27,11 @@
     <link rel="icon" type="image/svg+xml" sizes="any" href="../../favicon.svg">
 </head>
 
-<body class="nb-theme nb-article-page">
+<body class="nb-theme nb-article-page nb-support-doc">
 <main id="main">
 <div class="demo-wrap">
 
-    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
+    <button onclick="window.print()" class="nb-button nb-support-print-control no-print">
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#printer"/></svg> 手順を印刷する（A4・縦）
     </button>
 
@@ -60,7 +57,7 @@
 
         <!-- Login box: speaker device -->
         <div class="login-box">
-            <h2><i class="bi bi-mic me-2"></i>話者用ログイン</h2>
+            <h2><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-microphone"/></svg>話者用ログイン</h2>
             <p class="login-intro">
                 <span class="role-label role-speaker">話者用デバイス</span>
                 こちらからログインして、翻訳を開始し、話し始めてください。
@@ -97,19 +94,19 @@
         </div>
         <!-- QR box: listener device -->
         <div class="qr-box">
-            <h2><i class="bi bi-qr-code me-2"></i>リスナー用QRコード</h2>
+            <h2><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-qrcode"/></svg>リスナー用QRコード</h2>
             <p class="qr-intro">
                 <span class="role-label role-listener">リスナー用デバイス</span>
                 このコードをスキャンすると、選択した言語で翻訳を聞くことができます。
             </p>
             <div id="qrcode"></div>
             <div id="qr-missing" class="qr-missing" style="display:none;">
-                <i class="bi bi-exclamation-triangle me-2"></i>
+                <svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
                 QRリンクが設定されていません。Nubartの担当者までお問い合わせください。
             </div>
             <p id="demo-url-display"></p>
             <p style="font-size:0.78rem; color:#028a8c; margin-top:10px; font-style:italic;">
-                <i class="bi bi-info-circle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-circle-info"/></svg>
                 このQRコードは固定されています。ご注文後も同じコードをご利用いただきます。
                 弊社ではお客様のQRコードを変更することはありませんので、印刷物などにも安心してご利用いただけます。
             </p>
@@ -118,10 +115,10 @@
     </div>
     <!-- Trial tips -->
     <div class="trial-tips-box">
-        <h3><i class="bi bi-lightbulb me-2"></i>トライアルを最大限に活用する方法</h3>
+        <h3><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-lightbulb"/></svg>トライアルを最大限に活用する方法</h3>
 
         <div class="trial-tip">
-            <i class="bi bi-people tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-people-group"/></svg>
             <div>
                 <strong>他の方と一緒にお試しください。</strong>お一人でも利用できますが、
                 実際の使用感を十分に確認できない場合があります。
@@ -129,7 +126,7 @@
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-phone-flip tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-phone-flip"/></svg>
             <div>
                 <strong>2台のデバイスが必要です。</strong>
                 1台は<span class="role-label role-speaker">話者用デバイス</span>
@@ -140,7 +137,7 @@
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-soundwave tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-wave-square"/></svg>
             <div>
                 <strong>2台のデバイスは離して使用するか、ヘッドフォンをご利用ください。</strong>
                 AIは、リスナー側のデバイスから再生される翻訳音声を含め、周囲の音をすべて認識します。
@@ -151,7 +148,7 @@
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-collection-play tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-photo-film"/></svg>
             <div>
                 <strong>録音や動画でテストしますか？音声はケーブルで送ってください。</strong>
                 録音は毎回同じ条件で試せるため、多くの方が録音でテストされます。それ自体は問題ありませんが、実際のイベントと同じ形で音声が話者側のデバイスに届く場合に限ります。録音をスピーカーで再生してマイクで拾い直すと、音質が大きく低下し、BGMは音声認識を混乱させます。話者側のデバイスで別のブラウザタブの動画を再生するのが最悪のケースです。ブラウザがその音声をエコーとみなし、除去してしまうことがあります。
@@ -166,18 +163,18 @@
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-translate tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-language"/></svg>
             <div>
                 <strong>リスナー側のデバイスは、デフォルトでブラウザの言語を使用します。</strong>
                 話者とリスナーが同じ言語のブラウザを使用している場合（テストではよくあるケースです）、
                 リスナー側のデバイスは翻訳せず、話者の言葉をそのままAI音声で再生します。
-                リスナーは、言語選択ボタン（<i class="bi bi-translate"></i>）をタップして、別の言語を選択してください。
+                リスナーは、言語選択ボタン（<svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-language"/></svg>）をタップして、別の言語を選択してください。
                 実際の利用では、リスナーのブラウザはそれぞれの母国語に設定されているため、この問題は通常発生しません。
             </div>
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-pencil tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-pencil"/></svg>
             <div>
                 <strong>固有名詞や専門用語でうまく認識されないものはメモしてください。</strong>
                 AI翻訳は日常的な表現には非常に強いですが、珍しい固有名詞やブランド名、
@@ -204,7 +201,7 @@
                 <li>「<strong>マイクをオン</strong>」をタップし、自然に話してください。</li>
             </ol>
             <div class="callout warning">
-                <i class="bi bi-exclamation-triangle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
                 テスト中に言語を変更する場合は、必ず話者の言語設定を更新してから続行してください。
                 この設定を更新しないと、翻訳の品質が低下する原因になります。
             </div>
@@ -226,7 +223,7 @@
                 <li>ログイン、アプリのインストール、権限の許可は不要です。</li>
             </ol>
             <div class="callout tip">
-                <i class="bi bi-lightbulb me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-lightbulb"/></svg>
                 より良い音質で利用するため、リスナー用デバイスではヘッドフォンまたはイヤホンの使用をおすすめします。
             </div>
         </div>
@@ -248,7 +245,7 @@
                     赤色の場合は翻訳品質が低下するため、音声設定を確認してください。</li>
             </ul>
             <div class="callout">
-                <i class="bi bi-info-circle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-circle-info"/></svg>
                 詳細な説明や音声設定については、以下のマニュアルをご覧ください。
             </div>
         </div>
@@ -256,7 +253,7 @@
 
     <!-- Link to full instructions -->
     <div class="full-instructions-box">
-        <i class="bi bi-file-earmark-text"></i>
+        <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-file-lines"/></svg>
         <div>
             <strong>操作ガイド</strong><br>
             <span style="font-size:0.88rem; color:#555;">オーディオ設定、マイクオプション、ベストプラクティスの詳細はこちら：</span><br>
@@ -270,16 +267,16 @@
     <div class="rep-card">
         <img src="../../assets/img/team/nami.webp" alt="Nubartの担当者" class="rep-photo" onerror="this.style.display='none'; document.getElementById('rep-photo-fallback').style.display='flex';" />
         <div class="rep-photo-placeholder" id="rep-photo-fallback" style="display:none;">
-            <i class="bi bi-person"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-user"/></svg>
         </div>
         <div class="rep-info">
             <p class="rep-intro">ご質問はありますか？このテストを担当している実在の担当者が対応いたします。お気軽にご連絡ください。</p>
             <h4>廣田 奈美</h4>
             <p class="rep-title">日本における独占販売代理店</p>
             <div class="rep-contact">
-                <i class="bi bi-envelope me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-envelope"/></svg>
                 <a class="nb-link" href="mailto:nami.hirota@nubart.eu">nami.hirota@nubart.eu</a><br>
-                <i class="bi bi-telephone me-1"></i> + <i class="bi bi-whatsapp"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-phone"/></svg> + <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-brand-whatsapp"/></svg>
                 +81 070 1808 1218
             </div>
         </div>

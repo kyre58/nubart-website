@@ -37,15 +37,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="theme-color" content="#ffffff"/>
 
     <!-- CSS Files -->
+    <link href="../../assets/css/nubart-fonts.css" rel="stylesheet">
     <link href="../../assets/css/printable-terms.css" rel="stylesheet"/>
-    <link href="../../assets/vendor/aos/aos.css" rel="stylesheet"/>
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"/>
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet"/>
-    <link href="../../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet"/>
-    <link href="../../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet"/>
-    <link href="../../assets/css/style.css" rel="stylesheet"/>
-    <link href="../../assets/css/custom.css" rel="stylesheet"/>
     <link href="../../assets/css/nubart.css" rel="stylesheet"/>
+    <link href="../../assets/css/nubart-document.css" rel="stylesheet">
 
     <!-- Lazy-load JS -->
     <script src="../../assets/vendor/lazysizes/lazysizes.min.js" async=""></script>
@@ -143,10 +138,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         }
     </style>
 </head>
-<body class="nb-theme nb-article-page">
+<body class="nb-theme nb-article-page nb-support-doc">
 <main id="main">
 <div class="instructions-quick-reference">
-    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
+    <button onclick="window.print()" class="nb-button no-print">
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#printer"/></svg> Imprimir instrucciones (A4 apaisado)
     </button>
 
@@ -184,7 +179,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <div class="section-box">
                     <h2>3. Sube los vídeos a «Recursos»</h2>
                     <p>Ve a <strong>Recursos</strong> y sube tus vídeos uno por uno. </p>
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>No hace falta que sean tus archivos definitivos.</strong> Las copias con marca de agua o de baja resolución sirven perfectamente aquí; solo se usan como referencia y para comprobar la sincronización. Lo importante es que la duración y el contenido coincidan exactamente con el vídeo que vas a publicar finalmente.
                     </div>
                 </div>
@@ -198,7 +193,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </div>
 
                 <div class="section-box">
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                         <strong>Elige el nombre con cuidado: no se podrá cambiar más adelante.</strong> Usa algo descriptivo que nuestro equipo de producción pueda reconocer, por ejemplo, <em>«3-Entrevista con Picasso»</em> en lugar de simplemente <em>«3»</em>.
 
                     </div>
@@ -259,7 +254,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <figcaption>3. Descargar QR</figcaption>
                     </figure>
                 </div>
-                <div class="alert alert-danger">
+                <div class="nb-document__notice--danger nb-document__notice">
                     <strong>Las pistas de audio deben coincidir exactamente con la duración del vídeo y tener una tasa de bits constante.</strong> Dinos si necesitas ayuda para prepararlas.
                 </div>
             </div>
@@ -308,7 +303,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <div class="section-box">
                     <h2>Antes de empezar</h2>
                     <p>Igual que en la configuración con BrightSign: tu pantalla necesita una conexión a Internet permanente para mantenerse sincronizada con el servidor de Nubart. Los requisitos de ancho de banda son mínimos: el vídeo siempre se reproduce localmente en la pantalla, nunca en streaming.</p>
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                         Esta guía es para reproductores MagicINFO compatibles con <strong>contenido web HTML5</strong> y con el ajuste <strong>Start Page</strong> (página de inicio), presente tanto en MagicINFO Server 8 como en Server 9. Samsung ha dejado de dar soporte a <strong>MagicINFO 8</strong>: en instalaciones nuevas, usa Server 9 (o posterior) siempre que sea posible.
                     </div>
                 </div>
@@ -317,8 +312,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <h2>1. Prepara tus archivos</h2>
                     <p>Ya tienes estos dos archivos de la plataforma Nubart SYNC (pestaña «Sincronización de vídeo», paso 7):</p>
                     <ul>
-                        <li><i class="bi bi-film"></i> Tu vídeo, renombrado como <code>video.mp4</code></li>
-                        <li><i class="bi bi-filetype-html"></i> El archivo <code>videoplayer.html</code></li>
+                        <li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-photo-film"/></svg> Tu vídeo, renombrado como <code>video.mp4</code></li>
+                        <li><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-file-lines"/></svg> El archivo <code>videoplayer.html</code></li>
                     </ul>
                     <p>Los nombres de estos dos archivos son fijos y ambos deben estar juntos en una misma carpeta que no contenga nada más.</p>
                 </div>
@@ -344,7 +339,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <li>Completa la subida. MagicINFO registrará el paquete como contenido HTML5/web. (Algunas instalaciones tienen activada la aprobación de contenidos —Content Approval— en Server Management: en ese caso, un administrador deberá aprobar la subida antes de que pueda añadirse a una lista de reproducción.)</li>
                     </ol>
                     <img class="step-image" src="../../assets/img/sync/instructions/samsung-magic-info.png" alt="Pantalla de contenidos de MagicINFO Server, con el elemento «Content» de la barra lateral izquierda y el botón desplegable «New» resaltados">
-                    <p class="mb-0"><small>Inicia sesión en MagicINFO Server → ve a <strong>Content</strong> y luego a <strong>New</strong>.</small></p>
+                    <p class="nb-document__compact"><small>Inicia sesión en MagicINFO Server → ve a <strong>Content</strong> y luego a <strong>New</strong>.</small></p>
                 </div>
 
                 <div class="section-box">
@@ -393,7 +388,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                         <p>🔴 <strong>Rojo</strong> — no se ha producido ninguna conexión reciente.</p>
                     </div>
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>El rojo no siempre es un problema.</strong> Si un vídeo está configurado para <em>no</em> reproducirse en bucle y solo se reproduce de vez en cuando, es totalmente normal que el semáforo se ponga rojo entre reproducciones.
 
                     </div>
@@ -408,7 +403,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <li>Mientras se reproduce el vídeo, el estado debería mantenerse en verde al actualizar la página.</li>
 
                     </ol>
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
 
                         Si el estado no se vuelve verde durante esta prueba, la señal no nos está llegando; escribe a <a class="nb-link" href="mailto:info@nubart.eu">info@nubart.eu</a>.
                     </div>
@@ -436,7 +431,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <p>Si el audio sincronizado salta o se desvía específicamente en los iPhone (Safari), mientras que la misma pista se reproduce bien en Android, la causa suele ser casi siempre la codificación de la pista de audio.
                         Tiene que ser <strong>velocidad de bits constante (CBR)</strong>, <strong>44,1 kHz</strong>, <strong>MPEG Versión 1, Capa 3</strong>; la velocidad de bits variable (un valor predeterminado habitual en herramientas como Audacity) suele ser la culpable.</p>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         ¿No sabes cómo está codificado tu archivo? Envíalo a <a class="nb-link" href="mailto:info@nubart.eu">info@nubart.eu</a> y lo comprobaremos por ti.
                     </div>
                 </div>
@@ -445,7 +440,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <h2>Pequeñas diferencias de sincronización entre teléfonos</h2>
                     <p>Si haces la prueba con varios teléfonos a la vez, no te sorprendas si no están perfectamente sincronizados entre sí: el hardware, el sistema operativo y la conexión a Internet de cada teléfono se comportan de forma ligeramente diferente. Normalmente, la diferencia es inferior a 0,3 segundos, y a menudo menor en Android.</p>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         Esto solo se nota cuando comparas varios teléfonos a la vez. Un visitante real, que esté navegando solo con su propio teléfono, no lo percibirá.
                     </div>
                 </div>
@@ -508,19 +503,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     </a>
 </div>
 
-<div id="preloader"></div>
-<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i
-        class="bi bi-arrow-up-short"></i></a>
+
+<a href="#" class="nb-document__back-top no-print" aria-label="Volver arriba" hidden><svg class="nb-icon nb-icon--rotate-180" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-arrow-down"/></svg></a>
 
 <!-- Critical JS Files -->
-<script src="../../assets/vendor/swiper/swiper-bundle.min.js" defer></script>
-<script src="../../assets/vendor/glightbox/js/glightbox.min.js" defer></script>
 
 
 <!-- Non-Critical JS Files - Still deferred but loaded directly -->
-<script src="../../assets/vendor/aos/aos.js" defer></script>
 <script src="../../assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-<script src="../../assets/js/main-min.js" defer></script>
 
 <!-- Hubspot Analytics scripts with proper async loading -->
 <script type="text/plain" data-category="analytics" id="hs-script-loader" async
@@ -528,5 +518,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 <script type="module" src="/js/cookieconsent-config.js"></script>
+<script src="../../assets/js/nubart-chrome.js"></script>
 </body>
 </html>

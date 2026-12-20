@@ -40,6 +40,13 @@
     setAccordionItem(group, trigger, trigger.getAttribute('aria-expanded') !== 'true');
   });
 
+  const documentBackToTop = document.querySelector('.nb-document__back-top');
+  if (documentBackToTop) {
+    const syncDocumentBackToTop = () => { documentBackToTop.hidden = window.scrollY <= 320; };
+    window.addEventListener('scroll', syncDocumentBackToTop, { passive: true });
+    syncDocumentBackToTop();
+  }
+
   const root = document.querySelector('.nb-chrome');
   const header = root?.querySelector('.nb-site-header');
   if (!header) return;

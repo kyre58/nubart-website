@@ -60,15 +60,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
     <!-- CSS Files -->
+    <link href="../../assets/css/nubart-fonts.css" rel="stylesheet">
     <link href="../../assets/css/printable-terms.css" rel="stylesheet" />
-    <link href="../../assets/vendor/aos/aos.css" rel="stylesheet" />
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet" />
-    <link href="../../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet" />
-    <link href="../../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
-    <link href="../../assets/css/style.css" rel="stylesheet" />
-    <link href="../../assets/css/custom.css" rel="stylesheet" />
     <link href="../../assets/css/nubart.css" rel="stylesheet" />
+    <link href="../../assets/css/nubart-document.css" rel="stylesheet">
     <link href="../../assets/css/nubart-article.css" rel="stylesheet" />
 
 
@@ -77,10 +72,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <!-- Lazy-load JS -->
     <script src="../../assets/vendor/lazysizes/lazysizes.min.js" async=""></script>
 </head>
-<body class="nb-theme nb-article-page">
+<body class="nb-theme nb-article-page nb-support-doc">
 <main id="main" class="nb-article">
 <div class="instructions-quick-reference">
-    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
+    <button onclick="window.print()" class="nb-button no-print">
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#printer"/></svg> הדפס הוראות (A4 רוחב)
     </button>
 
@@ -109,7 +104,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>הדובר עסוק או נע בחדר?</strong> אם הדובר מסתובב בחדר, מכשיר הדובר נמצא בתא או הרחק מהבמה, או שהדובר זקוק לכל תשומת הלב להרצאה, אדם מצוות המארגנים יכול להפעיל את מכשיר הדובר במקומו. ראו "מכשיר הדובר מחוץ להישג יד" בעמוד "תרחישים מיוחדים".
                     </div>
 
@@ -127,7 +122,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <p>בחר את השפה שבה תדבר במהלך המצגת.</p>
 
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                         <strong>⚠️ חשוב:</strong> אם אתם משנים את שפת הדיבור במהלך האירוע, השתמשו תמיד ב <strong>"שינוי שפה"</strong> <strong style="color: green;">(4)</strong> לפני שתמשיכו. שכחת פעולה זו היא הגורם מספר 1 להופעת אינדיקטורים אדומים המציינים איכות ירודה.
                     </div>
 
@@ -144,7 +139,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>עיכוב רגיל:</strong> המילים המתורגמות הראשונות מופיעות כמה שניות לאחר שתתחיל לדבר. המשך לדבר באופן טבעי; המערכת תתעדכן.
                     </div>
 
@@ -257,7 +252,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                         <strong>אם אינך שומע אודיו:</strong>
                         <ul>
                             <li>בדוק את עוצמת הקול של המכשיר</li>
@@ -361,7 +356,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                     <p><strong>לדוברים (העלאה):</strong> מכשיר הדובר דורש חיבור העלאה יציב של כ־256 kbit/s לכל דובר פעיל.</p>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>המלצה:</strong> מומלץ להוסיף מרווח ביטחון של כ־20% כדי להבטיח יציבות.
                     </div>
 
@@ -371,7 +366,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <li><strong>דומיינים:</strong> nub.art, www.nub.art, digitaltangible.s3.eu-west-1.amazonaws.com, digitaltangible-customer.s3.eu-west-1.amazonaws.com, digitaltangible-temp.s3.eu-west-1.amazonaws.com, digitaltangible-user.s3.eu-west-1.amazonaws.com. כתובות ה-IP בקצה (Edge) הן דינמיות – הוסיפו לרשימת ההיתרים לפי שם הדומיין ולא לפי כתובת IP.</li>
                         <li><strong>פורטים:</strong> TCP 443 (HTTPS/WSS, כל התעבורה) ו-TCP 80 (הפניה בלבד). אין UDP, אין CDN.</li>
                     </ul>
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>בדיקת TLS (TLS inspection):</strong> הוסיפו דומיינים אלה לרשימת ההיתרים כדי לעקוף בדיקת TLS. פרוקסי מסוימים פוגעים בשדרוג WebSocket כאשר הבדיקה פעילה.
                     </div>
 
@@ -438,7 +433,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>מדוע מסמכי הקשר יעילים יותר ממילונים ארוכים:</strong> מסמכים אמיתיים מציגים את המינוח בשימוש הטבעי שלו. רשימות מונחים עצמאיות של יותר מ-100 ערכים מכילות לעתים קרובות מילים נפוצות שה-AI כבר מכיר, אך מחמיצות מונחים ייחודיים באמת. רשימות קצרות של מונחים קריטיים (שמות, ראשי תיבות, מונחים עם תרגום מחייב) יתקבלו בברכה. ההכנה סלקטיבית מעצם הגדרתה: הכנה עמוסה מדי פוגעת בתוצאות.
                     </div>
                 </div>
@@ -476,7 +471,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         זוהי דרישה אקוסטית פיזית (זהה לתאי תרגום מקצועיים).
                     </div>
                 </div>
@@ -604,7 +599,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 
-                    <div class="alert alert-success">
+                    <div class="nb-document__notice--success nb-document__notice">
                         <strong>יעד:</strong> שמרו על מחוון ירוק (85%+) לאורך כל האירוע
                     </div>
                 </div>
@@ -637,7 +632,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                         <strong>המציאות:</strong> אודיו המותאם למערכת כריזה ≠ אודיו המותאם להמרת דיבור לטקסט. מה שנשמע מושלם ברמקולים של האולם עלול להגיע ל-Nubart TRANSLATE עם הד, עיוות או מקורות אודיו מתחרים.
                     </div>
 
@@ -712,14 +707,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 
-                    <div class="alert alert-success">
+                    <div class="nb-document__notice--success nb-document__notice">
                         <strong>יעד:</strong> התאמה של 90-95%+ בין הטקסט המדובר לטקסט המוצג
                     </div>
 
 
 
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                         <strong>אם התוצאה נמוכה משמעותית:</strong> איכות קלט השמע אינה מספקת
                     </div>
                 </div>
@@ -884,7 +879,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                         <strong>אל תדלג על הבדיקה רק בגלל שבדקת אתמול.</strong> האקוסטיקה של המקום משתנה בהתאם למספר האנשים הנוכחים, וטכנאים שונים עשויים לשנות את הגדרות השמע.
                     </div>
                 </div>
@@ -930,7 +925,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <h2>בעיה: "התרגום לא הגיוני"</h2>
 
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                         <strong>זה כמעט תמיד נובע מקלט שמע לקוי.</strong>
                     </div>
 
@@ -1086,7 +1081,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <h2>בעיה: "התרגום לוקח יותר מדי זמן להתחיל"</h2>
 
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>התנהגות נורמלית:</strong> ה-AI זקוק לכמה שניות כדי להתחיל בעיבוד. זה נורמלי שהמילים המתורגמות הראשונות יופיעו כמה שניות לאחר שהדובר מתחיל לדבר.
                     </div>
 
@@ -1339,7 +1334,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                         <strong>⏱️ הערה בנוגע לחיוב:</strong> זמן התרגום נספר לפי חדר. שעה אחת ב-3 חדרים בו-זמנית = 3 שעות לחיוב.
                     </div>
                 </div>
@@ -1386,7 +1381,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                         <strong>⚠️ חשוב:</strong> השאר את המיקרופון <strong>במצב אילם</strong> במכשיר השני בכל עת!
                     </div>
 
@@ -1420,14 +1415,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <li>לוחץ על "השתק" <strong style="color: green;">(2)</strong> בהפסקות ועל "בטל השתקה" כשההרצאה נמשכת</li>
                     </ul>
 
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                         <strong>מנה את האדם הזה לפני האירוע.</strong> אם אף אחד לא מטפל במכשיר הדובר, החלפת שפה שנשכחה או אות שמע גרוע יישארו ללא תשומת לב.
                     </div>
 
 
 
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>הערה:</strong> אם אין לך הרשאות מנהל ליצירת חשבונות עובדים, פנה לתמיכת Nubart בכתובת info@nubart.eu. אנו יכולים גם להשבית לחלוטין את שאלות הקהל.
                     </div>
                 </div>
@@ -1463,7 +1458,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>טיפ:</strong> עבור פאנלים, מינו "מפעיל טכני" אחד שישלט על עיתוי ההפעלה/השתקה של המיקרופון. כך תמנעו בלבול וחפיפה בין הקולות.
                     </div>
                 </div>
@@ -1534,7 +1529,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                         <strong>⚠️ קריטי:</strong> שכחת שינוי שפת הדיבור היא הגורם מספר 1 לתלונות על "תרגום לא הגיוני". יש להדריך את כל הדוברים לגבי דרישה זו.
                     </div>
 
@@ -1605,7 +1600,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <li><strong><bdi dir="ltr">"Non-confidential event - Generic QR-code"</bdi></strong> (אירוע שאינו חסוי - קוד QR גנרי)</li>
                     </ul>
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                         <strong>⚠️ חשוב:</strong> האפשרות שנבחרה חייבת להתאים לקוד שבידי המאזינים. אם אינה מתאימה, התרגום לא מגיע אליהם: מאזין עם קוד ה-QR הסטנדרטי לא יקבל דבר כאשר נבחרה האפשרות <bdi dir="ltr">"Confidential"</bdi>, ומאזין עם כרטיס LWAC לא יקבל דבר כאשר נבחרה האפשרות <bdi dir="ltr">"Non-confidential"</bdi>.
                     </div>
 
@@ -1644,7 +1639,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>תרגום AI אינו:</strong>
                         <ul>
                             <li>ודאות מתמטית (שפה היא סובייקטיבית)</li>
@@ -1685,7 +1680,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                         <strong>אתגר כפול:</strong> תחילה על הבינה המלאכותית להמיר את הדיבור לטקסט (עם מבטאים, רעשים ומיקרופונים לא מושלמים), ורק לאחר מכן לתרגם.
 
 
@@ -1693,7 +1688,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                         <strong>האנלוגיה:</strong> השוואת תרגום סימולטני לתרגום מסמכים דומה להשוואת שידור חי לסרטון שעבר עריכה באולפן. שניהם יכולים להיות מצוינים, אך הם פועלים לפי כללים שונים לחלוטין.
                     </div>
-                    <div class="alert alert-success">
+                    <div class="nb-document__notice--success nb-document__notice">
                         <strong>כיצד Nubart עוזרת:</strong> אנו מכינים את זיהוי הדיבור ואת מנוע התרגום מהמסמכים של האירוע שלכם (סדר יום, מסמכים טכניים, מדריכים). ה-AI מנסח טיוטה של ההכנה והצוות שלנו בודק אותה, כמו תדרוך למתורגמן אנושי. ראו עמוד 2 לפרטים.
                     </div>
                 </div>
@@ -1810,7 +1805,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                         <strong>AI אינו קסם. הוא</strong> דורש תנאי קלט אופטימליים, כמו שמתורגמנים אנושיים זקוקים לציוד טוב ולבידוד בתא.
                     </div>
                 </div>
@@ -1899,7 +1894,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 
-                    <div class="alert alert-success">
+                    <div class="nb-document__notice--success nb-document__notice">
                         מה שנראה מאתגר היום עשוי לעבוד ללא דופי בשנה הבאה.
                     </div>
                 </div>
@@ -2147,16 +2142,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 
-<div id="preloader"></div>
-<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+<a href="#" class="nb-document__back-top no-print" aria-label="חזרה לראש הדף" hidden><svg class="nb-icon nb-icon--rotate-180" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-arrow-down"/></svg></a>
 
 
 
 
 <!-- Critical JS Files -->
-<script src="../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
-<script src="../../assets/vendor/swiper/swiper-bundle.min.js" defer></script>
-<script src="../../assets/vendor/glightbox/js/glightbox.min.js" defer></script>
 
 
 
@@ -2166,9 +2158,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 <!-- Non-Critical JS Files - Still deferred but loaded directly -->
-<script src="../../assets/vendor/aos/aos.js" defer></script>
 <script src="../../assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-<script src="../../assets/js/main-min.js" defer></script>
 
 
 
@@ -2184,6 +2174,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 <script type="module" src="/js/cookieconsent-config.js"></script>
+<script src="../../assets/js/nubart-chrome.js"></script>
 </body>
 </html>
 

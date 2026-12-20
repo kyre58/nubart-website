@@ -37,24 +37,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="theme-color" content="#ffffff"/>
 
     <!-- CSS Files -->
+    <link href="../../assets/css/nubart-fonts.css" rel="stylesheet">
     <link href="../../assets/css/printable-terms.css" rel="stylesheet"/>
-    <link href="../../assets/vendor/aos/aos.css" rel="stylesheet"/>
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"/>
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet"/>
-    <link href="../../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet"/>
-    <link href="../../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet"/>
-    <link href="../../assets/css/style.css" rel="stylesheet"/>
-    <link href="../../assets/css/custom.css" rel="stylesheet"/>
     <link href="../../assets/css/nubart.css" rel="stylesheet"/>
+    <link href="../../assets/css/nubart-document.css" rel="stylesheet">
     <link href="../../assets/css/nubart-article.css" rel="stylesheet"/>
 
     <!-- Lazy-load JS -->
     <script src="../../assets/vendor/lazysizes/lazysizes.min.js" async=""></script>
 </head>
-<body class="nb-theme nb-article-page">
+<body class="nb-theme nb-article-page nb-support-doc">
 <main id="main" class="nb-article">
 <div class="instructions-quick-reference">
-    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
+    <button onclick="window.print()" class="nb-button no-print">
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#printer"/></svg> Anleitung drucken (A4 Querformat)
     </button>
 
@@ -73,7 +68,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <p><strong>Starten Sie Ihr Rednergerät (Laptop oder Smartphone) neu</strong>, um eine optimale
                         Leistung zu erzielen.</p>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>Redner beschäftigt oder in Bewegung?</strong> Wenn der Redner im Raum umhergeht, das Rednergerät in einer Kabine oder abseits der Bühne steht oder der Redner seine volle Aufmerksamkeit für den Vortrag braucht, kann eine Person aus dem Team des Veranstalters das Rednergerät bedienen. Siehe „Audiogerät nicht im Sichtfeld des Redners“ auf der Seite „Besondere Szenarien“.
                     </div>
 
@@ -87,7 +82,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <h3>2. Sprache auswählen</h3>
                     <p>Wählen Sie die Sprache aus, in der Sie während der Präsentation sprechen werden.</p>
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                         <strong>⚠️ WICHTIG:</strong> Wenn Sie die Sprache während der Veranstaltung ändern, verwenden
                         Sie immer die Option „Sprache ändern“ <strong style="color: green;">(4)</strong>, bevor Sie
                         fortfahren. Das Nichtverwenden dieser Option ist die häufigste Ursache für rote
@@ -103,7 +98,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </li>
                     </ol>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>Normale Verzögerung:</strong> Die ersten übersetzten Wörter erscheinen einige Sekunden,
                         nachdem Sie zu sprechen begonnen haben. Sprechen Sie ganz normal weiter – das System passt sich
                         automatisch an.
@@ -197,7 +192,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                 style="color: red;">(8)</strong></li>
                     </ul>
 
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                         <strong>Wenn Sie keinen Ton hören können:</strong>
                         <ul>
                             <li>Überprüfen Sie die Lautstärke des Geräts</li>
@@ -268,7 +263,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                     <p><strong>Für Redner (Upload):</strong> Das Gerät des Redners benötigt eine stabile Upload-Verbindung von ca. 256 kbit/s pro aktivem Sprecher.</p>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>Empfehlung:</strong> Planen Sie eine Sicherheitsreserve von ca. 20 % ein, um eine stabile Nutzung zu gewährleisten.
                     </div>
                     <h3>Firewall-Freigaben:</h3>
@@ -277,7 +272,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <li><strong>Domains:</strong> nub.art, www.nub.art, digitaltangible.s3.eu-west-1.amazonaws.com, digitaltangible-customer.s3.eu-west-1.amazonaws.com, digitaltangible-temp.s3.eu-west-1.amazonaws.com, digitaltangible-user.s3.eu-west-1.amazonaws.com. Edge-IPs sind dynamisch – setzen Sie den Domainnamen und nicht die IP-Adresse auf die Allowlist.</li>
                         <li><strong>Ports:</strong> TCP 443 (HTTPS/WSS, gesamter Datenverkehr) und TCP 80 (nur Weiterleitung). Kein UDP, kein CDN.</li>
                     </ul>
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>TLS-Inspektion:</strong> Setzen Sie diese Domains auf die Allowlist, um die TLS-Inspektion zu umgehen. Manche Proxys unterbrechen das WebSocket-Upgrade bei aktivierter Inspektion.
                     </div>
                     <h3>Mindestbandbreite (Download-Geschwindigkeit):</h3>
@@ -337,7 +332,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </li>
                     </ol>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>Warum Kontextdokumente besser funktionieren als lange Glossare:</strong> Reale Dokumente zeigen
                         Terminologie im natürlichen Gebrauch. Isolierte Begriffslisten mit mehr als 100 Einträgen enthalten häufig
                         allgemeine Wörter, die die KI bereits kennt, während wirklich spezifische Terminologie fehlt. Kurze Listen
@@ -366,7 +361,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </li>
                     </ul>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         Dies ist eine physikalische akustische Anforderung (wie bei professionellen Dolmetscherkabinen).
                     </div>
                 </div>
@@ -466,7 +461,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <li>Passen Sie die Position/Empfindlichkeit des Mikrofons an.</li>
                     </ol>
 
-                    <div class="alert alert-success">
+                    <div class="nb-document__notice--success nb-document__notice">
                         <strong>Ziel:</strong> Halten Sie die Anzeige während Ihrer gesamten Veranstaltung grün (85 %+).
                     </div>
                 </div>
@@ -491,7 +486,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <li>Sie gehen davon aus, dass die KI „einfach funktioniert“</li>
                     </ul>
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                         <strong>Die Realität:</strong> Für PA-Systeme optimierter Ton ist nicht gleich für
                         Sprach-zu-Text-Systeme optimierter Ton. Was über die Lautsprecher des Veranstaltungsortes
                         perfekt klingt, kann bei Nubart TRANSLATE mit Echo, Verzerrungen oder konkurrierenden
@@ -554,11 +549,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <p>Lesen Sie die Live-Transkription in Ihrer Sprache. Vergleichen Sie die gesprochenen Wörter mit
                         dem angezeigten Text.</p>
 
-                    <div class="alert alert-success">
+                    <div class="nb-document__notice--success nb-document__notice">
                         <strong>Ziel:</strong> 90–95 %+ Übereinstimmung zwischen gesprochenem und angezeigtem Text
                     </div>
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                         <strong>Wenn deutlich niedriger:</strong> Die Qualität der Audioeingabe ist unzureichend
                     </div>
                 </div>
@@ -706,7 +701,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <li><strong>15 Minuten vor Beginn:</strong> Kurze erneute Überprüfung</li>
                     </ul>
 
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                         <strong>Überspringen Sie den Test nicht, nur weil Sie ihn gestern schon durchgeführt haben.</strong>
                         Die Akustik des Veranstaltungsortes ändert sich mit der Anzahl der anwesenden Personen, und
                         andere Techniker können die Audioeinstellungen veränder haben.
@@ -742,7 +737,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <div class="section-box">
                     <h2>Problem: „Die Übersetzung ergibt keinen Sinn“</h2>
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                         <strong>Dies ist fast immer auf eine schlechte Audioeingabe zurückzuführen.</strong>
                     </div>
 
@@ -859,7 +854,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <div class="section-box">
                     <h2>Problem: „Die Übersetzung beginnt zu spät.“</h2>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>Normales Verhalten:</strong> Die KI startet mit kurzer Verzögerung. Die ersten
                         übersetzten Wörter erscheinen einige Sekunden nach Beginn der Rede.
                     </div>
@@ -1055,7 +1050,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <li><strong>Ein einziger QR-Code für alle Räume:</strong> Verwenden Sie einen QR-Code für alle Räume. Die Zuhörer wählen ihren Raum nach dem Scannen aus.</li>
                     </ul>
 
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                         <strong>⏱️ Rechnungshinweis:</strong> Die Übersetzungszeit wird pro Raum berechnet. Eine Stunde
                         in drei gleichzeitig genutzten Räumen = drei abrechnungsfähige Stunden.
                     </div>
@@ -1090,7 +1085,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <li>Platzieren Sie dieses Gerät im Blickfeld des Redners</li>
                     </ol>
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                         <strong>⚠️ WICHTIG:</strong> Schlaten Sie das Mikrofon des zweiten Geräts muss
                         <strong>stumm</strong>.
                     </div>
@@ -1115,11 +1110,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <li>Klickt in den Pausen auf „Stummschalten“ <strong style="color: green;">(2)</strong> und danach auf „Stummschaltung aufheben“, wenn der Vortrag weitergeht</li>
                     </ul>
 
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                         <strong>Planen Sie diese Person vor der Veranstaltung ein.</strong> Wenn sich niemand um das Rednergerät kümmert, bleiben ein vergessener Sprachwechsel oder ein schlechtes Audiosignal unbemerkt.
                     </div>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>Hinweis:</strong> Wenn Sie keine Admin-rechte zum Erstellen von Konten haben, wenden Sie
                         sich bitte an info@nubart.eu. Wir können auch Fragen aus dem Publikum vollständig deaktivieren.
                     </div>
@@ -1146,7 +1141,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             <li>Erfordert Koordination zwischen den Rednern</li>
                         </ul>
 
-                        <div class="alert alert-info">
+                        <div class="nb-document__notice--info nb-document__notice">
                             <strong>Tipp:</strong> Bestimmen Sie für Podiumsdiskussionen einen „technischen Operator“,
                             der das Ein- und Ausschalten der Stummschaltung steuert. Dies verhindert Verwirrung und
                             Überschneidungen beim Ton.
@@ -1202,7 +1197,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </li>
                     </ul>
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                         <strong>⚠️ Wichtig:</strong> Das Vergessen, die Sprache zu wechseln, ist der häufigste Grund
                         für Beschwerden über „unsinnige Übersetzungen”. Informieren Sie alle Redner über diese
                         Anforderung.
@@ -1273,7 +1268,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <li><strong>"Non-confidential event - Generic QR-code"</strong> (nicht vertrauliche Veranstaltung, generischer QR-Code)</li>
                     </ul>
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                         <strong>⚠️ WICHTIG:</strong> Die Option muss zu dem Code passen, den Ihre Zuhörer haben. Andernfalls erreicht sie keine Übersetzung: Ein Zuhörer mit dem Standard-QR-Code erhält nichts, wenn „Confidential“ ausgewählt ist, und ein Zuhörer mit einer LWAC-Karte erhält nichts, wenn „Non-confidential“ ausgewählt ist.
                     </div>
 
@@ -1308,7 +1303,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <p><strong>Nubart TRANSLATE bietet professionelle Simultanübersetzungen, die mit denen erfahrener
                         menschlicher Dolmetscher vergleichbar sind (Genauigkeitsbereich von 85–95 %).</strong></p>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>KI-Übersetzung ist NICHT geeignet für:</strong>
                         <ul>
                             <li>Exakte mathematische Präzision (Sprache ist subjektiv)</li>
@@ -1340,7 +1335,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </tr>
                     </table>
 
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                         <strong>Doppelte Herausforderung:</strong> Die KI muss zunächst Sprache in Text umwandeln (mit
                         Akzenten, Geräuschen, unvollkommenen Mikrofonen) und DANN übersetzen.
 
@@ -1348,7 +1343,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         wie der Vergleich einer Live-Übertragung mit einem im Studio bearbeiteten Video. Beide können
                         hervorragend sein, aber sie unterliegen völlig unterschiedlichen Regeln.
                     </div>
-                    <div class="alert alert-success">
+                    <div class="nb-document__notice--success nb-document__notice">
                         <strong>So hilft Nubart:</strong> Wir bereiten die Spracherkennung und die Übersetzungs-Engine anhand der
                         Dokumente Ihrer Veranstaltung vor (Tagesordnungen, Fachartikel, Handbücher). Die KI entwirft die
                         Vorbereitung, unser Team prüft sie, ähnlich wie bei der Einweisung eines menschlichen Dolmetschers.
@@ -1447,7 +1442,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </tr>
                     </table>
 
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                         <strong>KI ist keine Zauberei.</strong> Sie erfordert optimale Eingabebedingungen, so wie
                         menschliche Dolmetscher eine gute Ausrüstung und eine isolierte Kabine benötigen.
                     </div>
@@ -1513,7 +1508,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <li>Schnellere Verarbeitung, geringere Latenz</li>
                     </ul>
 
-                    <div class="alert alert-success">
+                    <div class="nb-document__notice--success nb-document__notice">
                         Was heute noch eine Herausforderung darstellt, könnte im nächsten Jahr bereits einwandfrei
                         funktionieren.
                     </div>
@@ -1700,20 +1695,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     </a>
 </div>
 
-<div id="preloader"></div>
-<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i
-        class="bi bi-arrow-up-short"></i></a>
+
+<a href="#" class="nb-document__back-top no-print" aria-label="Zum Seitenanfang" hidden><svg class="nb-icon nb-icon--rotate-180" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-arrow-down"/></svg></a>
 
 <!-- Critical JS Files -->
-<script src="../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
-<script src="../../assets/vendor/swiper/swiper-bundle.min.js" defer></script>
-<script src="../../assets/vendor/glightbox/js/glightbox.min.js" defer></script>
 
 
 <!-- Non-Critical JS Files - Still deferred but loaded directly -->
-<script src="../../assets/vendor/aos/aos.js" defer></script>
 <script src="../../assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-<script src="../../assets/js/main-min.js" defer></script>
 
 <!-- Hubspot Analytics scripts with proper async loading -->
 <script type="text/plain" data-category="analytics" id="hs-script-loader" async
@@ -1721,5 +1710,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 <script type="module" src="/js/cookieconsent-config.js"></script>
+<script src="../../assets/js/nubart-chrome.js"></script>
 </body>
 </html>

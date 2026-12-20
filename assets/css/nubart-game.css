@@ -18,8 +18,16 @@
     .nb-game .nb-hero__image { object-position: 65% 54%; }
 }
 
+.nb-game :where(main p:not(.nb-lede)) { margin-block-start: 0; }
 .nb-game .nb-about .nb-icon-list .nb-icon { color: var(--nb-accent); }
-.nb-game .nb-about figcaption { color: var(--nb-muted); font-size: var(--nb-text-small); }
+.nb-game .nb-about__media { margin: 0; }
+.nb-game .nb-about figcaption { margin-block-start: var(--nb-space-2); color: var(--nb-muted); font-size: var(--nb-text-small); }
+.nb-game__why-intro { margin-block-end: 0; }
+.nb-game__feature-figure { margin: 0; }
+.nb-game__feature-action { margin-block-start: var(--nb-space-4); }
+.nb-game__action-after { margin-block-start: var(--nb-space-5); }
+.nb-game #demo .nb-steps { margin-block-start: 0; }
+.nb-game__step-copy { margin-block-end: 0; }
 
 /* Crop only transparent canvas around the existing GAME UI and card artwork. */
 .nb-game-feature__crop {

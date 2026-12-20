@@ -37,24 +37,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="theme-color" content="#ffffff" />
 
     <!-- CSS Files -->
+    <link href="../../assets/css/nubart-fonts.css" rel="stylesheet">
     <link href="../../assets/css/printable-terms.css" rel="stylesheet" />
-    <link href="../../assets/vendor/aos/aos.css" rel="stylesheet" />
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet" />
-    <link href="../../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet" />
-    <link href="../../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
-    <link href="../../assets/css/style.css" rel="stylesheet" />
-    <link href="../../assets/css/custom.css" rel="stylesheet" />
     <link href="../../assets/css/nubart.css" rel="stylesheet" />
+    <link href="../../assets/css/nubart-document.css" rel="stylesheet">
     <link href="../../assets/css/nubart-article.css" rel="stylesheet" />
 
     <!-- Lazy-load JS -->
     <script src="../../assets/vendor/lazysizes/lazysizes.min.js" async=""></script>
 </head>
-<body class="nb-theme nb-article-page">
+<body class="nb-theme nb-article-page nb-support-doc">
 <main id="main" class="nb-article">
 <div class="instructions-quick-reference">
-    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
+    <button onclick="window.print()" class="nb-button no-print">
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#printer"/></svg> Wydrukuj instrukcję (format A4 poziomy)
     </button>
 
@@ -145,7 +140,7 @@ publiczne sieci WLAN blokują te połączenia. </p>
                         </li>
                     </ol>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                        <strong>Dlaczego dokumenty kontekstowe działają lepiej niż długie glosariusze:</strong> rzeczywiste dokumenty pokazują
                         terminologię w naturalnym użyciu. Izolowane listy ponad 100 terminów często zawierają ogólne słowa znane już sztucznej
                         inteligencji, a brakuje w nich naprawdę specyficznej terminologii. Krótkie listy kluczowych terminów (nazwy, skróty,
@@ -178,7 +173,7 @@ publiczne sieci WLAN blokują te połączenia. </p>
                         </li>
                     </ul>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         Jest to fizyczny wymóg akustyczny (podobnie jak w przypadku profesjonalnych kabin tłumaczy).
                     </div>
                 </div>
@@ -278,7 +273,7 @@ publiczne sieci WLAN blokują te połączenia. </p>
                         <li>Proszę dostosować położenie/czułość mikrofonu.</li>
                     </ol>
 
-                    <div class="alert alert-success">
+                    <div class="nb-document__notice--success nb-document__notice">
                        <strong>Cel:</strong> utrzymać wskaźnik na zielonym poziomie (85%+) przez cały czas trwania wydarzenia.
                     </div>
                 </div>
@@ -300,7 +295,7 @@ publiczne sieci WLAN blokują te połączenia. </p>
                     <p><strong>Proszę ponownie uruchomić urządzenie prelegenta (laptop lub smartfon)</strong>, aby uzyskać optymalną
                         wydajność.</p>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>Mówca zajęty lub w ruchu?</strong> Jeśli mówca porusza się po sali, urządzenie mówcy znajduje się w kabinie lub z dala od sceny albo mówca potrzebuje pełnej uwagi na wystąpienie, urządzeniem mówcy może zająć się osoba z zespołu organizatora. Zob. „Urządzenie audio nie znajduje się w polu widzenia prelegenta” na stronie „Scenariusze szczególne”.
                     </div>
 
@@ -314,7 +309,7 @@ publiczne sieci WLAN blokują te połączenia. </p>
                     <h3>2. Wybór języka</h3>
                     <p>Proszę wybrać język, w którym będą Państwo przemawiać podczas prezentacji.</p>
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                        <strong>⚠️ WAŻNE:</strong> Jeśli zmieniają Państwo język podczas wydarzenia, zawsze proszę używać opcji „Zmień język” <strong style="color: green;">(4)</strong> przed kontynuowaniem. Nieużywanie tej opcji jest najczęstszą przyczyną pojawiania się czerwonych
                         wskaźników jakości.
                     </div>
@@ -328,7 +323,7 @@ publiczne sieci WLAN blokują te połączenia. </p>
                         </li>
                     </ol>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                        <strong>Normalne opóźnienie:</strong> pierwsze przetłumaczone słowa pojawiają się kilka sekund
                         po rozpoczęciu mówienia. Proszę mówić normalnie – system dostosuje się
                         automatycznie.
@@ -417,7 +412,7 @@ publiczne sieci WLAN blokują te połączenia. </p>
                         <li>Wyciszenie lub ponowne włączenie dźwięku w dowolnym momencie za pomocą ikony <strong style="color: red;">(7)</strong></li>
                     </ul>
 
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                         <strong>Jeśli nie słychać dźwięku:</strong>
                         <ul>
                             <li>Sprawdź głośność urządzenia</li>
@@ -463,7 +458,7 @@ tłumaczenie.</p>
                         <li>Zakłada Pan/Pani, że sztuczna inteligencja „po prostu działa”</li>
                     </ul>
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                        <strong>Rzeczywistość:</strong> dźwięk zoptymalizowany dla systemów PA nie jest tym samym, co
                         dźwięk zoptymalizowany dla systemów transkrypcji mowy. To, co brzmi idealnie przez głośniki w miejscu wydarzenia, w Nubart TRANSLATE może być odbierane z echem, zniekształceniami lub konkurencyjnymi
                         źródłami dźwięku.
@@ -522,11 +517,11 @@ tłumaczenie.</p>
                     <p>Proszę przeczytać transkrypcję na żywo w swoim języku. Proszę porównać wypowiedziane słowa z
 wyświetlonym tekstem.</p>
 
-                    <div class="alert alert-success">
+                    <div class="nb-document__notice--success nb-document__notice">
                        <strong>Cel:</strong> 90–95%+ zgodności między tekstem wypowiedzianym a wyświetlanym
                     </div>
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                        <strong>Jeśli zgodność jest znacznie niższa:</strong> jakość dźwięku jest niewystarczająca
                     </div>
                 </div>
@@ -672,7 +667,7 @@ systemu operacyjnego/przeglądarki lub zmienić fizyczną odległość od mikrof
                         <li><strong>15 minut przed rozpoczęciem:</strong> krótka ponowna kontrola</li>
                     </ul>
 
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                        <strong>Nie należy pomijać testu tylko dlatego, że przeprowadzono go już wczoraj.</strong>
 Akustyka miejsca wydarzenia zmienia się wraz z liczbą obecnych osób, a
 inni technicy mogli zmienić ustawienia audio.
@@ -708,7 +703,7 @@ inni technicy mogli zmienić ustawienia audio.
                 <div class="section-box">
                     <h2>Problem: „Tłumaczenie jest nieprawidłowe”</h2>
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                         <strong>Jest to prawie zawsze spowodowane słabym sygnałem audio.</strong>
                     </div>
 
@@ -818,7 +813,7 @@ transkrypcji.</p>
                 <div class="section-box">
                     <h2>Problem: „Tłumaczenie rozpoczyna się zbyt późno”.</h2>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                        <strong>Normalne zachowanie:</strong> Sztuczna inteligencja uruchamia się z niewielkim opóźnieniem. Pierwsze
 przetłumaczone słowa pojawiają się kilka sekund po rozpoczęciu przemowy.
                     </div>
@@ -1003,7 +998,7 @@ na naszej stronie internetowej.</p>
                         <li><strong>Jeden kod QR dla wszystkich pomieszczeń:</strong> proszę używać jednego kodu QR dla wszystkich pomieszczeń. Słuchacze wybierają swoje pomieszczenie po zeskanowaniu kodu.</li>
                     </ul>
 
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                        <strong>⏱️ Informacja dotycząca rozliczenia:</strong> Czas tłumaczenia jest naliczany za każdą salę. Jedna godzina
                         w trzech salach używanych jednocześnie = trzy godziny rozliczeniowe.
                     </div>
@@ -1038,7 +1033,7 @@ na naszej stronie internetowej.</p>
                         <li>Umieść to urządzenie w polu widzenia prelegenta.</li>
                     </ol>
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                        <strong>⚠️ WAŻNE:</strong> Proszę wyciszyć mikrofon drugiego urządzenia.
  <strong>                      </strong> 
                     </div>
@@ -1063,11 +1058,11 @@ na naszej stronie internetowej.</p>
                         <li>Klikać „Wycisz” <strong style="color: green;">(2)</strong> w przerwach i „Wyłącz wyciszenie” po wznowieniu wystąpienia</li>
                     </ul>
 
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                         <strong>Proszę wyznaczyć tę osobę przed wydarzeniem.</strong> Jeśli nikt nie zajmuje się urządzeniem mówcy, zapomniana zmiana języka lub słaby sygnał audio pozostają niezauważone.
                     </div>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                        <strong>Uwaga:</strong> Jeśli nie posiadają Państwo uprawnień administratora do tworzenia kont, prosimy o kontakt pod adresem
 info@nubart.eu. Możemy również całkowicie wyłączyć pytania od publiczności.
                     </div>
@@ -1092,7 +1087,7 @@ info@nubart.eu. Możemy również całkowicie wyłączyć pytania od publicznoś
                             <li>Wymaga koordynacji między mówcami</li>
                         </ul>
 
-                        <div class="alert alert-info">
+                        <div class="nb-document__notice--info nb-document__notice">
                            <strong>Wskazówka:</strong> w przypadku dyskusji panelowych należy wyznaczyć „operatora technicznego”,
                             który będzie kontrolował włączanie i wyłączanie wyciszenia. Zapobiegnie to zamieszaniu i
                             nakładaniu się dźwięków.
@@ -1148,7 +1143,7 @@ info@nubart.eu. Możemy również całkowicie wyłączyć pytania od publicznoś
                         </li>
                     </ul>
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                        <strong>⚠️ Ważne:</strong> Zapomnienie o zmianie języka jest najczęstszą przyczyną
                         skarg dotyczących „bezsensownych tłumaczeń”. Proszę poinformować wszystkich prelegentów o tym
                         wymogu.
@@ -1205,7 +1200,7 @@ info@nubart.eu. Możemy również całkowicie wyłączyć pytania od publicznoś
                         <li><strong>"Non-confidential event - Generic QR-code"</strong> (wydarzenie niepoufne: ogólny kod QR)</li>
                     </ul>
 
-                    <div class="alert alert-danger">
+                    <div class="nb-document__notice--danger nb-document__notice">
                         <strong>⚠️ WAŻNE:</strong> Wybrana opcja musi odpowiadać kodowi, który mają słuchacze. W przeciwnym razie tłumaczenie do nich nie dotrze: słuchacz ze standardowym kodem QR nie otrzyma niczego, gdy wybrano "Confidential", a słuchacz z kartą LWAC nie otrzyma niczego, gdy wybrano "Non-confidential".
                     </div>
 
@@ -1240,7 +1235,7 @@ info@nubart.eu. Możemy również całkowicie wyłączyć pytania od publicznoś
                     <p><strong>Nubart TRANSLATE oferuje profesjonalne tłumaczenia symultaniczne, które są porównywalne z tłumaczeniami wykonywanymi przez doświadczonych
                         tłumaczy ustnych (dokładność na poziomie 85–95%).</strong></p>
 
-                    <div class="alert alert-info">
+                    <div class="nb-document__notice--info nb-document__notice">
                         <strong>Tłumaczenie oparte na sztucznej inteligencji NIE nadaje się do:</strong>
                         <ul>
                             <li>Dokładności matematycznej co do szczegółu (język jest subiektywny)</li>
@@ -1272,7 +1267,7 @@ info@nubart.eu. Możemy również całkowicie wyłączyć pytania od publicznoś
                         </tr>
                     </table>
 
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                        <strong>Podwójne wyzwanie:</strong> sztuczna inteligencja musi najpierw przekształcić mowę na tekst (z
                         akcentami, odgłosami, niedoskonałymi mikrofonami), a dopiero potem przetłumaczyć.
 
@@ -1280,7 +1275,7 @@ info@nubart.eu. Możemy również całkowicie wyłączyć pytania od publicznoś
                         jak porównanie transmisji na żywo z filmem zmontowanym w studiu. Oba mogą być
                         doskonałe, ale podlegają zupełnie innym zasadom.
                     </div>
-                    <div class="alert alert-success">
+                    <div class="nb-document__notice--success nb-document__notice">
                        <strong>W ten sposób pomaga Nubart:</strong> przygotowujemy system rozpoznawania mowy i silnik tłumaczenia na podstawie
 dokumentów wydarzenia (porządki obrad, artykuły specjalistyczne, podręczniki). Sztuczna inteligencja tworzy wersję roboczą
 przygotowania, a nasz zespół ją sprawdza, podobnie jak w przypadku przygotowania tłumacza ustnego. Więcej informacji można znaleźć
@@ -1378,7 +1373,7 @@ na stronie 1.
                         </tr>
                     </table>
 
-                    <div class="alert alert-warning">
+                    <div class="nb-document__notice">
                        <strong>Sztuczna inteligencja nie jest magią. Wymaga</strong> optymalnych warunków wejściowych, podobnie jak
                         tłumacze ustni potrzebują dobrego sprzętu i izolowanej kabiny.
                     </div>
@@ -1444,7 +1439,7 @@ na stronie 1.
                         <li>Szybsze przetwarzanie, mniejsze opóźnienia</li>
                     </ul>
 
-                    <div class="alert alert-success">
+                    <div class="nb-document__notice--success nb-document__notice">
                         To, co dziś stanowi wyzwanie, w przyszłym roku może już działać bez zarzutu.
 
                     </div>
@@ -1630,24 +1625,20 @@ na stronie 1.
     </a>
 </div>
 
-<div id="preloader"></div>
-<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+<a href="#" class="nb-document__back-top no-print" aria-label="Wróć na górę" hidden><svg class="nb-icon nb-icon--rotate-180" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-arrow-down"/></svg></a>
 
 <!-- Critical JS Files -->
-<script src="../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
-<script src="../../assets/vendor/swiper/swiper-bundle.min.js" defer></script>
-<script src="../../assets/vendor/glightbox/js/glightbox.min.js" defer></script>
 
 
 <!-- Non-Critical JS Files - Still deferred but loaded directly -->
-<script src="../../assets/vendor/aos/aos.js" defer></script>
 <script src="../../assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-<script src="../../assets/js/main-min.js" defer></script>
 
 <!-- Hubspot Analytics scripts with proper async loading -->
 <script type="text/plain" data-category="analytics" id="hs-script-loader" async src="//js.hs-scripts.com/2430134.js"></script>
 
 
 <script type="module" src="/js/cookieconsent-config.js"></script>
+<script src="../../assets/js/nubart-chrome.js"></script>
 </body>
 </html>

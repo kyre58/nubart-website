@@ -9,14 +9,11 @@
     <meta name="robots" content="noindex, nofollow">
 
     <!-- Vendor CSS Files -->
-    <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
 
     <!-- Template Main CSS File -->
-    <link href="../assets/css/style.css" rel="stylesheet">
-    <link href="../assets/css/custom.css" rel="stylesheet">
 
     <!-- Shared printable stylesheet -->
+    <link href="../assets/css/nubart-fonts.css" rel="stylesheet">
     <link href="../assets/css/printable-terms.css" rel="stylesheet">
 
     <!-- Shared demos/trials stylesheet -->
@@ -26,11 +23,11 @@
     <link rel="icon" type="image/svg+xml" sizes="any" href="../favicon.svg">
 </head>
 
-<body class="nb-theme nb-article-page">
+<body class="nb-theme nb-article-page nb-support-doc">
 
 <main id="main">
 <div class="demo-wrap">
-    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
+    <button onclick="window.print()" class="nb-button nb-support-print-control no-print">
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#printer"/></svg> Print Instructions (A4 portrait)
     </button>
 
@@ -51,7 +48,7 @@
 
     <!-- Why, tightened to 3 points -->
     <div class="why-box">
-        <h4><i class="bi bi-info-circle me-2"></i>Why we're asking for this</h4>
+        <h4><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-circle-info"/></svg>Why we're asking for this</h4>
         <ul>
             <li><strong>We need real route data</strong> to fine-tune exactly when and how long each track
                 plays.</li>
@@ -64,7 +61,7 @@
 
     <!-- Login box -->
     <div class="login-box">
-        <h2><i class="bi bi-phone me-2"></i>Login for the Master Smartphone</h2>
+        <h2><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-mobile-screen-button"/></svg>Login for the Master Smartphone</h2>
         <p class="login-intro">Use this on the one phone you're using as the Master smartphone.</p>
 
         <div id="first-time-block">
@@ -94,19 +91,19 @@
             </a>
         </div>
         <p style="font-size:0.8rem; color:#888; margin-top:6px;">
-            <i class="bi bi-bookmark me-1"></i>
+            <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-bookmark"/></svg>
             Bookmark this address on the Master smartphone for quick access before each journey.
         </p>
     </div>
 
     <div class="callout tip">
-        <i class="bi bi-calendar-check me-1"></i>
+        <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-calendar-check"/></svg>
         We'll agree the exact test dates with you in advance. Please keep the phone charged and ready to go
         on those days.
     </div>
 
     <div class="callout">
-        <i class="bi bi-telephone me-1"></i>
+        <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-phone"/></svg>
         <strong>Optional:</strong> if something needs adjusting during the route, it helps if our team can
         reach the crew member in charge directly. Only if this is possible and has no security implications
         for you, please share a WhatsApp or mobile number we can use during the test routes.
@@ -129,7 +126,7 @@
                 <li>Place it at the highest point of the vessel, near a window.</li>
             </ul>
             <div class="callout warning">
-                <i class="bi bi-exclamation-triangle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
                 Please don't use Firefox nor other browsers for this. It doesn't have full access to location data and can
                 cause tracks to trigger at the wrong time.
             </div>
@@ -151,7 +148,7 @@
                 <li>Keep the Remote Control screen open and the phone unlocked for the entire route.</li>
             </ol>
             <div class="callout warning">
-                <i class="bi bi-exclamation-triangle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
                 If the screen locks or the browser closes, triggering will stop.
             </div>
         </div>
@@ -170,7 +167,7 @@
             <p>You don't need to operate the phone during the route. No need to note anything down; our team
                 will be following along.</p>
             <div class="callout">
-                <i class="bi bi-info-circle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-circle-info"/></svg>
                 If a track plays too early, too late, or not at the expected location, please don't try to
                 fix anything yourself &ndash; our team will investigate this remotely.
             </div>
@@ -179,15 +176,15 @@
 
     <!-- Troubleshooting -->
     <div class="troubleshooting-title" onclick="toggleTroubleshooting()" id="ts-toggle">
-        <i class="bi bi-tools"></i>
+        <svg class="nb-icon nb-icon--tools" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-screwdriver-wrench"/></svg>
         Troubleshooting
-        <i class="bi bi-chevron-down ms-auto" id="ts-chevron"></i>
+        <svg class="nb-icon nb-support-push-end" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg>
     </div>
 
     <div class="troubleshooting-body" id="ts-body" style="display:none;">
 
         <div class="trouble-item">
-            <strong><i class="bi bi-geo me-2 text-danger"></i>Nothing is triggering at all</strong>
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-danger" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-location-dot"/></svg>Nothing is triggering at all</strong>
             <p>Location permissions can exist at three levels &ndash; check all of them:</p>
             <ol style="font-size:0.88rem;">
                 <li><strong>System level:</strong> your phone's location services are switched on</li>
@@ -201,7 +198,7 @@
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-browser-safari me-2 text-warning"></i>GPS works on Chrome but not on
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-warning" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-compass"/></svg>GPS works on Chrome but not on
                 Safari (iPhone)</strong>
             <p>Safari on iPhone requires geolocation enabled at three levels:</p>
             <ol style="font-size:0.88rem;">
@@ -217,7 +214,7 @@
         </div>
 
         <div class="trouble-item">
-            <strong><i class="bi bi-door-open me-2 text-danger"></i>Remote Control screen disappeared /
+            <strong><svg class="nb-icon nb-icon--space-2 nb-support-text-danger" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-door-open"/></svg>Remote Control screen disappeared /
                 session expired</strong>
             <p>Log back in at <a class="nb-link" href="https://www.nub.art/customer/login" target="_blank"
                rel="noopener">www.nub.art/customer/login</a>, go to Remote Control, and select your tour

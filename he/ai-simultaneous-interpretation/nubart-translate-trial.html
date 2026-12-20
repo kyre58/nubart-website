@@ -9,14 +9,11 @@
     <meta name="robots" content="noindex, nofollow" />
 
     <!-- Vendor CSS Files -->
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.rtl.min.css" rel="stylesheet" />
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet" />
 
     <!-- Template Main CSS File -->
-    <link href="../../assets/css/style.css" rel="stylesheet" />
-    <link href="../../assets/css/custom.css" rel="stylesheet" />
 
     <!-- Shared printable stylesheet -->
+    <link href="../../assets/css/nubart-fonts.css" rel="stylesheet">
     <link href="../../assets/css/printable-terms.css" rel="stylesheet" />
 
     <!-- Shared demos/trials stylesheet -->
@@ -30,11 +27,11 @@
     <link rel="icon" type="image/svg+xml" sizes="any" href="../../favicon.svg">
 </head>
 
-<body class="nb-theme nb-article-page">
+<body class="nb-theme nb-article-page nb-support-doc">
 <main id="main">
 <div class="demo-wrap">
 
-    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
+    <button onclick="window.print()" class="nb-button nb-support-print-control no-print">
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#printer"/></svg> הדפסת הוראות (A4, לאורך)
     </button>
 
@@ -63,7 +60,7 @@
 
         <!-- Login box: speaker device -->
         <div class="login-box">
-            <h2><i class="bi bi-mic me-2"></i>התחברות הדובר</h2>
+            <h2><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-microphone"/></svg>התחברות הדובר</h2>
             <p class="login-intro">
                 <span class="role-label role-speaker">מכשיר הדובר</span>
                 התחברו כאן כדי להפעיל את התרגום ולהתחיל לדבר.
@@ -102,19 +99,19 @@
 
         <!-- QR box: listener device -->
         <div class="qr-box">
-            <h2><i class="bi bi-qr-code me-2"></i>קוד QR למאזינים</h2>
+            <h2><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-qrcode"/></svg>קוד QR למאזינים</h2>
             <p class="qr-intro">
                 <span class="role-label role-listener">מכשיר המאזין</span>
                 סרקו את הקוד כדי לשמוע את התרגום בשפה שתבחרו.
             </p>
             <div id="qrcode"></div>
             <div id="qr-missing" class="qr-missing" style="display:none;">
-                <i class="bi bi-exclamation-triangle me-2"></i>
+                <svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
                 לא סופק קישור לקוד QR. אנא פנו לנציג Nubart.
             </div>
             <p id="demo-url-display"></p>
             <p style="font-size:0.78rem; color:#028a8c; margin-top:10px; font-style:italic;">
-                <i class="bi bi-info-circle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-circle-info"/></svg>
                 זהו קוד QR קבוע, וגם לאחר ביצוע הזמנה המאזינים ימשיכו להשתמש באותו קוד.
                 קודי ה-QR של לקוחותינו אינם משתנים, ולכן אפשר להדפיס את הקוד בבטחה גם על חומרים קבועים.
             </p>
@@ -125,17 +122,17 @@
 
     <!-- Trial tips -->
     <div class="trial-tips-box">
-        <h3><i class="bi bi-lightbulb me-2"></i>איך להפיק את המרב מתקופת הניסיון</h3>
+        <h3><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-lightbulb"/></svg>איך להפיק את המרב מתקופת הניסיון</h3>
 
         <div class="trial-tip">
-            <i class="bi bi-people tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-people-group"/></svg>
             <div>
                 <strong>התנסו יחד עם אדם נוסף.</strong> אפשר להשתמש במערכת גם לבד, אבל כך לא תוכלו לחוות באופן מלא את אופן השימוש בה בפועל.
             </div>
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-phone-flip tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-phone-flip"/></svg>
             <div>
                 <strong>יש צורך בשני מכשירים.</strong>
                 אחד הוא <span class="role-label role-speaker">מכשיר הדובר</span>
@@ -146,7 +143,7 @@
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-soundwave tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-wave-square"/></svg>
             <div>
                 <strong>הרחיקו את שני המכשירים זה מזה או השתמשו באוזניות.</strong>
                 מערכת ה-AI קולטת את כל הצלילים, כולל התרגום המושמע ממכשיר המאזין.
@@ -156,7 +153,7 @@
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-collection-play tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-photo-film"/></svg>
             <div>
                 <strong>בודקים עם הקלטה או סרטון? שלחו את הקול בכבל.</strong>
                 הרבה אנשים בודקים עם הקלטה, כי היא מספקת את אותם תנאים בכל פעם. זה עובד, אבל רק אם הקול מגיע למכשיר הדובר באותה דרך שבה יגיע באירוע שלכם. הקלטה שמושמעת ברמקולים ונקלטת שוב במיקרופון מאבדת הרבה מהאיכות שלה, ומוזיקת רקע מבלבלת את זיהוי הדיבור. סרטון שמושמע בלשונית אחרת של הדפדפן במכשיר הדובר הוא המקרה הגרוע ביותר: הדפדפן עשוי להתייחס לקול שלו כהד ולסנן אותו.
@@ -171,19 +168,19 @@
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-translate tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-language"/></svg>
             <div>
                 <strong>מכשיר המאזין משתמש כברירת מחדל בשפה המוגדרת בדפדפן שלו.</strong>
                 אם הדובר והמאזין משתמשים בדפדפנים המוגדרים לאותה שפה – מצב נפוץ מאוד במהלך הבדיקה –
                 מכשיר המאזין לא יתרגם את דברי הדובר, אלא ישמיע אותם בקול סינתטי.
-                בקשו מהמאזין לבחור שפה אחרת באמצעות כפתור בחירת השפה <i class="bi bi-translate"></i>.
+                בקשו מהמאזין לבחור שפה אחרת באמצעות כפתור בחירת השפה <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-language"/></svg>.
                 בשימוש בפועל עם מאזינים מחו״ל, בעיה זו בדרך כלל אינה מתרחשת,
                 משום שהדפדפנים שלהם מוגדרים לשפת האם שלהם.
             </div>
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-pencil tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-pencil"/></svg>
             <div>
                 <strong>רשמו שמות ומונחים שהמערכת מתקשה לזהות.</strong>
                 תרגום מבוסס בינה מלאכותית עובד היטב עם שפה יומיומית, אך עלול להתקשות בשמות לא נפוצים,
@@ -215,7 +212,7 @@
                 <li>לחצו על <strong>הפעלת מיקרופון</strong> והתחילו לדבר באופן טבעי.</li>
             </ol>
             <div class="callout warning">
-                <i class="bi bi-exclamation-triangle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
                 אם אתם משנים את השפה במהלך הבדיקה, הקפידו לעדכן את שפת הדובר לפני שתמשיכו.
                 אי-עדכון השפה הוא הסיבה הנפוצה ביותר לירידה באיכות התרגום.
             </div>
@@ -234,12 +231,12 @@
                 סרקו את קוד ה-QR שמופיע בראש הדף, או לחצו על הקישור שלמטה.
             </p>
             <ol>
-                <li>באמצעות כפתור בחירת השפה <i class="bi bi-translate"></i>, בחרו את השפה שבה תרצו <strong>לשמוע את התרגום</strong>.</li>
+                <li>באמצעות כפתור בחירת השפה <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-language"/></svg>, בחרו את השפה שבה תרצו <strong>לשמוע את התרגום</strong>.</li>
                 <li>ודאו שעוצמת הקול מספקת.</li>
                 <li>אין צורך להירשם, להתקין אפליקציה או להעניק הרשאות.</li>
             </ol>
             <div class="callout tip">
-                <i class="bi bi-lightbulb me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-lightbulb"/></svg>
                 לאיכות שמע מיטבית, מומלץ להשתמש באוזניות.
             </div>
         </div>
@@ -266,7 +263,7 @@
                 </li>
             </ul>
             <div class="callout">
-                <i class="bi bi-info-circle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-circle-info"/></svg>
                 להסבר מפורט על המדדים ועל הגדרות השמע, עיינו במדריך המלא שלהלן.
             </div>
         </div>
@@ -274,7 +271,7 @@
 
     <!-- Link to full instructions -->
     <div class="full-instructions-box">
-        <i class="bi bi-file-earmark-text"></i>
+        <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-file-lines"/></svg>
         <div>
             <strong>מדריך תפעול מלא</strong><br>
             <span style="font-size:0.88rem; color:#555;">להנחיות מפורטות בנושא הגדרות שמע, אפשרויות מיקרופון ושיטות עבודה מומלצות, עיינו במדריך המלא:</span><br>
@@ -289,7 +286,7 @@
         <div>
             <img src="../../assets/img/team/udi.webp" alt="איש קשר Nubart" class="rep-photo" onerror="this.style.display='none'; document.getElementById('rep-photo-fallback').style.display='flex';" />
             <div class="rep-photo-placeholder" id="rep-photo-fallback" style="display:none;">
-                <i class="bi bi-person"></i>
+                <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-user"/></svg>
             </div>
         </div>
         <div class="rep-info">
@@ -297,9 +294,9 @@
             <h4>אודי לנדאו</h4>
             <p class="rep-title">מפיץ בלעדי בישראל</p>
             <div class="rep-contact">
-                <i class="bi bi-envelope me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-envelope"/></svg>
                 <a class="nb-link" href="mailto:udi.landau@nubart.eu">udi.landau@nubart.eu</a><br>
-                <i class="bi bi-telephone me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-phone"/></svg>
                 <span dir="ltr">+972-54-4697447</span>
             </div>
         </div>

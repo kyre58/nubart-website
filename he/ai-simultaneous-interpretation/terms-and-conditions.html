@@ -39,13 +39,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <!-- ./Icons -->
 
     <!-- Vendor CSS Files -->
-    <link href="../../assets/vendor/aos/aos.css" rel="stylesheet" />
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet" />
 
     <!-- Template Main CSS File -->
-    <link href="../../assets/css/style.css" rel="stylesheet" />
-    <link href="../../assets/css/custom.css" rel="stylesheet" />
     <link href="../../assets/css/zoho-lightbox.css" rel="stylesheet">
     <link href="../../assets/css/printable-terms.css" rel="stylesheet" />
 
@@ -62,8 +57,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <link rel="alternate" href="https://www.nubart.eu/el/ai-simultaneous-translation/terms-and-conditions.html" hreflang="el"/>
     <link rel="alternate" href="https://www.nubart.eu/ja/ai-simultaneous-translation/terms-and-conditions.html" hreflang="ja"/>
     <link rel="alternate" href="https://www.nubart.eu/pl/tlumaczenie-symultaniczne-ai/regulamin.html" hreflang="pl"/>
+
+    <link href="../../assets/css/nubart-fonts.css" rel="stylesheet">
+    <link href="../../assets/css/nubart.css" rel="stylesheet">
+    <link href="../../assets/css/nubart-document.css" rel="stylesheet">
+    <link href="../../assets/css/nubart-legacy-docs.css" rel="stylesheet">
 </head>
-<body class="inner-page">
+<body class="inner-page nb-theme nb-legacy-document">
 
 <!-- ======= Header ======= -->
 <!-- First Navbar -->
@@ -75,11 +75,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <nav id="navbar" class="navbar">
             <ul>
                 <li class="dropdown">
-                    <a href="#"><span>מוצרים</span> <i class="bi bi-chevron-down"></i></a>
+                    <a href="#"><span>מוצרים</span> <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg></a>
                     <ul>
                         <li>
                             <a href="../audio-guides/">
-                                <i class="bi bi-headphones product-icon"></i>
+                                <svg class="nb-icon product-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-ear-listen"/></svg>
                                 <div class="product-text">
                                     <span class="product-name">NUBART GUIDE</span>
                                     <span class="product-description">סיורים אודיו עצמאיים מבוססי QR (PWA)</span>
@@ -92,7 +92,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                         <li>
                             <a href=".">
-                                <i class="bi bi-translate product-icon"></i>
+                                <svg class="nb-icon product-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-language"/></svg>
                                 <div class="product-text">
                                     <span class="product-name">NUBART TRANSLATE</span>
                                     <span class="product-description">תרגום סימולטני באמצעות בינה מלאכותית בזמן אמת לאירועים שלכם</span>
@@ -104,7 +104,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </li>
                         <li>
                             <a href="https://www.nubart.eu/sync/">
-                                <i class="bi bi-person-video3 product-icon"></i>
+                                <svg class="nb-icon product-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-photo-film"/></svg>
                                 <div class="product-text">
                                     <span class="product-name">NUBART SYNC</span>
                                     <span class="product-description">קוד QR להזרמת אודיו רב-לשוני של הסרטונים שלכם באתר בסנכרון מושלם.</span>
@@ -118,11 +118,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <li><a class="nav-link scrollto" href="../contact.html">צור קשר</a></li>
                 <li class="d-flex d-none d-md-block">
                     <a class="nav-link scrollto" rel="nofollow" target="_blank" href="https://www.nub.art/customer/login">
-                       <i class="bi bi-person-circle"></i>   כניסה </a>
+                       <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-circle-user"/></svg>   כניסה </a>
                 </li>
 
                 <li class="dropdown d-none d-md-block">
-                    <a href="#"><i style="font-size: 18px;" class="bi bi-globe"></i> <i class="bi bi-chevron-down"></i></a>
+                    <a href="#"><svg class="nb-icon" aria-hidden="true" focusable="false" style="font-size: 18px;"><use href="../../assets/img/icons/nubart-icons.svg#fa-globe"/></svg> <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-chevron-down"/></svg></a>
                     <ul>
                         <li><a href="../../">English</a></li>
                         <li><a href="../../es/">Español</a></li>
@@ -153,10 +153,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </li>
                 <li class="d-flex d-md-none">
                     <a class="nav-link scrollto" rel="nofollow" target="_blank" href="https://www.nub.art/customer/login">
-                       <i class="bi bi-person-circle"></i>   התחבר </a>
+                       <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-circle-user"/></svg>   התחבר </a>
                 </li>
             </ul>
-            <i class="bi bi-list mobile-nav-toggle"></i>
+            <button class="nb-legacy-menu-toggle" type="button" aria-label="פתיחת תפריט ניווט" aria-controls="navbar" aria-expanded="false"><span class="nb-legacy-menu-toggle__icon" aria-hidden="true"></span></button>
         </nav>
     </div>
 </header><!-- End Header -->
@@ -168,7 +168,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <div class="d-flex justify-content-between align-items-center" style="width: 100%;">
                 <div style="color: white;">
                     <a href="." style="font-size: 20px;">
-                       <i class="bi bi-translate product-icon" style="font-size: inherit;"></i>   
+                       <svg class="nb-icon product-icon" aria-hidden="true" focusable="false" style="font-size: inherit;"><use href="../../assets/img/icons/nubart-icons.svg#fa-language"/></svg>   
                        <b>Nubart TRANSLATE:</b>
                     </a>
                 </div>
@@ -177,7 +177,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     style="margin-left: 10px; display: flex; align-items: center;">
 
                   <li style="margin-right: 22px;"><a target="_blank" href="nubart-translate-instructions.html">
-                          <i class="bi bi-box-arrow-down" style="font-size: 1.2em; color: white;"></i>   הוראות</a>
+                          <svg class="nb-icon" aria-hidden="true" focusable="false" style="font-size: 1.2em; color: white;"><use href="../../assets/img/icons/nubart-icons.svg#fa-arrow-down"/></svg>   הוראות</a>
                        </li>
                     <li style="margin-right: 22px;"><a href="index.html#faq">שאלות נפוצות</a></li>
                     <li style="margin-right: 22px;"><a href="index.html#pricing">תמחור</a></li>
@@ -189,7 +189,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
            </nav>
        </div>
    </header>
-<div class="d-md-none" style="height: 60px;"></div>
+
 <section class="breadcrumbs d-none d-md-block">
     <div class="container">
 
@@ -1257,10 +1257,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             <strong>דוא"ל :</strong> info@nubart.eu<br>
                         </p>
                         <div class="social-links mt-3">
-                            <a href="https://www.linkedin.com/company/nubart-eu/" class="linkedin" target="_blank"><i class="bi bi-linkedin"></i></a>
-                            <a href="https://twitter.com/nubartEN" class="twitter" target="_blank"><i class="bi bi-twitter"></i></a>
-                            <a href="https://www.facebook.com/Nubart/" class="facebook" target="_blank"><i class="bi bi-facebook"></i></a>
-                            <a href="https://www.instagram.com/nubart.eu/" class="instagram" target="_blank"><i class="bi bi-instagram"></i></a>
+                            <a href="https://www.linkedin.com/company/nubart-eu/" class="linkedin" target="_blank"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-brand-linkedin"/></svg></a>
+                            <a href="https://twitter.com/nubartEN" class="twitter" target="_blank"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-brand-x-twitter"/></svg></a>
+                            <a href="https://www.facebook.com/Nubart/" class="facebook" target="_blank"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-brand-facebook"/></svg></a>
+                            <a href="https://www.instagram.com/nubart.eu/" class="instagram" target="_blank"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-brand-instagram"/></svg></a>
 
                         </div>
                     </div>
@@ -1277,13 +1277,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     </div>
 </footer><!-- End Footer -->
-<div id="preloader"></div>
-<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+<a href="#" class="nb-document__back-top no-print" aria-label="חזרה לראש הדף" hidden><svg class="nb-icon nb-icon--rotate-180" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-arrow-down"/></svg></a>
 
 <!-- Vendor JS Files -->
-<script src="../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="../../assets/vendor/aos/aos.js"></script>
-<script src="../../assets/js/main-min.js"></script>
 
 <!-- Zoho Forms Lightbox -->
 <script src="../../assets/js/zoho-lightbox.js" defer></script>
@@ -1362,5 +1359,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         });
     });
 </script>
+
+<script src="../../assets/js/nubart-chrome.js"></script>
+<script src="../../assets/js/nubart-legacy-docs.js"></script>
 </body>
 </html>

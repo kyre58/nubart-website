@@ -2,11 +2,11 @@
   "generated_by": ".claude/scripts/audit-site-links.py",
   "tracked_html_count": 577,
   "sitemap_route_count": 379,
-  "references": 33062,
+  "references": 32651,
   "reference_kinds": {
     "external": 4593,
-    "local": 10351,
-    "skip": 18118
+    "local": 10344,
+    "skip": 17714
   },
   "missing_local_targets": [],
   "broken_local_fragments": [],

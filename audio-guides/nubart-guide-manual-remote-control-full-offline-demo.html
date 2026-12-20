@@ -9,14 +9,11 @@
     <meta name="robots" content="noindex, nofollow">
 
     <!-- Vendor CSS Files -->
-    <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
 
     <!-- Template Main CSS File -->
-    <link href="../assets/css/style.css" rel="stylesheet">
-    <link href="../assets/css/custom.css" rel="stylesheet">
 
     <!-- Shared printable stylesheet -->
+    <link href="../assets/css/nubart-fonts.css" rel="stylesheet">
     <link href="../assets/css/printable-terms.css" rel="stylesheet">
 
     <!-- Shared demos/trials stylesheet -->
@@ -30,12 +27,12 @@
     <link rel="icon" type="image/svg+xml" sizes="any" href="../favicon.svg">
 </head>
 
-<body class="nb-theme nb-article-page">
+<body class="nb-theme nb-article-page nb-support-doc">
 
 <main id="main">
 <div class="demo-wrap">
 
-    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
+    <button onclick="window.print()" class="nb-button nb-support-print-control no-print">
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#printer"/></svg> Print Instructions (A4 portrait)
     </button>
 
@@ -75,7 +72,7 @@
 
         <!-- Login box: speaker device -->
         <div class="login-box">
-            <h2><i class="bi bi-broadcast me-2"></i>Guide Login</h2>
+            <h2><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-tower-broadcast"/></svg>Guide Login</h2>
             <p class="login-intro">
                 <span class="role-label role-speaker">Guide device</span>
                 Log in here to access the remote control and trigger tracks for your group.
@@ -115,7 +112,7 @@
 
         <!-- QR box: listener device -->
         <div class="qr-box">
-            <h2><i class="bi bi-qr-code me-2"></i>Visitor QR Code</h2>
+            <h2><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-qrcode"/></svg>Visitor QR Code</h2>
             <p class="qr-intro">
                 <span class="role-label role-listener">Visitor device</span>
                 Scan this in an area with connectivity to preload your audio guide. Once loaded, it
@@ -123,12 +120,12 @@
             </p>
             <div id="qrcode"></div>
             <div id="qr-missing" class="qr-missing" style="display:none;">
-                <i class="bi bi-exclamation-triangle me-2"></i>
+                <svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
                 No QR link provided. Please contact your Nubart representative.
             </div>
             <p id="demo-url-display"></p>
             <p style="font-size:0.78rem; color:#028a8c; margin-top:10px; font-style:italic;">
-                <i class="bi bi-info-circle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-circle-info"/></svg>
                 This is your permanent QR code. If you place an order, your visitors will use
                 this exact code. We don't change QR codes for our customers, so you can
                 safely print it on permanent materials.
@@ -139,10 +136,10 @@
 
     <!-- Trial tips -->
     <div class="trial-tips-box">
-        <h3><i class="bi bi-lightbulb me-2"></i>How to get the best out of this demo</h3>
+        <h3><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-lightbulb"/></svg>How to get the best out of this demo</h3>
 
         <div class="trial-tip">
-            <i class="bi bi-wifi tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-wifi"/></svg>
             <div>
                 <span class="role-label role-listener">Visitor device</span>
                 <strong>Preload before you go dark.</strong> Scan the QR code and select a
@@ -153,7 +150,7 @@
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-stoplights tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-traffic-light"/></svg>
             <div>
                 <span class="role-label role-speaker">Guide device</span>
                 <strong>Watch the track colour as you trigger.</strong> It tells you whether each
@@ -179,13 +176,13 @@
                 <li>You'll see the list of tracks you can trigger for the group.</li>
             </ol>
             <div class="callout">
-                <i class="bi bi-info-circle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-circle-info"/></svg>
                 The Guide device needs to stay connected for the whole tour to send trigger
                 signals &ndash; but only a very small amount of bandwidth per trigger, so even a
                 weak signal is normally enough.
             </div>
             <div class="callout tip">
-                <i class="bi bi-lightbulb me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-lightbulb"/></svg>
                 Save the login link in your browser so you don't have to search for it next time.
                 On a phone, add it to your home screen so it's always one tap away.
             </div>
@@ -209,7 +206,7 @@
                 <li>No login, no app, no permissions required.</li>
             </ol>
             <div class="callout tip">
-                <i class="bi bi-lightbulb me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-lightbulb"/></svg>
                 Optional, just for your own reassurance: once preloaded, switch to flight mode,
                 close the browser or the tab, then rescan the QR code. The full guide should open
                 immediately, without any connection.
@@ -239,14 +236,14 @@
             </ul>
 
             <div class="callout warning">
-                <i class="bi bi-exclamation-triangle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
                 If a track turns yellow, tell your participants its number and ask them to select
                 it manually on their own device &ndash; since the guide is already preloaded,
                 visitors can always browse and play any track themselves.
             </div>
 
             <div class="callout tip">
-                <i class="bi bi-arrow-counterclockwise me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-arrow-rotate-left"/></svg>
                 When the tour is over, click <strong>Restart Tour</strong> at the bottom of the
                 Guide device's screen. It has no effect on the Visitor devices &ndash; it only
                 resets all tracks back to green on your own screen, ready for the next group. Skip
@@ -263,7 +260,7 @@
 
     <!-- Link to full instructions -->
     <div class="full-instructions-box">
-        <i class="bi bi-file-earmark-text"></i>
+        <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-file-lines"/></svg>
         <div>
             <strong>Want more background?</strong><br>
             <span style="font-size:0.88rem; color:#555;">Two articles cover the mechanics behind
@@ -288,7 +285,7 @@
                  class="rep-photo"
                  onerror="this.style.display='none'; document.getElementById('rep-photo-fallback').style.display='flex';">
             <div class="rep-photo-placeholder" id="rep-photo-fallback" style="display:none;">
-                <i class="bi bi-person"></i>
+                <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-user"/></svg>
             </div>
         </div>
         <div class="rep-info">
@@ -297,11 +294,11 @@
             <h4>Evelyn Crende</h4>
             <p class="rep-title">Sales Manager</p>
             <div class="rep-contact">
-                <i class="bi bi-envelope me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-envelope"/></svg>
                 <a class="nb-link" href="mailto:evelyn@nubart.eu">evelyn@nubart.eu</a><br>
-                <i class="bi bi-telephone me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-phone"/></svg>
                 Europe: +49 307 5669416<br>
-                <i class="bi bi-telephone me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#fa-phone"/></svg>
                 USA: +1 (305) 454-2085
             </div>
         </div>

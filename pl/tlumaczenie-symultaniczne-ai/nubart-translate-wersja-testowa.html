@@ -9,14 +9,11 @@
     <meta name="robots" content="noindex, nofollow" />
 
     <!-- Vendor CSS Files -->
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet" />
 
     <!-- Template Main CSS File -->
-    <link href="../../assets/css/style.css" rel="stylesheet" />
-    <link href="../../assets/css/custom.css" rel="stylesheet" />
 
     <!-- Shared printable stylesheet -->
+    <link href="../../assets/css/nubart-fonts.css" rel="stylesheet">
     <link href="../../assets/css/printable-terms.css" rel="stylesheet" />
 
     <!-- Shared demos/trials stylesheet -->
@@ -30,11 +27,11 @@
     <link rel="icon" type="image/svg+xml" sizes="any" href="../../favicon.svg">
 </head>
 
-<body class="nb-theme nb-article-page">
+<body class="nb-theme nb-article-page nb-support-doc">
 <main id="main">
 <div class="demo-wrap">
 
-    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
+    <button onclick="window.print()" class="nb-button nb-support-print-control no-print">
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#printer"/></svg> Wydrukuj instrukcję (format A4, orientacja pionowa)
     </button>
 
@@ -60,7 +57,7 @@
 
         <!-- Login box: speaker device -->
         <div class="login-box">
-            <h2><i class="bi bi-mic me-2"></i>Logowanie dla mówcy</h2>
+            <h2><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-microphone"/></svg>Logowanie dla mówcy</h2>
             <p class="login-intro">
                 <span class="role-label role-speaker">Urządzenie mówcy</span>
                 Zaloguj się tutaj, aby rozpocząć tłumaczenie i zacząć mówić.
@@ -90,19 +87,19 @@
 
         <!-- QR box: listener device -->
         <div class="qr-box">
-            <h2><i class="bi bi-qr-code me-2"></i>Kod QR dla słuchaczy</h2>
+            <h2><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-qrcode"/></svg>Kod QR dla słuchaczy</h2>
             <p class="qr-intro">
                 <span class="role-label role-listener">Urządzenie słuchacza</span>
                 Zeskanuj kod, aby słuchać tłumaczenia w wybranym języku.
             </p>
             <div id="qrcode"></div>
             <div id="qr-missing" class="qr-missing" style="display:none;">
-                <i class="bi bi-exclamation-triangle me-2"></i>
+                <svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
                 Nie podano linku do kodu QR. Skontaktuj się z Nubart.
             </div>
             <p id="demo-url-display"></p>
             <p style="font-size:0.78rem; color:#028a8c; margin-top:10px; font-style:italic;">
-                <i class="bi bi-info-circle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-circle-info"/></svg>
                 To jest Twój stały kod QR. Po złożeniu zamówienia
                 słuchacze będą korzystać dokładnie z tego kodu. Nie zmieniamy kodów QR naszych klientów, więc możesz
                 bez problemu wydrukować go na trwałych materiałach.
@@ -113,10 +110,10 @@
 
     <!-- Trial tips -->
     <div class="trial-tips-box">
-        <h3><i class="bi bi-lightbulb me-2"></i>Jak najlepiej wykorzystać test</h3>
+        <h3><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-lightbulb"/></svg>Jak najlepiej wykorzystać test</h3>
 
         <div class="trial-tip">
-            <i class="bi bi-people tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-people-group"/></svg>
             <div>
                 <strong>Przetestuj usługę z inną osobą.</strong> Test w pojedynkę jest możliwy,
                 ale nie oddaje prawdziwego doświadczenia.
@@ -124,7 +121,7 @@
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-phone-flip tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-phone-flip"/></svg>
             <div>
                 <strong>Potrzebujesz dwóch urządzeń.</strong>
                 Jedno z nich to <span class="role-label role-speaker">urządzenie mówcy</span>
@@ -135,7 +132,7 @@
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-soundwave tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-wave-square"/></svg>
             <div>
                 <strong>Trzymaj oba urządzenia z dala od siebie lub używaj słuchawek.</strong>
                 Sztuczna inteligencja rejestruje wszystkie dźwięki, w tym także tłumaczenie odtwarzane
@@ -146,19 +143,19 @@
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-translate tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-language"/></svg>
             <div>
                 <strong>Urządzenie słuchacza domyślnie używa języka przeglądarki.</strong> Jeśli
                 przeglądarki mówcy i słuchacza są ustawione na ten sam język – co podczas testów zdarza się bardzo
                 często! – urządzenie słuchacza po prostu powtarza słowa mówcy
-                syntetycznym głosem zamiast je tłumaczyć. Poproś słuchacza, aby kliknął przycisk wyboru języka <i class="bi bi-translate"></i>, aby wybrać inny język.
+                syntetycznym głosem zamiast je tłumaczyć. Poproś słuchacza, aby kliknął przycisk wyboru języka <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-language"/></svg>, aby wybrać inny język.
                 W rzeczywistym scenariuszu z udziałem zagranicznych słuchaczy problem ten nie występuje,
                 ponieważ ich przeglądarki są ustawione na ich język ojczysty.
             </div>
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-pencil tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-pencil"/></svg>
             <div>
                 <strong>Zanotuj błędnie wymawiane nazwy lub terminy specjalistyczne.</strong>
                 Tłumaczenie AI bardzo dobrze radzi sobie z językiem potocznym, ale może mieć trudności z nietypowymi
@@ -186,7 +183,7 @@
                 <li>Naciśnij przycisk <strong>„Włącz mikrofon”</strong> i mów naturalnie.</li>
             </ol>
             <div class="callout warning">
-                <i class="bi bi-exclamation-triangle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
                 Jeśli podczas testu zmienisz język, pamiętaj, aby zaktualizować język mówcy przed kontynuowaniem.
                 Pominięcie tego kroku jest najczęstszą przyczyną niskiej jakości tłumaczenia.
             </div>
@@ -208,7 +205,7 @@
                 <li>Nie trzeba się logować, instalować aplikacji ani udzielać uprawnień.</li>
             </ol>
             <div class="callout tip">
-                <i class="bi bi-lightbulb me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-lightbulb"/></svg>
                 Aby uzyskać najlepszą jakość dźwięku, zalecamy używanie słuchawek.
             </div>
         </div>
@@ -232,7 +229,7 @@
                     i należy sprawdzić ustawienia audio.</li>
             </ul>
             <div class="callout">
-                <i class="bi bi-info-circle me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-circle-info"/></svg>
                 Szczegółowe wyjaśnienie wskaźników jakości oraz opcji konfiguracji dźwięku
                 znajdziesz w pełnej instrukcji poniżej.
             </div>
@@ -241,7 +238,7 @@
 
     <!-- Link to full instructions -->
     <div class="full-instructions-box">
-        <i class="bi bi-file-earmark-text"></i>
+        <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-file-lines"/></svg>
         <div>
             <strong>Pełna instrukcja obsługi</strong><br>
             <span style="font-size:0.88rem; color:#555;">Tutaj znajdziesz szczegółowe wskazówki dotyczące konfiguracji audio, opcji mikrofonu i najlepszych praktyk:</span><br>
@@ -255,14 +252,14 @@
     <div class="rep-card">
         <img src="../../assets/img/team/placeholder-profile.webp" alt="Osoba kontaktowa w Nubart" class="rep-photo" onerror="this.style.display='none'; document.getElementById('rep-photo-fallback').style.display='flex';" />
         <div class="rep-photo-placeholder" id="rep-photo-fallback" style="display:none;">
-            <i class="bi bi-person"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-user"/></svg>
         </div>
         <div class="rep-info">
             <p class="rep-intro">Masz pytania? Jestem prawdziwą osobą stojącą za tym testem i chętnie Ci pomogę:</p>
             <h4>Elżbieta Marcinkowska</h4>
             <p class="rep-title">Rozwój biznesowy (PL)</p>
             <div class="rep-contact">
-                <i class="bi bi-envelope me-1"></i>
+                <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-envelope"/></svg>
                 <a class="nb-link" href="mailto:elzbieta@nubart.eu">elzbieta@nubart.eu</a><br>
 
             </div>

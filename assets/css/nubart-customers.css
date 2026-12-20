@@ -19,6 +19,7 @@
     .nb-customers__stats { font-size: var(--nb-text-small); }
 }
 .nb-customers__jump { margin-block-start: var(--nb-space-4); }
+@media (min-width: 48rem) { .nb-customers .nb-customers__jump { display: none; } }
 .nb-customers__summary {
     display: grid;
     gap: var(--nb-space-3);

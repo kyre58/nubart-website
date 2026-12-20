@@ -142,6 +142,8 @@ html:has(.nb-site-header--inner):not(:has(.nb-product-nav)) { scroll-padding-blo
 }
 .nb-product-nav--desktop { display: none; }
 @media (min-width: 48rem) { .nb-product-nav--desktop { display: block; } }
+.nb-product-nav__tagline { display: none; margin-inline-start: auto; font-weight: 600; }
+@media (min-width: 48rem) { .nb-product-nav__tagline { display: block; } }
 .nb-product-nav__inner { display: flex; align-items: center; justify-content: space-between; min-block-size: var(--nb-product-bar); gap: var(--nb-space-3); }
 .nb-product-nav__links { display: flex; align-items: center; gap: var(--nb-space-1); }
 .nb-product-nav :is(.nb-product-nav__brand, .nb-product-nav__links > a:not(.nb-button), summary, .nb-product-nav__panel a) {
@@ -197,6 +199,16 @@ html:has(.nb-site-header--inner):not(:has(.nb-product-nav)) { scroll-padding-blo
     .nb-product-nav--dense .nb-product-nav__inner > a.nb-product-nav__brand { display: none; }
     .nb-product-nav--dense .nb-product-nav__links { justify-content: space-between; width: 100%; }
 }
+@media (min-width: 768px) and (max-width: 1199.98px) {
+    .nb-legacy-css-exit #secondary-navbar > .nb-product-nav__inner { flex-wrap: wrap; row-gap: 4px; }
+    .nb-legacy-css-exit #secondary-navbar #secondary-menu-items {
+        flex-wrap: wrap;
+        row-gap: 4px;
+        margin-inline-start: 0 !important;
+        min-block-size: 0;
+    }
+}
+.nb-legacy-css-exit .btn:focus { box-shadow: none; }
 @media (max-width: 47.99rem) {
     .nb-product-nav__inner { justify-content: center; padding-inline: var(--nb-space-3); }
     .nb-product-nav .nb-product-nav__inner > a.nb-product-nav__brand,
@@ -581,7 +593,7 @@ html:has(.nb-site-header--inner):not(:has(.nb-product-nav)) { scroll-padding-blo
     .nb-comparison tr > :first-child { inline-size: 8.25rem; }
 }
 
-/* Shared pricing on opted-in product pages. Keep Bootstrap markup for the calculators and print hooks. */
+/* Shared pricing composition. Legacy Bootstrap-backed calculators use this bridge until their semantic variants are migrated. */
 @media screen {
     .nb-pricing__layout {
         display: grid;

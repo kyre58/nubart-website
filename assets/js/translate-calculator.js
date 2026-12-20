@@ -36,13 +36,12 @@ function calcFmt(n) {
 }
 
 function calcGoToStep(n) {
-    // Null-safe: legacy pages not yet updated have no step 5.
     [1,2,3,4,5].forEach(i => {
         const el = document.getElementById('calc-step-' + i);
-        if (el) el.classList.add('d-none');
+        if (el) el.hidden = true;
     });
     const target = document.getElementById('calc-step-' + n);
-    if (target) target.classList.remove('d-none');
+    if (target) target.hidden = false;
 }
 
 // ---- Whole-number validation (days, rooms, cards) ----
@@ -53,13 +52,13 @@ function calcWholeNumberError(el, show) {
     if (!fb) {
         fb = document.createElement('div');
         fb.id = el.id + '-whole-error';
-        fb.className = 'invalid-feedback';
+        fb.className = 'nb-field-error';
         el.insertAdjacentElement('afterend', fb);
     }
     if (show) {
         const i18n = Object.assign({}, CALC_I18N_DEFAULT, window.CALC_I18N || {});
         fb.textContent = i18n.wholeNumberError;
-        el.classList.add('is-invalid');
+        el.classList.add('nb-field--invalid');
         el.setAttribute('aria-describedby', fb.id);
     } else {
         fb.textContent = '';
@@ -92,8 +91,8 @@ function calcAttachWholeNumberGuard(id, onChange) {
     // Catches paste, drag-and-drop and mobile keyboards
     el.addEventListener('input', function () {
         const v = calcReadWhole(el);
-        if (v === null) { el.classList.add('is-invalid'); }
-        else { el.classList.remove('is-invalid'); }
+        if (v === null) { el.classList.add('nb-field--invalid'); }
+        else { el.classList.remove('nb-field--invalid'); }
         if (onChange) onChange();
     });
 }
@@ -110,8 +109,8 @@ function calcStep1Next() {
     const hours = parseFloat(document.getElementById('calc-hours').value);
     const hEl = document.getElementById('calc-hours');
     let ok = true;
-    if (!days || days < 1) { dEl.classList.add('is-invalid'); ok = false; } else { dEl.classList.remove('is-invalid'); }
-    if (!hours || hours <= 0) { hEl.classList.add('is-invalid'); ok = false; } else { hEl.classList.remove('is-invalid'); }
+    if (!days || days < 1) { dEl.classList.add('nb-field--invalid'); ok = false; } else { dEl.classList.remove('nb-field--invalid'); }
+    if (!hours || hours <= 0) { hEl.classList.add('nb-field--invalid'); ok = false; } else { hEl.classList.remove('nb-field--invalid'); }
     if (!ok) return;
     calcState.days = days;
     calcState.hoursPerDay = hours;
@@ -120,12 +119,10 @@ function calcStep1Next() {
 
 function calcSetMultiroom(isMulti) {
     calcState.multiroom = isMulti;
-    document.getElementById('btn-multiroom-no').classList.toggle('btn-primary', !isMulti);
-    document.getElementById('btn-multiroom-no').classList.toggle('btn-outline-secondary', isMulti);
-    document.getElementById('btn-multiroom-yes').classList.toggle('btn-primary', isMulti);
-    document.getElementById('btn-multiroom-yes').classList.toggle('btn-outline-secondary', !isMulti);
+    document.getElementById('btn-multiroom-no').classList.toggle('nb-button--outline', isMulti);
+    document.getElementById('btn-multiroom-yes').classList.toggle('nb-button--outline', !isMulti);
     const form = document.getElementById('calc-multiroom-form');
-    if (isMulti) { form.classList.remove('d-none'); } else { form.classList.add('d-none'); }
+    form.hidden = !isMulti;
 }
 
 function calcRenderRoomTable() {
@@ -133,10 +130,10 @@ function calcRenderRoomTable() {
     const wrap = document.getElementById('calc-room-table-wrap');
     if (!n || n < 2) { wrap.innerHTML = ''; return; }
     const i18n = Object.assign({}, CALC_I18N_DEFAULT, window.CALC_I18N || {});
-    let html = `<table class="table table-sm table-bordered mb-0" style="font-size:0.85rem;"><thead><tr><th>${i18n.tableRoom}</th><th>${i18n.tableHours}</th></tr></thead><tbody>`;
+    let html = `<table class="nb-translate__room-table"><thead><tr><th>${i18n.tableRoom}</th><th>${i18n.tableHours}</th></tr></thead><tbody>`;
     for (let i = 1; i <= n; i++) {
         const prev = calcState.rooms[i-1] ? calcState.rooms[i-1].hours : calcState.hoursPerDay;
-        html += `<tr><td class="align-middle fw-semibold">${i18n.roomLabel(i)}</td><td><input type="number" class="form-control form-control-sm" id="calc-room-${i}" min="0.5" step="0.5" max="24" value="${prev || ''}"></td></tr>`;
+        html += `<tr><td class="nb-translate__room-label">${i18n.roomLabel(i)}</td><td><input type="number" class="nb-field nb-translate__field-compact" id="calc-room-${i}" min="0.5" step="0.5" max="24" value="${prev || ''}"></td></tr>`;
     }
     html += '</tbody></table>';
     wrap.innerHTML = html;
@@ -146,20 +143,20 @@ function calcStep2Next() {
     if (calcState.multiroom) {
         const n = calcReadWhole(document.getElementById('calc-room-count'));
         if (!n || n < 2) {
-            document.getElementById('calc-room-count').classList.add('is-invalid');
+            document.getElementById('calc-room-count').classList.add('nb-field--invalid');
             return;
         }
-        document.getElementById('calc-room-count').classList.remove('is-invalid');
+        document.getElementById('calc-room-count').classList.remove('nb-field--invalid');
         calcState.rooms = [];
         let ok = true;
         for (let i = 1; i <= n; i++) {
             const el = document.getElementById('calc-room-' + i);
             const h = parseFloat(el ? el.value : '');
             if (!h || h <= 0) {
-                if (el) el.classList.add('is-invalid');
+                if (el) el.classList.add('nb-field--invalid');
                 ok = false;
             } else {
-                if (el) el.classList.remove('is-invalid');
+                if (el) el.classList.remove('nb-field--invalid');
                 calcState.rooms.push({ hours: h });
             }
         }
@@ -175,32 +172,31 @@ function calcSetLwac(choice) {
     ['no','pyo'].forEach(c => {
         const btn = document.getElementById('btn-lwac-' + c);
         if (btn) {
-            btn.classList.toggle('btn-primary', c === choice);
-            btn.classList.toggle('btn-outline-secondary', c !== choice);
+            btn.classList.toggle('nb-button--outline', c !== choice);
         }
     });
     const pyoForm = document.getElementById('calc-lwac-pyo-form');
-    if (pyoForm) pyoForm.classList.toggle('d-none', choice !== 'pyo');
+    if (pyoForm) pyoForm.hidden = choice !== 'pyo';
     const warn = document.getElementById('calc-lwac-warning');
-    if (warn) warn.classList.add('d-none');
+    if (warn) warn.hidden = true;
 }
 
 function calcStep4Next() {
     const choice = calcState.lwac;
     if (choice === null) {
-        document.getElementById('calc-lwac-warning').classList.remove('d-none');
+        document.getElementById('calc-lwac-warning').hidden = false;
         return;
     }
-    document.getElementById('calc-lwac-warning').classList.add('d-none');
+    document.getElementById('calc-lwac-warning').hidden = true;
 
     if (choice === 'pyo') {
         const el = document.getElementById('calc-lwac-qty');
         const qty = calcReadWhole(el);
         if (!qty || qty < CALC_PYO_MIN) {
-            el.classList.add('is-invalid');
+            el.classList.add('nb-field--invalid');
             return;
         }
-        el.classList.remove('is-invalid');
+        el.classList.remove('nb-field--invalid');
         calcState.lwacQty = qty;
     } else {
         calcState.lwacQty = 0;
@@ -254,36 +250,36 @@ function calcCompute() {
     // Render breakdown
     const bd = document.getElementById('calc-result-breakdown');
     const lwacRow = calcState.lwac === 'pyo' ? `
-        <li class="d-flex justify-content-between border-bottom pb-1 mb-1">
-            <span class="text-muted">${lwacLabel}</span>
+        <li class="nb-translate__breakdown-row">
+            <span class="nb-muted">${lwacLabel}</span>
             <strong>${calcMoney(calcFmt(lwacCost))}</strong>
         </li>` : '';
 
     bd.innerHTML = `
-        <li class="d-flex justify-content-between border-bottom pb-1 mb-1">
-            <span class="text-muted">${ui.baseFee(days)}</span>
+        <li class="nb-translate__breakdown-row">
+            <span class="nb-muted">${ui.baseFee(days)}</span>
             <strong>${calcMoney(baseFee.toLocaleString(calcLocale()))}</strong>
         </li>
-        <li class="d-flex justify-content-between border-bottom pb-1 mb-1">
-            <span class="text-muted">${ui.extraHours(totalExtraHours)}</span>
+        <li class="nb-translate__breakdown-row">
+            <span class="nb-muted">${ui.extraHours(totalExtraHours)}</span>
             <strong>${totalExtraHours > 0 ? calcMoney((totalExtraHours * CALC_EXTRA).toLocaleString(calcLocale())) : i18n.emptyValue}</strong>
         </li>
         ${lwacRow}
-        <li class="d-flex justify-content-between">
-            <span class="text-muted">${ui.totalHours}</span>
+        <li class="nb-translate__breakdown-total">
+            <span class="nb-muted">${ui.totalHours}</span>
             <strong>${totalBillableHours} h</strong>
         </li>`;
 
     // Render summary chips
     const chips = document.getElementById('calc-summary-chips');
-    const chipStyle = 'background:#e9f9f7; color:#065f46; border:1px solid #2ec4b6; border-radius:2rem; padding:0.25rem 0.75rem; font-size:0.78rem; font-weight:600;';
+    const chip = text => `<span class="nb-translate__summary-chip">${text}</span>`;
     chips.innerHTML = `
-        <span style="${chipStyle}">${ui.chipDays(days)}</span>
+        ${chip(ui.chipDays(days))}
         ${!multiroom
-            ? `<span style="${chipStyle}">${ui.chipRoom(hoursPerDay)}</span>`
-            : rooms.map((r,idx) => `<span style="${chipStyle}">${i18n.roomLabel(idx+1)}: ${i18n.perDay(r.hours)}</span>`).join('')
+            ? chip(ui.chipRoom(hoursPerDay))
+            : rooms.map((r,idx) => chip(`${i18n.roomLabel(idx+1)}: ${i18n.perDay(r.hours)}`)).join('')
         }
-        ${calcState.lwac === 'pyo' ? `<span style="${chipStyle}">${ui.lwacPyoChip(calcState.lwacQty)}</span>` : ''}`;
+        ${calcState.lwac === 'pyo' ? chip(ui.lwacPyoChip(calcState.lwacQty)) : ''}`;
 }
 
 // Default English strings — override per page via window.CALC_I18N
@@ -367,22 +363,22 @@ function calcRequestQuote() {
             const original = btn.textContent;
             const copiedText = btn.getAttribute('data-copied-text') || '✓ Copied!';
             btn.textContent = copiedText;
-            btn.classList.add('btn-success');
-            btn.classList.remove('btn-outline-secondary');
+            btn.classList.add('nb-button--success');
+            btn.classList.remove('nb-button--outline');
             setTimeout(() => {
                 btn.textContent = original;
-                btn.classList.remove('btn-success');
-                btn.classList.add('btn-outline-secondary');
+                btn.classList.remove('nb-button--success');
+                btn.classList.add('nb-button--outline');
             }, 2500);
         });
     };
 
     // Show the panel
     const panel = document.getElementById('calc-quote-panel');
-    panel.classList.remove('d-none');
+    panel.hidden = false;
     panel.scrollIntoView({ behavior: panel.hasAttribute('data-calc-instant-scroll') ? 'instant' : 'smooth', block: 'nearest' });
 }
 
 function calcCloseQuotePanel() {
-    document.getElementById('calc-quote-panel').classList.add('d-none');
+    document.getElementById('calc-quote-panel').hidden = true;
 }

@@ -8,10 +8,7 @@
     <title>Il tuo accesso al test di Nubart TRANSLATE | Nubart</title>
     <meta name="robots" content="noindex, nofollow" />
 
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet" />
-    <link href="../../assets/css/style.css" rel="stylesheet" />
-    <link href="../../assets/css/custom.css" rel="stylesheet" />
+    <link href="../../assets/css/nubart-fonts.css" rel="stylesheet">
     <link href="../../assets/css/printable-terms.css" rel="stylesheet" />
     <link href="../../assets/css/demos-trials.css" rel="stylesheet" />
     <link href="../../assets/css/nubart.css" rel="stylesheet" />
@@ -20,12 +17,12 @@
     <link rel="icon" type="image/svg+xml" sizes="any" href="../../favicon.svg">
 </head>
 
-<body class="nb-theme nb-article-page">
+<body class="nb-theme nb-article-page nb-support-doc">
 
 <main id="main">
 <div class="demo-wrap">
 
-    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
+    <button onclick="window.print()" class="nb-button nb-support-print-control no-print">
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#printer"/></svg> Stampa le istruzioni (A4 verticale)
     </button>
 
@@ -48,7 +45,7 @@
 
         <!-- Login box: speaker device -->
         <div class="login-box">
-            <h2><i class="bi bi-mic me-2"></i>Accesso per il relatore</h2>
+            <h2><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-microphone"/></svg>Accesso per il relatore</h2>
             <p class="login-intro">
                <span class="role-label role-speaker">Dispositivo del relatore</span>
                 Accedi qui per attivare la traduzione e iniziare subito a parlare.
@@ -86,19 +83,19 @@
 
         <!-- QR box: listener device -->
         <div class="qr-box">
-            <h2><i class="bi bi-qr-code me-2"></i>Codice QR per gli ascoltatori</h2>
+            <h2><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-qrcode"/></svg>Codice QR per gli ascoltatori</h2>
             <p class="qr-intro">
                <span class="role-label role-listener">Dispositivo dell'ascoltatore</span>
                 Scansiona questo codice per ricevere la traduzione nella lingua che desideri.
             </p>
             <div id="qrcode"></div>
             <div id="qr-missing" class="qr-missing" style="display:none;">
-               <i class="bi bi-exclamation-triangle me-2"></i> 
+               <svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
                 Non è stato fornito alcun link QR. Contatta il tuo referente Nubart.
             </div>
             <p id="demo-url-display"></p>
             <p style="font-size:0.78rem; color:#028a8c; margin-top:10px; font-style:italic;">
-               <i class="bi bi-info-circle me-1"></i> 
+               <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-circle-info"/></svg>
                 Questo è il tuo codice QR permanente. Quando effettui un ordine, i tuoi
                 ascoltatori useranno esattamente questo codice. Non modifichiamo i codici QR dei nostri clienti, quindi puoi
                 stamparlo tranquillamente su materiali permanenti.
@@ -107,10 +104,10 @@
     </div>
 
     <div class="trial-tips-box">
-        <h3><i class="bi bi-lightbulb me-2"></i>Come sfruttare al meglio la tua prova</h3>
+        <h3><svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-lightbulb"/></svg>Come sfruttare al meglio la tua prova</h3>
 
         <div class="trial-tip">
-            <i class="bi bi-people tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-people-group"/></svg>
             <div>
                <strong>Provalo con un'altra persona.</strong> Anche se tecnicamente puoi provarlo da solo,
                 avresti un’idea distorta dell’esperienza.
@@ -118,7 +115,7 @@
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-phone-flip tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-phone-flip"/></svg>
             <div>
                <strong>Hai bisogno di due dispositivi.</strong>
                 Uno è il <span class="role-label role-speaker">dispositivo del relatore</span>
@@ -129,7 +126,7 @@
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-soundwave tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-wave-square"/></svg>
             <div>
                <strong>Tieni i due dispositivi separati o usa le cuffie.</strong>
                 L’IA registra tutti i suoni che sente, a volte anche la propria traduzione proveniente
@@ -139,7 +136,7 @@
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-collection-play tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-photo-film"/></svg>
             <div>
                 <strong>Provi con una registrazione o un video? Invia l'audio via cavo.</strong>
                 Molte persone provano con una registrazione perché offre ogni volta le stesse condizioni. Funziona, ma solo se l'audio arriva al dispositivo del relatore come arriverebbe al tuo evento. Una registrazione riprodotta da altoparlanti e ripresa di nuovo da un microfono perde molta qualità, e la musica di sottofondo confonde il riconoscimento vocale. Un video riprodotto in un'altra scheda del browser sul dispositivo del relatore è il caso peggiore: il browser può trattare il suo audio come eco e filtrarlo.
@@ -154,18 +151,18 @@
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-translate tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-language"/></svg>
             <div>
                <strong>Il dispositivo dell'ascoltatore usa per impostazione predefinita la lingua del browser.</strong> Se
                 il parlante e l'ascoltatore hanno il browser impostato sulla stessa lingua – cosa molto
                frequente durante un test! –, invece di tradurre, il dispositivo dell'ascoltatore ripete semplicemente le parole del parlante
-                con una voce artificiale. Chiedi all'ascoltatore di cliccare sul pulsante di selezione della lingua <i class="bi bi-translate"></i> per scegliere un'altra lingua.
+                con una voce artificiale. Chiedi all'ascoltatore di cliccare sul pulsante di selezione della lingua <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-language"/></svg> per scegliere un'altra lingua.
                 In una situazione reale con ascoltatori stranieri, questo problema non si verificherà, poiché avranno i browser configurati nella loro lingua madre.
             </div>
         </div>
 
         <div class="trial-tip">
-            <i class="bi bi-pencil tip-icon"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-pencil"/></svg>
             <div>
                <strong>Prendi nota dei nomi o dei termini tecnici pronunciati male.</strong>
                 La traduzione tramite IA padroneggia molto bene il linguaggio quotidiano, ma può avere difficoltà con i nomi di marca,
@@ -191,7 +188,7 @@
                 <li>Clicca su <strong>Attiva microfono</strong> e parla in modo del tutto naturale.</li>
             </ol>
             <div class="callout warning">
-               <i class="bi bi-exclamation-triangle me-1"></i> 
+               <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-triangle-exclamation"/></svg>
                 Se cambi lingua durante il test, assicurati di aggiornare la lingua del parlante prima di continuare. Dimenticare questo passaggio è la causa più comune di una traduzione di scarsa qualità.
             </div>
         </div>
@@ -212,7 +209,7 @@
                 <li>Non è necessario effettuare il login, scaricare un'app o concedere autorizzazioni.</li>
             </ol>
             <div class="callout tip">
-               <i class="bi bi-lightbulb me-1"></i> 
+               <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-lightbulb"/></svg>
                 Per goderti la migliore qualità audio, ti consigliamo di usare le cuffie.
             </div>
         </div>
@@ -236,7 +233,7 @@
                     e che dovresti controllare le tue impostazioni audio.</li>
             </ul>
             <div class="callout">
-               <i class="bi bi-info-circle me-1"></i> 
+               <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-circle-info"/></svg>
                 Troverai una spiegazione dettagliata degli indicatori di qualità e delle opzioni di configurazione audio
                 nella guida di istruzioni completa che trovi qui sotto.
             </div>
@@ -245,7 +242,7 @@
 
     <!-- Link to full instructions -->
     <div class="full-instructions-box">
-        <i class="bi bi-file-earmark-text"></i>
+        <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-file-lines"/></svg>
         <div>
             <strong>Guida completa di istruzioni</strong><br>
             <span style="font-size:0.88rem; color:#555;">Qui troverai istruzioni dettagliate sulla configurazione audio, le opzioni del microfono e le migliori pratiche:</span><br>
@@ -258,7 +255,7 @@
     <div class="rep-card">
         <img src="../../assets/img/team/maria-round.webp" alt="Tu persona de contacto en Nubart" class="rep-photo" onerror="this.style.display='none'; document.getElementById('rep-photo-fallback').style.display='flex';" />
         <div class="rep-photo-placeholder" id="rep-photo-fallback" style="display:none;">
-            <i class="bi bi-person"></i>
+            <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-user"/></svg>
         </div>
 
         <div class="rep-info">
@@ -266,11 +263,11 @@
             <h4>María Pacheco</h4>
             <p class="rep-title">Sviluppo commerciale Italia</p>
             <div class="rep-contact">
-               <i class="bi bi-envelope me-1"></i> 
+               <svg class="nb-icon nb-icon--space-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-envelope"/></svg>
                <a class="nb-link" href="mailto:maria.eduarda@nubart.eu">maria.eduarda@nubart.eu</a><br>
-                <i class="bi bi-telephone me-2"></i>
+                <svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-phone"/></svg>
                 +49 307 5668857<br>
-                <i class="bi bi-whatsapp me-2"></i>+49 152 33523015
+                <svg class="nb-icon nb-icon--space-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#fa-brand-whatsapp"/></svg>+49 152 33523015
             </div>
         </div>
     </div>

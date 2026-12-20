@@ -11,19 +11,17 @@
   <link rel="icon" type="image/svg+xml" sizes="any" href="../favicon.svg">
 
   <!-- CSS -->
-  <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"/>
   <link href="../assets/css/printable-terms.css" rel="stylesheet"/>
   <link href="../assets/css/nubart.css" rel="stylesheet"/>
   <link href="../assets/css/nubart-article.css" rel="stylesheet"/>
+  <link href="../assets/css/nubart-document.css" rel="stylesheet"/>
 </head>
 <body id="top" class="nb-theme nb-article-page">
 
 <div class="terms-container nb-article">
-  <div class="row justify-content-center">
-    <div class="col-lg-8">
-      <main class="content-area nb-article__body" id="main">
+  <main class="content-area nb-article__body nb-document__reference" id="main">
 
-        <div class="d-flex flex-column flex-sm-row justify-content-between align-items-start gap-3 mb-4">
+        <div class="nb-document__masthead">
           <button onclick="window.print()" class="btn nb-button no-print">
             <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#printer"/></svg> Print this document or save it as PDF
           </button>
@@ -36,13 +34,13 @@
         <p><strong>Document version:</strong> 1.5 | <strong>Last updated:</strong> 4 November 2026</p>
         <p><strong>Provided by:</strong> Nubart GmbH (Berlin, Germany) and Digital Tangible SL (Barcelona, Spain)</p>
 
-        <div class="alert alert-info my-4">
+        <div class="nb-document__notice nb-document__notice--info">
           <p class="mb-0"><strong>Who this document is for.</strong> This document is for legal, compliance, IT security and AI governance teams, for procurement, and for event organizers who evaluate or use Nubart TRANSLATE. It describes the service in plain language. If anything here differs from the Terms and Conditions or the Data Processing Addendum (DPA), the Terms and the DPA apply.</p>
         </div>
 
-        <nav role="navigation" aria-label="Contents" class="nb-article__toc nb-card my-3">
+        <nav role="navigation" aria-label="Contents" class="nb-article__toc nb-card nb-document__contents">
           <p><strong>On this page</strong></p>
-          <ol class="mb-0">
+          <ol>
             <li><a class="nb-link" href="#short-answers">Short answers to the most common questions</a></li>
             <li><a class="nb-link" href="#what-it-is">What Nubart TRANSLATE is and what it is not</a></li>
             <li><a class="nb-link" href="#how-it-works">How a translation is made, step by step</a></li>
@@ -56,7 +54,7 @@
 
         <h2 id="short-answers">1. SHORT ANSWERS TO THE MOST COMMON QUESTIONS</h2>
 
-        <div class="bg-light p-4 my-3 border-start border-4 border-primary">
+        <div class="nb-document__panel nb-document__panel--accent">
           <p><strong>Does Nubart train AI models on my content?</strong><br>
           No. Nubart does not use customer content to train AI models, and its technology partners agree by contract not to do so.</p>
 
@@ -72,7 +70,7 @@
           <p><strong>Is a human involved?</strong><br>
           People prepare the event beforehand and review problems afterward. During the event, the translation is fully automatic.</p>
 
-          <p class="mb-0"><strong>How accurate is it?</strong><br>
+          <p><strong>How accurate is it?</strong><br>
           Nubart does not give one accuracy figure. Section 6 explains why and what Nubart does to support good quality.</p>
         </div>
 
@@ -161,18 +159,16 @@
 
         <p>Questions about this document: <a class="nb-link" href="mailto:info@nubart.eu"><strong>info@nubart.eu</strong></a></p>
 
-        <footer class="mt-5 pt-3 border-top text-center text-muted small">
+        <footer class="nb-document__footer">
           <p>Nubart TRANSLATE | AI Transparency Overview v1.5 | Last updated 4 November 2026<br>
           Nubart GmbH, Berlin, Germany &nbsp;|&nbsp; Digital Tangible SL, Barcelona, Spain<br>
           This document describes the service in plain language. The Terms and Conditions and the Data Processing Addendum prevail.</p>
         </footer>
 
-      </main>
-    </div>
-  </div>
+  </main>
 </div>
 
-<div class="no-print text-center my-4">
+<div class="nb-document__back no-print">
   <a href="./" class="nb-link">← Back to Nubart TRANSLATE</a>
 </div>
 

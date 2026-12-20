@@ -1,4 +1,10 @@
 /* English MOTION composition. UI states, card styles and motion are shared. */
+.nb-motion :where(main p:not(.nb-lede, .nb-motion-note)) { margin-block-start: 0; }
+.nb-motion main :where(ul, ol):not(.nb-icon-list, .nb-steps, .nb-motion__passenger-steps) {
+    margin-block-start: 0;
+    margin-block-end: var(--nb-space-4);
+    padding-inline-start: 2rem;
+}
 .nb-motion .nb-hero__tagline { max-inline-size: 54ch; }
 .nb-motion .nb-hero__image { object-position: 50% 48%; }
 .nb-motion-why { --nb-photo-overlay: linear-gradient(rgb(12 22 28 / 75%), rgb(12 22 28 / 91%)); }
@@ -14,5 +20,25 @@
 .nb-motion-note { max-inline-size: var(--nb-measure); margin: var(--nb-space-5) auto; color: var(--nb-muted); }
 .nb-motion #passenger-experience .nb-card p { margin-block-end: 0; }
 .nb-motion-timeline { display: flex; flex-direction: column; }
-.nb-motion-timeline .nb-steps { margin-block-start: 0; }
+.nb-motion-timeline__total { margin-block-start: auto; padding-block-start: var(--nb-space-4); margin-block-end: 0; }
+.nb-motion__small-note { margin-block-end: 0; font-size: var(--nb-text-small); line-height: 1.5; }
+.nb-motion__demo-heading { margin-block-end: var(--nb-space-5); text-align: center; }
+.nb-motion__demo-grid { margin-block-end: var(--nb-space-7); }
+.nb-motion__offer-note { margin-block-start: var(--nb-space-5); text-align: center; }
+.nb-motion__passenger-steps { margin: 0; padding: 0; list-style: none; }
+.nb-motion-choice__lead { font-weight: 600; }
+.nb-motion-choice__label { margin-block-end: var(--nb-space-2); font-weight: 600; }
+.nb-motion-note { text-align: center; }
 .nb-motion #comparison th small { display: block; }
+.nb-motion .nb-comparison small { font-size: .875em; }
+
+/* Keep the legacy product bar wrap on localized vehicle-tour pages without custom.css. */
+@media (min-width: 768px) and (max-width: 1199.98px) {
+    .nb-motion #secondary-navbar > .nb-product-nav__inner { flex-wrap: wrap; row-gap: 4px; }
+    .nb-motion #secondary-navbar #secondary-menu-items {
+        flex-wrap: wrap;
+        row-gap: 4px;
+        margin-inline-start: 0 !important;
+        min-block-size: 0;
+    }
+}

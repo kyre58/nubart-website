@@ -449,20 +449,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="theme-color" content="#ffffff">
     <!-- ./Icons -->
     <!-- Vendor CSS Files -->
-    <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
     <link href="../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
     <!-- Template Main CSS File -->
-    <link href="../assets/css/style.css" rel="stylesheet">
-    <link href="../assets/css/custom.css" rel="stylesheet">
-    <link href="../assets/css/nubart.css?v=19" rel="stylesheet">
-    <link href="../assets/css/nubart-chrome.css?v=33" rel="stylesheet">
-    <link href="../assets/css/nubart-guide.css?v=18" rel="stylesheet">
+    <link href="../assets/css/nubart-fonts.css?v=1" rel="stylesheet">
+    <link href="../assets/css/nubart.css?v=20" rel="stylesheet">
+    <link href="../assets/css/nubart-chrome.css?v=34" rel="stylesheet">
+    <link href="../assets/css/nubart-guide.css?v=21" rel="stylesheet">
     <link rel="preload" href="../assets/img/tsari-mali-grad-kasnoantichna-krepost.webp" as="image">
     <link rel="preconnect" href="https://vimeo.com">
 
 </head>
-<body class="nb-theme nb-chrome nb-guide">
+<body class="nb-theme nb-chrome nb-guide nb-guide--bootstrap-free nb-guide--legacy-css-exit nb-legacy-css-exit">
 
 <a class="nb-button nb-skip" href="#main">Към основното съдържание</a>
 <span id="top"></span>
@@ -549,7 +547,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     <section class="nb-section nb-section--tint" aria-label="Nubart">
         <div class="nb-wrap nb-wrap--narrow">
-            <p class="nb-lede text-center mb-0">Nubart създава многоезични изживявания, базирани на браузър, за музеи, събития, турове и туристически забележителности. Шест продукта. Един принцип: сканирате QR код и изживяването започва – на всеки език, на всеки телефон, мигновено.</p>
+            <p class="nb-lede nb-guide__centered-lede">Nubart създава многоезични изживявания, базирани на браузър, за музеи, събития, турове и туристически забележителности. Шест продукта. Един принцип: сканирате QR код и изживяването започва – на всеки език, на всеки телефон, мигновено.</p>
         </div>
     </section>
 
@@ -623,31 +621,31 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </figure>
                 <div class="nb-card">
                     <p class="nb-guide__form-note">Попълнете този формуляр и ние ще ви ги изпратим по пощата:</p>
-                    <form class="align-self-center" action="https://formspree.io/rosa.sala@nubart.eu" method="POST">
+                    <form class="nb-guide__sample-form" action="https://formspree.io/rosa.sala@nubart.eu" method="POST">
                         <input type="hidden" name="_next" value="https://www.nubart.eu/bg/blagodarya">
                         <input type="hidden" name="_language" value="bg">
                         <input type="hidden" name="_cc" value="boris.k.marinov@gmail.com">
 
                         <label for="first-name">малко име *</label>
-                        <input type="text" class="form-control mb-3" id="first-name" name="first-name" placeholder="малко име *" required>
+                        <input type="text" class="nb-guide__field" id="first-name" name="first-name" placeholder="малко име *" required>
 
                         <label for="family-name">фамилно име *</label>
-                        <input type="text" class="form-control mb-3" id="family-name" name="family-name" placeholder="фамилно име *" required>
+                        <input type="text" class="nb-guide__field" id="family-name" name="family-name" placeholder="фамилно име *" required>
 
                         <label for="museum">Име на музея или фирма *</label>
-                        <input type="text" class="form-control mb-3" id="museum" name="museum" placeholder="Име на музея или фирма *" required>
+                        <input type="text" class="nb-guide__field" id="museum" name="museum" placeholder="Име на музея или фирма *" required>
 
                         <label for="address-1">адрес</label>
-                        <input type="text" class="form-control mb-3" id="address-1" name="address-1" placeholder="адрес">
+                        <input type="text" class="nb-guide__field" id="address-1" name="address-1" placeholder="адрес">
 
                         <label for="cp">пощенски код</label>
-                        <input type="text" class="form-control mb-3" id="cp" name="cp" placeholder="пощенски код">
+                        <input type="text" class="nb-guide__field" id="cp" name="cp" placeholder="пощенски код">
 
                         <label for="phone">Телефон</label>
-                        <input type="tel" class="form-control mb-3" id="phone" name="phone" placeholder="Телефон" autocomplete="tel">
+                        <input type="tel" class="nb-guide__field" id="phone" name="phone" placeholder="Телефон" autocomplete="tel">
 
                         <label for="mail">Имейл адрес *</label>
-                        <input type="email" class="form-control mb-3" id="mail" name="mail" placeholder="Имейл адрес *" autocomplete="email" required>
+                        <input type="email" class="nb-guide__field" id="mail" name="mail" placeholder="Имейл адрес *" autocomplete="email" required>
 
                         <input type="submit" class="nb-button" value="ИЗПРАТИ">
                     </form>
@@ -669,13 +667,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <p>Можем да включим наслагване към етажния план на вашето място, за да улесним навигацията на закрито.</p>
                 <div class="nb-actions"><a class="nb-button nb-button--outline glightbox" href="https://vimeo.com/1005537071" data-gallery="guide-geo"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#play-circle"/></svg>Вижте интерактивните карти на Nubart в действие</a></div>
             </div>
-            <img class="d-none d-lg-block mx-auto" src="../assets/img/features/features-geolocation.webp" alt="Интерактивните карти на Nubart" width="537" height="636" loading="lazy" decoding="async">
+            <img class="nb-guide__bootstrap-feature-image" src="../assets/img/features/features-geolocation.webp" alt="Интерактивните карти на Nubart" width="537" height="636" loading="lazy" decoding="async">
         </div>
     </section>
 
     <section id="data" class="nb-section nb-section--tint" aria-labelledby="nb-guide-data-title">
         <div class="nb-wrap nb-grid nb-about__layout">
-            <img class="d-none d-lg-block mx-auto" src="../assets/img/features/features-data.webp" alt="" width="477" height="565" loading="lazy" decoding="async">
+            <img class="nb-guide__bootstrap-feature-image" src="../assets/img/features/features-data.webp" alt="" width="477" height="565" loading="lazy" decoding="async">
             <div>
                 <h2 class="nb-title" id="nb-guide-data-title">Аудио обиколките на Nubart са инструмент за изследване на музейната публика</h2>
                 <p class="nb-lede">Искате ли да познавате по-добре посетителите си?</p>
@@ -713,7 +711,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <p>Клиентите на Nubart могат да получават коментари от посетители в реално време по имейл.</p>
                 <p>Вашият музей може да избере три допълнителни въпроса от списък с опции, като възраст и пол, стига посетителите да изберат да споделят тази информация с вас. Благодарение на нашата уникална кодова система, посетителят може да отговори само веднъж на въпросника, като гарантира качеството на данните. Непълните отговори също се улавят.</p>
             </div>
-            <img class="d-none d-lg-block mx-auto" src="../assets/img/features/features-feedback.webp" alt="" width="537" height="636" loading="lazy" decoding="async">
+            <img class="nb-guide__bootstrap-feature-image" src="../assets/img/features/features-feedback.webp" alt="" width="537" height="636" loading="lazy" decoding="async">
         </div>
     </section>
 

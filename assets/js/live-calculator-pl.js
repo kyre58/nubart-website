@@ -21,10 +21,10 @@ let liveCalcState = {
 
 function liveCalcGoToStep(n) {
     [1,2,3,4].forEach(i => {
-        document.getElementById('live-calc-step-' + i).classList.add('d-none');
+        document.getElementById('live-calc-step-' + i).hidden = true;
     });
     const step = document.getElementById('live-calc-step-' + n);
-    step.classList.remove('d-none');
+    step.hidden = false;
     const heading = step.querySelector('h3');
     if (heading) {
         heading.tabIndex = -1;
@@ -37,13 +37,12 @@ function liveCalcSetPackage(pkg) {
     liveCalcState.pkg = pkg;
     ['pyo','basic','custom'].forEach(p => {
         const btn = document.getElementById('btn-pkg-' + p);
-        btn.classList.toggle('btn-primary', p === pkg);
-        btn.classList.toggle('btn-outline-secondary', p !== pkg);
+        btn.classList.toggle('nb-button--outline', p !== pkg);
         btn.setAttribute('aria-pressed', String(p === pkg));
     });
-    document.getElementById('live-calc-pyo-form').classList.toggle('d-none', pkg !== 'pyo');
-    document.getElementById('live-calc-basic-form').classList.toggle('d-none', pkg !== 'basic');
-    document.getElementById('live-calc-custom-form').classList.toggle('d-none', pkg !== 'custom');
+    document.getElementById('live-calc-pyo-form').hidden = pkg !== 'pyo';
+    document.getElementById('live-calc-basic-form').hidden = pkg !== 'basic';
+    document.getElementById('live-calc-custom-form').hidden = pkg !== 'custom';
     document.getElementById('live-calc-custom-hint').textContent = '';
 }
 
@@ -53,12 +52,12 @@ function liveWholeError(el, show) {
     if (!fb) {
         fb = document.createElement('div');
         fb.id = el.id + '-whole-error';
-        fb.className = 'invalid-feedback';
+        fb.className = 'nb-live__field-error';
         el.insertAdjacentElement('afterend', fb);
     }
     if (show) {
         fb.textContent = 'Można wpisać tylko liczby całkowite (bez ułamków).';
-        el.classList.add('is-invalid');
+        el.classList.add('nb-live__field--invalid');
         el.setAttribute('aria-describedby', fb.id);
     } else {
         fb.textContent = '';
@@ -88,7 +87,7 @@ function liveAttachWholeGuard(id) {
     });
     el.addEventListener('input', function () {
         const v = liveReadWhole(el);
-        if (v !== null) el.classList.remove('is-invalid');
+        if (v !== null) el.classList.remove('nb-live__field--invalid');
     });
 }
 
@@ -103,14 +102,14 @@ function liveCalcStep1Next() {
     if (pkg === 'pyo') {
         const el = document.getElementById('live-calc-pyo-qty');
         const qty = liveReadWhole(el);
-        if (!qty || qty < 50) { el.classList.add('is-invalid'); return; }
-        el.classList.remove('is-invalid');
+        if (!qty || qty < 50) { el.classList.add('nb-live__field--invalid'); return; }
+        el.classList.remove('nb-live__field--invalid');
         liveCalcState.pkgQty = qty;
     } else if (pkg === 'basic') {
         const el = document.getElementById('live-calc-basic-qty');
         const qty = liveReadWhole(el);
-        if (!qty || qty < 1) { el.classList.add('is-invalid'); return; }
-        el.classList.remove('is-invalid');
+        if (!qty || qty < 1) { el.classList.add('nb-live__field--invalid'); return; }
+        el.classList.remove('nb-live__field--invalid');
         liveCalcState.pkgQty = qty;
     } else if (pkg === 'custom') {
         const el = document.getElementById('live-calc-custom-qty');
@@ -120,20 +119,20 @@ function liveCalcStep1Next() {
         if (!qty || qty < 3000) {
             hint.textContent = 'Minimalne zamówienie dla kart Custom wynosi 3\u00a0000.';
             hint.style.color = '#dc3545';
-            el.classList.add('is-invalid'); return;
+            el.classList.add('nb-live__field--invalid'); return;
         }
         if (qty % 1000 !== 0) {
             hint.textContent = 'Wpisz wielokrotność 1\u00a0000 (np. 3000, 4000, 5000\u2026).';
             hint.style.color = '#dc3545';
-            el.classList.add('is-invalid'); return;
+            el.classList.add('nb-live__field--invalid'); return;
         }
         if (qty > 10000) {
             hint.innerHTML = 'Przy zamówieniach powyżej 10\u00a0000 kart <a href="../../contact.html">skontaktuj się z naszym zespołem sprzedaży</a>, aby uzyskać indywidualną wycenę.';
             hint.style.color = '#0d6efd';
-            el.classList.remove('is-invalid'); return;
+            el.classList.remove('nb-live__field--invalid'); return;
         }
         hint.textContent = '';
-        el.classList.remove('is-invalid');
+        el.classList.remove('nb-live__field--invalid');
         liveCalcState.pkgQty = qty;
     }
     liveCalcGoToStep(2);
@@ -142,21 +141,19 @@ function liveCalcStep1Next() {
 // ---- Krok 2: Biblioteka multimediów ----
 function liveCalcSetMedia(yes) {
     liveCalcState.media = yes;
-    document.getElementById('btn-media-no').classList.toggle('btn-primary', !yes);
-    document.getElementById('btn-media-no').classList.toggle('btn-outline-secondary', yes);
-    document.getElementById('btn-media-yes').classList.toggle('btn-primary', yes);
-    document.getElementById('btn-media-yes').classList.toggle('btn-outline-secondary', !yes);
+    document.getElementById('btn-media-no').classList.toggle('nb-button--outline', yes);
+    document.getElementById('btn-media-yes').classList.toggle('nb-button--outline', !yes);
     document.getElementById('btn-media-no').setAttribute('aria-pressed', String(!yes));
     document.getElementById('btn-media-yes').setAttribute('aria-pressed', String(yes));
-    document.getElementById('live-calc-media-form').classList.toggle('d-none', !yes);
+    document.getElementById('live-calc-media-form').hidden = !yes;
 }
 
 function liveCalcStep2Next() {
     if (liveCalcState.media) {
         const el = document.getElementById('live-calc-media-qty');
         const qty = liveReadWhole(el);
-        if (!qty || qty < 1) { el.classList.add('is-invalid'); return; }
-        el.classList.remove('is-invalid');
+        if (!qty || qty < 1) { el.classList.add('nb-live__field--invalid'); return; }
+        el.classList.remove('nb-live__field--invalid');
         liveCalcState.mediaQty = qty;
     } else {
         liveCalcState.mediaQty = 0;
@@ -167,13 +164,11 @@ function liveCalcStep2Next() {
 // ---- Krok 3: Tłumaczenie AI ----
 function liveCalcSetTranslation(yes) {
     liveCalcState.translate = yes;
-    document.getElementById('btn-translate-no').classList.toggle('btn-primary', !yes);
-    document.getElementById('btn-translate-no').classList.toggle('btn-outline-secondary', yes);
-    document.getElementById('btn-translate-yes').classList.toggle('btn-primary', yes);
-    document.getElementById('btn-translate-yes').classList.toggle('btn-outline-secondary', !yes);
+    document.getElementById('btn-translate-no').classList.toggle('nb-button--outline', yes);
+    document.getElementById('btn-translate-yes').classList.toggle('nb-button--outline', !yes);
     document.getElementById('btn-translate-no').setAttribute('aria-pressed', String(!yes));
     document.getElementById('btn-translate-yes').setAttribute('aria-pressed', String(yes));
-    document.getElementById('live-calc-translate-form').classList.toggle('d-none', !yes);
+    document.getElementById('live-calc-translate-form').hidden = !yes;
 }
 
 function liveCalcStep3Next() {
@@ -183,8 +178,8 @@ function liveCalcStep3Next() {
         const g = liveReadWhole(gEl);
         const h = parseFloat(hEl.value);
         let ok = true;
-        if (!g || g < 1) { gEl.classList.add('is-invalid'); ok = false; } else { gEl.classList.remove('is-invalid'); }
-        if (!h || h <= 0) { hEl.classList.add('is-invalid'); ok = false; } else { hEl.classList.remove('is-invalid'); }
+        if (!g || g < 1) { gEl.classList.add('nb-live__field--invalid'); ok = false; } else { gEl.classList.remove('nb-live__field--invalid'); }
+        if (!h || h <= 0) { hEl.classList.add('nb-live__field--invalid'); ok = false; } else { hEl.classList.remove('nb-live__field--invalid'); }
         if (!ok) return;
         liveCalcState.guides = g;
         liveCalcState.hours = h;
@@ -228,15 +223,15 @@ function liveCalcCompute() {
 
     // Zestawienie
     let rows = '';
-    rows += '<li class="d-flex justify-content-between border-bottom pb-1 mb-1"><span class="text-muted">' + cardLabel + '</span><strong>\u20ac' + cardCost.toLocaleString('de-DE') + '</strong></li>';
+    rows += '<li class="nb-live__breakdown-row"><span class="nb-live__muted">' + cardLabel + '</span><strong>\u20ac' + cardCost.toLocaleString('de-DE') + '</strong></li>';
 
     if (s.media && s.mediaQty > 0) {
         const ml = s.mediaQty === 1 ? 'Biblioteka multimediów (1)' : 'Biblioteki multimediów (' + s.mediaQty + ')';
-        rows += '<li class="d-flex justify-content-between border-bottom pb-1 mb-1"><span class="text-muted">' + ml + '</span><strong>\u20ac' + mediaCost.toLocaleString('de-DE') + '</strong></li>';
+        rows += '<li class="nb-live__breakdown-row"><span class="nb-live__muted">' + ml + '</span><strong>\u20ac' + mediaCost.toLocaleString('de-DE') + '</strong></li>';
     }
 
     if (s.translate) {
-        rows += '<li class="d-flex justify-content-between border-bottom pb-1 mb-1"><span class="text-muted">Tłumaczenie (' + totalStreamHours + ' stream-h \u00d7 \u20ac' + LIVE_RATE + ')</span><strong>\u20ac' + (totalStreamHours * LIVE_RATE).toLocaleString('de-DE') + '</strong></li>';
+        rows += '<li class="nb-live__breakdown-row"><span class="nb-live__muted">Tłumaczenie (' + totalStreamHours + ' stream-h \u00d7 \u20ac' + LIVE_RATE + ')</span><strong>\u20ac' + (totalStreamHours * LIVE_RATE).toLocaleString('de-DE') + '</strong></li>';
     }
     document.getElementById('live-calc-result-breakdown').innerHTML = rows;
 
@@ -249,7 +244,7 @@ function liveCalcCompute() {
     document.getElementById('live-calc-summary-chips').innerHTML = ch;
 
     // Pokaż/ukryj notatkę o tłumaczeniu
-    document.getElementById('live-calc-translation-note').classList.toggle('d-none', !s.translate);
+    document.getElementById('live-calc-translation-note').hidden = !s.translate;
 }
 
 // ---- Zapytanie ofertowe ----
@@ -290,17 +285,17 @@ function liveCalcRequestQuote() {
             var original = btn.textContent;
             var copiedText = btn.getAttribute('data-copied-text') || '\u2713 Skopiowano!';
             btn.textContent = copiedText;
-            btn.classList.add('btn-success');
-            btn.classList.remove('btn-outline-secondary');
+            btn.classList.add('nb-live__button-success');
+            btn.classList.remove('nb-button--outline');
             setTimeout(function() {
                 btn.textContent = original;
-                btn.classList.remove('btn-success');
-                btn.classList.add('btn-outline-secondary');
+                btn.classList.remove('nb-live__button-success');
+                btn.classList.add('nb-button--outline');
             }, 2500);
         });
     };
 
-    document.getElementById('live-calc-quote-panel').classList.remove('d-none');
+    document.getElementById('live-calc-quote-panel').hidden = false;
     const panel = document.getElementById('live-calc-quote-panel');
     const heading = panel.querySelector('h3');
     if (heading) {
@@ -311,6 +306,6 @@ function liveCalcRequestQuote() {
 }
 
 function liveCalcCloseQuotePanel() {
-    document.getElementById('live-calc-quote-panel').classList.add('d-none');
+    document.getElementById('live-calc-quote-panel').hidden = true;
     document.querySelector('[data-live-quote-trigger]')?.focus();
 }

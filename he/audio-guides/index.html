@@ -285,24 +285,21 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
     <!-- Vendor CSS Files -->
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.rtl.min.css" rel="stylesheet" />
-
     <link href="../../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet" />
 
     <!-- Template Main CSS File -->
-    <link href="../../assets/css/style.css" rel="stylesheet" />
-    <link href="../../assets/css/custom.css" rel="stylesheet" />
+    <link href="../../assets/css/nubart-fonts.css?v=1" rel="stylesheet" />
     <link href="../../assets/css/zoho-lightbox.css" rel="stylesheet">
-    <link href="../../assets/css/nubart.css?v=19" rel="stylesheet">
-    <link href="../../assets/css/nubart-chrome.css?v=34" rel="stylesheet">
-    <link href="../../assets/css/nubart-guide.css?v=18" rel="stylesheet">
+    <link href="../../assets/css/nubart.css?v=20" rel="stylesheet">
+    <link href="../../assets/css/nubart-chrome.css?v=35" rel="stylesheet">
+    <link href="../../assets/css/nubart-guide.css?v=22" rel="stylesheet">
     <link rel="preload" href="../../assets/img/bg/bg-guide-2.webp" as="image" />
     <link rel="preconnect" href="https://vimeo.com" />
 
 
 </head>
 
-<body class="nb-theme nb-chrome nb-guide" data-nb-form-label="בקשת הצעת מחיר ל-Nubart GUIDE" data-nb-form-close="סגירת טופס הצעת המחיר">
+<body class="nb-theme nb-chrome nb-guide nb-guide--legacy-css-exit nb-legacy-css-exit nb-guide--bootstrap-free" data-nb-form-label="בקשת הצעת מחיר ל-Nubart GUIDE" data-nb-form-close="סגירת טופס הצעת המחיר">
 
 <a class="nb-button nb-skip" href="#main">דלגו לתוכן הראשי</a>
 <span id="top"></span>
@@ -348,7 +345,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     </details>
                 </li>
     <!-- nubart:mobile-items:start -->
-    <li class="nb-site-nav__mobile px-3 pt-2 fw-semibold">Nubart GUIDE</li>
+    <li class="nb-site-nav__mobile nb-site-nav__product-label">Nubart GUIDE</li>
     <li class="nb-site-nav__mobile"><a href="#" data-nb-quote onclick="ZohoLightbox.open(); return false;">בקשו הצעת מחיר</a></li>
     <!-- nubart:mobile-items:end -->
             </ul>
@@ -395,7 +392,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <a class="nb-link" href="../">דף הבית</a>
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
         <span aria-current="page">Nubart GUIDE</span>
-        <span class="d-none d-md-block ms-auto fw-semibold">Nubart GUIDE - מדריכי אודיו דיגיטליים עם QR</span>
+        <span class="nb-product-nav__tagline">Nubart GUIDE - מדריכי אודיו דיגיטליים עם QR</span>
     </nav>
 
     <section id="about" class="nb-section nb-about" aria-labelledby="nb-guide-about-title">
@@ -436,10 +433,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div class="nb-guide-media-card__body">
                         <h3 class="nb-card__title">כרטיסי QR פיזיים</h3>
                         <p>כרטיסים ממותגים, שאינם ניתנים להעברה. ניתן למכור או לתת כמזכרת. מזכרת שניתן להמיר לכסף עם גישה מאובטחת למבקרים.</p>
-                        <ul class="list-unstyled mb-0" role="list">
-                            <li><svg class="nb-icon text-danger me-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#lock-fill"/></svg>לא ניתן להעברה</li>
-                            <li><svg class="nb-icon text-success me-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#cash-coin"/></svg>ניתן להפוך למקור הכנסה</li>
-                            <li><svg class="nb-icon me-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#box"/></svg>פיזי</li>
+                        <ul class="nb-guide__status-list" role="list">
+                            <li><svg class="nb-icon nb-icon--danger nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#lock-fill"/></svg>לא ניתן להעברה</li>
+                            <li><svg class="nb-icon nb-icon--success nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#cash-coin"/></svg>ניתן להפוך למקור הכנסה</li>
+                            <li><svg class="nb-icon nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#box"/></svg>פיזי</li>
                         </ul>
                     </div>
                 </article>
@@ -448,10 +445,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div class="nb-guide-media-card__body">
                         <h3 class="nb-card__title">קודי QR דיגיטליים ייחודיים</h3>
                         <p>שלחו קודים ייחודיים באופן מקוון או שלבו אותם בצורה מאובטחת בכרטיסים האלקטרוניים או בחנות המקוונת שלכם באמצעות API. מושלם למכירות מרחוק.</p>
-                        <ul class="list-unstyled mb-0" role="list">
-                            <li><svg class="nb-icon text-danger me-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#lock-fill"/></svg>לא ניתן להעברה</li>
-                            <li><svg class="nb-icon text-success me-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#cash-coin"/></svg>ניתן להפוך למקור הכנסה</li>
-                            <li><svg class="nb-icon me-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#phone-vibrate"/></svg>דיגיטלי</li>
+                        <ul class="nb-guide__status-list" role="list">
+                            <li><svg class="nb-icon nb-icon--danger nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#lock-fill"/></svg>לא ניתן להעברה</li>
+                            <li><svg class="nb-icon nb-icon--success nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#cash-coin"/></svg>ניתן להפוך למקור הכנסה</li>
+                            <li><svg class="nb-icon nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#phone-vibrate"/></svg>דיגיטלי</li>
                         </ul>
                     </div>
                 </article>
@@ -460,16 +457,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div class="nb-guide-media-card__body">
                         <h3 class="nb-card__title">קוד QR כללי</h3>
                         <p>QR אחד פתוח, המוצג על פוסטרים, מודפס על כרטיסים או משותף באופן דיגיטלי, לגישה קלה וחינמית לכל המבקרים.</p>
-                        <ul class="list-unstyled mb-0" role="list">
-                            <li><svg class="nb-icon text-success me-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#unlock-fill"/></svg>ניתן להעברה</li>
-                            <li><svg class="nb-icon text-danger me-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#slash-circle"/></svg>לא ניתן להפוך למקור הכנסה</li>
-                            <li><svg class="nb-icon me-2" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#phone-vibrate"/></svg>דיגיטלי</li>
+                        <ul class="nb-guide__status-list" role="list">
+                            <li><svg class="nb-icon nb-icon--success nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#unlock-fill"/></svg>ניתן להעברה</li>
+                            <li><svg class="nb-icon nb-icon--danger nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#slash-circle"/></svg>לא ניתן להפוך למקור הכנסה</li>
+                            <li><svg class="nb-icon nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#phone-vibrate"/></svg>דיגיטלי</li>
                         </ul>
                     </div>
                 </article>
             </div>
 
-            <div class="nb-accordion mt-4 nb-accordion--controlled" id="nonTransferableAccordion" data-nb-accordion="single">
+            <div class="nb-accordion nb-accordion--controlled nb-guide__delivery-accordion" id="nonTransferableAccordion" data-nb-accordion="single">
                 <div class="nb-accordion__item">
                     <h3 class="nb-accordion__heading" id="headingNonTransf">
                         <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapseNonTransf">
@@ -479,30 +476,30 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     </h3>
                     <div id="collapseNonTransf" class="nb-accordion__panel" aria-labelledby="headingNonTransf" hidden>
                         <div class="nb-accordion__body">
-                            <div class="row">
-                                <div class="col-lg-5 pt-3 pt-lg-0 order-2 order-lg-1">
-                                    <p class="lead">מדריך אודיו הוא שירות נוסף חשוב שמציע המוזיאון שלכם. עם זאת, רק 15-30% מהמבקרים שלכם ירצו להשתמש בו. הפקת סיור אודיו היא יקרה, ולכן ייתכן שתרצו לנסות להחזיר חלק מהעלות הזו. או שאולי אתם רואים במדריכי האודיו שלכם מקור הכנסה למוסד שלכם.</p>
-                                    <p class="lead">אם תציעו את אותו קוד QR לכולם, לא תוכלו להפיק רווח מהמדריך הקולי, מכיוון שהקישורים הללו הם ציבוריים וניתן לשתף אותם.</p>
-                                    <p class="lead">ב-Nubart, רשמנו פטנט על מערכת בשם Lightweight Web Access Control. היא מאפשרת לנו לזהות את המכשיר של המשתמש באופן אנונימי. הבעלים הלגיטימי של כרטיס המדריך הקולי יכול לגשת לתוכן שוב מתי שירצה, אך אינו יכול לשתף אותו עם אחרים. זה הופך את התוכן שלכם ליקר ערך יותר, בין אם תחליטו למכור את הכרטיסים בנפרד או לכלול אותם במחיר הכניסה.</p>
-                                    <p class="lead">למרות שקודי ה-QR בכרטיסי Nubart אינם ניתנים להעברה, הם יכולים לשמש שוב על ידי בעליהם החוקיים בכל עת. זה חשוב כי היכולת לשמור את הכרטיס ולהשתמש שוב במדריך האודיו היא נקודת מכירה חשובה עבור המבקרים ומגדילה את שיעור השימוש.</p>
-                                    <p class="lead">אם ברצונכם לוותר על הכרטיסים, אנו יכולים לספק את הקישורים או קודי ה-QR באינטרנט באמצעות ה-API שלנו. כך תוכלו לשלב אותם במערכת הכרטוס שלכם.</p>
+                            <div class="nb-guide__transfer-layout">
+                                <div class="nb-guide__transfer-copy">
+                                    <p class="nb-lede">מדריך אודיו הוא שירות נוסף חשוב שמציע המוזיאון שלכם. עם זאת, רק 15-30% מהמבקרים שלכם ירצו להשתמש בו. הפקת סיור אודיו היא יקרה, ולכן ייתכן שתרצו לנסות להחזיר חלק מהעלות הזו. או שאולי אתם רואים במדריכי האודיו שלכם מקור הכנסה למוסד שלכם.</p>
+                                    <p class="nb-lede">אם תציעו את אותו קוד QR לכולם, לא תוכלו להפיק רווח מהמדריך הקולי, מכיוון שהקישורים הללו הם ציבוריים וניתן לשתף אותם.</p>
+                                    <p class="nb-lede">ב-Nubart, רשמנו פטנט על מערכת בשם Lightweight Web Access Control. היא מאפשרת לנו לזהות את המכשיר של המשתמש באופן אנונימי. הבעלים הלגיטימי של כרטיס המדריך הקולי יכול לגשת לתוכן שוב מתי שירצה, אך אינו יכול לשתף אותו עם אחרים. זה הופך את התוכן שלכם ליקר ערך יותר, בין אם תחליטו למכור את הכרטיסים בנפרד או לכלול אותם במחיר הכניסה.</p>
+                                    <p class="nb-lede">למרות שקודי ה-QR בכרטיסי Nubart אינם ניתנים להעברה, הם יכולים לשמש שוב על ידי בעליהם החוקיים בכל עת. זה חשוב כי היכולת לשמור את הכרטיס ולהשתמש שוב במדריך האודיו היא נקודת מכירה חשובה עבור המבקרים ומגדילה את שיעור השימוש.</p>
+                                    <p class="nb-lede">אם ברצונכם לוותר על הכרטיסים, אנו יכולים לספק את הקישורים או קודי ה-QR באינטרנט באמצעות ה-API שלנו. כך תוכלו לשלב אותם במערכת הכרטוס שלכם.</p>
                                 </div>
-                                <div class="col-lg-7 pt-3 pt-lg-0 order-1 order-lg-2">
-                                    <h3 class="fs-3 fw-bold mb-4">איך זה עובד?</h3>
+                                <div class="nb-guide__transfer-detail">
+                                    <h3 class="nb-guide__workflow-title">איך זה עובד?</h3>
 
-                                    <div class="row align-items-center mb-4">
-                                        <div class="col-12 mb-3">
-                                            <h4 class="text-danger fw-bold">קודי ה-QR שלנו אינם ניתנים להעברה...</h4>
+                                    <div class="nb-guide__workflow-step">
+                                        <div class="nb-guide__workflow-step-title">
+                                            <h4 class="nb-guide__workflow-heading">קודי ה-QR שלנו אינם ניתנים להעברה...</h4>
                                         </div>
-                                        <div class="col-md-7 col-12 mb-3 mb-md-0">
+                                        <div class="nb-guide__workflow-image">
                                             <img src="../../assets/img/lwac-image-non-transferable.webp"
                                                  alt="Lightweight Web Access Control של Nubart - בפטנט"
-                                                 class="img-fluid" width="675" height="385" loading="lazy" decoding="async">
+                                                 class="nb-guide__responsive-image" width="675" height="385" loading="lazy" decoding="async">
                                         </div>
-                                        <div class="col-md-5 col-12">
-                                            <ul class="list-unstyled">
-                                                <li class="d-flex align-items-start mb-2">
-                                                    <svg class="nb-icon text-primary me-2 mt-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#1-circle-fill"/></svg>
+                                        <div class="nb-guide__workflow-copy">
+                                            <ul class="nb-guide__step-list">
+                                                <li class="nb-guide__step-item">
+                                                    <svg class="nb-icon nb-icon--primary nb-icon--spaced nb-icon--raised" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#1-circle-fill"/></svg>
                                                     <div>
                                                         <strong>לא ניתן להעברה:</strong> המכשיר הראשון יכול לגשת למדריך האודיו
                                                         ישירות על ידי סריקת קוד ה-QR. <br>קוד ה-QR הוא ייחודי
@@ -514,19 +511,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                         </div>
                                     </div>
 
-                                    <div class="row align-items-center">
-                                        <div class="col-12 mb-3">
-                                            <h4 class="text-danger fw-bold">...אך ניתנים לשימוש חוזר</h4>
+                                    <div class="nb-guide__workflow-step">
+                                        <div class="nb-guide__workflow-step-title">
+                                            <h4 class="nb-guide__workflow-heading">...אך ניתנים לשימוש חוזר</h4>
                                         </div>
-                                        <div class="col-md-7 col-12 mb-3 mb-md-0">
+                                        <div class="nb-guide__workflow-image">
                                             <img src="../../assets/img/lwac-image-reusable.webp"
                                                  alt="Lightweight Web Access Control של Nubart - בפטנט"
-                                                 class="img-fluid" width="675" height="734" loading="lazy" decoding="async">
+                                                 class="nb-guide__responsive-image" width="675" height="734" loading="lazy" decoding="async">
                                         </div>
-                                        <div class="col-md-5 col-12">
-                                            <ul class="list-unstyled">
-                                                <li class="d-flex align-items-start mb-3">
-                                                    <svg class="nb-icon text-primary me-2 mt-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#2-circle-fill"/></svg>
+                                        <div class="nb-guide__workflow-copy">
+                                            <ul class="nb-guide__step-list">
+                                                <li class="nb-guide__step-item nb-guide__step-item--spaced">
+                                                    <svg class="nb-icon nb-icon--primary nb-icon--spaced nb-icon--raised" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#2-circle-fill"/></svg>
                                                     <div>
                                                         <strong>ניתן לשימוש חוזר:</strong> מבקרים המעוניינים לגשת לתוכן שוב ממכשיר שני
                                                         יזדקקו לקישור גישה שיישלח אליהם בדוא"ל. לאחר לחיצה על הקישור
@@ -534,8 +531,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                                         לא ניתן לשתף את הקישור.
                                                     </div>
                                                 </li>
-                                                <li class="d-flex align-items-start">
-                                                    <svg class="nb-icon text-primary me-2 mt-1" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#3-circle-fill"/></svg>
+                                                <li class="nb-guide__step-item nb-guide__step-item--last">
+                                                    <svg class="nb-icon nb-icon--primary nb-icon--spaced nb-icon--raised" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#3-circle-fill"/></svg>
                                                     <div>
                                                         המבקרים עדיין יכולים לגשת לתוכן בתדירות הנדרשת מכל
                                                         מכשיר אחר. קישור הגישה יישלח תמיד לכתובת הדוא"ל שסופקה בעבר.
@@ -560,12 +557,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div id="collapseEnvironment" class="nb-accordion__panel" aria-labelledby="headingEnvironment" hidden>
                         <div class="nb-accordion__body">
                             <div>
-                                <p class="lead">ב-Nubart אכפת לנו מהסביבה! תוכלו לבחור את החומר האקולוגי עליו תרצו להדפיס את הכרטיסים שלכם:</p>
+                                <p class="nb-lede">ב-Nubart אכפת לנו מהסביבה! תוכלו לבחור את החומר האקולוגי עליו תרצו להדפיס את הכרטיסים שלכם:</p>
                                 <ul>
                                     <li>קרטון מיוחד בעל חוזק גבוה (מומלץ), בעל אישור FSC.</li>
                                     <li>PVC ממוחזר.</li>
                                 </ul>
-                                <p class="lead">לא משנה באיזה חומר תבחרו, ב-Nubart אנו מפצים באופן מלא על פליטת ה-CO2 במהלך ייצור ההזמנה שלכם, כולל הובלת חומרי הגלם, תהליך ההדפסה כולו, האריזה והמשלוח ליעד.
+                                <p class="nb-lede">לא משנה באיזה חומר תבחרו, ב-Nubart אנו מפצים באופן מלא על פליטת ה-CO2 במהלך ייצור ההזמנה שלכם, כולל הובלת חומרי הגלם, תהליך ההדפסה כולו, האריזה והמשלוח ליעד.
                                     <a href="https://fpm.climatepartner.com/tracking/15485-2107-1002/en" target="_blank" rel="noopener">לחצו כאן כדי לראות את כמות ה-CO2 שפיצנו עד כה.</a></p>
                             </div>
                         </div>
@@ -648,7 +645,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <h3 class="nb-card__title">ניווט ומיקום גיאוגרפי</h3>
                         <p>מפות אינטראקטיביות, מיקום בזמן אמת וניווט פנימי וחיצוני עבור המבקרים שלכם.</p>
                         <a href="https://vimeo.com/1005537071"
-                           class="glightbox nb-link small"
+                           class="glightbox nb-link nb-guide__small"
                            data-type="video"
                            data-caption="המפות האינטראקטיביות של Nubart בפעולה">למידע נוסף על חבילת הגיאולוקליזציה של Nubart</a>
                     </div>
@@ -660,7 +657,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div class="nb-guide-media-card__body">
                         <h3 class="nb-card__title">תובנות על קהל היעד</h3>
                         <p>ראו סטטיסטיקות אנונימיות על המבקרים בלוח המחוונים שלכם: מדינה, זמן ביקור ועוד.</p>
-                        <a href="../../audio-guides/pwa-for-visitor-insights.html" class="nb-link small">למידע נוסף על הסטטיסטיקה של Nubart</a>
+                        <a href="../../audio-guides/pwa-for-visitor-insights.html" class="nb-link nb-guide__small">למידע נוסף על הסטטיסטיקה של Nubart</a>
                     </div>
                 </article>
                 <article class="nb-card nb-guide-media-card">
@@ -678,11 +675,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     <section id="concerns" class="nb-section nb-section--dark" aria-labelledby="nb-guide-concerns-title">
         <div class="nb-wrap nb-wrap--narrow">
-            <div class="row justify-content-center">
-                <div class="nb-section-intro mb-4"><h2 class="nb-title" id="nb-guide-concerns-title">שאלות נפוצות שמוזיאונים שואלים אותנו</h2></div>
+            <div class="nb-guide__concerns-layout">
+                <div class="nb-section-intro nb-guide__concerns-intro"><h2 class="nb-title" id="nb-guide-concerns-title">שאלות נפוצות שמוזיאונים שואלים אותנו</h2></div>
 
-                <p class="nb-lede text-center mb-4">ב-Nubart, אנו מומחים ב-PWA (מדריכי אודיו QR) מאז 2016. המגמה של התרחקות ממכשירים מסורתיים ואפליקציות Native לטובת PWA הולכת וגדלה. עם זאת, אנו מקבלים לעתים קרובות שאלות הקשורות לשינוי בתפישה:</p>
-                <div class="col-12">
+                <p class="nb-lede nb-guide__concerns-lede">ב-Nubart, אנו מומחים ב-PWA (מדריכי אודיו QR) מאז 2016. המגמה של התרחקות ממכשירים מסורתיים ואפליקציות Native לטובת PWA הולכת וגדלה. עם זאת, אנו מקבלים לעתים קרובות שאלות הקשורות לשינוי בתפישה:</p>
+                <div class="nb-guide__concerns-accordion">
                     <div class="nb-accordion nb-accordion--controlled" id="guide-concerns-accordion" data-nb-accordion="single">
                         <div class="nb-accordion__item" id="no-WifiAccordion">
                             <h3 class="nb-accordion__heading" id="headingno-Wifi">
@@ -694,7 +691,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             <div id="collapseno-Wifi" class="nb-accordion__panel" aria-labelledby="headingno-Wifi" hidden>
                                 <div class="nb-accordion__body">
                                     <div>
-                                        <p class="lead">כן! Nubart מציעה מצב לא מקוון אמיתי, אידיאלי לאתרים היסטוריים, מקומות מרוחקים או מקומות עם קישוריות לקויה. המבקרים זקוקים לאינטרנט רק פעם אחת - בתחילת הביקור (למשל, באולם הכניסה עם Wi-Fi או קליטה סלולרית) - כדי לסרוק את קוד ה-QR ולהוריד מראש את המדריך הקולי המלא (כולל תמונות). לאחר מכן, המדריך פועל בכל מקום, אפילו במצב טיסה או עמוק מתחת לאדמה. לכן, מספר לקוחות של Nubart, כולל מערות ללא אינטרנט כלל, משתמשים במערכת שלנו בהצלחה.
+                                        <p class="nb-lede">כן! Nubart מציעה מצב לא מקוון אמיתי, אידיאלי לאתרים היסטוריים, מקומות מרוחקים או מקומות עם קישוריות לקויה. המבקרים זקוקים לאינטרנט רק פעם אחת - בתחילת הביקור (למשל, באולם הכניסה עם Wi-Fi או קליטה סלולרית) - כדי לסרוק את קוד ה-QR ולהוריד מראש את המדריך הקולי המלא (כולל תמונות). לאחר מכן, המדריך פועל בכל מקום, אפילו במצב טיסה או עמוק מתחת לאדמה. לכן, מספר לקוחות של Nubart, כולל מערות ללא אינטרנט כלל, משתמשים במערכת שלנו בהצלחה.
                                             <a href="../../audio-guides/offline-mode-best-practices.html" hreflang="en">למדו מתי מצב לא מקוון הגיוני וכיצד ליישם אותו נכון (עמוד באנגלית).</a></p>
                                     </div>
                                 </div>
@@ -710,8 +707,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             <div id="collapseQR-code" class="nb-accordion__panel" aria-labelledby="headingQR-code" hidden>
                                 <div class="nb-accordion__body">
                                     <div>
-                                        <p class="lead">סריקת קוד QR היא כעת פשוטה ביותר: פשוט פותחים את המצלמה, מכוונים ומקישים. מאז המגפה, השימוש בסמארטפונים בקרב קשישים זינק, שכן רבים אימצו שיחות וידאו כדי להישאר מחוברים. קודי QR הפכו גם לדרך סטנדרטית לגשת לתפריטים ומידע דיגיטליים, מה שהפך את כולם למכירים אותם. לפני המגפה, רק 35% ממשתמשי Nubart ידעו לסרוק קוד QR; כיום, כמעט 99% יודעים, אפילו בקרב מבוגרים. השימוש ממשיך לגדול מדי שנה.</p>
-                                        <p class="lead">ראו <a href="../../audio-guides/qr-codes-in-museums-visitor-experience.html" target="_blank" rel="noopener">כיצד לשפר את חוויית המבקרים באמצעות קודי QR במוזיאונים</a></p>
+                                        <p class="nb-lede">סריקת קוד QR היא כעת פשוטה ביותר: פשוט פותחים את המצלמה, מכוונים ומקישים. מאז המגפה, השימוש בסמארטפונים בקרב קשישים זינק, שכן רבים אימצו שיחות וידאו כדי להישאר מחוברים. קודי QR הפכו גם לדרך סטנדרטית לגשת לתפריטים ומידע דיגיטליים, מה שהפך את כולם למכירים אותם. לפני המגפה, רק 35% ממשתמשי Nubart ידעו לסרוק קוד QR; כיום, כמעט 99% יודעים, אפילו בקרב מבוגרים. השימוש ממשיך לגדול מדי שנה.</p>
+                                        <p class="nb-lede">ראו <a href="../../audio-guides/qr-codes-in-museums-visitor-experience.html" target="_blank" rel="noopener">כיצד לשפר את חוויית המבקרים באמצעות קודי QR במוזיאונים</a></p>
                                     </div>
                                 </div>
                             </div>
@@ -726,9 +723,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             <div id="collapseno-phone" class="nb-accordion__panel" aria-labelledby="headingno-phone" hidden>
                                 <div class="nb-accordion__body">
                                     <div>
-                                        <p class="lead">מכיוון ש-Nubart מבטל את הנטל של ניהול מאות מכשירי אודיו, רוב המקומות נהנים מחסכון עצום בעלויות ובזמן. כדי לתמוך במבקרים הנדירים שאינם מחזיקים בסמארטפון, אנו ממליצים להחזיק כמה מכשירים ניידים זולים (למשל, דגמי Android בסיסיים) בהישג יד, למקרה הצורך.</p>
-                                        <p class="lead">אם תרצו, Nubart יכולה להגדיר מראש את הטלפונים הללו לפעול במצב קיוסק, להגביל את השימוש למדריך האודיו ולהפוך אותם לפשוטים מאוד לשימוש עבור כל אחד.</p>
-                                        <p class="lead">אם האתר שלכם גדול מאוד ומכשירי מדריך אודיו הם חיוניים, אנו יכולים לשתף פעולה עם חברה אחרת כדי לספק אותם. רק תודיעו לנו.</p>
+                                        <p class="nb-lede">מכיוון ש-Nubart מבטל את הנטל של ניהול מאות מכשירי אודיו, רוב המקומות נהנים מחסכון עצום בעלויות ובזמן. כדי לתמוך במבקרים הנדירים שאינם מחזיקים בסמארטפון, אנו ממליצים להחזיק כמה מכשירים ניידים זולים (למשל, דגמי Android בסיסיים) בהישג יד, למקרה הצורך.</p>
+                                        <p class="nb-lede">אם תרצו, Nubart יכולה להגדיר מראש את הטלפונים הללו לפעול במצב קיוסק, להגביל את השימוש למדריך האודיו ולהפוך אותם לפשוטים מאוד לשימוש עבור כל אחד.</p>
+                                        <p class="nb-lede">אם האתר שלכם גדול מאוד ומכשירי מדריך אודיו הם חיוניים, אנו יכולים לשתף פעולה עם חברה אחרת כדי לספק אותם. רק תודיעו לנו.</p>
                                     </div>
                                 </div>
                             </div>
@@ -743,9 +740,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             <div id="collapseno-headphone" class="nb-accordion__panel" aria-labelledby="headingno-headphone" hidden>
                                 <div class="nb-accordion__body">
                                     <div>
-                                        <p class="lead">זה לרוב אינו מהווה בעיה. מבקרים רבים מביאים איתם אוזניות משלהם. מי שאין לו אוזניות יכול להנמיך את העוצמה ולהצמיד את הטלפון לאוזן, כמו בשיחת טלפון. רצועות המדריך הקולי קצרות ומושמעות אחת בכל פעם, ולא ברצף כמו מוזיקה.</p>
-                                        <p class="lead">אנו ממליצים להזכיר למבקרים, באתר האינטרנט שלכם או בעת רכישת הכרטיסים, להביא אוזניות משלהם.</p>
-                                        <p class="lead">אם האתר שלכם זקוק לוודאות רבה יותר, Nubart יכולה להוסיף בדיקת אוזניות קצרה בתחילת המדריך. המבקרים שומעים מנגינה הנשמעת רק עם אוזניות. מי שלא עובר את הבדיקה, או שאין לו אוזניות, ממשיך לעקוב אחרי אותו מדריך בצורת טקסט ותמונות.
+                                        <p class="nb-lede">זה לרוב אינו מהווה בעיה. מבקרים רבים מביאים איתם אוזניות משלהם. מי שאין לו אוזניות יכול להנמיך את העוצמה ולהצמיד את הטלפון לאוזן, כמו בשיחת טלפון. רצועות המדריך הקולי קצרות ומושמעות אחת בכל פעם, ולא ברצף כמו מוזיקה.</p>
+                                        <p class="nb-lede">אנו ממליצים להזכיר למבקרים, באתר האינטרנט שלכם או בעת רכישת הכרטיסים, להביא אוזניות משלהם.</p>
+                                        <p class="nb-lede">אם האתר שלכם זקוק לוודאות רבה יותר, Nubart יכולה להוסיף בדיקת אוזניות קצרה בתחילת המדריך. המבקרים שומעים מנגינה הנשמעת רק עם אוזניות. מי שלא עובר את הבדיקה, או שאין לו אוזניות, ממשיך לעקוב אחרי אותו מדריך בצורת טקסט ותמונות.
                                             <a href="../../audio-guides/qr-code-audio-guides-without-headphones.html" target="_blank" rel="noopener">קראו כיצד בדיקת האוזניות פועלת</a>.</p>
                                     </div>
                                 </div>

@@ -406,26 +406,23 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <!-- ./Icons -->
 
     <!-- Vendor CSS Files -->
-    <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-
     <link href="../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
 
     <!-- Lazy-load JS -->
 
     <!-- Template Main CSS File -->
-    <link href="../assets/css/style.css" rel="stylesheet">
-    <link href="../assets/css/custom.css" rel="stylesheet">
+    <link href="../assets/css/nubart-fonts.css?v=1" rel="stylesheet">
     <link href="../assets/css/zoho-lightbox.css" rel="stylesheet">
-    <link href="../assets/css/nubart.css?v=19" rel="stylesheet">
-    <link href="../assets/css/nubart-chrome.css?v=33" rel="stylesheet">
-    <link href="../assets/css/nubart-guide.css?v=18" rel="stylesheet">
+    <link href="../assets/css/nubart.css?v=20" rel="stylesheet">
+    <link href="../assets/css/nubart-chrome.css?v=35" rel="stylesheet">
+    <link href="../assets/css/nubart-guide.css?v=22" rel="stylesheet">
     <link rel="preload" href="../assets/img/bg/bg-guide-2.webp" as="image">
     <link rel="preconnect" href="https://vimeo.com">
 
 </head>
 
-<body class="nb-theme nb-chrome nb-guide" data-nb-form-label="Devis Nubart GUIDE" data-nb-form-close="Fermer le formulaire de devis">
+<body class="nb-theme nb-chrome nb-guide nb-guide--legacy-css-exit nb-legacy-css-exit nb-guide--bootstrap-free" data-nb-form-label="Devis Nubart GUIDE" data-nb-form-close="Fermer le formulaire de devis">
 
 <a class="nb-button nb-skip" href="#main">Aller au contenu</a>
 <span id="top"></span>
@@ -553,7 +550,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <a class="nb-link" href="./">Accueil</a>
         <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
         <span aria-current="page">Nubart GUIDE</span>
-        <span class="d-none d-md-block ms-auto fw-semibold">Nubart GUIDE - Audioguides numériques par QR</span>
+        <span class="nb-product-nav__tagline">Nubart GUIDE - Audioguides numériques par QR</span>
     </nav>
 
     <section id="about" class="nb-section nb-about" aria-labelledby="nb-guide-about-title">
@@ -604,10 +601,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div class="nb-guide-media-card__body">
                         <h3 class="nb-card__title">Cartes physiques avec QR</h3>
                         <p>Cartes personnalisées, intransférables mais réutilisables. Vendez-les ou incluez-les dans le billet d’entrée. Souvenir monétisable à accès protégé.</p>
-                        <ul class="list-unstyled mb-0" role="list">
-                            <li><svg class="nb-icon text-danger me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#lock-fill"/></svg>Intransférable</li>
-                            <li><svg class="nb-icon text-success me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#cash-coin"/></svg>Monétisable</li>
-                            <li><svg class="nb-icon me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#box"/></svg>Physique</li>
+                        <ul class="nb-guide__status-list" role="list">
+                            <li><svg class="nb-icon nb-icon--danger nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#lock-fill"/></svg>Intransférable</li>
+                            <li><svg class="nb-icon nb-icon--success nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#cash-coin"/></svg>Monétisable</li>
+                            <li><svg class="nb-icon nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#box"/></svg>Physique</li>
                         </ul>
                     </div>
                 </article>
@@ -616,10 +613,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div class="nb-guide-media-card__body">
                         <h3 class="nb-card__title">Codes uniques numériques</h3>
                         <p>Envoyez des codes uniques en ligne ou intégrez-les à vos systèmes de billetterie électronique ou boutique en ligne via notre API. Idéal pour la vente à distance.</p>
-                        <ul class="list-unstyled mb-0" role="list">
-                            <li><svg class="nb-icon text-danger me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#lock-fill"/></svg>Intransférable</li>
-                            <li><svg class="nb-icon text-success me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#cash-coin"/></svg>Monétisable</li>
-                            <li><svg class="nb-icon me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#phone-vibrate"/></svg>Numérique</li>
+                        <ul class="nb-guide__status-list" role="list">
+                            <li><svg class="nb-icon nb-icon--danger nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#lock-fill"/></svg>Intransférable</li>
+                            <li><svg class="nb-icon nb-icon--success nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#cash-coin"/></svg>Monétisable</li>
+                            <li><svg class="nb-icon nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#phone-vibrate"/></svg>Numérique</li>
                         </ul>
                     </div>
                 </article>
@@ -628,16 +625,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div class="nb-guide-media-card__body">
                         <h3 class="nb-card__title">Code QR générique</h3>
                         <p>Un code QR ouvert, imprimé sur des affiches, billets ou partagé numériquement. Permet à tous les visiteurs d'accéder facilement et gratuitement à l’audioguide.</p>
-                        <ul class="list-unstyled mb-0" role="list">
-                            <li><svg class="nb-icon text-success me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#unlock-fill"/></svg>Transférable</li>
-                            <li><svg class="nb-icon text-danger me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#slash-circle"/></svg>Non monétisable</li>
-                            <li><svg class="nb-icon me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#phone-vibrate"/></svg>Numérique</li>
+                        <ul class="nb-guide__status-list" role="list">
+                            <li><svg class="nb-icon nb-icon--success nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#unlock-fill"/></svg>Transférable</li>
+                            <li><svg class="nb-icon nb-icon--danger nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#slash-circle"/></svg>Non monétisable</li>
+                            <li><svg class="nb-icon nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#phone-vibrate"/></svg>Numérique</li>
                         </ul>
                     </div>
                 </article>
             </div>
 
-            <div class="nb-accordion mt-4 nb-accordion--controlled" id="nonTransferableAccordion" data-nb-accordion="single">
+            <div class="nb-accordion nb-accordion--controlled nb-guide__delivery-accordion" id="nonTransferableAccordion" data-nb-accordion="single">
                 <div class="nb-accordion__item">
                     <h3 class="nb-accordion__heading" id="headingNonTransf">
                         <button class="nb-accordion__trigger" type="button" aria-expanded="false" aria-controls="collapseNonTransf">
@@ -647,27 +644,27 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     </h3>
                     <div id="collapseNonTransf" class="nb-accordion__panel" aria-labelledby="headingNonTransf" hidden>
                         <div class="nb-accordion__body">
-                            <div class="row">
-                                <div class="col-lg-5 pt-3 pt-lg-0 order-2 order-lg-1">
-                                    <p class="lead">Une audioguide constitue un service essentiel pour votre musée ou site patrimonial. Pourtant, seuls 15 à 30 % des visiteurs souhaitent l’utiliser. La production d’un audioguide représente un investissement et il est légitime de vouloir en amortir le coût et d’éviter de le faire reposer sur les finances publiques. L’audioguide peut également devenir <a href="../audio-guides/revenue-share-history.html" hreflang="en">une source de revenus</a> pour financer de nouveaux projets.</p>
-                                    <p class="lead">Si tous les visiteurs reçoivent le même code QR, il devient impossible de monétiser le service, car ce lien public circulera librement.</p>
-                                    <p class="lead">Chez Nubart, nous avons breveté le système Lightweight Web Access Control, qui identifie anonymement l’appareil de l’utilisateur. Le détenteur légitime du code peut accéder au contenu à tout moment, sans pouvoir le partager. Cela valorise vos contenus, qu’il s’agisse de vendre les cartes séparément ou de les inclure dans le billet d’entrée.</p>
-                                    <p class="lead">Bien que nos codes QR soient intransférables, les utilisateurs légitimes peuvent les réutiliser à volonté. Cette fonctionnalité, très appréciée, augmente le taux d’utilisation et constitue un argument fort pour votre public.</p>
-                                    <p class="lead">Si vous ne souhaitez pas utiliser de cartes physiques, nous générons des liens ou QR numériques via notre API, à intégrer à votre billetterie en ligne.</p>
+                            <div class="nb-guide__transfer-layout">
+                                <div class="nb-guide__transfer-copy">
+                                    <p class="nb-lede">Une audioguide constitue un service essentiel pour votre musée ou site patrimonial. Pourtant, seuls 15 à 30 % des visiteurs souhaitent l’utiliser. La production d’un audioguide représente un investissement et il est légitime de vouloir en amortir le coût et d’éviter de le faire reposer sur les finances publiques. L’audioguide peut également devenir <a href="../audio-guides/revenue-share-history.html" hreflang="en">une source de revenus</a> pour financer de nouveaux projets.</p>
+                                    <p class="nb-lede">Si tous les visiteurs reçoivent le même code QR, il devient impossible de monétiser le service, car ce lien public circulera librement.</p>
+                                    <p class="nb-lede">Chez Nubart, nous avons breveté le système Lightweight Web Access Control, qui identifie anonymement l’appareil de l’utilisateur. Le détenteur légitime du code peut accéder au contenu à tout moment, sans pouvoir le partager. Cela valorise vos contenus, qu’il s’agisse de vendre les cartes séparément ou de les inclure dans le billet d’entrée.</p>
+                                    <p class="nb-lede">Bien que nos codes QR soient intransférables, les utilisateurs légitimes peuvent les réutiliser à volonté. Cette fonctionnalité, très appréciée, augmente le taux d’utilisation et constitue un argument fort pour votre public.</p>
+                                    <p class="nb-lede">Si vous ne souhaitez pas utiliser de cartes physiques, nous générons des liens ou QR numériques via notre API, à intégrer à votre billetterie en ligne.</p>
                                 </div>
-                                <div class="col-lg-7 pt-3 pt-lg-0 order-1 order-lg-2">
-                                    <h3 class="fs-3 fw-bold mb-4">Comment cela fonctionne ?</h3>
-                                    <div class="row align-items-center mb-4">
-                                        <div class="col-12 mb-3">
-                                            <h4 class="text-danger fw-bold">Nos codes QR sont intransférables...</h4>
+                                <div class="nb-guide__transfer-detail">
+                                    <h3 class="nb-guide__workflow-title">Comment cela fonctionne ?</h3>
+                                    <div class="nb-guide__workflow-step">
+                                        <div class="nb-guide__workflow-step-title">
+                                            <h4 class="nb-guide__workflow-heading">Nos codes QR sont intransférables...</h4>
                                         </div>
-                                        <div class="col-md-7 col-12 mb-3 mb-md-0">
-                                            <img src="../assets/img/lwac-image-non-transferable.webp" alt="Lightweight Web Access Control by Nubart - breveté" class="img-fluid" width="675" height="385" loading="lazy" decoding="async">
+                                        <div class="nb-guide__workflow-image">
+                                            <img src="../assets/img/lwac-image-non-transferable.webp" alt="Lightweight Web Access Control by Nubart - breveté" class="nb-guide__responsive-image" width="675" height="385" loading="lazy" decoding="async">
                                         </div>
-                                        <div class="col-md-5 col-12">
-                                            <ul class="list-unstyled">
-                                                <li class="d-flex align-items-start mb-2">
-                                                    <svg class="nb-icon text-primary me-2 mt-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#1-circle-fill"/></svg>
+                                        <div class="nb-guide__workflow-copy">
+                                            <ul class="nb-guide__step-list">
+                                                <li class="nb-guide__step-item">
+                                                    <svg class="nb-icon nb-icon--primary nb-icon--spaced nb-icon--raised" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#1-circle-fill"/></svg>
                                                     <div>
                                                         <strong>Intransférables :</strong> Le premier appareil scannant le code QR accède directement à l’audioguide. <br>Chaque carte possède un QR unique, non partageable. <br>
                                                         <strong>La plupart des visiteurs s’en tiennent à ce premier accès.</strong>
@@ -676,23 +673,23 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                             </ul>
                                         </div>
                                     </div>
-                                    <div class="row align-items-center">
-                                        <div class="col-12 mb-3">
-                                            <h4 class="text-danger fw-bold">...mais réutilisables</h4>
+                                    <div class="nb-guide__workflow-step">
+                                        <div class="nb-guide__workflow-step-title">
+                                            <h4 class="nb-guide__workflow-heading">...mais réutilisables</h4>
                                         </div>
-                                        <div class="col-md-7 col-12 mb-3 mb-md-0">
-                                            <img src="../assets/img/lwac-image-reusable.webp" alt="Lightweight Web Access Control by Nubart - breveté" class="img-fluid" width="675" height="734" loading="lazy" decoding="async">
+                                        <div class="nb-guide__workflow-image">
+                                            <img src="../assets/img/lwac-image-reusable.webp" alt="Lightweight Web Access Control by Nubart - breveté" class="nb-guide__responsive-image" width="675" height="734" loading="lazy" decoding="async">
                                         </div>
-                                        <div class="col-md-5 col-12">
-                                            <ul class="list-unstyled">
-                                                <li class="d-flex align-items-start mb-3">
-                                                    <svg class="nb-icon text-primary me-2 mt-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#2-circle-fill"/></svg>
+                                        <div class="nb-guide__workflow-copy">
+                                            <ul class="nb-guide__step-list">
+                                                <li class="nb-guide__step-item nb-guide__step-item--spaced">
+                                                    <svg class="nb-icon nb-icon--primary nb-icon--spaced nb-icon--raised" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#2-circle-fill"/></svg>
                                                     <div>
                                                         <strong>Réutilisables :</strong> un deuxième appareil peut obtenir un lien d’accès envoyé par courriel. Une fois activé, le droit d’accès est transféré à ce nouvel appareil. Le lien reste non partageable.
                                                     </div>
                                                 </li>
-                                                <li class="d-flex align-items-start">
-                                                    <svg class="nb-icon text-primary me-2 mt-1" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#3-circle-fill"/></svg>
+                                                <li class="nb-guide__step-item nb-guide__step-item--last">
+                                                    <svg class="nb-icon nb-icon--primary nb-icon--spaced nb-icon--raised" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#3-circle-fill"/></svg>
                                                     <div>
                                                         Les détenteurs peuvent réutiliser leur carte autant de fois qu’ils le souhaitent, sur n’importe quel appareil. L’accès est toujours envoyé à l’adresse courriel initiale, qui ne peut pas être modifiée.
                                                     </div>
@@ -715,12 +712,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div id="collapseEnvironment" class="nb-accordion__panel" aria-labelledby="headingEnvironment" hidden>
                         <div class="nb-accordion__body">
                             <div>
-                                <p class="lead">Chez Nubart, la protection de l’environnement est une priorité. Choisissez parmi deux matériaux écologiques pour l’impression de vos cartes :</p>
+                                <p class="nb-lede">Chez Nubart, la protection de l’environnement est une priorité. Choisissez parmi deux matériaux écologiques pour l’impression de vos cartes :</p>
                                 <ul>
                                     <li>Carton spécial ultra‑compact (recommandé), certifié FSC.</li>
                                     <li>PVC recyclé.</li>
                                 </ul>
-                                <p class="lead">Quel que soit votre choix, Nubart compense intégralement le CO₂ généré par votre commande : matières premières, impression, emballage et expédition. <a href="https://fpm.climatepartner.com/tracking/15485-2107-1002/fr" target="_blank" rel="noopener">Consultez le CO₂ déjà compensé à ce jour.</a></p>
+                                <p class="nb-lede">Quel que soit votre choix, Nubart compense intégralement le CO₂ généré par votre commande : matières premières, impression, emballage et expédition. <a href="https://fpm.climatepartner.com/tracking/15485-2107-1002/fr" target="_blank" rel="noopener">Consultez le CO₂ déjà compensé à ce jour.</a></p>
                             </div>
                         </div>
                     </div>
@@ -799,7 +796,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div class="nb-guide-media-card__body">
                         <h3 class="nb-card__title">Géolocalisation et orientation</h3>
                         <p>Aidez vos visiteurs à s’orienter facilement grâce à nos cartes interactives et à la géolocalisation en temps réel. Facilitez la navigation, qu’elle soit intérieure ou extérieure, dans les musées, sites historiques et destinations touristiques de France.</p>
-                        <a href="https://vimeo.com/1005537071" class="glightbox nb-link small" data-type="video" data-caption="Démo de notre module de géolocalisation">Démo de notre module de géolocalisation</a>
+                        <a href="https://vimeo.com/1005537071" class="glightbox nb-link nb-guide__small" data-type="video" data-caption="Démo de notre module de géolocalisation">Démo de notre module de géolocalisation</a>
                     </div>
                 </article>
                 <article class="nb-card nb-guide-media-card">
@@ -807,7 +804,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div class="nb-guide-media-card__body">
                         <h3 class="nb-card__title">Analyse d’audience</h3>
                         <p>Accédez, depuis votre tableau de bord, à des statistiques anonymes sur vos visiteurs : pays d’origine (France, Belgique, Suisse, etc.), durée de visite, et plus encore.</p>
-                        <a href="blog/comment-obtenir-donnees-sur-visiteurs-musee.html" class="nb-link small">En savoir plus sur les statistiques Nubart</a>
+                        <a href="blog/comment-obtenir-donnees-sur-visiteurs-musee.html" class="nb-link nb-guide__small">En savoir plus sur les statistiques Nubart</a>
                     </div>
                 </article>
                 <article class="nb-card nb-guide-media-card">
@@ -823,10 +820,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     <section id="concerns" class="nb-section nb-section--dark" aria-labelledby="nb-guide-concerns-title">
         <div class="nb-wrap nb-wrap--narrow">
-            <div class="row justify-content-center">
-                <div class="nb-section-intro mb-4"><h2 class="nb-title" id="nb-guide-concerns-title">Questions fréquentes sur les audioguides PWA et les QR codes</h2></div>
-                <p class="nb-lede text-center mb-4">La transition des appareils classiques et des applications natives vers les PWAs s’accélère. En tant que spécialistes des audioguides numériques PWA pour les institutions culturelles depuis 2016, nous accompagnons musées et sites historiques dans cette évolution. Voici les questions les plus courantes sur cette technologie :</p>
-                <div class="col-12">
+            <div class="nb-guide__concerns-layout">
+                <div class="nb-section-intro nb-guide__concerns-intro"><h2 class="nb-title" id="nb-guide-concerns-title">Questions fréquentes sur les audioguides PWA et les QR codes</h2></div>
+                <p class="nb-lede nb-guide__concerns-lede">La transition des appareils classiques et des applications natives vers les PWAs s’accélère. En tant que spécialistes des audioguides numériques PWA pour les institutions culturelles depuis 2016, nous accompagnons musées et sites historiques dans cette évolution. Voici les questions les plus courantes sur cette technologie :</p>
+                <div class="nb-guide__concerns-accordion">
                     <div class="nb-accordion nb-accordion--controlled" id="guide-concerns-accordion" data-nb-accordion="single">
                         <div class="nb-accordion__item" id="no-WifiAccordion">
                             <h3 class="nb-accordion__heading" id="headingno-Wifi">
@@ -836,9 +833,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                 </button>
                             </h3>
                             <div id="collapseno-Wifi" class="nb-accordion__panel" aria-labelledby="headingno-Wifi" hidden>
-                                <div class="nb-accordion__body text-start">
+                                <div class="nb-accordion__body nb-guide__faq-body">
                                     <div>
-                                        <p class="lead">Absolument ! Nubart propose un <strong>mode hors ligne</strong> complet, idéal pour les <strong>sites patrimoniaux</strong> en zones peu connectées. Les visiteurs n'ont besoin d'internet qu'à l'arrivée pour télécharger l’audioguide via le <strong>QR code</strong>. Ensuite, la visite fonctionne parfaitement sans Wi-Fi, même en mode avion. C'est la solution parfaite pour les <strong>châteaux</strong> et les <strong>monuments isolés</strong> en France.<br>Plusieurs grottes et sites patrimoniaux, parfois sans aucune connexion, utilisent avec succès notre système. <a href="../audio-guides/offline-mode-best-practices.html" hreflang="en">Quand le mode hors ligne est-il pertinent et comment le mettre en œuvre ? (page en anglais)</a></p>
+                                        <p class="nb-lede">Absolument ! Nubart propose un <strong>mode hors ligne</strong> complet, idéal pour les <strong>sites patrimoniaux</strong> en zones peu connectées. Les visiteurs n'ont besoin d'internet qu'à l'arrivée pour télécharger l’audioguide via le <strong>QR code</strong>. Ensuite, la visite fonctionne parfaitement sans Wi-Fi, même en mode avion. C'est la solution parfaite pour les <strong>châteaux</strong> et les <strong>monuments isolés</strong> en France.<br>Plusieurs grottes et sites patrimoniaux, parfois sans aucune connexion, utilisent avec succès notre système. <a href="../audio-guides/offline-mode-best-practices.html" hreflang="en">Quand le mode hors ligne est-il pertinent et comment le mettre en œuvre ? (page en anglais)</a></p>
                                     </div>
                                 </div>
                             </div>
@@ -851,9 +848,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                 </button>
                             </h3>
                             <div id="collapseQR-code" class="nb-accordion__panel" aria-labelledby="headingQR-code" hidden>
-                                <div class="nb-accordion__body text-start">
+                                <div class="nb-accordion__body nb-guide__faq-body">
                                     <div>
-                                        <p class="lead">Scanner un code QR est aujourd’hui un geste courant. L’usage du smartphone s’est généralisé et les codes QR sont devenus la norme pour accéder à l’information. Avant la pandémie, 35 % des utilisateurs de Nubart savaient scanner un code QR ; ils sont désormais près de 99 %, y compris parmi les publics les plus âgés.</p>
+                                        <p class="nb-lede">Scanner un code QR est aujourd’hui un geste courant. L’usage du smartphone s’est généralisé et les codes QR sont devenus la norme pour accéder à l’information. Avant la pandémie, 35 % des utilisateurs de Nubart savaient scanner un code QR ; ils sont désormais près de 99 %, y compris parmi les publics les plus âgés.</p>
                                     </div>
                                 </div>
                             </div>
@@ -866,10 +863,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                 </button>
                             </h3>
                             <div id="collapseno-phone" class="nb-accordion__panel" aria-labelledby="headingno-phone" hidden>
-                                <div class="nb-accordion__body text-start">
+                                <div class="nb-accordion__body nb-guide__faq-body">
                                     <div>
-                                        <p class="lead">Grâce à Nubart, vous n’avez plus à gérer des centaines de dispositifs audio. Pour les rares visiteurs non équipés de smartphone, il suffit de mettre à disposition quelques appareils de secours. Un simple modèle Android ou un appareil reconditionné peut faire l'affaire. Nous proposons également un service de préconfiguration des téléphones en mode kiosque, limitant leur usage à l’audioguide.</p>
-                                        <p class="lead">Dans les grands établissements où la location de dispositifs reste essentielle, Nubart peut s’appuyer sur un partenaire pour vous les fournir. <a href="mailto:info@nubart.eu">Contactez-nous pour découvrir nos solutions dédiées aux grands musées de France.</a></p>
+                                        <p class="nb-lede">Grâce à Nubart, vous n’avez plus à gérer des centaines de dispositifs audio. Pour les rares visiteurs non équipés de smartphone, il suffit de mettre à disposition quelques appareils de secours. Un simple modèle Android ou un appareil reconditionné peut faire l'affaire. Nous proposons également un service de préconfiguration des téléphones en mode kiosque, limitant leur usage à l’audioguide.</p>
+                                        <p class="nb-lede">Dans les grands établissements où la location de dispositifs reste essentielle, Nubart peut s’appuyer sur un partenaire pour vous les fournir. <a href="mailto:info@nubart.eu">Contactez-nous pour découvrir nos solutions dédiées aux grands musées de France.</a></p>
                                     </div>
                                 </div>
                             </div>
@@ -882,11 +879,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                 </button>
                             </h3>
                             <div id="collapseno-headphone" class="nb-accordion__panel" aria-labelledby="headingno-headphone" hidden>
-                                <div class="nb-accordion__body text-start">
+                                <div class="nb-accordion__body nb-guide__faq-body">
                                     <div>
-                                        <p class="lead">C'est rarement un problème. Beaucoup de visiteurs apportent leurs propres écouteurs ou casque. Ceux qui n'en ont pas peuvent baisser le volume et approcher le téléphone de l'oreille, comme pour un appel. Les séquences de l'audioguide sont courtes et lues une à une, pas en continu comme de la musique.</p>
-                                        <p class="lead">Nous recommandons de rappeler aux visiteurs, sur votre site ou lors de l'achat des billets, d'apporter leurs propres écouteurs.</p>
-                                        <p class="lead">Si votre site a besoin de plus de garanties, Nubart peut ajouter un court test d'écouteurs au début de l'audioguide. Les visiteurs entendent une mélodie audible uniquement avec des écouteurs. Celles et ceux qui ne réussissent pas le test, ou qui n'ont pas d'écouteurs, suivent le même audioguide sous forme de texte et d'images. <a href="../audio-guides/qr-code-audio-guides-without-headphones.html" hreflang="en">Découvrez comment fonctionne ce test d'écouteurs (page en anglais)</a>.</p>
+                                        <p class="nb-lede">C'est rarement un problème. Beaucoup de visiteurs apportent leurs propres écouteurs ou casque. Ceux qui n'en ont pas peuvent baisser le volume et approcher le téléphone de l'oreille, comme pour un appel. Les séquences de l'audioguide sont courtes et lues une à une, pas en continu comme de la musique.</p>
+                                        <p class="nb-lede">Nous recommandons de rappeler aux visiteurs, sur votre site ou lors de l'achat des billets, d'apporter leurs propres écouteurs.</p>
+                                        <p class="nb-lede">Si votre site a besoin de plus de garanties, Nubart peut ajouter un court test d'écouteurs au début de l'audioguide. Les visiteurs entendent une mélodie audible uniquement avec des écouteurs. Celles et ceux qui ne réussissent pas le test, ou qui n'ont pas d'écouteurs, suivent le même audioguide sous forme de texte et d'images. <a href="../audio-guides/qr-code-audio-guides-without-headphones.html" hreflang="en">Découvrez comment fonctionne ce test d'écouteurs (page en anglais)</a>.</p>
                                     </div>
                                 </div>
                             </div>
@@ -1053,49 +1050,49 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <article class="nb-card nb-guide-plan">
                     <h3 class="nb-card__title">Paiement à l’usage</h3>
                     <p><strong>Cartes physiques &amp; QR uniques</strong></p>
-                    <ul class="list-unstyled mt-3 text-start">
-                        <li><svg class="nb-icon me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#cart-check"/></svg>Achetez à l’avance des cartes personnalisées (Min. : 4 000 unités)</li>
-                        <li><svg class="nb-icon text-success me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#infinity"/></svg>Distribuez-les jusqu’à épuisement du stock</li>
-                        <li><svg class="nb-icon text-success me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#piggy-bank"/></svg>Sans paiements récurrents</li>
-                        <li><svg class="nb-icon text-success me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#cash-coin"/></svg>Monétisable</li>
-                        <li><svg class="nb-icon text-success me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chat-heart"/></svg>Sans contrat obligatoire</li>
+                    <ul class="nb-guide__plan-list">
+                        <li><svg class="nb-icon nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#cart-check"/></svg>Achetez à l’avance des cartes personnalisées (Min. : 4 000 unités)</li>
+                        <li><svg class="nb-icon nb-icon--success nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#infinity"/></svg>Distribuez-les jusqu’à épuisement du stock</li>
+                        <li><svg class="nb-icon nb-icon--success nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#piggy-bank"/></svg>Sans paiements récurrents</li>
+                        <li><svg class="nb-icon nb-icon--success nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#cash-coin"/></svg>Monétisable</li>
+                        <li><svg class="nb-icon nb-icon--success nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chat-heart"/></svg>Sans contrat obligatoire</li>
                     </ul>
                     <div class="nb-guide-plan__fit">
                         <strong>Parfait pour :</strong>
-                        <div class="fw-semibold">Établissements de taille petite ou moyenne</div>
-                        <div class="small text-muted">Coûts prévisibles, gestion simplifiée</div>
+                        <div class="nb-guide__plan-fit-title">Établissements de taille petite ou moyenne</div>
+                        <div class="nb-guide__plan-fit-note">Coûts prévisibles, gestion simplifiée</div>
                     </div>
                 </article>
                 <article class="nb-card nb-guide-plan">
                     <h3 class="nb-card__title">Facturation à la consommation</h3>
                     <p><strong>Cartes physiques &amp; QR uniques</strong></p>
-                    <ul class="list-unstyled mt-3 text-start">
-                        <li><svg class="nb-icon text-success me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#boxes"/></svg>Inventaire important en stock</li>
-                        <li><svg class="nb-icon text-success me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#coin"/></svg>Paiement uniquement pour les cartes utilisées ou distribuées</li>
-                        <li><svg class="nb-icon me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#calendar3"/></svg>Cycle de facturation mensuel</li>
-                        <li><svg class="nb-icon text-success me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#cash-coin"/></svg>Monétisable</li>
-                        <li><svg class="nb-icon text-danger me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#file-text"/></svg>Sous contrat</li>
+                    <ul class="nb-guide__plan-list">
+                        <li><svg class="nb-icon nb-icon--success nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#boxes"/></svg>Inventaire important en stock</li>
+                        <li><svg class="nb-icon nb-icon--success nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#coin"/></svg>Paiement uniquement pour les cartes utilisées ou distribuées</li>
+                        <li><svg class="nb-icon nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#calendar3"/></svg>Cycle de facturation mensuel</li>
+                        <li><svg class="nb-icon nb-icon--success nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#cash-coin"/></svg>Monétisable</li>
+                        <li><svg class="nb-icon nb-icon--danger nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#file-text"/></svg>Sous contrat</li>
                     </ul>
                     <div class="nb-guide-plan__fit">
                         <strong>Parfait pour :</strong>
-                        <div class="fw-semibold">Sites à forte fréquentation</div>
-                        <div class="small text-muted">Adaptez vos coûts au volume de visiteurs</div>
+                        <div class="nb-guide__plan-fit-title">Sites à forte fréquentation</div>
+                        <div class="nb-guide__plan-fit-note">Adaptez vos coûts au volume de visiteurs</div>
                     </div>
                 </article>
                 <article class="nb-card nb-guide-plan">
                     <h3 class="nb-card__title">Forfait fixe</h3>
                     <p><strong>QR générique</strong></p>
-                    <ul class="list-unstyled mt-3 text-start">
-                        <li><svg class="nb-icon me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#qr-code-scan"/></svg>Un seul code QR pour tous les visiteurs</li>
-                        <li><svg class="nb-icon text-success me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#infinity"/></svg>Utilisation illimitée</li>
-                        <li><svg class="nb-icon me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#calendar3"/></svg>Tarif mensuel ou annuel fixe</li>
-                        <li><svg class="nb-icon text-danger me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#slash-circle"/></svg>Non monétisable</li>
-                        <li><svg class="nb-icon text-danger me-2" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#file-text"/></svg>Sous contrat</li>
+                    <ul class="nb-guide__plan-list">
+                        <li><svg class="nb-icon nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#qr-code-scan"/></svg>Un seul code QR pour tous les visiteurs</li>
+                        <li><svg class="nb-icon nb-icon--success nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#infinity"/></svg>Utilisation illimitée</li>
+                        <li><svg class="nb-icon nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#calendar3"/></svg>Tarif mensuel ou annuel fixe</li>
+                        <li><svg class="nb-icon nb-icon--danger nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#slash-circle"/></svg>Non monétisable</li>
+                        <li><svg class="nb-icon nb-icon--danger nb-icon--spaced" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#file-text"/></svg>Sous contrat</li>
                     </ul>
                     <div class="nb-guide-plan__fit">
                         <strong>Parfait pour :</strong>
-                        <div class="fw-semibold">Lieux à accès gratuit</div>
-                        <div class="small text-muted">Option simple et économique</div>
+                        <div class="nb-guide__plan-fit-title">Lieux à accès gratuit</div>
+                        <div class="nb-guide__plan-fit-note">Option simple et économique</div>
                     </div>
                 </article>
             </div>
