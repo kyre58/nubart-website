@@ -12,18 +12,18 @@
                 </div>
             </div>
             <nav aria-labelledby="nb-footer-links-title">
-                <h2 class="nb-footer__title" id="nb-footer-links-title">Useful Links</h2>
+                <h2 class="nb-footer__title" id="nb-footer-links-title">Useful links</h2>
                 <ul class="nb-footer__links" role="list">
                     <li><a href="{{root}}contact.html"{{current_contact}}>Contact</a></li>
                     <li><a href="{{root}}legal-notice.html" rel="nofollow">Legal notice</a></li>
                     <li><a href="{{terms_path}}" rel="nofollow">{{terms_label}}</a></li>
                     <li><a href="{{root}}privacy-policy.html" rel="nofollow">Privacy policy website</a></li>
-                    <li><button class="nb-cookie" type="button" data-cc="show-preferencesModal">Cookie Preferences</button></li>
+                    <li><button class="nb-cookie" type="button" data-cc="show-preferencesModal">Cookie preferences</button></li>
                     <li><a href="{{newsletter_url}}" rel="nofollow">Subscribe to our newsletter</a></li>
                 </ul>
             </nav>
         </div>
-        <p class="nb-footer__copyright">&copy; Copyright <strong>Nubart 2026</strong>. All Rights Reserved{{footer_note}}</p>
+        <p class="nb-footer__copyright">&copy; Copyright <strong>Nubart 2026</strong>. All rights reserved{{footer_note}}</p>
     </div>
     <a href="#top" class="nb-back-top" aria-label="Back to top" hidden><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#arrow-up-short"/></svg></a>
 </footer>

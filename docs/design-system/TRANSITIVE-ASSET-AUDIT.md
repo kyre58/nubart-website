@@ -1,8 +1,8 @@
 # Transitive asset and runtime audit
 
-**Static graph snapshot:** 2026-12-19 · Branch `redesign` · Upstream baseline `10be73f8`
+**Static graph snapshot:** 2026-12-19 · Branch `redesign` · Upstream baseline `211e64e3`
 
-The source inventory and asset graph below were refreshed on 2026-12-19 after the final Terms-route migration and legacy-asset removal. Browser/runtime observations later in this report are from the earlier 2026-12-08 snapshot (571 pages); they were not re-run for this batch.
+The source inventory and asset graph below were refreshed on 2026-12-19 after the final Terms-route migration, upstream/master integration, and legacy-asset removal. Browser/runtime observations later in this report are from the earlier 2026-12-08 snapshot (571 pages); they were not re-run for this batch.
 
 See the tracked-route baseline in [`SITE-INVENTORY.md`](SITE-INVENTORY.md). The generated static graph is [`asset-dependency-audit.json`](asset-dependency-audit.json), produced from [`site-inventory.json`](site-inventory.json) by [`.claude/scripts/audit-asset-graph.py`](../../.claude/scripts/audit-asset-graph.py).
 

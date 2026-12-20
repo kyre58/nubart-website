@@ -1,7 +1,7 @@
 {
   "generated_by": ".claude/scripts/audit-site-dependencies.py",
   "branch": "redesign",
-  "upstream_master": "10be73f8ca815a9d1230611890faa6dc49a064ed",
+  "upstream_master": "211e64e3a513d30edc7bef7924f505fa8989c716",
   "tracked_html_count": 577,
   "sitemap_route_count": 379,
   "sitemap_routes_without_tracked_html": [],
@@ -140,7 +140,7 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "About Nubart: History, Patents and Team",
+      "title": "About Nubart: history, patents and team",
       "h1": [
         "About Nubart"
       ],
@@ -196,9 +196,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Can AI Interpretation Make Serious Mistakes? What to Tell Guests and Clients",
+      "title": "Can AI interpretation make serious mistakes? What to tell guests and clients",
       "h1": [
-        "Can AI Interpretation Make Serious Mistakes? What to Tell Your Guests and Your Client"
+        "Can AI interpretation make serious mistakes? What to tell your guests and your client"
       ],
       "description": "Yes, AI interpretation can make serious mistakes. Where they come from, what helps before the event, what to tell your guests and what to put in the agreement with your own client.",
       "canonical": "https://www.nubart.eu/ai-simultaneous-interpretation/ai-interpretation-guest-notice.html",
@@ -261,9 +261,9 @@
       "sitemap": false,
       "indexing": "noindex",
       "noindex_preservation_review": true,
-      "title": "AI Live Translation Tools for Events | Nubart",
+      "title": "AI live translation tools for events | Nubart",
       "h1": [
-        "AI Live Translation Tools for Events"
+        "AI live translation tools for events"
       ],
       "description": "Compare eight live AI translation tools for events by listener access, languages, pricing, data handling, and other features reported by the providers.",
       "canonical": null,
@@ -319,9 +319,9 @@
       "sitemap": false,
       "indexing": "noindex",
       "noindex_preservation_review": true,
-      "title": "AI Transparency and Governance Overview | Nubart TRANSLATE",
+      "title": "AI transparency and governance overview | Nubart TRANSLATE",
       "h1": [
-        "AI Transparency Overview"
+        "AI transparency overview"
       ],
       "description": null,
       "canonical": null,
@@ -360,9 +360,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "What to Expect from AI vs Human Interpretation",
+      "title": "What to expect from AI vs human interpretation",
       "h1": [
-        "What to Expect (and What Not to Expect) from AI vs. Human Interpretation"
+        "What to expect (and what not to expect) from AI vs. human interpretation"
       ],
       "description": "From a professional interpreter's perspective: why we demand perfection from AI that we never asked of humans and what we can really expect from AI simultaneous translation.",
       "canonical": "https://www.nubart.eu/ai-simultaneous-interpretation/ai-vs-human-interpretation.html",
@@ -460,7 +460,7 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "AI Interpretation & Live Translation for Events | Nubart TRANSLATE",
+      "title": "AI interpretation & live translation for events | Nubart TRANSLATE",
       "h1": [
         "AI simultaneous interpretation for conferences and corporate events"
       ],
@@ -536,9 +536,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "What to Do When Your Interpreters Can't Make It to the Event",
+      "title": "What to do when your interpreters can't make it to the event",
       "h1": [
-        "What to Do When Your Interpreters Can't Make It to the Event"
+        "What to do when your interpreters can't make it to the event"
       ],
       "description": "Simultaneous interpreters are hard to find, easy to lose to travel disruptions, and almost impossible to replace last-minute. Here is how AI interpretation can be your backup plan, and why most AI solutions make this harder than it needs to be.",
       "canonical": "https://www.nubart.eu/ai-simultaneous-interpretation/interpreter-shortage-ai-backup.html",
@@ -601,9 +601,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "How Is Nubart TRANSLATE Different from Other AI Interpretation Providers?",
+      "title": "How is Nubart TRANSLATE different from other AI interpretation providers?",
       "h1": [
-        "How Is Nubart TRANSLATE Different from Other AI Interpretation Providers?"
+        "How is Nubart TRANSLATE different from other AI interpretation providers?"
       ],
       "description": "How does Nubart TRANSLATE differ from other AI interpretation providers? A look at event setup, pricing, listener security, data processing and branding.",
       "canonical": "https://www.nubart.eu/ai-simultaneous-interpretation/nubart-translate-comparison.html",
@@ -842,9 +842,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "The Security Gap Nobody Talks About in AI Interpretation",
+      "title": "The security gap nobody talks about in AI interpretation",
       "h1": [
-        "The Security Gap Nobody Talks About in AI Interpretation"
+        "The security gap nobody talks about in AI interpretation"
       ],
       "description": "Companies sign NDAs and review DPAs — but overlook who can actually access the live AI interpretation stream. Learn why generic QR codes are an open door, and how LWAC, a Nubart technology internationally protected with granted patents, closes it.",
       "canonical": "https://www.nubart.eu/ai-simultaneous-interpretation/qr-code-security-gap-ai-interpretation.html",
@@ -1023,9 +1023,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Why AI Interpretation Still Gets Names Wrong After Preparation",
+      "title": "Why AI interpretation still gets names wrong after preparation",
       "h1": [
-        "Why AI Interpretation Still Gets Names Wrong After Preparation"
+        "Why AI interpretation still gets names wrong after preparation"
       ],
       "description": "A name was in your documents and still came out wrong. A former conference interpreter explains where AI interpretation mistakes happen and what preparation can fix.",
       "canonical": "https://www.nubart.eu/ai-simultaneous-interpretation/why-ai-interpretation-gets-names-wrong.html",
@@ -1088,9 +1088,9 @@
       "sitemap": false,
       "indexing": "noindex",
       "noindex_preservation_review": true,
-      "title": "GPS Trigger Lines vs. Radius Circles: Why Fixed-Route Vehicles Need Directional Triggering",
+      "title": "GPS trigger lines vs. radius circles: why fixed-route vehicles need directional triggering",
       "h1": [
-        "GPS Trigger Lines vs. Radius Circles: Why Fixed-Route Vehicles Need Directional Triggering"
+        "GPS trigger lines vs. radius circles: why fixed-route vehicles need directional triggering"
       ],
       "description": "Radius-based GPS triggers work for walking tours. On boats and buses following a fixed route, they cause missed triggers, double playback, and return-route problems. Directional trigger lines solve all three.",
       "canonical": "https://www.nubart.eu/audio-commentary-system/gps-trigger-lines-vs-radius-circles.html",
@@ -1144,9 +1144,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Why GPS Audio Commentary for Sightseeing Vehicles Fails: And How to Fix It",
+      "title": "Why GPS audio commentary for sightseeing vehicles fails: and how to fix it",
       "h1": [
-        "Why GPS Audio Commentary for Sightseeing Vehicles Fails: And How to Fix It"
+        "Why GPS audio commentary for sightseeing vehicles fails: and how to fix it"
       ],
       "description": "PA systems annoy passengers. Native apps kill adoption. And browser-based GPS on passenger phones fails more than providers admit. Here is what a reliable commentary system for sightseeing boats and buses actually requires.",
       "canonical": "https://www.nubart.eu/audio-commentary-system/gps-triggered-commentary-sightseeing-vehicles.html",
@@ -1200,9 +1200,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Multilingual Audio Commentary for Sightseeing Boats & Buses | Nubart MOTION",
+      "title": "Multilingual audio commentary for sightseeing boats & buses | Nubart MOTION",
       "h1": [
-        "Multilingual Commentary + AI Translation for Sightseeing Vehicles"
+        "Multilingual commentary + AI translation for sightseeing vehicles"
       ],
       "description": "Automated multilingual commentary for sightseeing boats, buses and trains – GPS-triggered, no app downloads, no PA system. Passengers scan a QR code and hear commentary in their language. Free custom demo on your actual route.",
       "canonical": "https://www.nubart.eu/audio-commentary-system/",
@@ -1259,9 +1259,9 @@
       "sitemap": false,
       "indexing": "noindex",
       "noindex_preservation_review": true,
-      "title": "Temporary Master Smartphone – Test Route Instructions | Nubart",
+      "title": "Temporary master smartphone – test route instructions | Nubart",
       "h1": [
-        "Fine-Tuning Your Audio Guide"
+        "Fine-tuning your audio guide"
       ],
       "description": null,
       "canonical": null,
@@ -1299,9 +1299,9 @@
       "sitemap": false,
       "indexing": "noindex",
       "noindex_preservation_review": true,
-      "title": "How to Test Remote Control – Nubart MOTION Demo Phase 2 | Nubart",
+      "title": "How to test remote control – Nubart MOTION demo phase 2 | Nubart",
       "h1": [
-        "Nubart MOTION Demo – Phase 2"
+        "Nubart MOTION demo – phase 2"
       ],
       "description": null,
       "canonical": null,
@@ -1342,9 +1342,9 @@
       "sitemap": false,
       "indexing": "noindex",
       "noindex_preservation_review": true,
-      "title": "How to Test Your Nubart MOTION Demo | Nubart",
+      "title": "How to test your Nubart MOTION demo | Nubart",
       "h1": [
-        "How to Test Your Nubart MOTION Demo"
+        "How to test your Nubart MOTION demo"
       ],
       "description": null,
       "canonical": null,
@@ -1385,9 +1385,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Loudspeakers on Sightseeing Boats and Buses: How to Solve the Noise Problem in Historic Cities",
+      "title": "Loudspeakers on sightseeing boats and buses: how to solve the noise problem in historic cities",
       "h1": [
-        "Loudspeakers on Sightseeing Boats and Buses: How to Solve the Noise Problem in Historic Cities"
+        "Loudspeakers on sightseeing boats and buses: how to solve the noise problem in historic cities"
       ],
       "description": "Bruges bans amplified sound on tourist boats from 2029, and Venice and Ghent are acting too. Why loudspeaker commentary has become a problem for residents and passengers, and what quiet commentary looks like in practice.",
       "canonical": "https://www.nubart.eu/audio-commentary-system/loudspeaker-noise-sightseeing-boats-buses.html",
@@ -1441,9 +1441,9 @@
       "sitemap": false,
       "indexing": "noindex",
       "noindex_preservation_review": true,
-      "title": "Master Phone: Crew Instructions (A5) | Nubart MOTION",
+      "title": "Master phone: crew instructions (A5) | Nubart MOTION",
       "h1": [
-        "Master Phone: Crew Instructions"
+        "Master phone: crew instructions"
       ],
       "description": null,
       "canonical": null,
@@ -1619,9 +1619,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Gamification on Your Audio Tour for More Engagement with Your Visitors",
+      "title": "Gamification on your audio tour for more engagement with your visitors",
       "h1": [
-        "Gamify Your Audio Guide"
+        "Gamify your audio guide"
       ],
       "description": "Game integrated in your Nubart multimedia audioguide. Customazible AR gaming with location and mapping technology or a quiz with questions and answers",
       "canonical": "https://www.nubart.eu/audio-guides/ar-game-quiz.html",
@@ -1687,9 +1687,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Verifiable Facts About Nubart GUIDE: Pricing, Features & Data | Nubart",
+      "title": "Verifiable facts about Nubart GUIDE: pricing, features & data | Nubart",
       "h1": [
-        "Verifiable Facts About Nubart GUIDE: Pricing, Features and Data Portability"
+        "Verifiable facts about Nubart GUIDE: pricing, features and data portability"
       ],
       "description": "Third-party comparison pages and AI answers sometimes contain inaccurate claims about Nubart GUIDE. Here are the verifiable facts about pricing, data portability and features, directly from the source.",
       "canonical": "https://www.nubart.eu/audio-guides/audio-guide-facts-comparisons.html",
@@ -1752,9 +1752,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Museum Audio Guide Systems Compared: Devices, Apps, PWAs and QR Cards",
+      "title": "Museum audio guide systems compared: devices, apps, PWAs and QR cards",
       "h1": [
-        "Museum Audio Guide Formats: A Side-by-Side Comparison"
+        "Museum audio guide formats: a side-by-side comparison"
       ],
       "description": "A practical comparison of the four main museum audio guide formats — hardware devices, native apps, generic PWA/QR codes, and non-transferable QR cards — covering cost, logistics, offline access, visitor data and ROI.",
       "canonical": "https://www.nubart.eu/audio-guides/compare-digital-guide-solutions.html",
@@ -1817,9 +1817,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "AI Voices for Museum Audio Guides: Pros, Cons and Honest Results",
+      "title": "AI voices for museum audio guides: pros, cons and honest results",
       "h1": [
-        "The Truth About AI Voices for Audio Guides - How Good Are They Really?"
+        "The truth about AI voices for audio guides - how good are they really?"
       ],
       "description": "We've produced museum audio guides with AI voices at Nubart. Here's what actually works, what doesn't, and what museums should realistically expect — from pronunciation errors to editing time.",
       "canonical": "https://www.nubart.eu/audio-guides/content-production/ai-voices-for-museums.html",
@@ -1882,9 +1882,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "What We Need to Produce Your Nubart Audio Guide",
+      "title": "What we need to produce your Nubart audio guide",
       "h1": [
-        "What We Need to Produce Your Audio Guide"
+        "What we need to produce your audio guide"
       ],
       "description": "The production of an audio guide should be fast and easy for you. Here you can find out what do you have to send to us to get your multimedia guide.",
       "canonical": "https://www.nubart.eu/audio-guides/content-production/customer-requirements.html",
@@ -1938,9 +1938,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Professional Audio Guide Production - Nubart GUIDE",
+      "title": "Professional audio guide production - Nubart GUIDE",
       "h1": [
-        "How We Produce Content for Audio Guides"
+        "How we produce content for audio guides"
       ],
       "description": "Audio guide content production with a dedicated project manager. Mix and match service levels for scripts, translations, recordings and sound design.",
       "canonical": "https://www.nubart.eu/audio-guides/content-production/",
@@ -2003,9 +2003,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Pronunciation Guides for Multilingual Museum Audio Guides",
+      "title": "Pronunciation guides for multilingual museum audio guides",
       "h1": [
-        "When a Voice Artist Doesn't Know How to Say the Artist's Name"
+        "When a voice artist doesn't know how to say the artist's name"
       ],
       "description": "How professional producers brief voice artists to pronounce foreign artist names and place names correctly across languages — and what museums can do to help. From Nubart GUIDE's production team.",
       "canonical": "https://www.nubart.eu/audio-guides/content-production/pronunciation-guides-for-voice-artists.html",
@@ -2068,9 +2068,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "How to Translate Audio Guides: Best Practices by Nubart",
+      "title": "How to translate audio guides: best practices by Nubart",
       "h1": [
-        "How to Translate Audio Guides Effectively – Best Practices from the Experts at Nubart"
+        "How to translate audio guides effectively – best practices from the experts at Nubart"
       ],
       "description": "Discover Nubart’s expert guidelines for translating audio guides. Learn best practices for cultural adaptation, clarity, and voice-friendly phrasing.",
       "canonical": "https://www.nubart.eu/audio-guides/content-production/translation-guidelines-audio-guides.html",
@@ -2133,9 +2133,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "How to Write a Museum Audio Guide Script: Best Practices",
+      "title": "How to write a museum audio guide script: best practices",
       "h1": [
-        "How to Write a Museum Audio Guide Script: Best Practices"
+        "How to write a museum audio guide script: best practices"
       ],
       "description": "Best practices for writing museum audio guide scripts: how to select exhibits, structure tracks for listening, calibrate duration, and include curator voices. From Nubart GUIDE's production team.",
       "canonical": "https://www.nubart.eu/audio-guides/content-production/writing-museum-guide-scripts.html",
@@ -2198,9 +2198,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "How to Create an Audio Guide for Children",
+      "title": "How to create an audio guide for children",
       "h1": [
-        "How to Create an Audio Guide for Children"
+        "How to create an audio guide for children"
       ],
       "description": "Audio guides for children need to be designed quite differently than audio guides for adults. Here are some tips.",
       "canonical": "https://www.nubart.eu/audio-guides/content-production/writing-scripts-for-children.html",
@@ -2263,9 +2263,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Scrolling vs. Clicking: How Navigation Design Makes or Breaks a Digital Audio Guide",
+      "title": "Scrolling vs. clicking: how navigation design makes or breaks a digital audio guide",
       "h1": [
-        "Scrolling vs. Clicking: How Navigation Design Makes or Breaks a Digital Audio Guide"
+        "Scrolling vs. clicking: how navigation design makes or breaks a digital audio guide"
       ],
       "description": "Scroll-and-play-in-place or click-and-navigate-away? The navigation model of a digital audio guide determines how easily museum visitors of all ages can use it. Learn how scrollable interfaces reduce cognitive load and improve usability.",
       "canonical": "https://www.nubart.eu/audio-guides/content-structure-digital-guides.html",
@@ -2328,9 +2328,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Interactive Campus Tour App to Enhance Campus Visits",
+      "title": "Interactive campus tour app to enhance campus visits",
       "h1": [
-        "Digital Campus Tour Guide"
+        "Digital campus tour guide"
       ],
       "description": "Replace PDFs with Nubart's campus tour app. Interactive maps, audio tours & multimedia in one. Multilingual & keepsakes for prospective students.",
       "canonical": "https://www.nubart.eu/audio-guides/digital-campus-tour.html",
@@ -2396,9 +2396,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "QR Code Audio Guide for Museums: 7 Checks Before You Choose",
+      "title": "QR code audio guide for museums: 7 checks before you choose",
       "h1": [
-        "Museum Audio Guide Software: 7 Checks Before You Choose"
+        "Museum audio guide software: 7 checks before you choose"
       ],
       "description": "Before you buy museum audio guide software, check seven things: provider type, financial stability, CMS, updates, third-party tracking, visitor data and price model. With take-up data from real museums.",
       "canonical": "https://www.nubart.eu/audio-guides/implementing-pwa-museum-guide.html",
@@ -2461,9 +2461,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Accessible Digital Audio Guides for Museums | Nubart GUIDE",
+      "title": "Accessible digital audio guides for museums | Nubart GUIDE",
       "h1": [
-        "Inclusive Features of Nubart's Accessible Digital Audio Guides"
+        "Inclusive features of Nubart's accessible digital audio guides"
       ],
       "description": "Nubart’s WCAG-compliant museum audio guides ensure accessible, inclusive experiences for all visitors, including those with visual or hearing impairments.",
       "canonical": "https://www.nubart.eu/audio-guides/inclusive-museum-qr-codes.html",
@@ -2532,9 +2532,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Museum Audio Guide System Without Devices or Apps | Nubart GUIDE",
+      "title": "Museum audio guide system without devices or apps | Nubart GUIDE",
       "h1": [
-        "Museum Audio Guide System – Without Devices or Apps"
+        "Museum audio guide system – without devices or apps"
       ],
       "description": "Offer audio guide system without devices nor apps. Replace audio guide hardware with Nubart GUIDE. Accessible, GDPR-compliant, monetisable and offline.",
       "canonical": "https://www.nubart.eu/audio-guides/",
@@ -2596,9 +2596,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "How to Monetise a Museum Audio Guide (QR Code) | Nubart GUIDE",
+      "title": "How to monetise a museum audio guide (QR code) | Nubart GUIDE",
       "h1": [
-        "How Museums Monetise a QR-Code Audio Guide"
+        "How museums monetise a QR-code audio guide"
       ],
       "description": "Can a museum charge for a QR-code audio guide? Only if access is non-transferable. See how museums turn a PWA audio guide into revenue — with real take-up data and a break-even calculator.",
       "canonical": "https://www.nubart.eu/audio-guides/monetise-museum-audio-guide.html",
@@ -2663,9 +2663,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "25+ Interactive Multimedia Audio Guide Features | Nubart GUIDE",
+      "title": "25+ interactive multimedia audio guide features | Nubart GUIDE",
       "h1": [
-        "Multimedia Elements for Nubart GUIDE"
+        "Multimedia elements for Nubart GUIDE"
       ],
       "description": "Enhance Nubart GUIDE with our multimedia audio guide features: 360° views, 3D objects, offline mode, and many interactive elements.",
       "canonical": "https://www.nubart.eu/audio-guides/multimedia-features.html",
@@ -2732,9 +2732,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Museum Audio Guide Apps: Only 2.47% of Visitors Download Them",
+      "title": "Museum audio guide apps: only 2.47% of visitors download them",
       "h1": [
-        "The Reality Check: How Museum Audio Guide Apps Are Failing to Reach Visitors"
+        "The reality check: how museum audio guide apps are failing to reach visitors"
       ],
       "description": "A deep dive into real-world data shows that fewer than 3% of museum visitors use apps—raising serious questions about their effectiveness.",
       "canonical": "https://www.nubart.eu/audio-guides/museum-audio-guide-app-adoption-rates.html",
@@ -2797,9 +2797,9 @@
       "sitemap": false,
       "indexing": "noindex",
       "noindex_preservation_review": true,
-      "title": "Nubart GUIDE AI: An Audio Guide for Every Exhibit",
+      "title": "Nubart GUIDE AI: an audio guide for every exhibit",
       "h1": [
-        "Your Museum's Voice at Every Exhibit"
+        "Your museum's voice at every exhibit"
       ],
       "description": "Nubart GUIDE AI lets every exhibit speak, based only on your museum's approved sources. Curators keep control. Apply as a pilot museum.",
       "canonical": "https://www.nubart.eu/audio-guides/nubart-guide-ai.html",
@@ -2857,9 +2857,9 @@
       "sitemap": false,
       "indexing": "noindex",
       "noindex_preservation_review": true,
-      "title": "Your Nubart GUIDE with Remote Control | Demo | Nubart",
+      "title": "Your Nubart GUIDE with remote control | demo | Nubart",
       "h1": [
-        "Your Nubart GUIDE with Remote Control | Free Demo"
+        "Your Nubart GUIDE with remote control | free demo"
       ],
       "description": null,
       "canonical": null,
@@ -2900,9 +2900,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Offline Mode for Museum Audio Guides: A Practical Framework",
+      "title": "Offline mode for museum audio guides: a practical framework",
       "h1": [
-        "Offline Mode for Museum Audio Guides: When You Need It, When You Don't, and How to Get It Right"
+        "Offline mode for museum audio guides: when you need it, when you don't, and how to get it right"
       ],
       "description": "When should a digital audio guide work offline? Streaming, total offline, or partial offline — a decision framework based on your venue's connectivity.",
       "canonical": "https://www.nubart.eu/audio-guides/offline-mode-best-practices.html",
@@ -2965,9 +2965,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Audio Guide-Postcards for Your Museum Shop",
+      "title": "Audio guide-postcards for your museum shop",
       "h1": [
-        "Audio Guides Sold as Postcards in the Museum Shop?"
+        "Audio guides sold as postcards in the museum shop?"
       ],
       "description": "Postcards are still the most popular product in the museum store. Why not wrap the audio guide in a postcard?",
       "canonical": "https://www.nubart.eu/audio-guides/postcard-qr-code-souvenirs.html",
@@ -3030,9 +3030,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Museum Visitor Analytics: Languages, Routes and Dwell Time",
+      "title": "Museum visitor analytics: languages, routes and dwell time",
       "h1": [
-        "Museum Visitor Analytics: Why QR-Code Audio Guides Give Better Data Than Apps or Devices"
+        "Museum visitor analytics: why QR-code audio guides give better data than apps or devices"
       ],
       "description": "See where your visitors come from, which language they use, which exhibits they skip and how long they stay. Anonymous, no registration, GDPR-compliant.",
       "canonical": "https://www.nubart.eu/audio-guides/pwa-for-visitor-insights.html",
@@ -3095,9 +3095,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Will Visitors Without Headphones Disturb Others? | Nubart GUIDE",
+      "title": "Will visitors without headphones disturb others? | Nubart GUIDE",
       "h1": [
-        "QR-Code Audio Guides and Phone Loudspeakers: Will Visitors Without Headphones Disturb Others?"
+        "QR-code audio guides and phone loudspeakers: will visitors without headphones disturb others?"
       ],
       "description": "Web-app audio guides play through the phone's loudspeaker. Why this happens, what a native app can and cannot do about it, and how a short hearing test can check that visitors wear headphones.",
       "canonical": "https://www.nubart.eu/audio-guides/qr-code-audio-guides-without-headphones.html",
@@ -3160,9 +3160,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Enhancing Museum Visitor Experience with QR Codes: A Comprehensive Guide",
+      "title": "Enhancing museum visitor experience with QR codes: a comprehensive guide",
       "h1": [
-        "How to Improve the Visitor Experience with QR Codes in Museums"
+        "How to improve the visitor experience with QR codes in museums"
       ],
       "description": "QR codes can enhance the visitor experience at your museum. Learn about their history, benefits and best practices for implementation.",
       "canonical": "https://www.nubart.eu/audio-guides/qr-codes-in-museums-visitor-experience.html",
@@ -3225,9 +3225,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Remote-Controlled Audio Guide for Guided Tours",
+      "title": "Remote-controlled audio guide for guided tours",
       "h1": [
-        "Remote-Controlled Audio Guides: How One Guide Can Lead a Multilingual Group"
+        "Remote-controlled audio guides: how one guide can lead a multilingual group"
       ],
       "description": "How one guide can lead a multilingual group without splitting it, with Nubart GUIDE's remote-controlled QR audio guide.",
       "canonical": "https://www.nubart.eu/audio-guides/remote-controlled-guides-solution.html",
@@ -3296,9 +3296,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Audio Guide Revenue Share: How It Works | Nubart GUIDE",
+      "title": "Audio guide revenue share: how it works | Nubart GUIDE",
       "h1": [
-        "Revenue Share for Museum Audio Guides: How It Works with Nubart GUIDE"
+        "Revenue share for museum audio guides: how it works with Nubart GUIDE"
       ],
       "description": "How a revenue-share QR-code audio guide works: who invests what, why only activated cards are billed, who owns the content and what the museum commits to.",
       "canonical": "https://www.nubart.eu/audio-guides/revenue-share-for-audio-guides.html",
@@ -3362,9 +3362,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Revenue Share for Audio Guides, Back for the Smartphone Era",
+      "title": "Revenue share for audio guides, back for the smartphone era",
       "h1": [
-        "Revenue Share for Audio Guides: An Old Model, Back for the Smartphone Era"
+        "Revenue share for audio guides: an old model, back for the smartphone era"
       ],
       "description": "Nubart GUIDE brings audio-guide revenue share back for the smartphone era, replacing rented devices with non-transferable QR cards.",
       "canonical": "https://www.nubart.eu/audio-guides/revenue-share-history.html",
@@ -3427,9 +3427,9 @@
       "sitemap": false,
       "indexing": "noindex",
       "noindex_preservation_review": true,
-      "title": "Selling Nubart GUIDE Access Through Your Online Shop – Implementation Guide",
+      "title": "Selling Nubart GUIDE access through your online shop – implementation guide",
       "h1": [
-        "Selling Nubart GUIDE Access Through Your Online Shop – Implementation Guide"
+        "Selling Nubart GUIDE access through your online shop – implementation guide"
       ],
       "description": "Implementation guide for museums and webmasters selling Nubart GUIDE access through their own online ticket shop via the Nubart API.",
       "canonical": null,
@@ -3573,9 +3573,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Port Tsuruga - When Museums Become Places of Connection",
+      "title": "Port Tsuruga - when museums become places of connection",
       "h1": [
-        "Port Tsuruga - When Museums Become Places of Connection"
+        "Port Tsuruga - when museums become places of connection"
       ],
       "description": "The Port Tsuruga Museum is about Jewish refugees who found shelter in Japan during WWII. An Israeli narrator tells her feelings while working on the audio guide",
       "canonical": "https://www.nubart.eu/audio-guides/tsuruga-museum-hebrew-voiceover.html",
@@ -3638,7 +3638,7 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Zoo Media Guide with Audio and Interactive Maps",
+      "title": "Zoo media guide with audio and interactive maps",
       "h1": [
         "Nubart Zoo"
       ],
@@ -10204,9 +10204,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Tour Guide System via QR with Live AI Translation | Nubart LIVE",
+      "title": "Tour guide system via QR with live AI translation | Nubart LIVE",
       "h1": [
-        "Replace Tour Guide Devices with QR Codes"
+        "Replace tour guide devices with QR codes"
       ],
       "description": "Tour guide system via QR code – no app, no hardware, no logistics. Stream your voice to any size group through participants' own smartphones. Optional AI translation in 35+ languages. Free trial.",
       "canonical": "https://www.nubart.eu/digital-tour-guide-app/",
@@ -10280,9 +10280,9 @@
       "sitemap": false,
       "indexing": "noindex",
       "noindex_preservation_review": true,
-      "title": "Nubart LIVE – Instructions for the Tour Guide",
+      "title": "Nubart LIVE – instructions for the tour guide",
       "h1": [
-        "Nubart LIVE – Instructions for the Guide",
+        "Nubart LIVE – instructions for the guide",
         "Nubart LIVE – AI Live Translation Add-on (Optional)",
         "Nubart LIVE – Media Library (Optional)",
         "Nubart LIVE – Practical Tips & Troubleshooting (Optional)"
@@ -10334,9 +10334,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Interpreter Booth Alternative: A Lighter Setup for Smaller Events | Nubart LIVE",
+      "title": "Interpreter booth alternative: a lighter setup for smaller events | Nubart LIVE",
       "h1": [
-        "Do You Need an Interpreter Booth? A Lighter Alternative for Smaller Multilingual Events"
+        "Do you need an interpreter booth? A lighter alternative for smaller multilingual events"
       ],
       "description": "Not every multilingual event needs a full interpreter booth. See when a lighter, smartphone-and-card setup works just as well — and when it doesn't.",
       "canonical": "https://www.nubart.eu/digital-tour-guide-app/interpreter-booth-alternative.html",
@@ -10399,9 +10399,9 @@
       "sitemap": false,
       "indexing": "noindex",
       "noindex_preservation_review": true,
-      "title": "How to Test Nubart LIVE with Media Library | Nubart",
+      "title": "How to test Nubart LIVE with media library | Nubart",
       "h1": [
-        "How to Test Nubart LIVE"
+        "How to test Nubart LIVE"
       ],
       "description": null,
       "canonical": null,
@@ -10443,7 +10443,7 @@
       "sitemap": false,
       "indexing": "noindex",
       "noindex_preservation_review": true,
-      "title": "Nubart LIVE with AI-Translation Add-on — Proposal",
+      "title": "Nubart LIVE with AI-translation add-on — proposal",
       "h1": [],
       "description": null,
       "canonical": null,
@@ -10505,9 +10505,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Best Tips for Using Nubart LIVE to Guide Groups When Travelling",
+      "title": "Best tips for using Nubart LIVE to guide groups when travelling",
       "h1": [
-        "How to Get the Most out of Nubart LIVE for Your Group Travels"
+        "How to get the most out of Nubart LIVE for your group travels"
       ],
       "description": "Practical tips for using Nubart LIVE on multi-day group trips: the right microphone for one or several guides, what actually affects AI translation quality, and reusing the same cards throughout your journey.",
       "canonical": "https://www.nubart.eu/digital-tour-guide-app/tips-usage-field-trips.html",
@@ -16816,7 +16816,7 @@
       "noindex_preservation_review": true,
       "title": "Nubart GUIDE AI : un audioguide pour chaque objet exposé",
       "h1": [
-        "La voix de votre musée devant chaque pièce"
+        "La voix de votre musée pour chaque objet d'intérêt"
       ],
       "description": "Nubart GUIDE AI fait parler chaque objet, en s'appuyant uniquement sur les sources approuvées par votre musée. L'équipe du musée garde le contrôle. Posez votre candidature comme musée pilote.",
       "canonical": "https://www.nubart.eu/fr/audioguide/nubart-guide-avec-ia.html",
@@ -21195,9 +21195,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart – QR-Based Audio, Interpretation and Translation for Real-World Experiences",
+      "title": "Nubart – QR-based audio, interpretation and translation for real-world experiences",
       "h1": [
-        "Multilingual Audio and Live Translation"
+        "Multilingual audio and live translation"
       ],
       "description": "Nubart provides QR-based audio guides, AI simultaneous interpretation, live translation and synchronized audio solutions for museums, events, tours, visitor attractions and public spaces — no app required.",
       "canonical": "https://www.nubart.eu/",
@@ -28281,9 +28281,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Interactive 360° Panorama Views for Observation Towers",
+      "title": "Interactive 360° panorama views for observation towers",
       "h1": [
-        "Unlock Your Horizon"
+        "Unlock your horizon"
       ],
       "description": "Give your guests a unique viewing experience by helping them identify and learn about your landmarks. Gain demographic insights for informed decision making.",
       "canonical": "https://www.nubart.eu/panoramic-guide/",
@@ -30398,9 +30398,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart's Audio Guide for the Albertina Museum in Vienna",
+      "title": "Nubart's audio guide for the Albertina Museum in Vienna",
       "h1": [
-        "Albertina's Audio Guide Card"
+        "Albertina's audio guide card"
       ],
       "description": "Albertina Museum in Vienna: Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/albertina-audioguide.html",
@@ -30470,9 +30470,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart's Audio Guide for the Alcázar of Segovia",
+      "title": "Nubart's audio guide for the Alcázar of Segovia",
       "h1": [
-        "Alcázar of Segovia's Audio Guide Card"
+        "Alcázar of Segovia's audio guide card"
       ],
       "description": "The Alcázar of Segovia: Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/alcazar-segovia-audioguide.html",
@@ -30542,9 +30542,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart's Audio Guide for the Antikenmuseum in Basel",
+      "title": "Nubart's audio guide for the Antikenmuseum in Basel",
       "h1": [
-        "Antikenmuseum's Audio Guide Card"
+        "Antikenmuseum's audio guide card"
       ],
       "description": "Antikenmuseum in Basel: Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/antikenmuseum-basel-audioguide.html",
@@ -30614,9 +30614,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart's Audio Guide for Atenea Sky (Valencia)",
+      "title": "Nubart's audio guide for Atenea Sky (Valencia)",
       "h1": [
-        "Atenea Sky's Audio Guide Card"
+        "Atenea Sky's audio guide card"
       ],
       "description": "Atenea Sky (Valencia): Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/atenea-valencia-audioguide.html",
@@ -30686,9 +30686,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart's Audio Guide for the Altenberg Ore Mountains in Germany",
+      "title": "Nubart's audio guide for the Altenberg Ore Mountains in Germany",
       "h1": [
-        "Altenberg’s Audio Guide Card"
+        "Altenberg’s audio guide card"
       ],
       "description": "Altenberg Ore Mountains: Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/audioguide-altenberg.html",
@@ -30758,9 +30758,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart's Audio Guide for the Johan Cruijff ArenA in Amsterdam",
+      "title": "Nubart's audio guide for the Johan Cruijff ArenA in Amsterdam",
       "h1": [
-        "Johan Cruijff ArenA's Audio Guide Card"
+        "Johan Cruijff ArenA's audio guide card"
       ],
       "description": "Johan Cruijff ArenA in Amsterdam: Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/audioguide-johan-cruyff-arena-amsterdam.html",
@@ -30826,9 +30826,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart's Audio Guide for the Bourscheid Castle in Luxembourg",
+      "title": "Nubart's audio guide for the Bourscheid Castle in Luxembourg",
       "h1": [
-        "Bourscheid Castle's Audio Guide Card"
+        "Bourscheid Castle's audio guide card"
       ],
       "description": "Bourscheid Castle in Luxembourg: Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/bourscheid-castle-audioguide.html",
@@ -30898,9 +30898,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart's Audio Guide for the British Cemetery in Madrid",
+      "title": "Nubart's audio guide for the British Cemetery in Madrid",
       "h1": [
-        "British Cemetery's Audio Guide Card"
+        "British Cemetery's audio guide card"
       ],
       "description": "British Cemetery in Madrid: Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/british-cemetery-madrid-audioguide.html",
@@ -30970,9 +30970,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Accessible Audio Guide for the Caserea Harbor Visitors’ Center",
+      "title": "Accessible audio guide for the Caserea Harbor Visitors’ Center",
       "h1": [
-        "Caserea Harbor Visitors’ Center's Audio Guide"
+        "Caserea Harbor Visitors’ Center's audio guide"
       ],
       "description": "Accessible  digital audio guide for Caesarea, Israel",
       "canonical": "https://www.nubart.eu/portfolio/caesarea-accessible-audioguide.html",
@@ -31042,9 +31042,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart's Audio Guide for the Casa Colorada Museum in Santiago de Chile",
+      "title": "Nubart's audio guide for the Casa Colorada Museum in Santiago de Chile",
       "h1": [
-        "Casa Colorada's Audio Guide Card"
+        "Casa Colorada's audio guide card"
       ],
       "description": "Casa Colorada Museum in Santiago de Chile: Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/casa-colorada-chile-audioguide.html",
@@ -31114,9 +31114,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart's Audio Guide for the Caves of Campanet in Majorca, Balearic Islands",
+      "title": "Nubart's audio guide for the Caves of Campanet in Majorca, Balearic Islands",
       "h1": [
-        "Cave of Campanet's Audio Guide Card"
+        "Cave of Campanet's audio guide card"
       ],
       "description": "Caves of Campanet in Majorca: Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/caves-campanet-audioguide.html",
@@ -31186,9 +31186,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart's Audio Guide for the Dornier Museum in Friedrichshafen",
+      "title": "Nubart's audio guide for the Dornier Museum in Friedrichshafen",
       "h1": [
-        "Dornier's Audio Guide Card"
+        "Dornier's audio guide card"
       ],
       "description": "Donier Museum in Friedrichshafen: Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/dornier-audioguide.html",
@@ -31254,9 +31254,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart Audio Guide Card for FC Barcelona's Immersive Exhibition",
+      "title": "Nubart audio guide card for FC Barcelona's immersive exhibition",
       "h1": [
-        "Audio Guide Card for the FC Barcelona Immersive Exhibition"
+        "Audio guide card for the FC Barcelona immersive exhibition"
       ],
       "description": "Immersive exhibition at the FC Barcelona Museum: Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/fc-barcelona-immersive-exhibition-audioguide.html",
@@ -31326,9 +31326,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart's Audio Guide for the Royal Museums of Fine Arts of Belgium in Brussels",
+      "title": "Nubart's audio guide for the Royal Museums of Fine Arts of Belgium in Brussels",
       "h1": [
-        "Audio Guide Card for the Exhibition IMAGINE!"
+        "Audio guide card for the exhibition IMAGINE!"
       ],
       "description": "Royal Museums of Fine Arts of Belgium in Brussels: Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/imagine-royal-museums-belgium-audioguide.html",
@@ -31398,9 +31398,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart GUIDE Customers: Audio Guide Projects in 27 Countries",
+      "title": "Nubart GUIDE customers: audio guide projects in 27 countries",
       "h1": [
-        "Nubart GUIDE Customers Worldwide"
+        "Nubart GUIDE customers worldwide"
       ],
       "description": "More than 200 places use Nubart GUIDE, the QR-code audio guide without an app: museums, castles, caves, city tours, campuses and boat trips in 27 countries.",
       "canonical": "https://www.nubart.eu/portfolio/",
@@ -31462,9 +31462,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart's Audio Guide for the Køge Museum in Denmark",
+      "title": "Nubart's audio guide for the Køge Museum in Denmark",
       "h1": [
-        "Køge Museum's Audio Guide Card"
+        "Køge Museum's audio guide card"
       ],
       "description": "Køge Museum in Denmark: Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/koge-museum-audioguide.html",
@@ -31530,9 +31530,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart's Audio Guide for the KTM Motohall Museum in Mattighofen, Austria",
+      "title": "Nubart's audio guide for the KTM Motohall Museum in Mattighofen, Austria",
       "h1": [
-        "KTM Motohall's Audio Guide Card"
+        "KTM Motohall's audio guide card"
       ],
       "description": "KTM Motohall Museum in Mattighofen: Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/ktm-motohall-audioguide.html",
@@ -31598,9 +31598,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart's Audio Guide for the KUNSTHAUS : KOLLITSCH-Museum in Klagenfurt, Austria",
+      "title": "Nubart's audio guide for the KUNSTHAUS : KOLLITSCH-Museum in Klagenfurt, Austria",
       "h1": [
-        "KUNSTHAUS : KOLLITSCH's Audio Guide Card"
+        "KUNSTHAUS : KOLLITSCH's audio guide card"
       ],
       "description": "KUNSTHAUS : KOLLITSCH-Museum in Klagenfurt, Austria: Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/kunsthaus-kollitsch-audioguide.html",
@@ -31670,9 +31670,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart's Audio Guide for the MUSME in Padua",
+      "title": "Nubart's audio guide for the MUSME in Padua",
       "h1": [
-        "MUSME's Audio Guide Card"
+        "MUSME's audio guide card"
       ],
       "description": "MUSME in Padua: Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/musme-audioguide.html",
@@ -31742,9 +31742,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart's Audio Guide for the National Museum of Slovenia - Narodni muzej Slovenije",
+      "title": "Nubart's audio guide for the National Museum of Slovenia - Narodni muzej Slovenije",
       "h1": [
-        "National Museum of Slovenia's Audio Guide Card"
+        "National Museum of Slovenia's audio guide card"
       ],
       "description": "National Museum of Slovenia: Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/national-museum-slovenia-audioguide.html",
@@ -31814,9 +31814,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart's Audio Guide for the Ohio State Reformatory in Vienna",
+      "title": "Nubart's audio guide for the Ohio State Reformatory in Vienna",
       "h1": [
-        "Ohio State Reformatory's Audio Guide Card"
+        "Ohio State Reformatory's audio guide card"
       ],
       "description": "Ohio State Reformatory in Vienna: Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/ohio-state-reformatory-audioguide.html",
@@ -31886,9 +31886,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart's Audio Guide for the Polish Aviation Museum in Kraków",
+      "title": "Nubart's audio guide for the Polish Aviation Museum in Kraków",
       "h1": [
-        "Polish Aviation Museum's Audio Guide Card"
+        "Polish Aviation Museum's audio guide card"
       ],
       "description": "Polish Aviation Museum in Kraków: Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/polish-aviation-museum-krakow.html",
@@ -31954,9 +31954,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart's Audio Guide for Sea Life in Arizona",
+      "title": "Nubart's audio guide for Sea Life in Arizona",
       "h1": [
-        "SEA LIFE's Audio Guide Card"
+        "SEA LIFE's audio guide card"
       ],
       "description": "Sea Life in Arizona: Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/sea-life-arizona-audioguide.html",
@@ -32026,9 +32026,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart's Audio Guide for the State Hall of the Austrian National Library in Vienna",
+      "title": "Nubart's audio guide for the State Hall of the Austrian National Library in Vienna",
       "h1": [
-        "The State Hall's Audio Guide Card"
+        "The State Hall's audio guide card"
       ],
       "description": "State Hall of the Austrian National Library in Vienna: Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/state-hall-austrian-library-audioguide.html",
@@ -32094,9 +32094,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart's Audio Guide for the Straat Museum in Amsterdam",
+      "title": "Nubart's audio guide for the Straat Museum in Amsterdam",
       "h1": [
-        "The STRAAT's Audio Tour Card"
+        "The STRAAT's audio tour card"
       ],
       "description": "Straat Museum in Amsterdam: Nubart's audio tour",
       "canonical": "https://www.nubart.eu/portfolio/straat-museum-audioguide.html",
@@ -32162,9 +32162,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart's Audio Guide for the Train de la Rhune in Col de Saint-Ignace, France",
+      "title": "Nubart's audio guide for the Train de la Rhune in Col de Saint-Ignace, France",
       "h1": [
-        "Train de la Rhune's Audio Guide System"
+        "Train de la Rhune's audio guide system"
       ],
       "description": "Train de la Rhune in Col de Saint-Ignace, France: Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/train-de-la-rhune-audioguide.html",
@@ -32234,9 +32234,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart's Audio Guide for the Tsuruga Port of Humanity Museum",
+      "title": "Nubart's audio guide for the Tsuruga Port of Humanity Museum",
       "h1": [
-        "Tsuruga Port of Humanity Museum's Audio Guide Card"
+        "Tsuruga Port of Humanity Museum's audio guide card"
       ],
       "description": "Tsuruga Port of Humanity Museum: Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/tsuruga-port-of-humanity-audioguide.html",
@@ -32306,9 +32306,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart's Audio Guide for the University of Gloucestershire Campus",
+      "title": "Nubart's audio guide for the University of Gloucestershire Campus",
       "h1": [
-        "University of Gloucestershire Campus’ Audio Guide Card"
+        "University of Gloucestershire Campus’ audio guide card"
       ],
       "description": "University of Gloucestershire Campus: Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/university-gloucestershire-audioguide.html",
@@ -32378,9 +32378,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart's Audio Guide for the WeeGee Exhibition Centre in Espoo",
+      "title": "Nubart's audio guide for the WeeGee Exhibition Centre in Espoo",
       "h1": [
-        "WeeGee Exhibition Centre's Audio Guide Card"
+        "WeeGee Exhibition Centre's audio guide card"
       ],
       "description": "The WeeGee Exhibition Centre in Espoo: Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/weegee-espoo-audioguide.html",
@@ -32450,9 +32450,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Weizmann House in Rehovot, Israel - Audio Guide - Nubart",
+      "title": "Weizmann House in Rehovot, Israel - audio guide - Nubart",
       "h1": [
-        "Our Audio Guide Card for the Weizmann's House"
+        "Our audio guide card for the Weizmann's House"
       ],
       "description": "Weizmann House in Rehovot: Nubart's audio guide",
       "canonical": "https://www.nubart.eu/portfolio/weizmann-house-audioguide.html",
@@ -32518,9 +32518,9 @@
       "sitemap": false,
       "indexing": "indexable-not-in-sitemap",
       "noindex_preservation_review": false,
-      "title": "Press Release April 2020 - Nubart COVID-19",
+      "title": "Press release April 2020 - Nubart COVID-19",
       "h1": [
-        "Nubart Develops a \"COVID-Free\" Digital Tour Guide System for Groups Called \"Nubart LIVE\" That Allows to Maintain Safety Distance During Pandemics"
+        "Nubart develops a \"COVID-free\" digital tour guide system for groups called \"Nubart LIVE\" that allows to Maintain Safety Distance During Pandemics"
       ],
       "description": "Nubart develops a 'covid-free' digital guided-tour system that allows hygiene and social distancing in groups",
       "canonical": "https://www.nubart.eu/press-release-covid19-april-2020.html",
@@ -33837,7 +33837,7 @@
       "sitemap": false,
       "indexing": "noindex",
       "noindex_preservation_review": true,
-      "title": "AI Live Translation Tools for Events | Nubart",
+      "title": "AI live translation tools for events | Nubart",
       "h1": [],
       "description": null,
       "canonical": null,
@@ -33961,9 +33961,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart SYNC | Multilingual Audio for Public Screens via QR Code",
+      "title": "Nubart SYNC | multilingual audio for public screens via QR code",
       "h1": [
-        "Let Your Public Video Screens Speak – In Any Language."
+        "Let your public video screens speak – in any language."
       ],
       "description": "Add synced multilingual sound to your outdoor or indoor video displays. Nubart SYNC streams audio to smartphones–no apps, no hardware, just a QR scan.",
       "canonical": "https://www.nubart.eu/sync/",
@@ -34036,9 +34036,9 @@
       "sitemap": false,
       "indexing": "noindex",
       "noindex_preservation_review": true,
-      "title": "Nubart SYNC - Implementation & BrightSign Instructions",
+      "title": "Nubart SYNC - implementation & BrightSign instructions",
       "h1": [
-        "Nubart SYNC – Platform Setup",
+        "Nubart SYNC – platform setup",
         "Publish to a BrightSign Player",
         "Final Checks & Reference"
       ],
@@ -34089,9 +34089,9 @@
       "sitemap": false,
       "indexing": "noindex",
       "noindex_preservation_review": true,
-      "title": "Nubart SYNC – Implementation & Samsung MagicINFO Instructions",
+      "title": "Nubart SYNC – implementation & Samsung MagicINFO instructions",
       "h1": [
-        "Nubart SYNC – Platform Setup",
+        "Nubart SYNC – platform setup",
         "Publish Nubart SYNC to a Samsung MagicINFO Player",
         "Final Checks & Reference"
       ],
@@ -34142,9 +34142,9 @@
       "sitemap": false,
       "indexing": "noindex",
       "noindex_preservation_review": true,
-      "title": "Nubart SYNC Video Integration – Technical Reference",
+      "title": "Nubart SYNC video integration – technical reference",
       "h1": [
-        "Nubart SYNC Video Integration"
+        "Nubart SYNC video integration"
       ],
       "description": null,
       "canonical": null,
@@ -34264,9 +34264,9 @@
       "sitemap": false,
       "indexing": "noindex",
       "noindex_preservation_review": true,
-      "title": "Thank You",
+      "title": "Thank you",
       "h1": [
-        "Thank You for Your Interest in Nubart!"
+        "Thank you for Your Interest in Nubart!"
       ],
       "description": "Thank you for your interest in Nubart. Samples / quote are on their way",
       "canonical": null,
@@ -34358,9 +34358,9 @@
       "sitemap": true,
       "indexing": "sitemap-indexed",
       "noindex_preservation_review": false,
-      "title": "Nubart Blog: Audio Guides, AI Interpretation, GPS Commentary and Museum Technology",
+      "title": "Nubart blog: audio guides, AI interpretation, GPS commentary and museum technology",
       "h1": [
-        "Nubart's Blog"
+        "Nubart's blog"
       ],
       "description": "Practical articles on audio guides, AI simultaneous interpretation, GPS-triggered commentary, visitor analytics and digital visitor experience — written by the Nubart team from real product experience.",
       "canonical": "https://www.nubart.eu/x-blog/",

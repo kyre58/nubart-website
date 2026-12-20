@@ -1,7 +1,7 @@
 {
   "generated_by": ".claude/scripts/audit-asset-graph.py",
-  "site_inventory_upstream_master": "10be73f8ca815a9d1230611890faa6dc49a064ed",
-  "site_inventory_sha256": "06724cad224f89ca1f47c95c86a54fd48c02f4d57fa0f892d448859be041472f",
+  "site_inventory_upstream_master": "211e64e3a513d30edc7bef7924f505fa8989c716",
+  "site_inventory_sha256": "6b8e3802d29deb96b6699912082d28c08f04bcd179441ac59fab2658fe42cf33",
   "tracked_html_count": 577,
   "direct_local_asset_count": 61,
   "direct_stylesheet_count": 34,

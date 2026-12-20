@@ -24,7 +24,7 @@
 
 ## Current state
 
-The sitewide direct Bootstrap, Bootstrap Icons, and Dewi dependency exit is complete across all locales, including the seven sitemap-listed Terms pages (presentation-only; legal text preserved). The unused Bootstrap/Bootstrap Icons vendor directories and Dewi `style.css`, `custom.css`, `main.js`, and `main-min.js` files were removed after the route inventory and static transitive asset graph reported zero consumers. The refreshed inventory covers 577 HTML files and 379 sitemap routes; the graph scans 34 CSS and 26 JS assets with zero missing direct or transitive references. Static dependency, link, component-sync, syntax, and diff checks pass. Browser visual/runtime and physical print parity remain unverified under the no-browser constraint; external integrations and production/CDN behavior were not tested. No deployment, commit, or push was made.
+The sitewide direct Bootstrap, Bootstrap Icons, and Dewi dependency exit is complete across all locales, including the seven sitemap-listed Terms pages (presentation-only; legal text preserved). The unused Bootstrap/Bootstrap Icons vendor directories and Dewi `style.css`, `custom.css`, `main.js`, and `main-min.js` files were removed after the route inventory and static transitive asset graph reported zero consumers. The migration checkpoint `d7b9a855` was committed and pushed to `origin/redesign`; no deployment was made. The requested `upstream/master` sync at `211e64e3` has been resolved in the working tree, including 14 content conflicts, but remains an uncommitted merge for Rosa to review and complete. The refreshed inventory covers 577 HTML files and 379 sitemap routes; the graph scans 34 CSS and 26 JS assets with zero missing direct or transitive references. Static dependency, link, component-sync, and diff checks pass. Browser visual/runtime and physical print parity remain unverified; external integrations and production/CDN behavior were not tested.
 
 The direct Bootstrap/Dewi migration is **complete**:
 
@@ -36,7 +36,7 @@ The direct Bootstrap/Dewi migration is **complete**:
 ## Review gates and known findings
 
 - **Presentation-only scope:** migration is complete for the 87 owner-approved noindex/special routes and the seven sitemap-listed Terms routes. Legal wording, access behavior, indexing, and routes were preserved; no contract copy or access policy was changed.
-- **TRANSLATE upstream drift:** copy/section differences, video source and schema, logo selection, and related metadata need Rosa’s approval before reconciliation. The current redesign deliberately preserves this drift; see the TRANSLATE section in [`MIGRATION-PLAN.md`](MIGRATION-PLAN.md).
+- **Upstream/master integration:** fetched `upstream/master` at `211e64e3` (six commits). Fourteen content conflicts were resolved by keeping redesign-specific structure and Bootstrap-free presentation while selectively integrating compatible upstream copy/casing changes. Nine AI-TRANSLATE agreement pages were kept byte-for-byte at the pre-merge redesign version because upstream added unapproved legal clauses; policy/notice body text was also preserved while shared footer labels were synchronized. The English TRANSLATE landing’s visible text, metadata, and JSON-LD match that upstream snapshot. No deployment was performed. The merge is resolved but uncommitted, as repository policy reserves commits and pushes for Rosa.
 - **External integrations:** forms, consent, analytics, and hosted video were not fully verified because outbound requests were blocked. Do not submit live leads or treat local blocked-vendor errors as proof of a production failure.
 - **Local runtime audit:** the latest full checkout crawl is the 2026-12-08 report for 571 pages, not the current 577-page inventory. It recorded local request errors and blocked-vendor exceptions, including seven `GLightbox is not defined` errors from the old Dewi initializer on Terms routes. Those script tags and files have since been removed, but the fix was not browser/runtime-verified. Refresh the crawl before release; it is local and does not audit production output or CDN behavior.
 - **Static link audit:** the refreshed scan covers 32,651 references across 577 files. It found no missing local targets, broken fragments, duplicate IDs, or sitemap routes without HTML. It lists 142 pages without inbound internal links and 156 pages not reachable from the root homepage; these are review leads, not retirement recommendations.
@@ -58,8 +58,7 @@ The current static snapshot passes these checks. The reviewed dependency allowli
 
 ## Suggested next steps
 
-1. Confirm the transferred working tree includes the uncommitted and untracked files, then compare the current redesign with the latest upstream before integrating anything.
-2. Review the presentation-only Terms changes and removed vendor files while preserving the unchanged legal wording and access/indexing behavior.
-3. Leave deployment, commits, and pushes to Rosa. Browser/runtime, accessibility, print, external integration, and production/CDN checks remain outstanding.
-4. Reconcile the TRANSLATE upstream differences only after approval; separately review the stale local runtime report and plan safe production-output verification.
-5. Commit, push, and release only through Rosa’s normal repository workflow after content, browser, accessibility, integration, SEO, and production checks are accepted.
+1. Review the resolved merge diff and complete the merge commit/push through Rosa’s normal repository workflow; the current working tree is intentionally uncommitted.
+2. Preserve the presentation-only Terms changes, legal wording, routes, and access/indexing behavior.
+3. Browser/runtime, accessibility, print, external integration, and production/CDN checks remain outstanding; do not deploy without separate authorization.
+4. Refresh the stale local runtime report and plan safe production-output verification before release.
